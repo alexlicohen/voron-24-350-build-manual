@@ -143,14 +143,14 @@ V3L_10mm_DUCT_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_10mm_DUCT_COVER
 V3L_154N_DUCT.stl,B11,primary,docs/manual/assets/parts/V3L_154N_DUCT.png,docs/manual/assets/parts/sheet-B11.png,,"154.0,22.0,25.0",15.52,09-ducts-DC
 V3L_154N_DUCT_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_154N_DUCT_COVER.png,docs/manual/assets/parts/sheet-B11.png,,"154.0,21.7,4.2",5.71,11-lids-DC
 V3L_34mm_DUCT_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_34mm_DUCT_COVER.png,docs/manual/assets/parts/sheet-B11.png,,"34.0,24.1,4.2",1.36,10-lids-AC
-V3L_34mm_DUCT_HOLE.stl,B11,primary,docs/manual/assets/parts/V3L_34mm_DUCT_HOLE.png,docs/manual/assets/parts/sheet-B11.png,,"34.0,24.4,25.0",3.12,09-ducts-AC
+V3L_34mm_DUCT_HOLE.stl,B11,primary,docs/manual/assets/parts/V3L_34mm_DUCT_HOLE.png,docs/manual/assets/parts/sheet-B11.png,,"34.0,24.4,25.0",3.11,09-ducts-AC
 V3L_90DEG_R15.stl,B11,primary,docs/manual/assets/parts/V3L_90DEG_R15.png,docs/manual/assets/parts/sheet-B11.png,,"27.7,27.7,25.0",2.17,09-ducts-AC
 V3L_90DEG_R15_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_90DEG_R15_COVER.png,docs/manual/assets/parts/sheet-B11.png,,"27.6,27.6,4.2",0.93,10-lids-AC
 V3L_COUPON_22N_DUCT.stl,B11,primary,docs/manual/assets/parts/V3L_COUPON_22N_DUCT.png,docs/manual/assets/parts/sheet-B11.png,,"22.0,22.0,25.0",2.23,09-ducts-DC
 V3L_COUPON_22N_DUCT_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_COUPON_22N_DUCT_COVER.png,docs/manual/assets/parts/sheet-B11.png,,"22.0,21.7,4.2",0.82,09-ducts-DC
 V3L_T_REG_N.stl,B11,primary,docs/manual/assets/parts/V3L_T_REG_N.png,docs/manual/assets/parts/sheet-B11.png,,"81.6,52.0,25.0",10.28,09-ducts-DC
 V3L_T_REG_N_COVER.stl,B11,primary,docs/manual/assets/parts/V3L_T_REG_N_COVER.png,docs/manual/assets/parts/sheet-B11.png,,"81.6,50.9,4.2",4.08,11-lids-DC
-V3L_WIRE_BOX_PORT.stl,B11,primary,docs/manual/assets/parts/V3L_WIRE_BOX_PORT.png,docs/manual/assets/parts/sheet-B11.png,,"77.4,48.4,25.0",13.64,09-ducts-AC
+V3L_WIRE_BOX_PORT.stl,B11,primary,docs/manual/assets/parts/V3L_WIRE_BOX_PORT.png,docs/manual/assets/parts/sheet-B11.png,,"77.4,48.4,25.0",13.33,09-ducts-AC
 cable_cover.stl,B06,primary,docs/manual/assets/parts/cable_cover.png,docs/manual/assets/parts/sheet-B06.png,,"49.5,73.8,43.8",9.26,08-CW2
 main_body_collet.stl,B06,primary,docs/manual/assets/parts/main_body_collet.png,docs/manual/assets/parts/sheet-B06.png,,"61.4,68.7,24.7",22.79,08-CW2
 Bowden Tube Holder_Long.stl,B12,primary,docs/manual/assets/parts/Bowden Tube Holder_Long.png,docs/manual/assets/parts/sheet-B12.png,,"65.5,24.0,10.0",9.05,11-side-spool

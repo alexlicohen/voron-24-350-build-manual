@@ -5,7 +5,7 @@ pose: print
 caption: Ducts carry wires, not load. Same printer, different spool, gentler rules.
 ```
 
-**Time:** 25.1 h (7 plates) — PrusaSlicer 2.9.7 estimates: 11.9 h before kit (B11-P1 to P3 and P6, 173 g), 13.2 h after the kit-day measurements (B11-P4, P5 and P7, 176 g). 349 g of Jet Black PETG V0 in all. **Not part of the 177.4 h ASA run**, and none of its numbers are in the run's totals.
+**Time:** 24.4 h (7 plates) — PrusaSlicer 2.9.7 estimates: 11.6 h before kit (B11-P1 to P3 and P6, 167 g), 12.8 h after the kit-day measurements (B11-P4, P5 and P7, 168 g). 335 g of Jet Black PETG V0 in all. **Not part of the 177.4 h ASA run**, and none of its numbers are in the run's totals.
 
 **Sessions:** 7 plate starts (~5 min hands-on each, all day plates), ~10 min for the coupon test, ~30 min to inspect and bin; ~35 min of bay measuring on kit day, before P4, P5 and P7, and ~15 min for the A/B lead check after Checkpoint 06.
 
@@ -69,7 +69,7 @@ Which piece goes where: the two stock 154s are the front run; the three corners 
 
 **Read first**
 
-- **Not Voron spec.** The ducts carry no load, so B11 has its own bundle, `slicer/bay-ducts-petg.ini`: system filament `Prusament PETG V0 @COREONE HF0.4`, 0.20 mm layers, 3 perimeters, 4 top and 4 bottom, 20 % **grid** infill, no supports. Printer settings and the cold start G-code are the ASA run's. Grid infill, as the bundle was sliced; the ducts carry no load. Every key: `slicer/OVERRIDES.md` § Bay-duct bundle.
+- **Not Voron spec.** The ducts carry no load, so B11 has its own bundle, `slicer/bay-ducts-petg.ini`: system filament `Prusament PETG V0 @COREONE HF0.4`, 0.20 mm layers, 3 perimeters, 4 top and 4 bottom, 20 % **gyroid** infill, no supports. Printer settings and the cold start G-code are the ASA run's, and so are the seam settings (nearest corner, scarf on smooth outer contours) and the 25 mm/s first layer. Extrusion multiplier 1.00 in place of the preset's 1.04: a flow ladder showed no gain above 1.00. Avoid crossing perimeters is on, so travels go round the walls and the nozzle is not dragged across them. Gyroid never crosses its own lines, so the nozzle does not drag through infill crossings and pick up PETG. Every key: `slicer/OVERRIDES.md` § Bay-duct bundle.
 - **Satin sheet.** B11 prints on the ASA plates' satin sheet, so the sheet stays on (Alex 2026-11-23). Prusa recommends satin or textured for PETG V0 and warns against smooth PEI: it bonds hard enough to damage that sheet, and the damage is not covered by warranty. The projects carry a Z offset of +0.06, found on satin with a one-layer ladder. Let the bed cool before flexing parts off.
 - **AFS flaps.** The bundle's filament start G-code sends `M106 P3 S160` and its end G-code `M106 P3 R`, so the bypass flaps lift for PETG with Chamber Filtration left on Adv. Filtration. Print from Connect or USB, not OctoPrint: the fixed P3 target makes `M141` log an error OctoPrint would halt on.
 - **Arrangement.** P1 and P4 passed the Step B00.8 review as packed (2026-11-02). P2, P3 and P5 were re-packed and P6 and P7 split off on 2026-11-06 for the 25 mm edge rule; they need the same GUI check before printing. If kit day changes a duct, re-arrange that plate by hand, never with **Arrange** (it does not know the 25 mm rule): every part 25 mm from every edge, about 6 mm apart, rotations about Z only, no brim. Save over `slicer/plates/B11-Pn.3mf`, then `python3 slicer/build_plates.py --from-3mf B11-Pn` and `python3 slicer/check_docs.py`.
@@ -132,12 +132,12 @@ Source: `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § Middle run and ch
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.8.*
 
 **Do:** Open `slicer/plates/B11-P2.3mf` with **File → Open Project**. This is the DC conduit's front run; its corners print on B11-P6.
-**Parts:** `CMD_V3_1H_154mm_DUCT` ×2 · `CMD_V2_6B_154mm_DUCT_COVER` ×2 · 2 files, 4 objects — 4.3 h, 58 g (PrusaSlicer 2.9.7 estimate) · no brim.
+**Parts:** `CMD_V3_1H_154mm_DUCT` ×2 · `CMD_V2_6B_154mm_DUCT_COVER` ×2 · 2 files, 4 objects — 4.1 h, 56 g (PrusaSlicer 2.9.7 estimate) · no brim.
 **Check:** Both duct bodies base down, both lids flat; the two 154 mm ducts lie clear of the bed edge.
 
 Tip: Paused or stopped mid-plate? See [When the printer stops](README.md#when-the-printer-stops).
 
-Pause: ~5 min since the last pause — plate B11-P2 running, 4.3 h unattended.
+Pause: ~5 min since the last pause — plate B11-P2 running, 4.1 h unattended.
 
 Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches) · [MSS duct remix, Printables 502306](https://www.printables.com/model/502306)
 
@@ -148,12 +148,12 @@ Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.8.*
 
 **Do:** Open `slicer/plates/B11-P3.3mf` with **File → Open Project**. This is the AC conduit and the strip fin; the DC S-jog prints on B11-P6.
-**Parts:** `V3L_WIRE_BOX_PORT` · `CMD_V2_6B_WIRE_BOX_COVER` · `V3L_90DEG_R15` ×2 · `V3L_90DEG_R15_COVER` ×2 · `CMD_V3_1H_T_SHORT` · `CMD_V2_6B_T_SHORT_COVER` · `CMD_Remix-V3_DUCT-1M_ENDCAP` ×2 · `V2L_STRIP_FIN` · 8 files, 11 objects — 3.2 h, 53 g (PrusaSlicer 2.9.7 estimate) · no brim.
+**Parts:** `V3L_WIRE_BOX_PORT` · `CMD_V2_6B_WIRE_BOX_COVER` · `V3L_90DEG_R15` ×2 · `V3L_90DEG_R15_COVER` ×2 · `CMD_V3_1H_T_SHORT` · `CMD_V2_6B_T_SHORT_COVER` · `CMD_Remix-V3_DUCT-1M_ENDCAP` ×2 · `V2L_STRIP_FIN` · 8 files, 11 objects — 3.1 h, 51 g (PrusaSlicer 2.9.7 estimate) · no brim.
 **Check:** Endcaps stand on their flat face, the fin lies plate down, every duct body sits base down.
 
 Tip: Paused or stopped mid-plate? See [When the printer stops](README.md#when-the-printer-stops).
 
-Pause: ~5 min since the last pause — plate B11-P3 running, 3.2 h unattended.
+Pause: ~5 min since the last pause — plate B11-P3 running, 3.1 h unattended.
 
 Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches) · [MSS duct remix, Printables 502306](https://www.printables.com/model/502306)
 
@@ -164,7 +164,7 @@ Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.8.*
 
 **Do:** Open `slicer/plates/B11-P6.3mf` with **File → Open Project**. This is the DC conduit's three corners and its S-jog.
-**Parts:** `CMD_V3_1H_90DEG` ×2 · `CMD_V2_6B_90DEG_COVER` ×2 · `V2L_90DEG_MIRROR` · `V2L_90DEG_COVER_MIRROR` · `CMD_Remix-V3_DUCT-2B_45deg` ×2 · `CMD_Remix-V3_DUCT-2B_45deg_LID` ×2 · 6 files, 10 objects — 4.0 h, 58 g (PrusaSlicer 2.9.7 estimate) · no brim.
+**Parts:** `CMD_V3_1H_90DEG` ×2 · `CMD_V2_6B_90DEG_COVER` ×2 · `V2L_90DEG_MIRROR` · `V2L_90DEG_COVER_MIRROR` · `CMD_Remix-V3_DUCT-2B_45deg` ×2 · `CMD_Remix-V3_DUCT-2B_45deg_LID` ×2 · 6 files, 10 objects — 4.0 h, 56 g (PrusaSlicer 2.9.7 estimate) · no brim.
 **Check:** Every duct body base down, every lid flat.
 
 Tip: Paused or stopped mid-plate? See [When the printer stops](README.md#when-the-printer-stops).
@@ -330,12 +330,12 @@ Source: `review/2026-09-23-bay-mods/layout-v3/work/remix_v3.py` · `layout-v2/wo
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.14.*
 
 **Do:** Open `slicer/plates/B11-P4.3mf` with **File → Open Project**, after any regenerated piece is back on the plate. These are the custom lengths.
-**Parts:** `V2L_58mm_DUCT` ×3 · `V2L_58mm_DUCT_COVER` ×3 · `V2L_130mm_DUCT` · `V2L_130mm_DUCT_COVER` · `V2L_70mm_DUCT` · `V2L_70mm_DUCT_COVER` · `V3L_10mm_DUCT` ×3 · `V3L_10mm_DUCT_COVER` ×3 · `V3L_34mm_DUCT_HOLE` · `V3L_34mm_DUCT_COVER` · 10 files, 18 objects — 6.3 h, 82 g (PrusaSlicer 2.9.7 estimate) · no brim.
+**Parts:** `V2L_58mm_DUCT` ×3 · `V2L_58mm_DUCT_COVER` ×3 · `V2L_130mm_DUCT` · `V2L_130mm_DUCT_COVER` · `V2L_70mm_DUCT` · `V2L_70mm_DUCT_COVER` · `V3L_10mm_DUCT` ×3 · `V3L_10mm_DUCT_COVER` ×3 · `V3L_34mm_DUCT_HOLE` · `V3L_34mm_DUCT_COVER` · 10 files, 18 objects — 6.1 h, 79 g (PrusaSlicer 2.9.7 estimate) · no brim.
 **Check:** The plate holds the lengths the bay measured, and the 34 mm piece shows its floor opening.
 
 Tip: Paused or stopped mid-plate? See [When the printer stops](README.md#when-the-printer-stops).
 
-Pause: ~5 min since the last pause — plate B11-P4 running, 6.3 h unattended.
+Pause: ~5 min since the last pause — plate B11-P4 running, 6.1 h unattended.
 
 Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md`
 
@@ -346,7 +346,7 @@ Source: [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.14.*
 
 **Do:** Print this plate only if the coupon passed and the gap measured 25 mm or more. Otherwise print the fallback listed under Options instead.
-**Parts:** `V3L_154N_DUCT` ×2 · `V3L_154N_DUCT_COVER` ×2 · 2 files, 4 objects — 4.2 h, 56 g (PrusaSlicer 2.9.7 estimate) · no brim. The narrowed Ts follow on B11-P7.
+**Parts:** `V3L_154N_DUCT` ×2 · `V3L_154N_DUCT_COVER` ×2 · 2 files, 4 objects — 4.1 h, 53 g (PrusaSlicer 2.9.7 estimate) · no brim. The narrowed Ts follow on B11-P7.
 **Check:** Both narrowed 154s base down, lids flat.
 
 ⚠ **Fallback:** stock `CMD_V3_1H_T_REG` and `CMD_V3_1H_82mm_DUCT` are drawn base up. Load them with `slicer/bay-ducts-petg.ini`, place each on its wide flat base, and print their covers as they come.
@@ -364,12 +364,12 @@ Source: `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § Middle run · [pr
 *Sorting diagram, drawn from the committed project: every part numbered and filled in the colour of its bin, bin id on the part; the legend reads # · STL · bin (chapter · steps). Sort at Step B11.14.*
 
 **Do:** Print this plate only if B11-P5 printed: the coupon passed and the gap measured 25 mm or more. Otherwise the fallback replaces it too.
-**Parts:** `V3L_T_REG_N` ×2 · `V3L_T_REG_N_COVER` ×2 · 2 files, 4 objects — 2.7 h, 38 g (PrusaSlicer 2.9.7 estimate) · no brim.
+**Parts:** `V3L_T_REG_N` ×2 · `V3L_T_REG_N_COVER` ×2 · 2 files, 4 objects — 2.6 h, 36 g (PrusaSlicer 2.9.7 estimate) · no brim.
 **Check:** Both narrowed Ts base down, lids flat.
 
 Tip: Paused or stopped mid-plate? See [When the printer stops](README.md#when-the-printer-stops).
 
-Pause: ~5 min since the last pause — plate B11-P7 running, 2.7 h unattended.
+Pause: ~5 min since the last pause — plate B11-P7 running, 2.6 h unattended.
 
 Source: `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § Middle run · [print plan §3 — the batches](../../voron-print-plan.md#3-the-batches)
 

@@ -254,8 +254,26 @@ def bay_overrides(sections: dict, filament: str = BAY_FILAMENT) -> list[tuple[st
         ("top_solid_layers", "4", "print", "4 top layers"),
         ("bottom_solid_layers", "4", "print", "4 bottom layers"),
         ("fill_density", "20%", "print", "20 % infill"),
-        ("fill_pattern", "grid", "print",
-         "grid, not gyroid: gyroid infill curls with PETG on this printer (PETG sweep 2026-09-22)"),
+        ("fill_pattern", "gyroid", "print",
+         "Alex 2026-11-23: gyroid, as the ASA plates (never self-crosses, so the nozzle does not "
+         "plough through infill crossings and pick up PETG). Was grid, from the 2026-09-22 PETG "
+         "sweep's infill curl; storage PETG has printed gyroid cleanly since"),
+        ("seam_position", "nearest", "print",
+         "Alex 2026-11-23: as the ASA plates (nearest corner, off flat faces)"),
+        ("scarf_seam_placement", "contours", "print",
+         "Alex 2026-11-23: as the ASA plates (scarf on outer contours only)"),
+        ("scarf_seam_only_on_smooth", "1", "print",
+         "Alex 2026-11-23: as the ASA plates (scarf only on smooth perimeters)"),
+        ("first_layer_speed", "25", "print",
+         "Alex 2026-11-23: as the ASA plates (slow first layer for adhesion); the preset's 45 let "
+         "parts come loose on B11-P3"),
+        ("extrusion_multiplier", "1", "filament",
+         "Alex 2026-11-24: an 8-block ladder 0.90-1.04 showed 1.00, 1.02 and 1.04 alike and "
+         "0.90-0.96 worse; the lowest good value, so less PETG for the nozzle to pick up. "
+         "The PETG V0 preset has 1.04"),
+        ("avoid_crossing_perimeters", "1", "print",
+         "Alex 2026-11-24: PETG still coats the nozzle at EM 1.00; travels go round the walls "
+         "instead of dragging the nozzle across them. Preset has it off"),
         ("support_material", "0", "print", "no supports: every piece prints flat on its base"),
         ("support_material_auto", "0", "print", "same"),
         ("start_filament_gcode", _append_gcode(fil["start_filament_gcode"], FLAPS_ON), "filament",
@@ -314,9 +332,8 @@ PETG_VS_BAY = {
     "top_solid_layers": ("5", "5 top layers, as the ASA plates (the print preset's value)"),
     "bottom_solid_layers": ("5", "5 bottom layers, as the ASA plates (Voron spec)"),
     "fill_density": ("40%", "40 % infill, as the ASA plates (Voron spec)"),
-    "fill_pattern": ("gyroid", "gyroid, the build's default (Alex 2026-10-31), as the ASA plates. B11's grid "
-                     "answered infill curl in the 2026-09-22 PETG V0 sweep; ordinary Prusament PETG has "
-                     "printed gyroid cleanly since (storage prints, 25 %)"),
+    "fill_pattern": ("gyroid", "gyroid, the build's default (Alex 2026-10-31), as the ASA plates and B11; "
+                     "ordinary Prusament PETG has printed gyroid cleanly (storage prints, 25 %)"),
 }
 
 
@@ -467,7 +484,7 @@ def bay_overrides_md(rows, version: str) -> list[str]:
     out += [
         "",
         "Kept at the preset value: nozzle 230 C, bed 85/90 C, chamber 35 C, fan 30-60 %,",
-        "`filament_max_volumetric_speed` 16, `extrusion_multiplier` 1.04, seam aligned, no skirt,",
+        "`filament_max_volumetric_speed` 16, no skirt,",
         "no brim. Colour `#1A1A1A` (Jet Black) and the notes line are labels only.",
         "",
     ]

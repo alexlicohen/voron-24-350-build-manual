@@ -2,7 +2,7 @@
 
 <p class="tonight-live" data-tonight="../../assets/tonight.json" hidden></p>
 
-**Total remaining (estimate):** ~60.9 h hands-on across 16 build chapters; 177.4 h of printing across 33 plates, plus 25.1 h across 7 plates outside the run, B11 (~5 min hands-on per plate start, the rest unattended).
+**Total remaining (estimate):** ~60.9 h hands-on across 16 build chapters; 177.4 h of printing across 33 plates, plus 24.4 h across 7 plates outside the run, B11 (~5 min hands-on per plate start, the rest unattended).
 
 ## Tonight's planner
 
@@ -581,8 +581,8 @@ Segments that carry a job a helper can own, in timeline order. The adult keeps t
 ### 32 · Print — B11 — Bay ducting, part 1
 - <span data-first-step="B11.3">Start plate B11-P1 (Step B11.3) · PETG V0 on the satin sheet · ~5 min hands-on, then 0.4 h unattended · leave-state: plate B11-P1 running, 0.4 h unattended — door shut; come back for the next step when it ends</span>
 - <span data-first-step="B11.4">Step B11.4 · ~10 min · leave-state: coupon tested and back in bin 09-ducts-DC. The bundle-fill test waits for the harness on kit day.</span>
-- <span data-first-step="B11.5">Start plate B11-P2 (Step B11.5) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.3 h unattended · leave-state: plate B11-P2 running, 4.3 h unattended — door shut; come back for the next step when it ends</span>
-- <span data-first-step="B11.6">Start plate B11-P3 (Step B11.6) · PETG V0 on the satin sheet · ~5 min hands-on, then 3.2 h unattended · leave-state: plate B11-P3 running, 3.2 h unattended — door shut; come back for the next step when it ends</span>
+- <span data-first-step="B11.5">Start plate B11-P2 (Step B11.5) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.1 h unattended · leave-state: plate B11-P2 running, 4.1 h unattended — door shut; come back for the next step when it ends</span>
+- <span data-first-step="B11.6">Start plate B11-P3 (Step B11.6) · PETG V0 on the satin sheet · ~5 min hands-on, then 3.1 h unattended · leave-state: plate B11-P3 running, 3.1 h unattended — door shut; come back for the next step when it ends</span>
 - <span data-first-step="B11.15">Start plate B11-P6 (Step B11.15) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.0 h unattended · leave-state: plate B11-P6 running, 4.0 h unattended — door shut; come back for the next step when it ends</span>
 - <span data-first-step="B11.7">Step B11.7 · ~10 min · leave-state: the P1 to P3 and P6 parts inspected and bagged by plate.</span>
 - <span data-first-step="B11.8">Step B11.8 · ~10 min · leave-state: B11-P1 to P3 and P6 are binned. Set Adv. Filtration for B08.</span>
@@ -590,9 +590,9 @@ Segments that carry a job a helper can own, in timeline order. The adult keeps t
 ### 33 · Print — B11 — Bay ducting, part 2, after the kit-day measurements
 - <span data-first-step="B11.10">Step B11.10 · ~20 min · waits for Steps 00.3, 00.4 and plates B11-P2, B11-P3 · leave-state: the bay is dry-laid and measured; nothing is stuck down or fastened.</span>
 - <span data-first-step="B11.11">Step B11.11 · ~15 min · leave-state: every piece that needed it is regenerated, back on B11-P4 and re-sliced; `check_docs.py` is green.</span>
-- <span data-first-step="B11.12">Start plate B11-P4 (Step B11.12) · PETG V0 on the satin sheet · ~5 min hands-on, then 6.3 h unattended · leave-state: plate B11-P4 running, 6.3 h unattended — door shut; come back for the next step when it ends</span>
-- <span data-first-step="B11.13">Start plate B11-P5 (Step B11.13) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.2 h unattended · leave-state: plate B11-P5 running, 4.2 h unattended — door shut; come back for the next step when it ends</span>
-- <span data-first-step="B11.16">Start plate B11-P7 (Step B11.16) · PETG V0 on the satin sheet · ~5 min hands-on, then 2.7 h unattended · leave-state: plate B11-P7 running, 2.7 h unattended — door shut; come back for the next step when it ends</span>
+- <span data-first-step="B11.12">Start plate B11-P4 (Step B11.12) · PETG V0 on the satin sheet · ~5 min hands-on, then 6.1 h unattended · leave-state: plate B11-P4 running, 6.1 h unattended — door shut; come back for the next step when it ends</span>
+- <span data-first-step="B11.13">Start plate B11-P5 (Step B11.13) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.1 h unattended · leave-state: plate B11-P5 running, 4.1 h unattended — door shut; come back for the next step when it ends</span>
+- <span data-first-step="B11.16">Start plate B11-P7 (Step B11.16) · PETG V0 on the satin sheet · ~5 min hands-on, then 2.6 h unattended · leave-state: plate B11-P7 running, 2.6 h unattended — door shut; come back for the next step when it ends</span>
 - <span data-first-step="B11.14">Step B11.14 · ~10 min · leave-state: all of B11 is binned for Ch 09. Chamber Filtration on Adv. Filtration.</span>
 - <span data-first-step="B11.9">Step B11.9 · ~15 min · waits for Step 06.26 · leave-state: both leads measured after Checkpoint 06 and logged; leads hang loose again, tape marks off, nothing fastened. A short lead means making a longer replacement before Ch 10; P4, P5 and P7 are unaffected.</span>
 

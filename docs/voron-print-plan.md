@@ -6,7 +6,7 @@ Written to be followed with a 13-year-old: one plate = one job.
 **Totals at a glance:** 33 plates · **177.4 h** print time · **2017 g Galaxy Black + 445 g ASA Blue** ·
 against 2400 g black + 800 g blue on hand. PrusaSlicer 2.9.7 estimates, sliced from the committed
 projects in `slicer/plates/` (§4.1); they replace a throughput model that read 134.3 h / 2248 g.
-**Plus B11**, the bay ducting, outside those totals: 7 plates · 25.1 h · 349 g Jet Black PETG V0 (§3, §9).
+**Plus B11**, the bay ducting, outside those totals: 7 plates · 24.4 h · 335 g Jet Black PETG V0 (§3, §9).
 
 ```mascot
 pose: base-3q
@@ -724,35 +724,35 @@ Notes:
 
 ---
 
-### Batch B11 — Bay ducting (PETG V0, outside the ASA run) · **7 plates · 25.1 h · 349 g Jet Black PETG V0**
+### Batch B11 — Bay ducting (PETG V0, outside the ASA run) · **7 plates · 24.4 h · 335 g Jet Black PETG V0**
 **Unlocks:** *Electronics* (p.148–173): Ch 09 fits two printed conduits in place of LDO's five PVC wire ducts;
 Ch 10 fits the strip fin. Layout v3, adopted 2026-09-23 — design record
 `review/2026-09-23-bay-mods/layout-v3/layout-v3.md`. Page: [`manual/print/B11-bay-ducting.md`](manual/print/B11-bay-ducting.md).
 
 **Not in any run total above or below.** Prusament PETG V0 Jet Black on the satin sheet, sliced with
-`slicer/bay-ducts-petg.ini` (3 perimeters, 4/4 solid, 20 % grid, no supports: ducts carry no load, so not
+`slicer/bay-ducts-petg.ini` (3 perimeters, 4/4 solid, 20 % gyroid, no supports: ducts carry no load, so not
 Voron spec). STLs: MyStoopidStuff's remix of RyanDam's Cable Management Duct (Printables 502306, GPL-3.0),
 stock pieces committed in `slicer/stl/bayducts/mss/502306/` (the Printables model was withdrawn by 2026-10-18), remixes for the Rev D+ bay committed in
 `slicer/stl/bayducts/remix/`. The parts table with per-copy grams is on the batch page; per plate:
 
 - **Plate B11-P1** (0.4 h, 4 g) — before kit (no kit part needed; prints right after B07), first and alone: `V3L_COUPON_22N_DUCT` + cover, the
   lid-snap test for the narrowed middle run.
-- **Plate B11-P2** (4.3 h, 58 g) — before kit: DC front run (`CMD_V3_1H_154mm_DUCT` ×2 + covers).
-- **Plate B11-P3** (3.2 h, 53 g) — before kit: the AC conduit (`V3L_WIRE_BOX_PORT` + plain lid,
+- **Plate B11-P2** (4.1 h, 56 g) — before kit: DC front run (`CMD_V3_1H_154mm_DUCT` ×2 + covers).
+- **Plate B11-P3** (3.1 h, 51 g) — before kit: the AC conduit (`V3L_WIRE_BOX_PORT` + plain lid,
   `V3L_90DEG_R15` ×2, `CMD_V3_1H_T_SHORT`, endcaps ×2, + covers) and `V2L_STRIP_FIN`.
-- **Plate B11-P6** (4.0 h, 58 g) — before kit, after P3: the three 90° corners (`CMD_V3_1H_90DEG` ×2,
+- **Plate B11-P6** (4.0 h, 56 g) — before kit, after P3: the three 90° corners (`CMD_V3_1H_90DEG` ×2,
   `V2L_90DEG_MIRROR`, + covers) and the DC S-jog (`CMD_Remix-V3_DUCT-2B_45deg` ×2 + lids). Split from P2
   and P3 on 2026-11-06 for the 25 mm edge margin (§4.3).
-- **Plate B11-P4** (6.3 h, 82 g) — after the kit-day measurements: the custom lengths, `V2L_58mm_DUCT` ×3,
+- **Plate B11-P4** (6.1 h, 79 g) — after the kit-day measurements: the custom lengths, `V2L_58mm_DUCT` ×3,
   `V2L_130mm_DUCT`, `V2L_70mm_DUCT`, `V3L_10mm_DUCT` ×3, `V3L_34mm_DUCT_HOLE`, + covers.
-- **Plate B11-P5** (4.2 h, 56 g) — after the kit-day measurements, **only if** the Leviathan-to-PSU gap is
+- **Plate B11-P5** (4.1 h, 53 g) — after the kit-day measurements, **only if** the Leviathan-to-PSU gap is
   ≥ 25 mm and the coupon passed: `V3L_154N_DUCT` ×2 + covers. Otherwise the fallback replaces P5 and P7,
   stock `CMD_V3_1H_T_REG` + one `CMD_V3_1H_82mm_DUCT`, with LDO's PVC middle duct kept.
-- **Plate B11-P7** (2.7 h, 38 g) — after P5, on the same condition: `V3L_T_REG_N` ×2 + covers. Split from
+- **Plate B11-P7** (2.6 h, 36 g) — after P5, on the same condition: `V3L_T_REG_N` ×2 + covers. Split from
   P5 on 2026-11-06 for the 25 mm edge margin.
 
 Notes:
-- Before kit, 4 plates, 11.9 h, 173 g; after the kit-day measurements, 3 plates, 13.2 h, 176 g.
+- Before kit, 4 plates, 11.6 h, 167 g; after the kit-day measurements, 3 plates, 12.8 h, 168 g.
 - Order: P1–P3 and P6 between B07 and B08; P4, P5 and P7 at the next free slot after Steps B11.10–B11.11, ahead of any
   B08–B10, B12 or B13 plate still waiting. Satin sheet and Adv. Filtration back on before the next ASA plate.
 - Kit-day confirmation: the v3 route adds ~195 mm to the A motor lead and ~129 mm to B. Either way, P4, P5
@@ -774,7 +774,7 @@ applies the per-object brims, writes `slicer/plates/<plate>.3mf`, slices it and 
 
 The configuration is the one in [`manual/print/00-slicer-setup.md`](manual/print/00-slicer-setup.md): system
 presets `0.20mm STRUCTURAL @COREONE 0.4` / `Prusament ASA @COREONE HF0.4` / `Prusa CORE One HF0.4 nozzle`,
-plus every override in that document — 4 perimeters, 5 solid top and bottom, 40 % grid, forced 0.4 mm
+plus every override in that document — 4 perimeters, 5 solid top and bottom, 40 % gyroid, forced 0.4 mm
 extrusion width, shrinkage compensation zeroed, and the reduced speeds. Grams use the profile's own
 1.07 g/cm³ ASA density.
 
@@ -1127,13 +1127,13 @@ B11, the bay ducting, is outside the run and every total above. Its plates, by g
 ```csv
 plate_id,batch_id,group,hours,grams,colour
 B11-P1,B11,before-kit,0.4,4,petg
-B11-P2,B11,before-kit,4.3,58,petg
-B11-P3,B11,before-kit,3.2,53,petg
-B11-P6,B11,before-kit,4.0,58,petg
-B11-P4,B11,after-kit,6.3,82,petg
-B11-P5,B11,after-kit,4.2,56,petg
-B11-P7,B11,after-kit,2.7,38,petg
-TOTAL B11,B11,all,25.1,349,petg
+B11-P2,B11,before-kit,4.1,56,petg
+B11-P3,B11,before-kit,3.1,51,petg
+B11-P6,B11,before-kit,4.0,56,petg
+B11-P4,B11,after-kit,6.1,79,petg
+B11-P5,B11,after-kit,4.1,53,petg
+B11-P7,B11,after-kit,2.6,36,petg
+TOTAL B11,B11,all,24.4,335,petg
 ```
 
 ---

@@ -8,7 +8,7 @@ previous figure beside each one, and the exact unrounded values, are in `slicer/
 sums of the rounded plate figures, so they can differ from that file's TOTAL rows by 0.1–0.2 h or a gram or two;
 `python3 slicer/check_docs.py` re-checks every number on this page against it.
 
-**B11**, the PETG V0 bay ducting, is a separate batch outside this run: 7 plates, 25.1 h, 349 g of Jet Black
+**B11**, the PETG V0 bay ducting, is a separate batch outside this run: 7 plates, 24.4 h, 335 g of Jet Black
 PETG V0 on its own spool, cut into the order after B07 (P1–P3, P6) and after the kit-day bay measurements (P4, P5, P7).
 None of its numbers are in the run's totals; it has its own table, run schedule
 and ledger [at the end of this page](#b11-bay-ducting-petg-v0).
@@ -295,11 +295,11 @@ this table, the run schedule and the ledger below against `slicer/estimates.csv`
 
 | group | plates | hours | g PETG V0 | feeds (assembly chapter) | print gate |
 |---|---:|---:|---:|---|---|
-| [B11](B11-bay-ducting.md) before kit | 4 | 11.9 | 173 | Ch 09 ducts; Ch 10 AC lids and strip fin; Ch 11 DC lids | B07 off the bed, before B08; the coupon, B11-P1, prints first |
-| [B11](B11-bay-ducting.md) after the kit-day measurements | 3 | 13.2 | 176 | Ch 09 ducts; Ch 10 AC lids; Ch 11 DC lids | kit-day bay measurements, then ahead of any B08–B10 or B12 plate still waiting; B11-P5 and P7 only if the gap is ≥ 25 mm and the coupon passed |
-| **B11 total** | **7** | **25.1** | **349** | | |
+| [B11](B11-bay-ducting.md) before kit | 4 | 11.6 | 167 | Ch 09 ducts; Ch 10 AC lids and strip fin; Ch 11 DC lids | B07 off the bed, before B08; the coupon, B11-P1, prints first |
+| [B11](B11-bay-ducting.md) after the kit-day measurements | 3 | 12.8 | 168 | Ch 09 ducts; Ch 10 AC lids; Ch 11 DC lids | kit-day bay measurements, then ahead of any B08–B10 or B12 plate still waiting; B11-P5 and P7 only if the gap is ≥ 25 mm and the coupon passed |
+| **B11 total** | **7** | **24.4** | **335** | | |
 
-**Filament:** 349 g needed from one 1 kg spool, **V1**, bought 2026-10-13 → **651 g margin** if B11-P5 and P7 print.
+**Filament:** 335 g needed from one 1 kg spool, **V1**, bought 2026-10-13 → **665 g margin** if B11-P5 and P7 print.
 
 ## B11 run schedule
 
@@ -311,12 +311,12 @@ above so the plate board counts 1 to 40; the slot column gives the place in the 
 | # | plate | hours | colour | slot | spool |
 |---:|---|---:|---|---|---|
 | 34 | B11-P1 | 0.4 | petg | day (the coupon, first; after B07-P3) | V1 |
-| 35 | B11-P2 | 4.3 | petg | day | V1 |
-| 36 | B11-P3 | 3.2 | petg | day | V1 |
+| 35 | B11-P2 | 4.1 | petg | day | V1 |
+| 36 | B11-P3 | 3.1 | petg | day | V1 |
 | 37 | B11-P6 | 4.0 | petg | day (then B08-P1) | V1 |
-| 38 | B11-P4 | 6.3 | petg | day (after kit-day measurements, ahead of any B08–B10, B12 or B13 plate left) | V1 |
-| 39 | B11-P5 | 4.2 | petg | day (only if gap ≥ 25 mm) | V1 |
-| 40 | B11-P7 | 2.7 | petg | day (only if gap ≥ 25 mm) | V1 |
+| 38 | B11-P4 | 6.1 | petg | day (after kit-day measurements, ahead of any B08–B10, B12 or B13 plate left) | V1 |
+| 39 | B11-P5 | 4.1 | petg | day (only if gap ≥ 25 mm) | V1 |
+| 40 | B11-P7 | 2.6 | petg | day (only if gap ≥ 25 mm) | V1 |
 
 ## B11 spool ledger
 
@@ -327,13 +327,13 @@ and back on for B08-P1: put #2 in the drybox meanwhile; the ASA ledger's figures
 | plate | slicer g | actual g (weigh) | spool # | remaining |
 |---|---:|---:|---|---:|
 | B11-P1 | 4 | | V1 | 996 |
-| B11-P2 | 58 | | V1 | 938 |
-| B11-P3 | 53 | | V1 | 885 |
-| B11-P6 | 58 | | V1 | 827 |
-| B11-P4 | 82 | | V1 | 745 |
-| B11-P5 | 56 | | V1 | 689 |
-| B11-P7 | 38 | | V1 | 651 |
-| **TOTAL PETG V0** | **349** | | 1 × 1000 g | **651 g margin** |
+| B11-P2 | 56 | | V1 | 940 |
+| B11-P3 | 51 | | V1 | 889 |
+| B11-P6 | 56 | | V1 | 833 |
+| B11-P4 | 79 | | V1 | 754 |
+| B11-P5 | 53 | | V1 | 701 |
+| B11-P7 | 36 | | V1 | 665 |
+| **TOTAL PETG V0** | **335** | | 1 × 1000 g | **665 g margin** |
 
 ## Add-on prints (outside the plates)
 

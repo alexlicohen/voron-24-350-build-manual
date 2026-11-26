@@ -1114,11 +1114,11 @@
      "minutes": 5,
      "pre_kit": false,
      "plate": "B11-P2",
-     "print_hours": 4.3,
+     "print_hours": 4.1,
      "run": "bay",
-     "leave_state": "plate B11-P2 running, 4.3 h unattended — door shut; come back for the next step when it ends",
+     "leave_state": "plate B11-P2 running, 4.1 h unattended — door shut; come back for the next step when it ends",
      "helpers": [],
-     "text": "Start plate B11-P2 (Step B11.5) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.3 h unattended · leave-state: plate B11-P2 running, 4.3 h unattended — door shut; come back for the next step when it ends"
+     "text": "Start plate B11-P2 (Step B11.5) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.1 h unattended · leave-state: plate B11-P2 running, 4.1 h unattended — door shut; come back for the next step when it ends"
     },
     {
      "id": "b11-bay-ducting#3",
@@ -1133,11 +1133,11 @@
      "minutes": 5,
      "pre_kit": false,
      "plate": "B11-P3",
-     "print_hours": 3.2,
+     "print_hours": 3.1,
      "run": "bay",
-     "leave_state": "plate B11-P3 running, 3.2 h unattended — door shut; come back for the next step when it ends",
+     "leave_state": "plate B11-P3 running, 3.1 h unattended — door shut; come back for the next step when it ends",
      "helpers": [],
-     "text": "Start plate B11-P3 (Step B11.6) · PETG V0 on the satin sheet · ~5 min hands-on, then 3.2 h unattended · leave-state: plate B11-P3 running, 3.2 h unattended — door shut; come back for the next step when it ends"
+     "text": "Start plate B11-P3 (Step B11.6) · PETG V0 on the satin sheet · ~5 min hands-on, then 3.1 h unattended · leave-state: plate B11-P3 running, 3.1 h unattended — door shut; come back for the next step when it ends"
     },
     {
      "id": "b11-bay-ducting#4",
@@ -1281,11 +1281,11 @@
      "minutes": 5,
      "pre_kit": false,
      "plate": "B11-P4",
-     "print_hours": 6.3,
+     "print_hours": 6.1,
      "run": "bay",
-     "leave_state": "plate B11-P4 running, 6.3 h unattended — door shut; come back for the next step when it ends",
+     "leave_state": "plate B11-P4 running, 6.1 h unattended — door shut; come back for the next step when it ends",
      "helpers": [],
-     "text": "Start plate B11-P4 (Step B11.12) · PETG V0 on the satin sheet · ~5 min hands-on, then 6.3 h unattended · leave-state: plate B11-P4 running, 6.3 h unattended — door shut; come back for the next step when it ends"
+     "text": "Start plate B11-P4 (Step B11.12) · PETG V0 on the satin sheet · ~5 min hands-on, then 6.1 h unattended · leave-state: plate B11-P4 running, 6.1 h unattended — door shut; come back for the next step when it ends"
     },
     {
      "id": "b11-bay-ducting#10",
@@ -1300,11 +1300,11 @@
      "minutes": 5,
      "pre_kit": false,
      "plate": "B11-P5",
-     "print_hours": 4.2,
+     "print_hours": 4.1,
      "run": "bay",
-     "leave_state": "plate B11-P5 running, 4.2 h unattended — door shut; come back for the next step when it ends",
+     "leave_state": "plate B11-P5 running, 4.1 h unattended — door shut; come back for the next step when it ends",
      "helpers": [],
-     "text": "Start plate B11-P5 (Step B11.13) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.2 h unattended · leave-state: plate B11-P5 running, 4.2 h unattended — door shut; come back for the next step when it ends"
+     "text": "Start plate B11-P5 (Step B11.13) · PETG V0 on the satin sheet · ~5 min hands-on, then 4.1 h unattended · leave-state: plate B11-P5 running, 4.1 h unattended — door shut; come back for the next step when it ends"
     },
     {
      "id": "b11-bay-ducting#11",
@@ -1319,11 +1319,11 @@
      "minutes": 5,
      "pre_kit": false,
      "plate": "B11-P7",
-     "print_hours": 2.7,
+     "print_hours": 2.6,
      "run": "bay",
-     "leave_state": "plate B11-P7 running, 2.7 h unattended — door shut; come back for the next step when it ends",
+     "leave_state": "plate B11-P7 running, 2.6 h unattended — door shut; come back for the next step when it ends",
      "helpers": [],
-     "text": "Start plate B11-P7 (Step B11.16) · PETG V0 on the satin sheet · ~5 min hands-on, then 2.7 h unattended · leave-state: plate B11-P7 running, 2.7 h unattended — door shut; come back for the next step when it ends"
+     "text": "Start plate B11-P7 (Step B11.16) · PETG V0 on the satin sheet · ~5 min hands-on, then 2.6 h unattended · leave-state: plate B11-P7 running, 2.6 h unattended — door shut; come back for the next step when it ends"
     },
     {
      "id": "b11-bay-ducting#12",

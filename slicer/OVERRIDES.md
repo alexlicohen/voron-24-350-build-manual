@@ -205,7 +205,13 @@ suspects of lifting strands. Every key that differs from those flattened presets
 | `top_solid_layers` | `5` | `4` | 4 top layers |
 | `bottom_solid_layers` | `4` | `4` | 4 bottom layers |
 | `fill_density` | `15%` | `20%` | 20 % infill |
-| `fill_pattern` | `grid` | `grid` | grid, not gyroid: gyroid infill curls with PETG on this printer (PETG sweep 2026-09-22) |
+| `fill_pattern` | `grid` | `gyroid` | Alex 2026-11-23: gyroid, as the ASA plates (never self-crosses, so the nozzle does not plough through infill crossings and pick up PETG). Was grid, from the 2026-09-22 PETG sweep's infill curl; storage PETG has printed gyroid cleanly since |
+| `seam_position` | `aligned` | `nearest` | Alex 2026-11-23: as the ASA plates (nearest corner, off flat faces) |
+| `scarf_seam_placement` | `*(PrusaSlicer built-in default)*` | `contours` | Alex 2026-11-23: as the ASA plates (scarf on outer contours only) |
+| `scarf_seam_only_on_smooth` | `*(PrusaSlicer built-in default)*` | `1` | Alex 2026-11-23: as the ASA plates (scarf only on smooth perimeters) |
+| `first_layer_speed` | `45` | `25` | Alex 2026-11-23: as the ASA plates (slow first layer for adhesion); the preset's 45 let parts come loose on B11-P3 |
+| `extrusion_multiplier` | `1.04` | `1` | Alex 2026-11-24: an 8-block ladder 0.90-1.04 showed 1.00, 1.02 and 1.04 alike and 0.90-0.96 worse; the lowest good value, so less PETG for the nozzle to pick up. The PETG V0 preset has 1.04 |
+| `avoid_crossing_perimeters` | `*(PrusaSlicer built-in default)*` | `1` | Alex 2026-11-24: PETG still coats the nozzle at EM 1.00; travels go round the walls instead of dragging the nozzle across them. Preset has it off |
 | `support_material` | `1` | `0` | no supports: every piece prints flat on its base |
 | `support_material_auto` | `0` | `0` | same |
 | `start_filament_gcode` | *(preset block)* | *(preset block)* + `M106 P3 S160` | the preset's start block plus `M106 P3 S160` - lifts the AFS bypass flaps for PETG |
@@ -215,7 +221,7 @@ suspects of lifting strands. Every key that differs from those flattened presets
 | `z_offset` | `*(PrusaSlicer built-in default)*` | `0.06` | PETG V0 on the satin sheet with the cold-probe start: a 0.00-0.07 ladder in 0.01 steps (Alex 2026-11-23) read best at +0.06. Found on satin; the textured sheet is untested |
 
 Kept at the preset value: nozzle 230 C, bed 85/90 C, chamber 35 C, fan 30-60 %,
-`filament_max_volumetric_speed` 16, `extrusion_multiplier` 1.04, seam aligned, no skirt,
+`filament_max_volumetric_speed` 16, no skirt,
 no brim. Colour `#1A1A1A` (Jet Black) and the notes line are labels only.
 
 ## PETG frame bundle (unused since 2026-11-22)
@@ -234,13 +240,11 @@ shells and infill, because the frame carries a 1 kg spool. Every key that differ
 |---|---|---|---|
 | `bed_temperature` | `90` | `85` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |
 | `bottom_solid_layers` | `4` | `5` | 5 bottom layers, as the ASA plates (Voron spec) |
-| `extrusion_multiplier` | `1.04` | `1` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |
 | `filament_cost` | `54.99` | `29.99` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |
 | `filament_max_volumetric_speed` | `16` | `24` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |
 | `filament_notes` | `Prusament PETG V0 Jet Black - B11 bay ducting only. Satin...` | `Prusament PETG Jet Black (ordinary PETG, not B11's PETG V...` | label only |
 | `filament_settings_id` | `Prusament PETG V0 @COREONE HF0.4 - Voron bay ducts` | `Prusament PETG @COREONE HF0.4 - Voron side spool frame` | label: names the ordinary PETG preset |
 | `fill_density` | `20%` | `40%` | 40 % infill, as the ASA plates (Voron spec) |
-| `fill_pattern` | `grid` | `gyroid` | gyroid, the build's default (Alex 2026-10-31), as the ASA plates. B11's grid answered infill curl in the 2026-09-22 PETG V0 sweep; ordinary Prusament PETG has printed gyroid cleanly since (storage prints, 25 %) |
 | `first_layer_temperature` | `230` | `255` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |
 | `perimeters` | `3` | `4` | 4 walls, as the ASA plates (Voron spec): the frame carries a 1 kg spool |
 | `temperature` | `230` | `255` | `Prusament PETG @COREONE HF0.4`'s own value: ordinary PETG, not PETG V0 |

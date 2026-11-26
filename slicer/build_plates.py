@@ -331,7 +331,10 @@ REQUIRED_CFG = (("perimeters", "4"), ("bottom_solid_layers", "5"),
 # B11 (bay-ducts-petg.ini): the brief's duct settings, and the AFS flap lift in the filament G-code.
 REQUIRED_CFG_PETG = (("perimeters", "3"), ("top_solid_layers", "4"),
                      ("bottom_solid_layers", "4"), ("fill_density", "20%"),
-                     ("fill_pattern", "grid"), ("layer_height", "0.2"),
+                     ("fill_pattern", "gyroid"), ("layer_height", "0.2"),
+                     ("seam_position", "nearest"), ("scarf_seam_placement", "contours"),
+                     ("first_layer_speed", "25"), ("extrusion_multiplier", "1"),
+                     ("avoid_crossing_perimeters", "1"),
                      ("support_material", "0"), ("filament_type", "PETG"))
 # voron-petg-black.ini (B12-P1 2026-11-21/22, no plate since): ordinary PETG with the ASA plates'
 # walls, shells and infill.
