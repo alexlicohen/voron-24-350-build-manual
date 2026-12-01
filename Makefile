@@ -26,3 +26,8 @@ audit-plates:
 .PHONY: test-arrange
 test-arrange:
 	cd tools/platearrange && $(PLATE_PY) -m pytest -q
+
+# slicer/adaptive_layers.py (variable layer height): geometry, layer simulation, 3MF rewrite.
+.PHONY: test-layers
+test-layers:
+	$(PLATE_PY) slicer/adaptive_layers.py --self-test
