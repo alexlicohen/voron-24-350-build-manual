@@ -25,3 +25,7 @@ slicer/stl/*
 
 # cadquery venv for scripts/cad_render (PILOT.md §2)
 venv-cq/
+
+# one-off prints (side projects): third-party and paid design files, household items; never in this public repo.
+# The generator (slicer/oneoff.py) and its rules (slicer/ONEOFF.md) are tracked; the projects are not.
+prints/

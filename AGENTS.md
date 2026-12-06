@@ -32,6 +32,9 @@ Most efficient AND most effective print/build order for the Voron 2.4 350 once t
   the GUI arrangements), then `python3 slicer/check_docs.py` gates the numbers; the spool ledger
   in print/README shifts by hand.
 - Delegated workers: the tree may hold Alex's GUI-saved 3MFs; every brief forbids reverting them.
+- One-off prints (side projects, household parts, mods): read `slicer/ONEOFF.md` first, then
+  `python3 slicer/oneoff.py new|build|upload <slug>`. Projects live in the git-ignored `prints/<slug>/`;
+  nothing under `prints/` is ever committed. Check: `make test-oneoff`.
 
 ## Memory
 Durable context: `PROJECT_MEMORY.md` at the repo root (publication: local-only — untracked and

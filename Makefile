@@ -31,3 +31,8 @@ test-arrange:
 .PHONY: test-layers
 test-layers:
 	$(PLATE_PY) slicer/adaptive_layers.py --self-test
+
+# slicer/oneoff.py (one-off print generator, rules in slicer/ONEOFF.md): config rules, overrides, placement.
+.PHONY: test-oneoff
+test-oneoff:
+	$(PLATE_PY) slicer/oneoff.py --self-test
