@@ -4,7 +4,7 @@ Side projects, household parts and printer mods that are not Voron plates. The r
 collected from Alex's rulings (dates in brackets); `slicer/oneoff.py` applies the ones that are
 settings and refuses a slice that breaks them. The Voron ASA plates keep their own pipeline
 (`build_config.py`, `build_plates.py`). ASA one-offs exist (anything near heat: above about 70 °C,
-car interiors) but were built by hand; the generator has no ASA row yet (see the last section).
+car interiors) but were built by hand before 12-07; the generator now builds them on the plate profile (`asa-prusament`).
 
 ## Where things live
 
@@ -60,8 +60,9 @@ project, and notes anything under 10 mm from a bed edge.
 | `pla-elegoo` | Elegoo PLA @COREONE HF0.4 | satin | +0.05 | preset | |
 
 Sheet follows the material: PETG textured, PLA satin, PETG V0 satin at +0.06, ASA satin with brim
-(10-28, 11-23). A new material gets a row only after a print on its sheet; TPU (Generic FLEX,
-230 / 50) has been sliced but not printed.
+(10-28, 11-23). A new material gets a row only after a print on its sheet. Two more keys exist in
+the generator: `asa-prusament` (the plate profile, printed many times) and `tpu-generic` (Generic FLEX,
+230 / 50, sliced but never printed, flagged untested on every build).
 
 ## Design and layout lessons
 
@@ -121,11 +122,22 @@ Sheet follows the material: PETG textured, PLA satin, PETG V0 satin at +0.06, AS
 - A layer range without `layer_height` crashes the CLI (exit 139, no message).
 - The build reports every slicer output line that is not a progress line; quote them as printed.
 
-## Not in the generator yet
+## What print.json can ask for (added 12-07, from what the older projects needed)
 
-The older projects needed these and did them in their own scripts; add them here when a project
-needs one, not before: per-object settings (brim type, supports, perimeters per part); rotation
-about X or Y and mirroring (model it in OpenSCAD, or pre-rotate the STL); print presets other than
-BALANCED (Gridfinity baseplates used 0.28 DRAFT / 0.25 STRUCTURAL); 3MF inputs with painted supports
-or modifier volumes; ASA and TPU materials; automatic arrangement and a gap check between pieces;
-print counts; colour changes at a height.
+| Need | print.json | Notes |
+|---|---|---|
+| Several copies | piece `"copies": N` | each copy is its own object |
+| Automatic layout | leave `at` / `origin` off every piece | `tools/platearrange` (the Voron plate arranger), 6 mm apart (brims counted), at the widest edge margin that fits of 25 / 20 / 15 mm; if that fails the gap drops to 5, then 4; 10 mm from the edges is the last resort (Alex 12-07: a 4 mm gap is preferred over 10 mm from an edge, both acceptable; one-offs only, Voron plates stay at 6). Biggest parts mid-bed, set centred; needs numpy |
+| Hand layout | `"at"` or `"origin"` on every piece (a list of positions for copies) | gap between pieces is measured: note under 5 mm, refused under 1 |
+| Lay a part on another face | piece `"rotate_x"`, `"rotate_y"`, `"mirror": "x"`, then `"rotate"` | applied in that order; the part is dropped onto the bed |
+| Settings for one piece | piece `"settings": {"brim_type": "no_brim", "perimeters": 5}` | checked against the slicer's option names |
+| Another stock preset | `"preset": "0.28mm DRAFT @COREONE HF0.4"` | the rules still apply on top |
+| A designer's 3MF | `"source_3mf": "x.3mf"` in place of `pieces`; `"supports": "painted"` | paint, modifiers and per-object settings kept; config, wipe tower and colour changes replaced. `"source_arrange": true` or `"source_shift": [dx, dy]` when the layout is too tight or on a second bed |
+| ASA | `"material": "asa-prusament"` | the Voron plate profile as printed (0.20 STRUCTURAL, 4 perimeters, 40 %, satin, Z +0.08, chamber 48); `new` gives it a 3 mm brim |
+| TPU | `"material": "tpu-generic"` | UNTESTED: sliced, never printed; sheet and Z offset are guesses, and the build says so |
+| Colour change | `"color_changes": [z, ...]` | an M600 at each height; the gate counts them |
+| Plate printed several times | `"runs": N` | the log line gives the total grams |
+
+Checked on 12-07 by slicing a scratch project for each row; none of the new paths has been printed.
+Not built: per-piece modifier volumes written by the generator, and multi-plate projects (one
+project is one plate).

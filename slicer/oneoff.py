@@ -12,12 +12,21 @@ the house rules from `slicer/ONEOFF.md` so they are not re-derived per project:
   list          projects and their last build
 
 print.json:
-  title, material (see MATERIALS), layer_height (0.20; 0.15 for visible curves), perimeters,
-  fill_density, brim_width, supports ("none" | "organic-bed"), version,
+  title, material (see MATERIALS), layer_height (0.20; 0.15 for visible curves) or preset (a full stock
+  print-preset name, e.g. "0.28mm DRAFT @COREONE HF0.4"), perimeters, fill_density, brim_width,
+  supports ("none" | "organic-bed" | "painted" = only where a 3MF's painted enforcers ask), version,
+  runs (how many times the plate is printed), color_changes: [z, ...] (an M600 at each height),
   overrides: {"key": {"value": "...", "why": "..."}}   every departure from the rules names its reason
-  pieces: [{"name": "...", "file": "x.stl" | "scad": "x.scad", "defines": {"K": 1},
-            "at": [x, y] (bed position of the piece's centre; default bed centre) | "origin": [x, y]
-            (bed position of the model origin, for hand-nested layouts), "rotate": degrees about Z}]
+  pieces: [{"name": "...", "file": "x.stl" | "scad": "x.scad", "defines": {"K": 1}, "copies": N,
+            "rotate_x": deg, "rotate_y": deg, "mirror": "x"|"y"|"z", "rotate": deg about Z (in that order),
+            "settings": {"brim_type": "no_brim", ...} (per-object slicer keys),
+            "at": [x, y] (bed position of the piece's centre) | "origin": [x, y] (bed position of the
+            model origin, for hand-nested layouts); a list of positions when copies > 1}]
+    No piece positioned: one piece goes to the bed centre, several are arranged (tools/platearrange,
+    6 mm apart) and the set is centred. Positioned pieces are checked for the gap between them.
+  source_3mf: "designer.3mf" instead of pieces: its objects, painted supports, modifiers and per-object
+    settings are kept, its config is replaced by ours. source_shift: [dx, dy] moves everything (a
+    multi-bed file's second bed), source_arrange: true re-arranges the objects.
 
 usage: oneoff.py new SLUG [--material petg-sunlu-black] [--title "..."] [--scad]
        oneoff.py build SLUG [--bump]
@@ -28,11 +37,14 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import functools
 import glob
 import json
+import math
 import os
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import tempfile
@@ -41,14 +53,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_config import BASE_PRINTER, FLAPS_OFF, FLAPS_ON, _append_gcode, cold_start_gcode  # noqa: E402
-from build_plates import PRUSA, inject_3mf, read_footer, run, write_transformed_stl  # noqa: E402
-from geom import bbox, read_stl  # noqa: E402
+from build_config import BASE_PRINTER, FLAPS_OFF, FLAPS_ON, _append_gcode, asa_start_gcode, cold_start_gcode  # noqa: E402
+from build_plates import PRUSA, config_lines, inject_3mf, read_footer, run  # noqa: E402
+from geom import read_stl  # noqa: E402
 from resolve_preset import load_bundle, resolve  # noqa: E402
 
-PRINTS = ROOT / "prints"
+PRINTS = Path(os.environ.get("ONEOFF_PRINTS") or ROOT / "prints")
 BED = (250.0, 220.0)
 EDGE_WARN = 10.0          # mm from a bed edge below which the build warns (parts over the edge fail)
+GAP = 6.0                 # mm between pieces when the build arranges them (PrusaSlicer's default)
+GAP_LADDER = (6.0, 5.0, 4.0)    # one-offs only (Alex 12-07); Voron plates stay at 6
+EDGE_LAST = 10.0          # Alex 12-07: a 4 mm gap is preferred over sitting 10 mm from an edge (both are acceptable)
+EDGE_LADDER = (25.0, 20.0, 15.0)   # arranged plates: the widest edge margin that fits (25 = the Voron plate rule)
+GAP_NOTE, GAP_FAIL = 5.0, 1.0   # hand-placed pieces: note under 5 mm, refuse under 1 (1 mm gave a path conflict)
+CHANGE_XML = "Metadata/Prusa_Slicer_custom_gcode_per_print_z.xml"
 PRINTER_CFG = PRINTS / "printer.json"   # git-ignored: {"host": ..., "keychain_service": ...}; never in this public repo
 SLUG_RE = r"[a-z0-9][a-z0-9-]*"
 
@@ -60,7 +78,16 @@ MATERIALS = {
     "petg-prusament-orange": dict(filament="Prusament PETG @COREONE HF0.4", sheet="textured", z_offset="0.05",
                                   shrink=None, flaps=True),     # shrinkage unmeasured: preset figure kept
     "pla-elegoo": dict(filament="Elegoo PLA @COREONE HF0.4", sheet="satin", z_offset="0.05", shrink=None, flaps=True),
+    # ASA: the Voron plate profile as it printed (build_config.build: 0.20 STRUCTURAL, 4 perimeters, 40 %, 0.4 widths,
+    # first layer at 95 % flow, chamber gate 48), not the PETG/PLA rule set. No flap lines: ASA runs Adv. Filtration.
+    "asa-prusament": dict(filament="Prusament ASA @COREONE HF0.4", sheet="satin", z_offset="0.08", shrink="0%", flaps=False,
+                          base="asa", note="ASA plate profile: brim 3 mm on parts of 30 mm and over, cover the printer, Adv. Filtration"),
+    "tpu-generic": dict(filament="Generic FLEX @COREONE", sheet="textured", z_offset="0.05", shrink=None, flaps=True,
+                        note="UNTESTED material: sliced once (INBXX grommets), never printed; sheet and Z offset are guesses"),
 }
+RULE_KEYS = ("skirts", "fill_pattern", "seam_position", "scarf_seam_placement", "scarf_seam_only_on_smooth",
+             "avoid_crossing_perimeters", "top_one_perimeter_type", "external_perimeter_speed", "z_offset",
+             "filament_shrinkage_compensation_xy", "filament_shrinkage_compensation_z")
 # easy-release supports for PETG (12-05, the INBXX hinge rails): trees from the bed only, looser interface
 SUPPORTS = {
     "none": {"support_material": "0", "support_material_auto": "0"},
@@ -68,6 +95,8 @@ SUPPORTS = {
                     "support_material_buildplate_only": "1", "support_material_contact_distance": "0.25",
                     "support_material_interface_layers": "2", "support_material_interface_spacing": "0.4",
                     "support_material_xy_spacing": "100%"},
+    # a designer's 3MF with painted enforcers: supports only where painted (their orientation, their supports)
+    "painted": {"support_material": "1", "support_material_auto": "0"},
 }
 JUNK = ("renamed_from", "compatible_prints", "compatible_printers", "compatible_printers_condition",
         "compatible_prints_condition", "inherits")
@@ -98,21 +127,32 @@ def rules(stock: dict[str, str], mat: dict) -> dict[str, str]:
 def build_config(proj: dict, sections: dict | None = None) -> tuple[dict[str, str], dict[str, str]]:
     """Full config for a project and the subset the gate checks. Stock preset first, never a copied file."""
     if proj["material"] not in MATERIALS:
-        raise SystemExit(f"material {proj['material']!r}: not one of {', '.join(MATERIALS)} (ASA goes through the plate pipeline)")
+        raise SystemExit(f"material {proj['material']!r}: not one of {', '.join(MATERIALS)}")
     mat = MATERIALS[proj["material"]]
     sections = sections or load_bundle()
-    pname = print_preset(float(proj.get("layer_height", 0.20)))
-    try: stock = resolve(sections, "print", pname)
-    except (KeyError, SystemExit, ValueError) as e: raise SystemExit(f"layer_height {proj.get('layer_height')}: no stock preset {pname!r} ({e})")
-    fil = resolve(sections, "filament", mat["filament"])
-    cfg: dict[str, str] = {}
-    cfg.update(stock); cfg.update(fil); cfg.update(resolve(sections, "printer", BASE_PRINTER))
-    cfg["start_gcode"] = cold_start_gcode()              # cold-probe start (loadcell noise workaround)
-    if mat["flaps"]:                                     # AFS bypass flaps for PLA/PETG
-        cfg["start_filament_gcode"] = _append_gcode(fil["start_filament_gcode"], FLAPS_ON)
-        cfg["end_filament_gcode"] = _append_gcode(fil["end_filament_gcode"], FLAPS_OFF)
-    gate = rules(stock, mat)
-    cfg.update(gate)
+    if mat.get("base") == "asa":
+        import build_config as plate
+        if "preset" in proj or float(proj.get("layer_height", 0.20)) != 0.20:
+            raise SystemExit("ASA uses the plate profile (0.20 STRUCTURAL); change single keys as overrides")
+        pname = plate.BASE_PRINT
+        cfg = plate.build("black", "oneoff", "#1D1D1F", "one-off print on the Voron ASA plate profile")   # an empty note stops the slice
+        gate = {k: cfg[k] for k in RULE_KEYS if k in cfg}
+        want = {"skirts": "0", "fill_pattern": "gyroid", "seam_position": "nearest", "z_offset": mat["z_offset"],
+                "filament_shrinkage_compensation_xy": mat["shrink"]}
+        if any(gate.get(k) != v for k, v in want.items()): raise SystemExit(f"ASA plate profile no longer matches the house rules: {want}")
+    else:
+        pname = proj.get("preset") or print_preset(float(proj.get("layer_height", 0.20)))
+        try: stock = resolve(sections, "print", pname)
+        except (KeyError, SystemExit, ValueError) as e: raise SystemExit(f"no stock print preset {pname!r} ({e})")
+        fil = resolve(sections, "filament", mat["filament"])
+        cfg = {}
+        cfg.update(stock); cfg.update(fil); cfg.update(resolve(sections, "printer", BASE_PRINTER))
+        cfg["start_gcode"] = cold_start_gcode()              # cold-probe start (loadcell noise workaround)
+        if mat["flaps"]:                                     # AFS bypass flaps for PLA/PETG
+            cfg["start_filament_gcode"] = _append_gcode(fil["start_filament_gcode"], FLAPS_ON)
+            cfg["end_filament_gcode"] = _append_gcode(fil["end_filament_gcode"], FLAPS_OFF)
+        gate = rules(stock, mat)
+        cfg.update(gate)
     for k in ("perimeters", "fill_density", "brim_width"):
         if k in proj: cfg[k] = gate[k] = str(proj[k])
     sup = proj.get("supports", "none")
@@ -137,19 +177,151 @@ def openscad() -> str:
     return hits[-1]
 
 
-def place(src: Path, dst: Path, piece: dict, single: bool) -> tuple[float, float, float, float]:
-    """Write the piece at its bed position, resting on z = 0. Returns its XY extents."""
-    rot = float(piece.get("rotate", 0))
-    tmp = dst.with_suffix(".rot.stl")
-    write_transformed_stl(src, tmp, rot, 0, 0, 0)
-    x0, y0, z0, x1, y1, _z1 = bbox(read_stl(tmp))
-    if "origin" in piece: tx, ty = piece["origin"]
-    else:
-        cx, cy = piece.get("at") or (BED[0] / 2, BED[1] / 2)
-        if "at" not in piece and not single: raise SystemExit(f"piece {piece['name']}: several pieces need \"at\" or \"origin\" (the CLI cannot arrange)")
-        tx, ty = cx - (x0 + x1) / 2, cy - (y0 + y1) / 2
-    write_transformed_stl(tmp, dst, 0, tx, ty, -z0); tmp.unlink()
-    return x0 + tx, x1 + tx, y0 + ty, y1 + ty
+@functools.lru_cache(maxsize=None)
+def slicer_keys() -> frozenset[str]:
+    """Every option name this PrusaSlicer knows (the resolved presets leave some out, e.g. brim_type)."""
+    out = subprocess.run([PRUSA, "--help-fff"], capture_output=True, text=True).stdout
+    return frozenset(m.replace("-", "_") for m in re.findall(r"^ --([a-z0-9-]+)", out, re.M))
+
+
+def write_stl(tris: list, dst: Path) -> None:
+    pack = struct.Struct("<12fH").pack
+    dst.write_bytes(b"\0" * 80 + struct.pack("<I", len(tris)) + b"".join(pack(0, 0, 0, *[c for v in t for c in v], 0) for t in tris))
+
+
+def orient(tris: list, piece: dict) -> list:
+    """rotate_x, rotate_y, mirror, rotate (about Z), in that order, about the model origin; then down onto z = 0."""
+    m = [[1.0, 0, 0], [0, 1.0, 0], [0, 0, 1.0]]
+    mul = lambda a, b: [[sum(a[i][k] * b[k][j] for k in range(3)) for j in range(3)] for i in range(3)]
+    def rot(axis: int, deg: float):
+        i, j = (axis + 1) % 3, (axis + 2) % 3
+        c, s = round(math.cos(math.radians(deg)), 12), round(math.sin(math.radians(deg)), 12)
+        r = [[1.0 if a == b else 0.0 for b in range(3)] for a in range(3)]
+        r[i][i], r[i][j], r[j][i], r[j][j] = c, -s, s, c
+        return r
+    for key, axis in (("rotate_x", 0), ("rotate_y", 1)):
+        if piece.get(key): m = mul(rot(axis, float(piece[key])), m)
+    flip = "mirror" in piece
+    if flip:
+        if piece["mirror"] not in ("x", "y", "z"): raise SystemExit(f"piece {piece['name']}: mirror is x, y or z")
+        d = [[1.0 if a == b else 0.0 for b in range(3)] for a in range(3)]; a = "xyz".index(piece["mirror"]); d[a][a] = -1.0
+        m = mul(d, m)
+    if piece.get("rotate"): m = mul(rot(2, float(piece["rotate"])), m)
+    out = [tuple(tuple(sum(m[i][k] * v[k] for k in range(3)) for i in range(3)) for v in (reversed(t) if flip else t)) for t in tris]
+    z0 = min(v[2] for t in out for v in t)
+    return [tuple((x, y, z - z0) for x, y, z in t) for t in out]
+
+
+def moved(tris: list, deg: float, tx: float, ty: float) -> list:
+    c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+    return [tuple((x * c - y * s + tx, x * s + y * c + ty, z) for x, y, z in t) for t in tris]
+
+
+def xy_box(meshes: list) -> tuple[float, float, float, float]:
+    xs = [v[0] for t in (t for m in meshes for t in m) for v in t]; ys = [v[1] for t in (t for m in meshes for t in m) for v in t]
+    return min(xs), max(xs), min(ys), max(ys)
+
+
+def platearrange():
+    try: import numpy as np
+    except ImportError: return None, None
+    sys.path.insert(0, str(ROOT / "tools" / "platearrange"))
+    import platearrange as pa
+    return np, pa
+
+
+def pack(pa, items: list):
+    """platearrange on one bed. Tried in order: each gap of GAP_LADDER (6, 5, 4) at the widest edge margin of
+    EDGE_LADDER that fits; then, as the last resort, the same gaps at EDGE_LAST. Returns placements."""
+    why = "nothing tried"
+    for gap, edge in [(g, e) for g in GAP_LADDER for e in EDGE_LADDER] + [(g, EDGE_LAST) for g in GAP_LADDER]:
+        try: res = pa.arrange_detailed(items, bed=BED, gap=gap, edge_margin=edge, max_beds=1, large_centre=1.0)
+        except pa.NoFit as e: why = str(e); continue
+        if res.beds == 1:
+            print(f"  arranged {gap:g} mm apart, {edge:g} mm or more from every edge")
+            return res.placements
+        why = f"{res.beds} plates needed"
+    raise SystemExit(f"the pieces do not fit on one plate {GAP_LADDER[-1]:g} mm apart and {EDGE_LAST:g} mm from the edges ({why}): split the project or place them by hand")
+
+
+def arrange(meshes: list, brim: float, sep: float) -> list:
+    """Several unpositioned pieces: platearrange (see pack), then the set centred on the bed."""
+    np, pa = platearrange()
+    if pa is None: raise SystemExit('arranging needs numpy; or give every piece "at" / "origin"')
+    items = [pa.Item(i, np.asarray(m, dtype=np.float64).reshape(-1, 3), np.arange(len(m) * 3).reshape(-1, 3),
+                     brim=brim + sep if brim > 0 else 0.0) for i, m in enumerate(meshes)]
+    out = [moved(m, pl.rot_deg, pl.x, pl.y) for m, pl in zip(meshes, pack(pa, items))]
+    x0, x1, y0, y1 = xy_box(out)
+    return [moved(m, 0, BED[0] / 2 - (x0 + x1) / 2, BED[1] / 2 - (y0 + y1) / 2) for m in out]
+
+
+def positions(piece: dict, n: int) -> list | None:
+    for key in ("origin", "at"):
+        if key in piece:
+            pts = piece[key] if piece[key] and isinstance(piece[key][0], (list, tuple)) else [piece[key]]
+            if len(pts) != n: raise SystemExit(f"piece {piece['name']}: {n} copies need {n} \"{key}\" positions, got {len(pts)}")
+            return [(key, float(x), float(y)) for x, y in pts]
+    return None
+
+
+def layout(pieces: list[dict], sources: list[list], brim: float = 0.0, sep: float = 0.0) -> list[tuple[dict, str, list]]:
+    """(piece, instance name, mesh on the bed) for every copy of every piece."""
+    inst = []
+    for piece, tris in zip(pieces, sources):
+        n = int(piece.get("copies", 1)); pos = positions(piece, n); mesh = orient(tris, piece)
+        for c in range(n):
+            inst.append((piece, piece["name"] + (f" {c + 1}" if n > 1 else ""), mesh, pos[c] if pos else None))
+    placed = [i for i in inst if i[3]]
+    if placed and len(placed) != len(inst): raise SystemExit("position every piece (\"at\" / \"origin\") or none of them")
+    if placed:
+        out = []
+        for piece, name, mesh, (key, x, y) in inst:
+            if key == "at": x0, x1, y0, y1 = xy_box([mesh]); x, y = x - (x0 + x1) / 2, y - (y0 + y1) / 2
+            out.append((piece, name, moved(mesh, 0, x, y)))
+        return out
+    if len(inst) == 1:
+        x0, x1, y0, y1 = xy_box([inst[0][2]])
+        return [(inst[0][0], inst[0][1], moved(inst[0][2], 0, BED[0] / 2 - (x0 + x1) / 2, BED[1] / 2 - (y0 + y1) / 2))]
+    return [(i[0], i[1], m) for i, m in zip(inst, arrange([i[2] for i in inst], brim, sep))]
+
+
+def min_gap(parts: list[tuple], brim: float = 0.0) -> tuple[float, str] | None:
+    """Smallest distance between two pieces' outlines (brims included) and the pair. parts: (name, vertices, triangles)."""
+    np, pa = platearrange()
+    if pa is None or len(parts) < 2: return None
+    from platearrange.measure import min_gap as gap, part_from_mesh
+    d, who = gap([part_from_mesh(np.asarray(v, dtype=np.float64), np.asarray(t), brim) for _n, v, t in parts])
+    return (d, f"{parts[who[0]][0]} / {parts[who[1]][0]}") if who else None
+
+
+def stage_3mf(src: Path, dst: Path, ini: Path, tmp: Path, proj: dict) -> tuple[list[tuple], int]:
+    """A designer's project as the plate: geometry, paint, modifiers and per-object settings kept, config replaced."""
+    np, pa = platearrange()
+    if pa is None: raise SystemExit("source_3mf needs numpy (tools/platearrange reads the project)")
+    cur = src
+    if proj.get("source_arrange") or proj.get("source_shift"):
+        pr = pa.read_3mf(src)
+        if proj.get("source_arrange"):
+            pl = pack(pa, pr.to_items())
+        else:
+            dx, dy = proj["source_shift"]; pl = [pa.Placement(it.index, 0, 0.0, float(dx), float(dy)) for it in pr.items]
+        cur = tmp / "positioned.3mf"; pa.write_3mf(src, cur, pl)
+    head = f"; generated by slicer/oneoff.py: stock presets + the house rules, over {src.name}"
+    paint = 0
+    with zipfile.ZipFile(cur) as zi, zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as zo:
+        for n in zi.namelist():
+            if "wipe_tower" in n or n in ("Metadata/Slic3r_PE.config", CHANGE_XML): continue      # designer's tower, config, colour changes
+            data = zi.read(n)
+            if n.endswith(".model"): paint += data.count(b"slic3rpe:custom_supports")
+            zo.writestr(n, data)
+        zo.writestr("Metadata/Slic3r_PE.config", "\n".join([head] + config_lines(ini)) + "\n")
+    return [(it.name, it.vertices, it.triangles) for it in pa.read_3mf(dst).items], paint
+
+
+def change_xml(zs: list) -> str:
+    """Colour changes as the GUI's layer slider saves them: the printer stops with M600 at each height."""
+    codes = "".join(f'<code print_z="{float(z):.2f}" type="0" extruder="1" color="#FF8000" extra="" gcode="M600"/>\n' for z in sorted(zs))
+    return f'<?xml version="1.0" encoding="utf-8"?>\n<custom_gcodes_per_print_z>\n{codes}<mode value="SingleExtruder"/>\n</custom_gcodes_per_print_z>\n'
 
 
 def extents(gcode_text: str) -> tuple[float, float, float, float]:
@@ -197,6 +369,8 @@ def cmd_new(a) -> None:
     piece = {"name": title, "scad": f"{a.slug}.scad"} if a.scad else {"name": title, "file": f"{a.slug}.stl"}
     proj = {"title": title, "material": a.material, "layer_height": 0.20, "perimeters": 3, "fill_density": "15%",
             "brim_width": 0, "supports": "none", "version": 1, "overrides": {}, "pieces": [piece]}
+    if MATERIALS[a.material].get("base") == "asa":          # the plate profile's own walls and infill; ASA takes a brim
+        del proj["perimeters"], proj["fill_density"]; proj["brim_width"] = 3
     (d / "print.json").write_text(json.dumps(proj, indent=2) + "\n")
     if a.scad:
         (d / f"{a.slug}.scad").write_text(f"// {title}. Units mm. Model it in the orientation it prints in, resting on z = 0.\n"
@@ -219,20 +393,37 @@ def cmd_build(a) -> None:
     with tempfile.TemporaryDirectory(prefix="oneoff-") as t:
         tmp = Path(t); ini = tmp / "p.ini"
         ini.write_text("\n".join(f"{k} = {val}" for k, val in sorted(cfg.items())) + "\n")
-        inputs, names = [], {}
-        for n, piece in enumerate(proj["pieces"], 1):
-            if "scad" in piece:
-                src = d / (Path(piece["scad"]).stem + re.sub(r"[^A-Za-z0-9.-]+", "_", "".join(f"-{k}{val}" for k, val in piece.get("defines", {}).items())) + ".stl")
-                defs = [x for k, val in piece.get("defines", {}).items() for x in ("-D", f"{k}={json.dumps(val)}")]
-                run([openscad(), "-o", str(src), *defs, str(d / piece["scad"])])
-            else: src = d / piece["file"]
-            out = tmp / f"{n:02d}_{re.sub(r'[^A-Za-z0-9]+', '_', piece['name'])}.stl"
-            x0, x1, y0, y1 = place(src, out, piece, len(proj["pieces"]) == 1)
-            print(f"  {piece['name']:28s} X {x0:6.1f}-{x1:6.1f}  Y {y0:6.1f}-{y1:6.1f}")
-            inputs.append(str(out)); names[out.name] = piece["name"]
-        dst = d / f"{a.slug}.3mf"
-        run([PRUSA, "--load", str(ini), "--merge", "--dont-arrange", "--export-3mf", "-o", str(dst), *inputs])
-        inject_3mf(dst, ini, {}, names)
+        dst = d / f"{a.slug}.3mf"; brim = float(cfg.get("brim_width", 0) or 0); painted = 0
+        if "source_3mf" in proj:
+            if proj.get("pieces"): raise SystemExit("source_3mf or pieces, not both")
+            parts, painted = stage_3mf(d / proj["source_3mf"], dst, ini, tmp, proj)
+            print(f"  {proj['source_3mf']}: {len(parts)} object(s), {painted} painted-support facet(s)")
+        else:
+            sources = []
+            for piece in proj["pieces"]:
+                if "scad" in piece:
+                    defs = piece.get("defines", {})
+                    src = d / (Path(piece["scad"]).stem + re.sub(r"[^A-Za-z0-9.-]+", "_", "".join(f"-{k}{val}" for k, val in defs.items())) + ".stl")
+                    run([openscad(), "-o", str(src), *[x for k, val in defs.items() for x in ("-D", f"{k}={json.dumps(val)}")], str(d / piece["scad"])])
+                else: src = d / piece["file"]
+                sources.append(read_stl(src))
+            inputs, names, per_object, parts = [], {}, {}, []
+            for n, (piece, name, mesh) in enumerate(layout(proj["pieces"], sources, brim, float(cfg.get("brim_separation", 0) or 0)), 1):
+                out = tmp / f"{n:02d}_{re.sub(r'[^A-Za-z0-9]+', '_', name)}.stl"; write_stl(mesh, out)
+                x0, x1, y0, y1 = xy_box([mesh])
+                print(f"  {name:28s} X {x0:6.1f}-{x1:6.1f}  Y {y0:6.1f}-{y1:6.1f}")
+                inputs.append(str(out)); names[out.name] = name
+                if piece.get("settings"):
+                    unknown = [k for k in piece["settings"] if k not in slicer_keys()]
+                    if unknown: raise SystemExit(f"piece {piece['name']}: settings {unknown} are not PrusaSlicer keys in this config")
+                    per_object[out.name] = {k: str(v) for k, v in piece["settings"].items()}
+                parts.append((name, [v for t in mesh for v in t], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(mesh))]))
+            run([PRUSA, "--load", str(ini), "--merge", "--dont-arrange", "--export-3mf", "-o", str(dst), *inputs])
+            inject_3mf(dst, ini, per_object, names)
+        changes = proj.get("color_changes") or []
+        if changes:
+            with zipfile.ZipFile(dst, "a") as z: z.writestr(CHANGE_XML, change_xml(changes))
+        gap = min_gap(parts, brim)
         g = tmp / "p.gcode"
         p = run([PRUSA, "--dont-arrange", "--binary-gcode=0", "--export-gcode", "-o", str(g), str(dst)])
         _h, grams, raw, foot = read_footer(g)
@@ -248,6 +439,11 @@ def cmd_build(a) -> None:
         if margin < 0: bad.append(f"print leaves the bed: X {x0:.1f}-{x1:.1f} Y {y0:.1f}-{y1:.1f}")
         sup = len(re.findall(r"^;TYPE:Support material$", text, re.M))
         if proj.get("supports", "none") == "none" and sup: bad.append("support material in a supports: none project")
+        if proj.get("supports") == "painted" and not painted: bad.append("supports: painted, but the source has no painted supports")
+        if proj.get("supports", "none") != "none" and not sup: bad.append(f"supports: {proj['supports']}, but the slice has no support material")
+        m600 = len(re.findall(r"^M600", text[text.find(";LAYER_CHANGE"):], re.M))
+        if m600 != len(changes): bad.append(f"{len(changes)} colour change(s) asked, {m600} M600 in the sliced file")
+        if gap and gap[0] < GAP_FAIL: bad.append(f"pieces {gap[1]} are {gap[0]:.1f} mm apart (under {GAP_FAIL:g}: path conflicts)")
         # everything the slicer says besides its progress lines is a warning (wording varies: floating, loose, conflict ...)
         warn = [l for l in (p.stdout + p.stderr).splitlines() if l.strip() and not re.match(r"\d+ => |Slicing result exported", l)]
         if bad: raise SystemExit("GATE FAILED\n  " + "\n  ".join(bad))
@@ -257,11 +453,17 @@ def cmd_build(a) -> None:
         shutil.move(str(new), bg)
     line = (f"{datetime.date.today().isoformat()} v{v}: {raw}, {grams:.1f} g, {proj['material']}, layer {foot.get('layer_height')}, "
             f"{foot.get('perimeters')} perimeters, {foot.get('fill_pattern')} {foot.get('fill_density')}, supports {proj.get('supports', 'none')}, "
-            f"nearest edge {margin:.1f} mm, {len(warn)} slicer warning line(s)")
+            f"nearest edge {margin:.1f} mm, {len(warn)} slicer warning line(s)"
+            + (f", colour change at Z {', '.join(f'{float(z):g}' for z in sorted(changes))}" if changes else "")
+            + (f", print x{runs}: {grams * runs:.0f} g in all" if (runs := int(proj.get("runs", 1))) > 1 else ""))
     readme = d / "README.md"
     if readme.exists(): readme.write_text(log_line(readme.read_text(), line))
-    print(f"gate passed ({len(gate) + 3} rule checks). {line}")
-    print(f"  sheet: {MATERIALS[proj['material']]['sheet']}")
+    print(f"gate passed ({len(gate) + 6} rule checks). {line}")
+    mat = MATERIALS[proj["material"]]
+    print(f"  sheet: {mat['sheet']}" + (f"\n  note: {mat['note']}" if mat.get("note") else ""))
+    if gap is None and len(proj.get("pieces", [])) > 1: print("  note: gap between pieces not checked (numpy missing)")
+    elif gap and gap[0] < GAP_NOTE: print(f"  note: {gap[1]} are {gap[0]:.1f} mm apart (under {GAP_NOTE:g})")
+    if painted and proj.get("supports", "none") == "none": print(f"  note: the source has {painted} painted-support facet(s); supports are off")
     if margin < EDGE_WARN: print(f"  note: {margin:.1f} mm from a bed edge (under {EDGE_WARN:.0f})")
     for l in warn[:8]: print(f"  slicer: {l.strip()}")
     print(f"  {dst} (project file, opens in PrusaSlicer with the send button)\n  {bg} (sliced; `oneoff.py upload {a.slug}`)")
@@ -315,13 +517,24 @@ def cmd_list(_a) -> None:
 def self_test() -> None:
     sections = load_bundle()
     base = {"material": "petg-sunlu-black", "pieces": []}
-    for m in MATERIALS:
+    for m, mat in MATERIALS.items():
         cfg, gate = build_config({**base, "material": m}, sections)
         assert all(cfg[k] == v for k, v in gate.items()), m
         assert cfg["skirts"] == "0" and cfg["fill_pattern"] == "gyroid" and cfg["seam_position"] == "nearest", m
-        assert "M106 P3 S160" in cfg["start_filament_gcode"] and "M106 P3 R" in cfg["end_filament_gcode"], m
+        assert cfg["scarf_seam_placement"] == "contours" and cfg["z_offset"] == mat["z_offset"] and cfg["filament_settings_id"] == mat["filament"], m
+        assert ("M106 P3 S160" in cfg["start_filament_gcode"]) == mat["flaps"], m
         assert cfg["inherits_cummulative"] == f';;"{BASE_PRINTER}"' and "inherits" not in cfg, m
-        assert cfg["start_gcode"] == cold_start_gcode(), m
+        assert cfg["start_gcode"] == (asa_start_gcode() if mat.get("base") == "asa" else cold_start_gcode()), m
+    asa = build_config({**base, "material": "asa-prusament", "perimeters": 3}, sections)[0]
+    assert asa["perimeters"] == "3" and asa["fill_density"] == "40%" and asa["chamber_minimal_temperature"] == "48" and "M221 S95" in asa["start_gcode"]
+    draft = build_config({**base, "preset": "0.28mm DRAFT @COREONE HF0.4"}, sections)[0]
+    assert draft["layer_height"] == "0.28" and draft["print_settings_id"] == "0.28mm DRAFT @COREONE HF0.4" and draft["fill_pattern"] == "gyroid"
+    cfg, gate = build_config({**base, "supports": "painted"}, sections)
+    assert (cfg["support_material"], cfg["support_material_auto"], gate["support_material"]) == ("1", "0", "1")
+    for bad in ({"material": "asa-prusament", "layer_height": 0.15}, {"preset": "0.20mm NOPE"}):
+        try: build_config({**base, **bad}, sections)
+        except SystemExit: pass
+        else: raise AssertionError(f"accepted {bad}")
     cfg, gate = build_config(base, sections)
     assert cfg["external_perimeter_speed"] == "100" and cfg["filament_shrinkage_compensation_xy"] == "0%", cfg["external_perimeter_speed"]
     cfg, gate = build_config({**base, "supports": "organic-bed", "perimeters": 4,
@@ -334,18 +547,39 @@ def self_test() -> None:
         else: raise AssertionError(f"accepted {bad}")
     assert build_config({**base, "layer_height": 0.15}, sections)[0]["layer_height"] == "0.15"
     assert time_tag("5h 5m 28s") == "5h05m" and time_tag("23m 4s") == "23m" and time_tag("1d 2h 3m 4s") == "26h03m"
+    tris = [((0, 0, 1), (10, 0, 1), (0, 4, 3)), ((10, 0, 1), (10, 4, 3), (0, 4, 3))]      # a 10 x 4 ramp, z 1 to 3
+    r3 = lambda box: tuple(round(v, 3) for v in box)
     with tempfile.TemporaryDirectory() as t:
-        import struct
-        src = Path(t) / "c.stl"; tris = [((0, 0, 1), (10, 0, 1), (0, 4, 3)), ((10, 0, 1), (10, 4, 3), (0, 4, 3))]
-        src.write_bytes(b"\0" * 80 + struct.pack("<I", len(tris)) + b"".join(struct.pack("<12fH", 0, 0, 0, *[c for v in tr for c in v], 0) for tr in tris))
-        x0, x1, y0, y1 = place(src, Path(t) / "o.stl", {"name": "c", "rotate": 90}, True)
-        assert (round(x0, 3), round(x1, 3), round(y0, 3), round(y1, 3)) == (123.0, 127.0, 105.0, 115.0), (x0, x1, y0, y1)
-        assert round(bbox(read_stl(Path(t) / "o.stl"))[2], 3) == 0
-        x0, x1, y0, y1 = place(src, Path(t) / "o.stl", {"name": "c", "origin": [30, 40]}, False)
-        assert (round(x0, 3), round(y1, 3)) == (30.0, 44.0)
-        try: place(src, Path(t) / "o.stl", {"name": "c"}, False)
+        write_stl(tris, Path(t) / "c.stl")
+        assert [r3(v) for v in read_stl(Path(t) / "c.stl")[0]] == [r3(v) for v in tris[0]]
+    one = layout([{"name": "c", "rotate": 90}], [tris])
+    assert len(one) == 1 and r3(xy_box([one[0][2]])) == (123.0, 127.0, 105.0, 115.0) and round(min(v[2] for tr in one[0][2] for v in tr), 3) == 0
+    assert r3(xy_box([layout([{"name": "c", "origin": [30, 40]}], [tris])[0][2]])) == (30.0, 40.0, 40.0, 44.0)
+    up = orient(tris, {"name": "c", "rotate_x": 90})                 # y -> z: stands 4 tall on its long edge
+    assert r3(xy_box([up])) == (0.0, 10.0, -3.0, -1.0) and round(max(v[2] for tr in up for v in tr), 3) == 4.0
+    mi = orient(tris, {"name": "c", "mirror": "x"})
+    assert r3(xy_box([mi])) == (-10.0, 0.0, 0.0, 4.0) and r3(mi[0][0]) == (0.0, 4.0, 2.0)     # mirrored, winding reversed
+    two = layout([{"name": "c", "copies": 2, "at": [[50, 50], [100, 60]]}], [tris])
+    assert [n for _p, n, _m in two] == ["c 1", "c 2"] and r3(xy_box([two[1][2]])) == (95.0, 105.0, 58.0, 62.0)
+    for bad in ([{"name": "a", "at": [5, 5]}, {"name": "b"}], [{"name": "a", "copies": 2, "at": [5, 5]}], [{"name": "a", "mirror": "q"}]):
+        try: layout(bad, [tris] * len(bad))
         except SystemExit: pass
-        else: raise AssertionError("several pieces without a position accepted")
+        else: raise AssertionError(f"accepted {bad}")
+    assert change_xml([1.6, 1.2]).count('gcode="M600"') == 2 and change_xml([1.6, 1.2]).index("1.20") < change_xml([1.6, 1.2]).index("1.60")
+    if platearrange()[0] is not None:
+        box = lambda w, h: [((0, 0, 0), (w, 0, 0), (w, h, 0)), ((0, 0, 0), (w, h, 0), (0, h, 0)), ((0, 0, 5), (w, h, 5), (w, 0, 5)), ((0, 0, 5), (0, h, 5), (w, h, 5))]
+        arr = layout([{"name": "big", "copies": 3}, {"name": "small", "copies": 2}], [box(60, 40), box(20, 20)])
+        parts = [(n, [v for tr in m for v in tr], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(m))]) for _p, n, m in arr]
+        x0, x1, y0, y1 = xy_box([m for _p, _n, m in arr]); g = min_gap(parts)
+        assert len(arr) == 5 and g and g[0] >= GAP - 0.6, g
+        tight = layout([{"name": "wide", "copies": 2}], [box(215, 92.2)])         # 2 x 92.2 + 6 = 190.4: over the 190 mm left at 15 mm a side, fits at 4 mm
+        tg = min_gap([(n, [v for tr in m for v in tr], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(m))]) for _p, n, m in tight])
+        tx0, _tx1, ty0, _ty1 = xy_box([m for _p, _n, m in tight])
+        assert tg and GAP_LADDER[-1] - 0.6 <= tg[0] < GAP - 0.1 and min(tx0, ty0) >= EDGE_LADDER[-1] - 0.6, (tg, tx0, ty0)
+        assert x0 >= EDGE_LADDER[0] - 0.6 and y0 >= EDGE_LADDER[0] - 0.6 and abs((x0 + x1) / 2 - BED[0] / 2) < 0.01 and abs((y0 + y1) / 2 - BED[1] / 2) < 0.01
+        near = min_gap([(n, [(x + 62.5 * i, y, z) for x, y, z in v], tr) for i, (n, v, tr) in enumerate(parts[:1] * 2)])
+        assert near and abs(near[0] - 2.5) < 0.01, near
+    else: print("  numpy missing: arranging and the gap check not tested")
     assert extents(";LAYER_CHANGE\nG1 X10 Y20 E1\nG1 X5 Y30 F100\nG1 X40 Y25 E.5\n") == (10.0, 40.0, 20.0, 25.0)
     assert extents("G1 X999 Y999 E1\n;LAYER_CHANGE\nG1 X-1.5 Y20 E1\nG3 X60 Y-2 I1.2 J-.4 E.5\n") == (-1.5, 60.0, -2.0, 20.0)
     assert log_line("# t\n\n## Log\n- 2026-01-01 v1: a\n- 2026-01-02 v2: b\n", "2026-01-02 v2: c") == "# t\n\n## Log\n- 2026-01-01 v1: a\n- 2026-01-02 v2: c\n"
@@ -353,7 +587,7 @@ def self_test() -> None:
         try: build_config({**base, **bad}, sections)
         except SystemExit: pass
         else: raise AssertionError(f"accepted {bad}")
-    print(f"self-test passed: {len(MATERIALS)} materials, rule keys, overrides, placement, naming")
+    print(f"self-test passed: {len(MATERIALS)} materials, rule keys, overrides, presets, orientation, copies, arranging, gaps, naming")
 
 
 def main() -> None:
