@@ -51,8 +51,14 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+try: import numpy as np
+except ImportError: raise SystemExit("oneoff.py needs numpy (pip install -r requirements-arrange.txt)")
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(ROOT / "tools" / "platearrange"))
+import platearrange as pa  # noqa: E402
+from platearrange.measure import min_gap as measure_gap, part_from_mesh  # noqa: E402
 from build_config import BASE_PRINTER, FLAPS_OFF, FLAPS_ON, _append_gcode, asa_start_gcode, cold_start_gcode  # noqa: E402
 from build_plates import PRUSA, config_lines, inject_3mf, read_footer, run  # noqa: E402
 from geom import read_stl  # noqa: E402
@@ -184,53 +190,62 @@ def slicer_keys() -> frozenset[str]:
     return frozenset(m.replace("-", "_") for m in re.findall(r"^ --([a-z0-9-]+)", out, re.M))
 
 
-def write_stl(tris: list, dst: Path) -> None:
-    pack = struct.Struct("<12fH").pack
-    dst.write_bytes(b"\0" * 80 + struct.pack("<I", len(tris)) + b"".join(pack(0, 0, 0, *[c for v in t for c in v], 0) for t in tris))
+STL_REC = np.dtype([("n", "<f4", 3), ("v", "<f4", (3, 3)), ("a", "<u2")])
 
 
-def orient(tris: list, piece: dict) -> list:
+def load_stl(path: Path) -> np.ndarray:
+    """Triangles as an (n, 3, 3) float array. Binary STLs straight from the file; ASCII through geom.read_stl."""
+    size = path.stat().st_size
+    if size >= 84:
+        n = int(np.fromfile(path, dtype="<u4", count=1, offset=80)[0])
+        if size == 84 + 50 * n: return np.fromfile(path, dtype=STL_REC, offset=84)["v"].astype(np.float64)
+    return np.asarray(read_stl(path), dtype=np.float64).reshape(-1, 3, 3)
+
+
+def write_stl(tris: np.ndarray, dst: Path) -> None:
+    rec = np.zeros(len(tris), dtype=STL_REC); rec["v"] = tris
+    dst.write_bytes(b"\0" * 80 + struct.pack("<I", len(tris)) + rec.tobytes())
+
+
+def orient(tris: np.ndarray, piece: dict) -> np.ndarray:
     """rotate_x, rotate_y, mirror, rotate (about Z), in that order, about the model origin; then down onto z = 0."""
-    m = [[1.0, 0, 0], [0, 1.0, 0], [0, 0, 1.0]]
-    mul = lambda a, b: [[sum(a[i][k] * b[k][j] for k in range(3)) for j in range(3)] for i in range(3)]
-    def rot(axis: int, deg: float):
+    def rot(axis: int, deg: float) -> np.ndarray:
         i, j = (axis + 1) % 3, (axis + 2) % 3
         c, s = round(math.cos(math.radians(deg)), 12), round(math.sin(math.radians(deg)), 12)
-        r = [[1.0 if a == b else 0.0 for b in range(3)] for a in range(3)]
-        r[i][i], r[i][j], r[j][i], r[j][j] = c, -s, s, c
+        r = np.eye(3); r[i, i], r[i, j], r[j, i], r[j, j] = c, -s, s, c
         return r
+    m = np.eye(3)
     for key, axis in (("rotate_x", 0), ("rotate_y", 1)):
-        if piece.get(key): m = mul(rot(axis, float(piece[key])), m)
+        if piece.get(key): m = rot(axis, float(piece[key])) @ m
     flip = "mirror" in piece
     if flip:
         if piece["mirror"] not in ("x", "y", "z"): raise SystemExit(f"piece {piece['name']}: mirror is x, y or z")
-        d = [[1.0 if a == b else 0.0 for b in range(3)] for a in range(3)]; a = "xyz".index(piece["mirror"]); d[a][a] = -1.0
-        m = mul(d, m)
-    if piece.get("rotate"): m = mul(rot(2, float(piece["rotate"])), m)
-    out = [tuple(tuple(sum(m[i][k] * v[k] for k in range(3)) for i in range(3)) for v in (reversed(t) if flip else t)) for t in tris]
-    z0 = min(v[2] for t in out for v in t)
-    return [tuple((x, y, z - z0) for x, y, z in t) for t in out]
+        d = np.eye(3); a = "xyz".index(piece["mirror"]); d[a, a] = -1.0
+        m = d @ m
+    if piece.get("rotate"): m = rot(2, float(piece["rotate"])) @ m
+    out = np.asarray(tris, dtype=np.float64) @ m.T
+    if flip: out = out[:, ::-1]                              # a mirror turns the triangles inside out: reverse the winding
+    out = out.copy(); out[..., 2] -= out[..., 2].min()
+    return out
 
 
-def moved(tris: list, deg: float, tx: float, ty: float) -> list:
+def moved(tris: np.ndarray, deg: float, tx: float, ty: float) -> np.ndarray:
     c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
-    return [tuple((x * c - y * s + tx, x * s + y * c + ty, z) for x, y, z in t) for t in tris]
+    return tris @ np.array([[c, s, 0], [-s, c, 0], [0, 0, 1.0]]) + (tx, ty, 0.0)
 
 
 def xy_box(meshes: list) -> tuple[float, float, float, float]:
-    xs = [v[0] for t in (t for m in meshes for t in m) for v in t]; ys = [v[1] for t in (t for m in meshes for t in m) for v in t]
-    return min(xs), max(xs), min(ys), max(ys)
+    lo = np.min([m[..., :2].reshape(-1, 2).min(axis=0) for m in meshes], axis=0)
+    hi = np.max([m[..., :2].reshape(-1, 2).max(axis=0) for m in meshes], axis=0)
+    return float(lo[0]), float(hi[0]), float(lo[1]), float(hi[1])
 
 
-def platearrange():
-    try: import numpy as np
-    except ImportError: return None, None
-    sys.path.insert(0, str(ROOT / "tools" / "platearrange"))
-    import platearrange as pa
-    return np, pa
+def as_part(name: str, mesh: np.ndarray) -> tuple:
+    """(name, vertices, triangle indices) as tools/platearrange takes a mesh."""
+    return name, mesh.reshape(-1, 3), np.arange(len(mesh) * 3).reshape(-1, 3)
 
 
-def pack(pa, items: list):
+def pack(items: list):
     """platearrange on one bed. Tried in order: each gap of GAP_LADDER (6, 5, 4) at the widest edge margin of
     EDGE_LADDER that fits; then, as the last resort, the same gaps at EDGE_LAST. Returns placements."""
     why = "nothing tried"
@@ -246,11 +261,8 @@ def pack(pa, items: list):
 
 def arrange(meshes: list, brim: float, sep: float) -> list:
     """Several unpositioned pieces: platearrange (see pack), then the set centred on the bed."""
-    np, pa = platearrange()
-    if pa is None: raise SystemExit('arranging needs numpy; or give every piece "at" / "origin"')
-    items = [pa.Item(i, np.asarray(m, dtype=np.float64).reshape(-1, 3), np.arange(len(m) * 3).reshape(-1, 3),
-                     brim=brim + sep if brim > 0 else 0.0) for i, m in enumerate(meshes)]
-    out = [moved(m, pl.rot_deg, pl.x, pl.y) for m, pl in zip(meshes, pack(pa, items))]
+    items = [pa.Item(i, *as_part("", m)[1:], brim=brim + sep if brim > 0 else 0.0) for i, m in enumerate(meshes)]
+    out = [moved(m, pl.rot_deg, pl.x, pl.y) for m, pl in zip(meshes, pack(items))]
     x0, x1, y0, y1 = xy_box(out)
     return [moved(m, 0, BED[0] / 2 - (x0 + x1) / 2, BED[1] / 2 - (y0 + y1) / 2) for m in out]
 
@@ -287,22 +299,18 @@ def layout(pieces: list[dict], sources: list[list], brim: float = 0.0, sep: floa
 
 def min_gap(parts: list[tuple], brim: float = 0.0) -> tuple[float, str] | None:
     """Smallest distance between two pieces' outlines (brims included) and the pair. parts: (name, vertices, triangles)."""
-    np, pa = platearrange()
-    if pa is None or len(parts) < 2: return None
-    from platearrange.measure import min_gap as gap, part_from_mesh
-    d, who = gap([part_from_mesh(np.asarray(v, dtype=np.float64), np.asarray(t), brim) for _n, v, t in parts])
+    if len(parts) < 2: return None
+    d, who = measure_gap([part_from_mesh(np.asarray(v, dtype=np.float64), np.asarray(t), brim) for _n, v, t in parts])
     return (d, f"{parts[who[0]][0]} / {parts[who[1]][0]}") if who else None
 
 
 def stage_3mf(src: Path, dst: Path, ini: Path, tmp: Path, proj: dict) -> tuple[list[tuple], int]:
     """A designer's project as the plate: geometry, paint, modifiers and per-object settings kept, config replaced."""
-    np, pa = platearrange()
-    if pa is None: raise SystemExit("source_3mf needs numpy (tools/platearrange reads the project)")
     cur = src
     if proj.get("source_arrange") or proj.get("source_shift"):
         pr = pa.read_3mf(src)
         if proj.get("source_arrange"):
-            pl = pack(pa, pr.to_items())
+            pl = pack(pr.to_items())
         else:
             dx, dy = proj["source_shift"]; pl = [pa.Placement(it.index, 0, 0.0, float(dx), float(dy)) for it in pr.items]
         cur = tmp / "positioned.3mf"; pa.write_3mf(src, cur, pl)
@@ -406,7 +414,7 @@ def cmd_build(a) -> None:
                     src = d / (Path(piece["scad"]).stem + re.sub(r"[^A-Za-z0-9.-]+", "_", "".join(f"-{k}{val}" for k, val in defs.items())) + ".stl")
                     run([openscad(), "-o", str(src), *[x for k, val in defs.items() for x in ("-D", f"{k}={json.dumps(val)}")], str(d / piece["scad"])])
                 else: src = d / piece["file"]
-                sources.append(read_stl(src))
+                sources.append(load_stl(src))
             inputs, names, per_object, parts = [], {}, {}, []
             for n, (piece, name, mesh) in enumerate(layout(proj["pieces"], sources, brim, float(cfg.get("brim_separation", 0) or 0)), 1):
                 out = tmp / f"{n:02d}_{re.sub(r'[^A-Za-z0-9]+', '_', name)}.stl"; write_stl(mesh, out)
@@ -417,7 +425,7 @@ def cmd_build(a) -> None:
                     unknown = [k for k in piece["settings"] if k not in slicer_keys()]
                     if unknown: raise SystemExit(f"piece {piece['name']}: settings {unknown} are not PrusaSlicer keys in this config")
                     per_object[out.name] = {k: str(v) for k, v in piece["settings"].items()}
-                parts.append((name, [v for t in mesh for v in t], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(mesh))]))
+                parts.append(as_part(name, mesh))
             run([PRUSA, "--load", str(ini), "--merge", "--dont-arrange", "--export-3mf", "-o", str(dst), *inputs])
             inject_3mf(dst, ini, per_object, names)
         changes = proj.get("color_changes") or []
@@ -461,8 +469,7 @@ def cmd_build(a) -> None:
     print(f"gate passed ({len(gate) + 6} rule checks). {line}")
     mat = MATERIALS[proj["material"]]
     print(f"  sheet: {mat['sheet']}" + (f"\n  note: {mat['note']}" if mat.get("note") else ""))
-    if gap is None and len(proj.get("pieces", [])) > 1: print("  note: gap between pieces not checked (numpy missing)")
-    elif gap and gap[0] < GAP_NOTE: print(f"  note: {gap[1]} are {gap[0]:.1f} mm apart (under {GAP_NOTE:g})")
+    if gap and gap[0] < GAP_NOTE: print(f"  note: {gap[1]} are {gap[0]:.1f} mm apart (under {GAP_NOTE:g})")
     if painted and proj.get("supports", "none") == "none": print(f"  note: the source has {painted} painted-support facet(s); supports are off")
     if margin < EDGE_WARN: print(f"  note: {margin:.1f} mm from a bed edge (under {EDGE_WARN:.0f})")
     for l in warn[:8]: print(f"  slicer: {l.strip()}")
@@ -547,16 +554,18 @@ def self_test() -> None:
         else: raise AssertionError(f"accepted {bad}")
     assert build_config({**base, "layer_height": 0.15}, sections)[0]["layer_height"] == "0.15"
     assert time_tag("5h 5m 28s") == "5h05m" and time_tag("23m 4s") == "23m" and time_tag("1d 2h 3m 4s") == "26h03m"
-    tris = [((0, 0, 1), (10, 0, 1), (0, 4, 3)), ((10, 0, 1), (10, 4, 3), (0, 4, 3))]      # a 10 x 4 ramp, z 1 to 3
-    r3 = lambda box: tuple(round(v, 3) for v in box)
+    tris = np.array([((0, 0, 1), (10, 0, 1), (0, 4, 3)), ((10, 0, 1), (10, 4, 3), (0, 4, 3))], dtype=float)      # a 10 x 4 ramp, z 1 to 3
+    r3 = lambda box: tuple(round(float(v), 3) for v in box)
     with tempfile.TemporaryDirectory() as t:
         write_stl(tris, Path(t) / "c.stl")
-        assert [r3(v) for v in read_stl(Path(t) / "c.stl")[0]] == [r3(v) for v in tris[0]]
+        assert np.allclose(load_stl(Path(t) / "c.stl"), tris) and np.allclose(np.asarray(read_stl(Path(t) / "c.stl")).reshape(-1, 3, 3), tris)
+        (Path(t) / "a.stl").write_text("solid a\nfacet normal 0 0 1\nouter loop\nvertex 0 0 1\nvertex 10 0 1\nvertex 0 4 3\nendloop\nendfacet\nendsolid a\n")
+        assert np.allclose(load_stl(Path(t) / "a.stl"), tris[:1])
     one = layout([{"name": "c", "rotate": 90}], [tris])
-    assert len(one) == 1 and r3(xy_box([one[0][2]])) == (123.0, 127.0, 105.0, 115.0) and round(min(v[2] for tr in one[0][2] for v in tr), 3) == 0
+    assert len(one) == 1 and r3(xy_box([one[0][2]])) == (123.0, 127.0, 105.0, 115.0) and round(float(one[0][2][..., 2].min()), 3) == 0
     assert r3(xy_box([layout([{"name": "c", "origin": [30, 40]}], [tris])[0][2]])) == (30.0, 40.0, 40.0, 44.0)
     up = orient(tris, {"name": "c", "rotate_x": 90})                 # y -> z: stands 4 tall on its long edge
-    assert r3(xy_box([up])) == (0.0, 10.0, -3.0, -1.0) and round(max(v[2] for tr in up for v in tr), 3) == 4.0
+    assert r3(xy_box([up])) == (0.0, 10.0, -3.0, -1.0) and round(float(up[..., 2].max()), 3) == 4.0
     mi = orient(tris, {"name": "c", "mirror": "x"})
     assert r3(xy_box([mi])) == (-10.0, 0.0, 0.0, 4.0) and r3(mi[0][0]) == (0.0, 4.0, 2.0)     # mirrored, winding reversed
     two = layout([{"name": "c", "copies": 2, "at": [[50, 50], [100, 60]]}], [tris])
@@ -566,20 +575,17 @@ def self_test() -> None:
         except SystemExit: pass
         else: raise AssertionError(f"accepted {bad}")
     assert change_xml([1.6, 1.2]).count('gcode="M600"') == 2 and change_xml([1.6, 1.2]).index("1.20") < change_xml([1.6, 1.2]).index("1.60")
-    if platearrange()[0] is not None:
-        box = lambda w, h: [((0, 0, 0), (w, 0, 0), (w, h, 0)), ((0, 0, 0), (w, h, 0), (0, h, 0)), ((0, 0, 5), (w, h, 5), (w, 0, 5)), ((0, 0, 5), (0, h, 5), (w, h, 5))]
-        arr = layout([{"name": "big", "copies": 3}, {"name": "small", "copies": 2}], [box(60, 40), box(20, 20)])
-        parts = [(n, [v for tr in m for v in tr], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(m))]) for _p, n, m in arr]
-        x0, x1, y0, y1 = xy_box([m for _p, _n, m in arr]); g = min_gap(parts)
-        assert len(arr) == 5 and g and g[0] >= GAP - 0.6, g
-        tight = layout([{"name": "wide", "copies": 2}], [box(215, 92.2)])         # 2 x 92.2 + 6 = 190.4: over the 190 mm left at 15 mm a side, fits at 4 mm
-        tg = min_gap([(n, [v for tr in m for v in tr], [[3 * i, 3 * i + 1, 3 * i + 2] for i in range(len(m))]) for _p, n, m in tight])
-        tx0, _tx1, ty0, _ty1 = xy_box([m for _p, _n, m in tight])
-        assert tg and GAP_LADDER[-1] - 0.6 <= tg[0] < GAP - 0.1 and min(tx0, ty0) >= EDGE_LADDER[-1] - 0.6, (tg, tx0, ty0)
-        assert x0 >= EDGE_LADDER[0] - 0.6 and y0 >= EDGE_LADDER[0] - 0.6 and abs((x0 + x1) / 2 - BED[0] / 2) < 0.01 and abs((y0 + y1) / 2 - BED[1] / 2) < 0.01
-        near = min_gap([(n, [(x + 62.5 * i, y, z) for x, y, z in v], tr) for i, (n, v, tr) in enumerate(parts[:1] * 2)])
-        assert near and abs(near[0] - 2.5) < 0.01, near
-    else: print("  numpy missing: arranging and the gap check not tested")
+    box = lambda w, h: np.array([((0, 0, 0), (w, 0, 0), (w, h, 0)), ((0, 0, 0), (w, h, 0), (0, h, 0)),
+                                 ((0, 0, 5), (w, h, 5), (w, 0, 5)), ((0, 0, 5), (0, h, 5), (w, h, 5))], dtype=float)
+    arr = layout([{"name": "big", "copies": 3}, {"name": "small", "copies": 2}], [box(60, 40), box(20, 20)])
+    x0, x1, y0, y1 = xy_box([m for _p, _n, m in arr]); g = min_gap([as_part(n, m) for _p, n, m in arr])
+    assert len(arr) == 5 and g and g[0] >= GAP - 0.6, g
+    assert x0 >= EDGE_LADDER[0] - 0.6 and y0 >= EDGE_LADDER[0] - 0.6 and abs((x0 + x1) / 2 - BED[0] / 2) < 0.01 and abs((y0 + y1) / 2 - BED[1] / 2) < 0.01
+    tight = layout([{"name": "wide", "copies": 2}], [box(215, 92.2)])         # 2 x 92.2 + 6 = 190.4: over the 190 mm left at 15 mm a side
+    tg = min_gap([as_part(n, m) for _p, n, m in tight]); tx0, _tx1, ty0, _ty1 = xy_box([m for _p, _n, m in tight])
+    assert tg and GAP_LADDER[-1] - 0.6 <= tg[0] < GAP - 0.1 and min(tx0, ty0) >= EDGE_LADDER[-1] - 0.6, (tg, tx0, ty0)
+    near = min_gap([as_part("a", box(60, 40)), as_part("b", box(60, 40) + (62.5, 0, 0))])
+    assert near and abs(near[0] - 2.5) < 0.01, near
     assert extents(";LAYER_CHANGE\nG1 X10 Y20 E1\nG1 X5 Y30 F100\nG1 X40 Y25 E.5\n") == (10.0, 40.0, 20.0, 25.0)
     assert extents("G1 X999 Y999 E1\n;LAYER_CHANGE\nG1 X-1.5 Y20 E1\nG3 X60 Y-2 I1.2 J-.4 E.5\n") == (-1.5, 60.0, -2.0, 20.0)
     assert log_line("# t\n\n## Log\n- 2026-01-01 v1: a\n- 2026-01-02 v2: b\n", "2026-01-02 v2: c") == "# t\n\n## Log\n- 2026-01-01 v1: a\n- 2026-01-02 v2: c\n"

@@ -20,6 +20,7 @@ car interiors) but were built by hand before 12-07; the generator now builds the
 
 ## Workflow
 
+    # needs numpy (requirements-arrange.txt); libraries are welcome where they help (Alex 12-07)
     python3 slicer/oneoff.py new <slug> [--material petg-sunlu-black] [--scad]
     # edit prints/<slug>/print.json, add the model, fill in the README
     python3 slicer/oneoff.py build <slug>      # 3MF with config, sliced file, gate, log line
@@ -67,7 +68,7 @@ the generator: `asa-prusament` (the plate profile, printed many times) and `tpu-
 ## Design and layout lessons
 
 - Hooks, clips and brackets print on their side so the layers run around the load path; no supports
-  (bag arms 12-06, rack hooks 11-30).
+  (bag arms 12-06, printed 12-07 and in use, nested 3.0 mm apart without trouble; rack hooks 11-30).
 - Long thin parts: along X through the bed centre (10-27), or on a diagonal when they will not fit;
   a part resting on a narrow strip lifts (INBXX hinge rails, 6 mm strip, 12-04). Give it a real flat
   face (roll it onto a chamfer) before adding brims or tabs.
@@ -127,7 +128,7 @@ the generator: `asa-prusament` (the plate profile, printed many times) and `tpu-
 | Need | print.json | Notes |
 |---|---|---|
 | Several copies | piece `"copies": N` | each copy is its own object |
-| Automatic layout | leave `at` / `origin` off every piece | `tools/platearrange` (the Voron plate arranger), 6 mm apart (brims counted), at the widest edge margin that fits of 25 / 20 / 15 mm; if that fails the gap drops to 5, then 4; 10 mm from the edges is the last resort (Alex 12-07: a 4 mm gap is preferred over 10 mm from an edge, both acceptable; one-offs only, Voron plates stay at 6). Biggest parts mid-bed, set centred; needs numpy |
+| Automatic layout | leave `at` / `origin` off every piece | `tools/platearrange` (the Voron plate arranger), 6 mm apart (brims counted), at the widest edge margin that fits of 25 / 20 / 15 mm; if that fails the gap drops to 5, then 4; 10 mm from the edges is the last resort (Alex 12-07: a 4 mm gap is preferred over 10 mm from an edge, both acceptable; one-offs only, Voron plates stay at 6). Biggest parts mid-bed, set centred |
 | Hand layout | `"at"` or `"origin"` on every piece (a list of positions for copies) | gap between pieces is measured: note under 5 mm, refused under 1 |
 | Lay a part on another face | piece `"rotate_x"`, `"rotate_y"`, `"mirror": "x"`, then `"rotate"` | applied in that order; the part is dropped onto the bed |
 | Settings for one piece | piece `"settings": {"brim_type": "no_brim", "perimeters": 5}` | checked against the slicer's option names |
