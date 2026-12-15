@@ -1,0 +1,2659 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://alexlicohen.github.io/voron-24-350-build-manual/skills/">
+      
+      
+        <link rel="prev" href="../manual/00-tonight/">
+      
+      
+        <link rel="next" href="../voron-print-plan/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Skills - Voron 2.4 350 — Build Manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../stylesheets/print.css">
+    
+      <link rel="stylesheet" href="../stylesheets/tonight.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Voron manual">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#skills" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Voron 2.4 350 — Build Manual" class="md-header__button md-logo" aria-label="Voron 2.4 350 — Build Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Voron 2.4 350 — Build Manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Skills
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../manual/steps/00-before-you-start/" class="md-tabs__link">
+          
+  
+  
+  Build
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../manual/print/00-slicer-setup/" class="md-tabs__link">
+          
+  
+  
+  Print
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../manual/00-index/" class="md-tabs__link">
+          
+  
+  
+  Plan
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../manual/15-troubleshooting/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Voron 2.4 350 — Build Manual" class="md-nav__button md-logo" aria-label="Voron 2.4 350 — Build Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
+
+    </a>
+    Voron 2.4 350 — Build Manual
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/00-before-you-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 00 — Before you start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/00a-mains-safety/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 00a — Mains safety: read before Chapter 09
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/01-frame/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 01 — Frame
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/02-z-drives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 02 — Z drives, Z idlers, Z rails, deck panel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/03-build-plate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 03 — Build plate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/04-ab-drives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 04 — A/B drive units and front idlers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/05-gantry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 05 — Gantry: X and Y axes, XY joints, X carriage, titanium backers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/06-z-axis-and-gantry-squaring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 06 — Z axis (and Chapter 06b — Gantry squaring)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/07-ab-belts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 07 — A/B belts and tensioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/08-toolhead/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 08 — Toolhead: Stealthburner, Clockwork 2.5, Revo HF, Nitehawk-SB V2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/09-electronics-bay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 09 — Electronics bay
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/10-wiring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 10 — Wiring and Checkpoint #1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/11-skirts-panels-door/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 11 — Skirts, panels, Clicky-Clack door, filtration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/12-software/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 12 — Software: Pi OS image, Klipper/Moonraker/Mainsail, firmware, printer.cfg
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/13-initial-startup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 13 — Initial startup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/14-calibration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 14 — Calibration and tuning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Print
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Print
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/print/00-slicer-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Slicer setup — PrusaSlicer profile and Voron overrides
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b00-calibration-and-jigs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B00 — Calibration &amp; jigs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b01-z-drive-assemblies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B01 — Z drive assemblies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b02-accent-parts-orange/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B02 — Accent parts (blue)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b03-ab-drive-units-and-front-idlers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B03 — A/B drive units + front idlers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b04-xy-joints-and-x-carriage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B04 — XY joints + X carriage
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b05-z-joints-and-z-chain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B05 — Z joints + Z chain
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b06-toolhead-sb-cw2-klicky/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B06 — Toolhead: Stealthburner, Clockwork 2.5, Klicky
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b07-electronics-bay-and-lighting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B07 — Electronics bay + lighting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b08-skirts-and-front-modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B08 — Skirts and front modules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b09-panels-filtration-spool/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B09 — Panels, filtration, spool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b10-clicky-clack-door/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B10 — Clicky-Clack door
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b12-side-spool-and-camera/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B12 — Side spool holder and camera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b13-exhaust-housing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B13 — Exhaust housing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/steps/b11-bay-ducting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch B11 — Bay ducting (PETG V0)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/print/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Print batches — overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print/plate-plans/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate plans
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print/plate-sort-sheets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate sort sheets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print/plate-board/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plate board
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print/checklists/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Printable checklists
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../print/bin-labels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bin labels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Plan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/00-index/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Manual index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/00-tonight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tonight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Skills
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#ch-00-before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 00 — Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-00a-mains-safety-read-before-chapter-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 00a — Mains safety: read before Chapter 09
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-01-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 01 — Frame
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-02-z-drives-z-idlers-z-rails-deck-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 02 — Z drives, Z idlers, Z rails, deck panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-03-build-plate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 03 — Build plate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-04-ab-drive-units-and-front-idlers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 04 — A/B drive units and front idlers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-05-gantry-x-and-y-axes-xy-joints-x-carriage-titanium-backers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 05 — Gantry: X and Y axes, XY joints, X carriage, titanium backers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-06-z-axis-and-chapter-06b-gantry-squaring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 06 — Z axis (and Chapter 06b — Gantry squaring)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-07-ab-belts-and-tensioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 07 — A/B belts and tensioning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-08-toolhead-stealthburner-clockwork-25-revo-hf-nitehawk-sb-v2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 08 — Toolhead: Stealthburner, Clockwork 2.5, Revo HF, Nitehawk-SB V2
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-09-electronics-bay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 09 — Electronics bay
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-10-wiring-and-checkpoint-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 10 — Wiring and Checkpoint #1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-11-skirts-panels-clicky-clack-door-filtration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 11 — Skirts, panels, Clicky-Clack door, filtration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-12-software-pi-os-image-klippermoonrakermainsail-firmware-printercfg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 12 — Software: Pi OS image, Klipper/Moonraker/Mainsail, firmware, printer.cfg
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-13-initial-startup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 13 — Initial startup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-14-calibration-and-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 14 — Calibration and tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../voron-print-plan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Voron 2.4 R2 (LDO Rev D+, 350) — Printed Parts Plan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../voron-build-instructions-survey/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Voron 2.4 R2 Rev D+ (LDO/Fabreeko, 350mm) — build-instruction source survey and consolidation spec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/15-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 15 — Troubleshooting index
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/16-glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chapter 16 — Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mascot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mascot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#ch-00-before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 00 — Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-00a-mains-safety-read-before-chapter-09" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 00a — Mains safety: read before Chapter 09
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-01-frame" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 01 — Frame
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-02-z-drives-z-idlers-z-rails-deck-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 02 — Z drives, Z idlers, Z rails, deck panel
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-03-build-plate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 03 — Build plate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-04-ab-drive-units-and-front-idlers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 04 — A/B drive units and front idlers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-05-gantry-x-and-y-axes-xy-joints-x-carriage-titanium-backers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 05 — Gantry: X and Y axes, XY joints, X carriage, titanium backers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-06-z-axis-and-chapter-06b-gantry-squaring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 06 — Z axis (and Chapter 06b — Gantry squaring)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-07-ab-belts-and-tensioning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 07 — A/B belts and tensioning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-08-toolhead-stealthburner-clockwork-25-revo-hf-nitehawk-sb-v2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 08 — Toolhead: Stealthburner, Clockwork 2.5, Revo HF, Nitehawk-SB V2
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-09-electronics-bay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 09 — Electronics bay
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-10-wiring-and-checkpoint-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 10 — Wiring and Checkpoint #1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-11-skirts-panels-clicky-clack-door-filtration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 11 — Skirts, panels, Clicky-Clack door, filtration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-12-software-pi-os-image-klippermoonrakermainsail-firmware-printercfg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 12 — Software: Pi OS image, Klipper/Moonraker/Mainsail, firmware, printer.cfg
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-13-initial-startup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 13 — Initial startup
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ch-14-calibration-and-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ch 14 — Calibration and tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="skills">Skills<a class="headerlink" href="#skills" title="Permanent link">¶</a></h1>
+<!-- Generated by scripts/build_tonight.py on every build. Do not hand-edit. -->
+
+<p>Every session of the build is a lesson, and each one ends with something you can now do. All 154 are listed here, by chapter. A line is ticked once every step of its session is ticked on this device.</p>
+<p class="skills-summary" hidden=""></p>
+
+<h2 id="ch-00-before-you-start">Ch 00 — Before you start<a class="headerlink" href="#ch-00-before-you-start" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.25 00.26 00.7"></span><strong><a href="../manual/steps/00-before-you-start/00-25/">Lesson 1 — Name the fasteners</a></strong> You can now read a fastener's name off its bag, thread, length and head, and pick the hex size that drives it.</li>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.12"></span><strong><a href="../manual/steps/00-before-you-start/00-12/">Lesson 2 — Sort the kit into the trays</a></strong> You can now find any screw the manual names by reading a tray label.</li>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.27 00.28 00.29 00.30"></span><strong><a href="../manual/steps/00-before-you-start/00-27/">Lesson 3 — Read the drawings</a></strong> You can now look at a page of the Voron manual and say which part is new, which way the machine faces, and how a blind joint is tightened.</li>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.17 00.18"></span><strong><a href="../manual/steps/00-before-you-start/00-17/">Lesson 4 — Soak the rails</a></strong> You can now handle a linear rail without losing its carriage, and say why the shipping oil comes out before any grease goes in.</li>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.19 00.20 00.21 00.22"></span><strong><a href="../manual/steps/00-before-you-start/00-19/">Lesson 5 — Grease the rails</a></strong> You can now pack a rail carriage with grease from the back, and say why the outside of the rail is wiped back to bare steel.</li>
+<li><span class="skill" data-chapter="00-before-you-start" data-steps="00.13 00.14 00.15 00.16"></span><strong><a href="../manual/steps/00-before-you-start/00-13/">Lesson 6 — Heat-set inserts</a></strong> You can now set a heat-set insert flush and square, and say why inserts go in before a part is assembled.</li>
+</ul>
+<h2 id="ch-00a-mains-safety-read-before-chapter-09">Ch 00a — Mains safety: read before Chapter 09<a class="headerlink" href="#ch-00a-mains-safety-read-before-chapter-09" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="00a-mains-safety" data-steps="00a.1 00a.2 00a.3 00a.4 00a.5"></span><strong><a href="../manual/steps/00a-mains-safety/00a-1/">Lesson 1 — Settle the mains decisions first</a></strong> You can now say who makes the mains connections and who is in the room while they are made, prove a meter live–dead–live, and show that the printer's outlet trips on TEST and its breaker is labelled.</li>
+<li><span class="skill" data-chapter="00a-mains-safety" data-steps="00a.6 00a.7 00a.8 00a.9 00a.10 00a.11 00a.12"></span><strong><a href="../manual/steps/00a-mains-safety/00a-6/">Lesson 2 — What keeps the machine safe to touch</a></strong> You can now trace the six protective-earth branches, say what the inlet fuse does and does not protect, tell a fork-lug terminal from a bare-core one, and recite both power-on rituals and the five agreed responses.</li>
+</ul>
+<h2 id="ch-01-frame">Ch 01 — Frame<a class="headerlink" href="#ch-01-frame" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="01-frame" data-steps="01.1 01.2 01.3 01.4 01.5"></span><strong><a href="../manual/steps/01-frame/01-1/">Lesson 1 — The blind joint</a></strong> You can now name an extrusion by its letter, drop a T-nut into a slot, and make a blind joint and say why its screw is tightened through a hole on the far side.</li>
+<li><span class="skill" data-chapter="01-frame" data-steps="01.6 01.7 01.8 01.9 01.10 01.11 01.12 01.13 01.14 01.15"></span><strong><a href="../manual/steps/01-frame/01-6/">Lesson 2 — What makes a box square</a></strong> You can now check any four-sided frame for square with nothing but a tape measure, and say why you tighten only after measuring.</li>
+<li><span class="skill" data-chapter="01-frame" data-steps="01.16 01.17 01.18 01.19"></span><strong><a href="../manual/steps/01-frame/01-16/">Lesson 3 — Measuring from a centreline</a></strong> You can now set a part the same distance either side of a centreline and check it at both ends.</li>
+<li><span class="skill" data-chapter="01-frame" data-steps="01.20 01.21 01.22 01.23"></span><strong><a href="../manual/steps/01-frame/01-20/">Lesson 4 — Measure again, then write it down</a></strong> You can now say, with numbers, how square this frame is.</li>
+</ul>
+<h2 id="ch-02-z-drives-z-idlers-z-rails-deck-panel">Ch 02 — Z drives, Z idlers, Z rails, deck panel<a class="headerlink" href="#ch-02-z-drives-z-idlers-z-rails-deck-panel" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.01 02.02 02.03 02.04"></span><strong><a href="../manual/steps/02-z-drives/02-01/">Lesson 1 — Mirror-image parts and heat-set inserts</a></strong> You can now tell an <code>_a</code> part from its <code>_b</code> mirror, and set a heat-set insert straight and flush, with no bulge in the plastic around it.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.05 02.06 02.07 02.08"></span><strong><a href="../manual/steps/02-z-drives/02-05/">Lesson 2 — Tightening from the centre</a></strong> You can now fit a linear rail so it lies flat by tightening from the centre outward, and find a tight spot by feel.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.09 02.10"></span><strong><a href="../manual/steps/02-z-drives/02-09/">Lesson 3 — Same job, same way, four times</a></strong> You can now repeat a fitting four times the same way, and say which face each Z rail goes on and which rail it faces.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.11 02.12 02.13 02.14 02.15 02.16"></span><strong><a href="../manual/steps/02-z-drives/02-11/">Lesson 4 — When sources disagree, measure</a></strong> You can now settle a disagreement between two sources by measuring the real part, and name every corner of the printer while it is upside down.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.17 02.18 02.19 02.20 02.21"></span><strong><a href="../manual/steps/02-z-drives/02-17/">Lesson 5 — How a set screw grips a shaft</a></strong> You can now fix a pulley to a shaft with a set screw on the flat at a measured distance, and say why the belt loop has to go on before the housing closes.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.22 02.23 02.24 02.25 02.26"></span><strong><a href="../manual/steps/02-z-drives/02-22/">Lesson 6 — Check before you close it up</a></strong> You can now check a hidden assembly against a drawing before you close it, and close a two-part housing so the shaft still turns freely.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.27 02.28"></span><strong><a href="../manual/steps/02-z-drives/02-27/">Lesson 7 — Gearing and tooth counts</a></strong> You can now explain what the 80:16 gearing does for Z, and why a pulley with the wrong tooth count is a mistake you cannot see.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.29 02.30 02.31 02.32 02.33 02.34 02.35 02.36 02.37"></span><strong><a href="../manual/steps/02-z-drives/02-29/">Lesson 8 — Fixed side, moving side</a></strong> You can now tension a belt with a cam by fixing one side first, letting the other slide, and locking it only after the cam has closed.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.38"></span><strong><a href="../manual/steps/02-z-drives/02-38/">Lesson 9 — Copying a finished corner</a></strong> You can now build the mirror image of a finished assembly at the right corner, and label each part by where it really is.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.39 02.40"></span><strong><a href="../manual/steps/02-z-drives/02-39/">Lesson 10 — What an idler does</a></strong> You can now say what an idler does that a drive pulley does not, and build one that spins freely and stays centred.</li>
+<li><span class="skill" data-chapter="02-z-drives" data-steps="02.41 02.42 02.43 02.44"></span><strong><a href="../manual/steps/02-z-drives/02-41/">Lesson 11 — Keeping a belt in one plane</a></strong> You can now line up two pulleys far apart so the belt between them runs straight, and check it by sighting along the line.</li>
+</ul>
+<h2 id="ch-03-build-plate">Ch 03 — Build plate<a class="headerlink" href="#ch-03-build-plate" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="03-build-plate" data-steps="03.1 03.2 03.3 03.4 03.5 03.6"></span><strong><a href="../manual/steps/03-build-plate/03-1/">Lesson 1 — Inspecting what the factory fitted</a></strong> You can now tell the top of the plate from the bottom, and inspect a factory-fitted part by looking at it, without loosening, re-seating or wiring anything.</li>
+<li><span class="skill" data-chapter="03-build-plate" data-steps="03.7 03.8 03.9 03.10"></span><strong><a href="../manual/steps/03-build-plate/03-7/">Lesson 2 — Jobs you get one try at</a></strong> You can now prepare for a job you cannot undo: check what it will hide, clean the surface, and finish the follow-up work before you move on.</li>
+<li><span class="skill" data-chapter="03-build-plate" data-steps="03.11 03.12 03.13 03.14 03.15 03.16 03.17"></span><strong><a href="../manual/steps/03-build-plate/03-11/">Lesson 3 — Letting a hot plate grow</a></strong> You can now explain why one screw is tight and three are left slightly loose, and fasten a plate so it can grow as it heats.</li>
+<li><span class="skill" data-chapter="03-build-plate" data-steps="03.18 03.19 03.20"></span><strong><a href="../manual/steps/03-build-plate/03-18/">Lesson 4 — Equal gaps and slack leads</a></strong> You can now check that a part sits evenly by comparing four measurements, and dress a lead along its route with slack and without connecting it.</li>
+</ul>
+<h2 id="ch-04-ab-drive-units-and-front-idlers">Ch 04 — A/B drive units and front idlers<a class="headerlink" href="#ch-04-ab-drive-units-and-front-idlers" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.1 04.2 04.3 04.4 04.5"></span><strong><a href="../manual/steps/04-ab-drives/04-1/">Lesson 1 — Telling twins apart</a></strong> You can now tell a mirror-image pair apart by a feature you can see or measure, and label each part with its corner before it leaves your hands.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.6 04.7 04.8 04.9 04.10 04.11 04.12"></span><strong><a href="../manual/steps/04-ab-drives/04-6/">Lesson 2 — A groove made of bearings</a></strong> You can now build a flange-out bearing stack and check it from the side, and say which screw is the axle and which is the tensioner.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.13 04.14 04.15 04.16 04.17 04.18 04.19"></span><strong><a href="../manual/steps/04-ab-drives/04-13/">Lesson 3 — Two belts on two levels</a></strong> You can now explain how a 10 mm difference in frame height puts the two belts on separate levels, and spot a swapped idler by comparing the pair.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.20 04.21 04.22 04.23"></span><strong><a href="../manual/steps/04-ab-drives/04-20/">Lesson 4 — Screwing into plastic</a></strong> You can now put the four-bearing stack on the post that carries both belts, and close a part screwed into plastic without stripping its thread.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.24 04.25 04.26 04.27 04.28"></span><strong><a href="../manual/steps/04-ab-drives/04-24/">Lesson 5 — Jig first, caliper second</a></strong> You can now set a part to a height with a jig, confirm it with a caliper, and lock a pulley so it cannot slip on its shaft.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.29 04.30 04.31 04.32 04.33 04.34 04.35 04.36 04.37"></span><strong><a href="../manual/steps/04-ab-drives/04-29/">Lesson 6 — The rule, not the picture</a></strong> You can now build a mirror-image assembly from the rule rather than from the drawing, and check it against its twin.</li>
+<li><span class="skill" data-chapter="04-ab-drives" data-steps="04.38"></span><strong><a href="../manual/steps/04-ab-drives/04-38/">Lesson 7 — Counting is a check</a></strong> You can now pack finished work so it can be found and fitted later, and use a count of leftovers as a check.</li>
+</ul>
+<h2 id="ch-05-gantry-x-and-y-axes-xy-joints-x-carriage-titanium-backers">Ch 05 — Gantry: X and Y axes, XY joints, X carriage, titanium backers<a class="headerlink" href="#ch-05-gantry-x-and-y-axes-xy-joints-x-carriage-titanium-backers" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.1 05.2 05.3 05.4"></span><strong><a href="../manual/steps/05-gantry/05-1/">Lesson 1 — Know every part by name</a></strong> You can now point to each part of the gantry by name, and test a T-nut in a slot without forcing it.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.5 05.6 05.7 05.8 05.9"></span><strong><a href="../manual/steps/05-gantry/05-5/">Lesson 2 — Partners, not copies</a></strong> You can now explain why the A and B pulleys sit one belt plane apart, and tell from a spinning screw that its T-nut has not locked.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.10 05.11 05.12"></span><strong><a href="../manual/steps/05-gantry/05-10/">Lesson 3 — Fixing a rail flat and centred</a></strong> You can now centre a rail on an extrusion, check that it overhangs equally at both ends, and tighten it from the centre outwards.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.13 05.14 05.15"></span><strong><a href="../manual/steps/05-gantry/05-13/">Lesson 4 — Load it before you close it</a></strong> You can now count what each slot must hold before its end is closed, and keep a carriage from running off its rail.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.16 05.17 05.18"></span><strong><a href="../manual/steps/05-gantry/05-16/">Lesson 5 — Why two metals bend a beam</a></strong> You can now explain why a backer goes on the face opposite the rail, and drive a countersunk screw without chewing its head.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.19 05.20 05.21 05.22 05.23 05.24"></span><strong><a href="../manual/steps/05-gantry/05-19/">Lesson 6 — Snug now, square later</a></strong> You can now use a flush joint to prove a handed part is the right one, and check that two beams are parallel by measuring between them at both ends.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.25 05.26 05.27 05.28 05.29"></span><strong><a href="../manual/steps/05-gantry/05-25/">Lesson 7 — Building a bearing stack</a></strong> You can now read a bearing stack from the side and say whether it is in the right order, and tell when a screw should be firm and when it should only seat.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.30 05.31"></span><strong><a href="../manual/steps/05-gantry/05-30/">Lesson 8 — One feature apart</a></strong> You can now sort handed parts by the one feature that differs, and check that a pair is mirrored, not two of the same hand.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.32 05.33 05.34 05.35"></span><strong><a href="../manual/steps/05-gantry/05-32/">Lesson 9 — When a rule stops applying</a></strong> You can now reuse a method on a new part and spot the details that change, such as which rail holes take screws.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.36 05.37 05.38 05.39 05.40"></span><strong><a href="../manual/steps/05-gantry/05-36/">Lesson 10 — Lining up belt corners</a></strong> You can now sight along a beam to check that each belt's two corners sit at the same height.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.41 05.42 05.43 05.49 05.44"></span><strong><a href="../manual/steps/05-gantry/05-41/">Lesson 11 — Testing a mechanism by feel</a></strong> You can now push an axis slowly from end to end and tell a tight spot from racking.</li>
+<li><span class="skill" data-chapter="05-gantry" data-steps="05.45 05.46 05.47 05.48"></span><strong><a href="../manual/steps/05-gantry/05-45/">Lesson 12 — Knowing where to stop</a></strong> You can now explain why the belts and squaring wait, and keep a written baseline to check later work against.</li>
+</ul>
+<h2 id="ch-06-z-axis-and-chapter-06b-gantry-squaring">Ch 06 — Z axis (and Chapter 06b — Gantry squaring)<a class="headerlink" href="#ch-06-z-axis-and-chapter-06b-gantry-squaring" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.1 06.2 06.3 06.4"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-1/">Lesson 1 — Name the parts of a corner</a></strong> You can now name the four parts of a Z corner and point to each on the machine, and say why the belts are cut longer than the minimum.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.5 06.6 06.7 06.8"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-5/">Lesson 2 — How a clamp holds a belt</a></strong> You can now clamp a toothed belt end so it cannot creep, and say what the teeth and the clip each do.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.9 06.10"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-9/">Lesson 3 — Four corners at one height</a></strong> You can now set four parts to the same height from one shared reference and check them against each other.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.11 06.12 06.13 06.14 06.15"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-11/">Lesson 4 — A planned two-person lift</a></strong> You can now plan and share a two-person lift, and say why the Z joint screws stay light until they are tightened hot in Ch 14.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.16 06.17 06.18 06.19 06.20 06.21"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-16/">Lesson 5 — Routing a belt loop</a></strong> You can now route a toothed belt round a drive and an idler with its teeth on the inside and no twist, and take out its slack by hand.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.22"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-22/">Lesson 6 — Same order, every corner</a></strong> You can now repeat a job the same way at several places and use that sameness to spot the one that is off.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.23 06.24 06.25"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-23/">Lesson 7 — Rough now, measured later</a></strong> You can now even four belts by ear, square the gantry against the rear drives, and say which of those settings are only provisional.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06.26"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06-26/">Lesson 8 — Bag it for later</a></strong> You can now stage parts for a later chapter in one labelled bag that says where they go.</li>
+<li><span class="skill" data-chapter="06-z-axis-and-gantry-squaring" data-steps="06b.1 06b.2 06b.3 06b.4 06b.5 06b.6 06b.7 06b.8 06b.9 06b.10 06b.11 06b.12 06b.13 06b.14 06b.15 06b.16"></span><strong><a href="../manual/steps/06-z-axis-and-gantry-squaring/06b-1/">Lesson 9 — Level is not square</a></strong> You can now explain why a gantry that passes QGL can still be out of square, and square one by releasing it, letting it settle and tightening it back against a reference.</li>
+</ul>
+<h2 id="ch-07-ab-belts-and-tensioning">Ch 07 — A/B belts and tensioning<a class="headerlink" href="#ch-07-ab-belts-and-tensioning" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="07-ab-belts" data-steps="07.1 07.2 07.3 07.4 07.5"></span><strong><a href="../manual/steps/07-ab-belts/07-1/">Lesson 1 — How CoreXY moves</a></strong> You can now explain how two motors move the print head in X and Y, and say where each belt leaves the carriage and where it comes back.</li>
+<li><span class="skill" data-chapter="07-ab-belts" data-steps="07.6 07.7 07.8"></span><strong><a href="../manual/steps/07-ab-belts/07-6/">Lesson 2 — Match one part against the other</a></strong> You can now make two parts match by setting or cutting one against the other, and say why that beats measuring each to a number.</li>
+<li><span class="skill" data-chapter="07-ab-belts" data-steps="07.9 07.10 07.11 07.12 07.13 07.14 07.15 07.16 07.17 07.18 07.19 07.20 07.21 07.22 07.23 07.24 07.25 07.26 07.27 07.28"></span><strong><a href="../manual/steps/07-ab-belts/07-9/">Lesson 3 — Teeth, backs and planes</a></strong> You can now thread a CoreXY belt by the teeth-and-back rule, check it for twists, and set its tension by pulling the tails equal.</li>
+<li><span class="skill" data-chapter="07-ab-belts" data-steps="07.29 07.30 07.31 07.32 07.33"></span><strong><a href="../manual/steps/07-ab-belts/07-29/">Lesson 4 — Measuring tension by sound</a></strong> You can now measure a belt's tension over a set span with a phone, pick the true note out of its harmonics, and bring two belts to match.</li>
+<li><span class="skill" data-chapter="07-ab-belts" data-steps="07.34 07.35 07.36 07.37 07.38 07.39"></span><strong><a href="../manual/steps/07-ab-belts/07-34/">Lesson 5 — Fitting a sensor</a></strong> You can now fit a sensor and set its starting position, route its cable clear of moving parts, and say where this kit's notes override the manual.</li>
+</ul>
+<h2 id="ch-08-toolhead-stealthburner-clockwork-25-revo-hf-nitehawk-sb-v2">Ch 08 — Toolhead: Stealthburner, Clockwork 2.5, Revo HF, Nitehawk-SB V2<a class="headerlink" href="#ch-08-toolhead-stealthburner-clockwork-25-revo-hf-nitehawk-sb-v2" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.1 08.2 08.3 08.4 08.5 08.6 08.7 08.8"></span><strong><a href="../manual/steps/08-toolhead/08-1/">Lesson 1 — Metal threads in plastic</a></strong> You can now set a heat-set insert square and to the right depth, and say why every insert goes in before any part is assembled.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.9 08.10 08.11 08.12 08.13 08.14 08.15 08.16 08.17 08.18"></span><strong><a href="../manual/steps/08-toolhead/08-9/">Lesson 2 — Bearings and a free-turning shaft</a></strong> You can now fit a ball bearing without damaging it, and tell by feel that a shaft turns on bearing drag alone.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.19 08.20 08.21 08.22 08.23 08.24 08.25 08.26"></span><strong><a href="../manual/steps/08-toolhead/08-19/">Lesson 3 — Clamp, pivot or wait</a></strong> You can now say for each screw whether it clamps, pivots or waits, and set two gears to mesh with a faint free play.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.27 08.28 08.29 08.30 08.31 08.32"></span><strong><a href="../manual/steps/08-toolhead/08-27/">Lesson 4 — How a hotend stays sealed</a></strong> You can now assemble a quick-change hotend, explain what a nozzle that is not fully seated does, and cut a PTFE liner square to length.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.33 08.34 08.35 08.36"></span><strong><a href="../manual/steps/08-toolhead/08-33/">Lesson 5 — Wire ends and a data chain</a></strong> You can now explain what a ferrule is for, and trace the data through an LED chain from the plug to the last LED.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.37 08.38 08.39 08.40 08.41 08.42"></span><strong><a href="../manual/steps/08-toolhead/08-37/">Lesson 6 — Airflow and clear wires</a></strong> You can now read a fan's airflow arrow, keep wires clear of its impeller, and turn a drawing made from behind into your own left and right.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.43 08.44 08.45 08.46"></span><strong><a href="../manual/steps/08-toolhead/08-43/">Lesson 7 — Trust the meter, then the label</a></strong> You can now use a multimeter to confirm how a solder jumper is set, and match each plug to its port by function and silkscreen.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.47 08.48 08.49 08.50 08.51 08.52 08.53"></span><strong><a href="../manual/steps/08-toolhead/08-47/">Lesson 8 — Reading a board port by port</a></strong> You can now find a port by its printed label, say what it carries, and check a thermistor with a meter before trusting it.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.54 08.55 08.56"></span><strong><a href="../manual/steps/08-toolhead/08-54/">Lesson 9 — Two probes, two jobs</a></strong> You can now explain which probe sets Z zero, which one levels the gantry, and why the Klicky parts stay in their bag.</li>
+<li><span class="skill" data-chapter="08-toolhead" data-steps="08.57 08.58 08.59 08.60 08.61 08.62 08.63 08.64 08.65"></span><strong><a href="../manual/steps/08-toolhead/08-57/">Lesson 10 — Joining finished assemblies</a></strong> You can now hang a finished assembly on a moving part without letting it drop, and mate a keyed connector without forcing it.</li>
+</ul>
+<h2 id="ch-09-electronics-bay">Ch 09 — Electronics bay<a class="headerlink" href="#ch-09-electronics-bay" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.1 09.2 09.3 09.4 09.5"></span><strong><a href="../manual/steps/09-electronics-bay/09-1/">Lesson 1 — Which picture to trust</a></strong> You can now pick the drawing that matches your kit when two disagree, and name left and right in the bay from the printer's point of view.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.6 09.7"></span><strong><a href="../manual/steps/09-electronics-bay/09-6/">Lesson 2 — Dry-fit, mark, then commit</a></strong> You can now dry-fit and mark a layout before fixing it, and put a part on a DIN rail without breaking its latch.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.8 09.9 09.10 09.11 09.12 09.13"></span><strong><a href="../manual/steps/09-electronics-bay/09-8/">Lesson 3 — How mains gets into the machine</a></strong> You can now name the three mains conductors, say what the inlet does to each, and explain why the inlet stays unconnected and the cord stays in its bag.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.14 09.15 09.16 09.17 09.18"></span><strong><a href="../manual/steps/09-electronics-bay/09-14/">Lesson 4 — Keeping mains on one side</a></strong> You can now say which SSR terminals are load and which are input, and why the PSU selector is set before the PSU goes on the rail.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.19 09.20 09.21 09.22 09.23 09.24"></span><strong><a href="../manual/steps/09-electronics-bay/09-19/">Lesson 5 — Start from a safe default</a></strong> You can now explain why the Leviathan goes in with no voltage-selection jumpers fitted, and how they come back.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.25 09.26 09.27 09.28 09.29 09.30"></span><strong><a href="../manual/steps/09-electronics-bay/09-25/">Lesson 6 — A switch that sets zero</a></strong> You can now explain how the nozzle probe finds Z zero, and check that its shaft drops freely and clicks the switch.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.31 09.32 09.33 09.34"></span><strong><a href="../manual/steps/09-electronics-bay/09-31/">Lesson 7 — Checking old work in its new place</a></strong> You can now recheck a fitted part through its full movement, and read a cable's labels before it is plugged in.</li>
+<li><span class="skill" data-chapter="09-electronics-bay" data-steps="09.36 09.35"></span><strong><a href="../manual/steps/09-electronics-bay/09-36/">Lesson 8 — Check before it is permanent, then stop</a></strong> You can now measure a clearance before you commit to something that cannot be undone, and say why the bay stays unwired and unplugged until Checkpoint #1.</li>
+</ul>
+<h2 id="ch-10-wiring-and-checkpoint-1">Ch 10 — Wiring and Checkpoint #1<a class="headerlink" href="#ch-10-wiring-and-checkpoint-1" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.30 10.31 10.32 10.33 10.34"></span><strong><a href="../manual/steps/10-wiring/10-30/">Lesson 1 — Read a cable before you trust it</a></strong> You can now read a connector's labels and pin positions against a map, and say which probe levels the gantry and which one sets Z=0.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.35 10.36 10.37 10.81 10.38 10.39"></span><strong><a href="../manual/steps/10-wiring/10-35/">Lesson 2 — A route you close behind you</a></strong> You can now route a cable through a slot that will be closed later, cover it before you stop, and say why a bare board never touches the frame.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.59 10.60 10.61 10.62 10.63 10.64"></span><strong><a href="../manual/steps/10-wiring/10-59/">Lesson 3 — How a cable follows motion</a></strong> You can now fit a drag chain to a moving axis, check it over full travel, and say why its latches face where you can reach them.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.65 10.66"></span><strong><a href="../manual/steps/10-wiring/10-65/">Lesson 4 — Loose in the middle, tied at the ends</a></strong> You can now lay cables into a drag chain so they slide freely, and tie each end so a pull stops at the tie instead of the plug.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.1 10.2 10.3 10.4"></span><strong><a href="../manual/steps/10-wiring/10-1/">Lesson 5 — Set the safe state first</a></strong> You can now put the machine into a known dead state before mains work, and check the settings that must be right before it is ever switched on.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.5 10.6 10.7 10.8 10.9"></span><strong><a href="../manual/steps/10-wiring/10-5/">Lesson 6 — Prove it, then build on it</a></strong> You can now verify a pre-wired part with a meter before you trust it, and land a mains core in a lever clamp so it passes a hard tug.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.16 10.82 10.17 10.18 10.19 10.20 10.22 10.23"></span><strong><a href="../manual/steps/10-wiring/10-16/">Lesson 7 — What a dead test proves</a></strong> You can now explain what Checkpoint #1 proves on a dead machine, and why the machine is powered only after every row has passed.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.10 10.11 10.12 10.13 10.14 10.15 10.21"></span><strong><a href="../manual/steps/10-wiring/10-10/">Lesson 8 — Add one part, prove it again</a></strong> You can now add a part to a proven mains circuit and prove the whole again, and explain what an SSR does and why only unplugging makes the bed wiring safe to touch.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.40 10.41 10.42 10.43 10.44 10.45 10.46"></span><strong><a href="../manual/steps/10-wiring/10-40/">Lesson 9 — Connect from a map, not from memory</a></strong> You can now connect cables to a board from a written map, and trace any tagged cable back to the part it came from.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.47 10.48 10.49 10.50 10.51 10.52 10.53"></span><strong><a href="../manual/steps/10-wiring/10-47/">Lesson 10 — Power ports and data links</a></strong> You can now tell a power port from a data link, and seat a ribbon with no key the right way round.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.24 10.25 10.26 10.27 10.28 10.29"></span><strong><a href="../manual/steps/10-wiring/10-24/">Lesson 11 — Polarity, and a rail with no short</a></strong> You can now wire a DC supply with the right polarity and prove, with the power off, that the rail is not shorted.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.54 10.55 10.56 10.57 10.58 10.67"></span><strong><a href="../manual/steps/10-wiring/10-54/">Lesson 12 — When the guide is older than the part</a></strong> You can now check a part against the document for its own revision, and trace the static-drain path from the extruder motor to the frame.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.68 10.69 10.70 10.71 10.72 10.80"></span><strong><a href="../manual/steps/10-wiring/10-68/">Lesson 13 — Keep mains and DC apart</a></strong> You can now dress a bay so mains and low-voltage runs stay apart, and leave it labelled and open for testing.</li>
+<li><span class="skill" data-chapter="10-wiring" data-steps="10.73 10.74 10.75 10.76 10.77 10.78 10.79"></span><strong><a href="../manual/steps/10-wiring/10-73/">Lesson 14 — Read the whole machine dead</a></strong> You can now run a dead meter sweep from a table, say what each reading proves, and find the faults a meter cannot.</li>
+</ul>
+<h2 id="ch-11-skirts-panels-clicky-clack-door-filtration">Ch 11 — Skirts, panels, Clicky-Clack door, filtration<a class="headerlink" href="#ch-11-skirts-panels-clicky-clack-door-filtration" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.67 11.1 11.2 11.3 11.4"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-67/">Lesson 1 — Prove it, do not assume it</a></strong> You can now prove a machine is dead with a meter instead of trusting its switch, and check a printed part for flatness before you fit it.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.5 11.6 11.7 11.8 11.9 11.10 11.11 11.12"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-5/">Lesson 2 — Which way round it goes</a></strong> You can now find the orientation clue on a ribbon cable, a mirror-image pair and a fan before you fit them, and say why the skirt T-nuts go in before any segment covers their slot.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.13 11.14 11.15 11.16 11.17"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-13/">Lesson 3 — Closing a seam</a></strong> You can now close a joint between two parts so the seam disappears, and say why you push before you tighten.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.18 11.19 11.20 11.21"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-18/">Lesson 4 — Tape that needs time</a></strong> You can now prepare a surface for adhesive tape, and say why a taped part waits a day before it takes a load.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.22 11.23 11.24 11.25"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-22/">Lesson 5 — A nut that turns to grip</a></strong> You can now fit a hammerhead T-nut so it locks in its slot, and test a part beside a belt through the full travel.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.26 11.27 11.28 11.29"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-26/">Lesson 6 — Why a filter needs a blower</a></strong> You can now explain why the filter uses blowers that make pressure, and prepare a thin fan housing without cracking it.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.30 11.31 11.32 11.33"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-30/">Lesson 7 — Testing for a short</a></strong> You can now say what a short is, and check a soldered board for one with a meter before it gets power.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.34 11.35 11.36 11.37"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-34/">Lesson 8 — Magnet polarity</a></strong> You can now find which way round a magnet faces with a spare magnet and a marker, and glue a matching set so it pulls instead of pushing.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.38 11.40 11.41 11.42 11.43"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-38/">Lesson 9 — A guide written for another machine</a></strong> You can now follow a guide written for another machine while checking each connection against your own, and label a part so it can be matched to its config.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.44 11.45 11.46 11.47"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-44/">Lesson 10 — How a hinge is built</a></strong> You can now explain why a hinge pin is a tight fit in one half and turns on a bushing in the other, and square a frame corner with a machinist square.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.48 11.49 11.50 11.51"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-48/">Lesson 11 — How a door seals</a></strong> You can now say what makes a door seal, and lay a foam seal with butted corners.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.52 11.39 11.53 11.54 11.55"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-52/">Lesson 12 — Adding up a stack</a></strong> You can now add up a panel, its foam and a clip's groove, and choose the clip that fits.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.56 11.57 11.58"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-56/">Lesson 13 — Keeping clear of what moves</a></strong> You can now say why the side panels need thicker foam and longer screws, and prove a clearance by moving the gantry slowly through its travel.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.59 11.60 11.61"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-59/">Lesson 14 — Where the load goes</a></strong> You can now trace where a load goes from a handle into the frame, and say why the spacers carry it.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.62 11.63 11.64"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-62/">Lesson 15 — Hanging a door</a></strong> You can now hang a lift-off door so it hangs parallel, and say why a door that will not catch is fixed at its hinges.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.65 11.66"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-65/">Lesson 16 — Threadlocker as a quick release</a></strong> You can now explain how threadlocker turns a panel clip into a quick release, and check an enclosure for gaps and rubbing.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.68 11.69"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-68/">Lesson 17 — Measure the machine, not the drawing</a></strong> You can now measure a real assembly, compare the reading with a design's limit, and decide from the numbers whether a part fits.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.70 11.71 11.72 11.73"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-70/">Lesson 18 — Plastic threads and moving tubes</a></strong> You can now drive a screw into a printed pilot hole without stripping it, and cut a tube that follows a moving part so it never pulls tight.</li>
+<li><span class="skill" data-chapter="11-skirts-panels-door" data-steps="11.74 11.75 11.76"></span><strong><a href="../manual/steps/11-skirts-panels-door/11-74/">Lesson 19 — The first slow pass</a></strong> You can now test a new part against the machine's full reach at low speed, and say why you move the part rather than the limits.</li>
+</ul>
+<h2 id="ch-12-software-pi-os-image-klippermoonrakermainsail-firmware-printercfg">Ch 12 — Software: Pi OS image, Klipper/Moonraker/Mainsail, firmware, printer.cfg<a class="headerlink" href="#ch-12-software-pi-os-image-klippermoonrakermainsail-firmware-printercfg" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="12-software" data-steps="12.2 12.3"></span><strong><a href="../manual/steps/12-software/12-2/">Lesson 1 — Writing a disk image</a></strong> You can now write an operating system image to a card without touching the wrong drive, and say why its settings go in before the first boot.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.1 12.4 12.5 12.6"></span><strong><a href="../manual/steps/12-software/12-1/">Lesson 2 — Settle the foundation first</a></strong> You can now give a small computer an address that never moves, reach it from a laptop, and say why you update before you build.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.7 12.8 12.9 12.10"></span><strong><a href="../manual/steps/12-software/12-7/">Lesson 3 — Two halves that must match</a></strong> You can now explain why the host and the board firmware must come from one version, and record that version so you can prove it later.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.21 12.22 12.24 12.25 12.26 12.27 12.28"></span><strong><a href="../manual/steps/12-software/12-21/">Lesson 4 — How a config file switches things on</a></strong> You can now switch a setting on or off in a config file, and prove the edit by counting the live lines.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.29 12.30 12.31 12.32"></span><strong><a href="../manual/steps/12-software/12-29/">Lesson 5 — Describe the part you actually have</a></strong> You can now explain why the config must name the exact part fitted, and tell a fan the slicer controls from one that runs by itself whenever its heater is on.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.33 12.34 12.35 12.36"></span><strong><a href="../manual/steps/12-software/12-33/">Lesson 6 — A refusal is a safety catch</a></strong> You can now explain why a deliberately unreachable value is safer than a guess, and why the start sequence heats and soaks before it levels and meshes.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.11 12.12 12.13"></span><strong><a href="../manual/steps/12-software/12-11/">Lesson 7 — First power, eyes only</a></strong> You can now power a machine for the first time with a plan for what to watch and how to stop it, and tell two boards apart by what they report about themselves.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.14 12.15 12.16"></span><strong><a href="../manual/steps/12-software/12-14/">Lesson 8 — Test before you flash</a></strong> You can now decide from a test whether a board needs new firmware at all, and explain what a bootloader is for.</li>
+<li><span class="skill" data-chapter="12-software" data-steps="12.17 12.18 12.19 12.20 12.23 12.37"></span><strong><a href="../manual/steps/12-software/12-17/">Lesson 9 — Read the whole result</a></strong> You can now say from the startup output whether both boards are connected and the setup is sound, and keep a history of every version of a config file.</li>
+</ul>
+<h2 id="ch-13-initial-startup">Ch 13 — Initial startup<a class="headerlink" href="#ch-13-initial-startup" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.1 13.2"></span><strong><a href="../manual/steps/13-initial-startup/13-1/">Lesson 1 — Prove it dead before you trust it</a></strong> You can now re-check the settings that can destroy the electronics on a machine you have proven dead with a meter, not one you assume is dead.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.3 13.4 13.5 13.6 13.7 13.8 13.9 13.10 13.11 13.12"></span><strong><a href="../manual/steps/13-initial-startup/13-3/">Lesson 2 — One suspect at a time</a></strong> You can now wake a heater, a fan or a light on its own, and tell from what it does, and from when it stops, whether it is wired to the right place.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.13 13.14 13.15 13.16"></span><strong><a href="../manual/steps/13-initial-startup/13-13/">Lesson 3 — Right socket, right way round</a></strong> You can now say from what a motor did whether the fault is power or pins, coil wiring, the wrong port or the wrong direction, and which of those needs the machine unplugged to fix.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.17 13.18 13.19 13.20 13.21"></span><strong><a href="../manual/steps/13-initial-startup/13-17/">Lesson 4 — What a switch is telling you</a></strong> You can now test any endstop or probe by hand, and explain why a normally closed switch that reads triggered untouched points to the wiring.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.22 13.23 13.24 13.25 13.26 13.27"></span><strong><a href="../manual/steps/13-initial-startup/13-22/">Lesson 5 — Homing, with the stop in your hand</a></strong> You can now home the machine with a tested stop ready, and explain how the distance from each switch to the origin decides where 0,0 lands.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.28 13.29 13.30 13.31"></span><strong><a href="../manual/steps/13-initial-startup/13-28/">Lesson 6 — Scatter, drift and steady heat</a></strong> You can now read a repeatability test for spread and for drift, and explain why the heaters are tuned and the frame soaked before anything is levelled.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.32 13.33"></span><strong><a href="../manual/steps/13-initial-startup/13-32/">Lesson 7 — Gates and shrinking numbers</a></strong> You can now hold back the next step until its gate passes, and tell a correction that is converging from one that stalls or grows.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.34"></span><strong><a href="../manual/steps/13-initial-startup/13-34/">Lesson 8 — What levelling cannot fix</a></strong> You can now explain why a gantry that levels can still be out of square, and why squaring it undoes the belt tension set before.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.35 13.36 13.38 13.39 13.37"></span><strong><a href="../manual/steps/13-initial-startup/13-35/">Lesson 9 — Measure the machine as it will print</a></strong> You can now set a nozzle height with a sheet of paper, check it a second time, and say why it is done hot and after levelling.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.40 13.41 13.42 13.43"></span><strong><a href="../manual/steps/13-initial-startup/13-40/">Lesson 10 — Every flow number rests on one measurement</a></strong> You can now check an extruder against a measured length, set a first layer while it prints, and shut the machine down without putting its saved settings at risk.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.44 13.45 13.46 13.47"></span><strong><a href="../manual/steps/13-initial-startup/13-44/">Lesson 11 — Decide from your own numbers</a></strong> You can now turn a set of measurements into a fit-or-no-fit decision, and accept a no when the numbers give one.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.48"></span><strong><a href="../manual/steps/13-initial-startup/13-48/">Lesson 12 — Print to the decision</a></strong> You can now match every part on a print bed to the measurement that chose it.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.49 13.50"></span><strong><a href="../manual/steps/13-initial-startup/13-49/">Lesson 13 — Inspect, then fit</a></strong> You can now check a printed part with a caliper before fitting it, and fit a bracket clear of the parts that set the machine's zero.</li>
+<li><span class="skill" data-chapter="13-initial-startup" data-steps="13.51 13.52 13.53 13.54"></span><strong><a href="../manual/steps/13-initial-startup/13-51/">Lesson 14 — Numbers read off the machine</a></strong> You can now measure the positions a macro needs on the machine itself, and prove a new motion path with a cold dry run before it runs in a print.</li>
+</ul>
+<h2 id="ch-14-calibration-and-tuning">Ch 14 — Calibration and tuning<a class="headerlink" href="#ch-14-calibration-and-tuning" title="Permanent link">¶</a></h2>
+<ul>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.25 14.26"></span><strong><a href="../manual/steps/14-calibration/14-25/">Lesson 1 — Check the fit before you buy</a></strong> You can now check whether an add-on fits a machine by measuring space, mounting and cable run before anything is bought.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.1 14.2"></span><strong><a href="../manual/steps/14-calibration/14-1/">Lesson 2 — Check the inputs before the numbers</a></strong> You can now check a configuration against a known-good list before generating numbers from it, and say why a heater tune holds for the temperature it was taken at.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.4"></span><strong><a href="../manual/steps/14-calibration/14-4/">Lesson 3 — Belt tension by pitch and span</a></strong> You can now set a belt to a target tension over a measured span, and explain why a pair that will not come out equal points at squareness, not tension.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.5 14.3 14.6"></span><strong><a href="../manual/steps/14-calibration/14-5/">Lesson 4 — Lock it in at working temperature</a></strong> You can now explain why the joints that set a machine's shape are tightened only after a full soak, and why the belts are set before them, not after.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.7"></span><strong><a href="../manual/steps/14-calibration/14-7/">Lesson 5 — A measurement you can repeat</a></strong> You can now repeat a measurement before acting on it, and tell a calibration problem from a hardware one.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.8 14.9"></span><strong><a href="../manual/steps/14-calibration/14-8/">Lesson 6 — Ask only for what the machine can reach</a></strong> You can now set a wait target a margin below a measured value, and say why a wait with no timeout must never ask for more than the machine reaches.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.10 14.11"></span><strong><a href="../manual/steps/14-calibration/14-10/">Lesson 7 — Measure, compare, and leave it alone</a></strong> You can now caliper a test cube at mid-height against a reference, and explain why a small size error is not fixed by changing an axis or the flow.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.12"></span><strong><a href="../manual/steps/14-calibration/14-12/">Lesson 8 — Check the sensor before the measurement</a></strong> You can now check an accelerometer at rest for gravity and noise before trusting it to measure the machine.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.13 14.14 14.15"></span><strong><a href="../manual/steps/14-calibration/14-13/">Lesson 9 — Every machine rings at its own note</a></strong> You can now read a resonance graph for its main peak, and say why the acceleration limit has to come down once the shaper is saved.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.16"></span><strong><a href="../manual/steps/14-calibration/14-16/">Lesson 10 — Undo every temporary change</a></strong> You can now run a test that needs temporary settings and leave every one of them back where it started.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.17 14.18"></span><strong><a href="../manual/steps/14-calibration/14-17/">Lesson 11 — Plastic acts like a spring</a></strong> You can now print a sweep of values, pick the best one by eye, and say why pressure advance is stored with the filament.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.19 14.20"></span><strong><a href="../manual/steps/14-calibration/14-19/">Lesson 12 — Coarse pass, then fine pass</a></strong> You can now find a setting with a coarse sweep and then a fine one, and judge flow on a top surface instead of with a caliper.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.21"></span><strong><a href="../manual/steps/14-calibration/14-21/">Lesson 13 — Settings that move each other</a></strong> You can now spot when one setting has moved another, and go back and re-check the one that depends on it.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.22 14.23"></span><strong><a href="../manual/steps/14-calibration/14-22/">Lesson 14 — Read the number, not the picture</a></strong> You can now judge a bed mesh by its Range, keep a copy of the machine's settings off the Pi, and take up print tuning in its proper order.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.24"></span><strong><a href="../manual/steps/14-calibration/14-24/">Lesson 15 — A serial number from the community</a></strong> You can now request a Voron serial number and say what the machine and the video must show before one is issued.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.27 14.28"></span><strong><a href="../manual/steps/14-calibration/14-27/">Lesson 16 — Building around the airflow</a></strong> You can now set inserts and assemble a fan housing so the air flows the way the design intends.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.29"></span><strong><a href="../manual/steps/14-calibration/14-29/">Lesson 17 — Fit it so it can come off</a></strong> You can now swap a stock part for an add-on while keeping the way back, and check the result for light round the seal and clearance through full travel.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.30 14.31 14.32"></span><strong><a href="../manual/steps/14-calibration/14-30/">Lesson 18 — Dead before the bay opens</a></strong> You can now prove a machine dead before working in its bay, and check every voltage jumper before the power goes back on.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.33 14.34"></span><strong><a href="../manual/steps/14-calibration/14-33/">Lesson 19 — A fan with a ceiling</a></strong> You can now explain how an on-off control with a band holds a temperature, and test one by where it switches on and off.</li>
+<li><span class="skill" data-chapter="14-calibration" data-steps="14.35 14.36"></span><strong><a href="../manual/steps/14-calibration/14-35/">Lesson 20 — Each material carries its own settings</a></strong> You can now store a material's chamber limits in its own preset, and prove them with a logged print.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../manual/00-tonight/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Tonight">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Tonight
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../voron-print-plan/" class="md-footer__link md-footer__link--next" aria-label="Next: Voron 2.4 R2 (LDO Rev D+, 350) — Printed Parts Plan">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Voron 2.4 R2 (LDO Rev D+, 350) — Printed Parts Plan
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.footer", "navigation.top", "toc.follow", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../javascripts/wakelock.js"></script>
+      
+        <script src="../javascripts/progress.js"></script>
+      
+        <script src="../javascripts/jumpbar.js"></script>
+      
+        <script src="../javascripts/stepnav.js"></script>
+      
+        <script src="../javascripts/terms.js"></script>
+      
+        <script src="../javascripts/gatecalc.js"></script>
+      
+        <script src="../javascripts/taptree.js"></script>
+      
+        <script src="../javascripts/boards.js"></script>
+      
+        <script src="../javascripts/tonight.js"></script>
+      
+        <script src="../javascripts/skills.js"></script>
+      
+        <script src="../javascripts/backup.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
