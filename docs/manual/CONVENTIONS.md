@@ -102,7 +102,7 @@ Lint: `python3 scripts/lint_manual.py --budgets` (adds it to the default run) or
 Alex, 2026-11-19, after reading Ch 01: correct, but fragmented into boxes and too terse to follow.
 The reader is an intelligent non-expert and a teenager. A chapter opts in with
 `<!-- style: plain -->` in its header. Ch 01 was the pilot; Alex approved it and Ch 02–14 followed
-the same day. Ch 00 opted in on 2026-12-15. Ch 00a, troubleshooting and the glossary keep the rules above.
+the same day. Ch 00 and Ch 00a opted in on 2026-12-15. Troubleshooting and the glossary keep the rules above.
 In a plain chapter these rules replace the ones they contradict.
 
 **One voice per step.** Three text fields, all in sight, in this order on the step page:
@@ -476,5 +476,9 @@ Ch 00–14 (Ch 01 pilot approved by Alex 2026-12-15, Ch 02–14 the same day). O
   the chapter. Mains, hot and lifting sessions keep who does the work exactly as the chapter says.
 - **It closes with `**You can now:**`**, one sentence before the segment's `Pause:` line, stating the
   skill as something the reader can do or explain. No new facts go there.
+- **Both lines are parsed** (`build_tonight._LESSON_RE`, `_CAN_NOW_RE`): Tonight prefixes a session
+  with its lesson title, and `docs/skills.md` (generated, ticked by `javascripts/skills.js`) lists
+  every "You can now" line. So the heading is exactly `## Lesson N — title`, the in-step form ends
+  `.**`, and `**You can now:**` starts its own line.
 - **Done before the build.** A timeline row with a `*Done:*` sub-bullet (row 14) keeps finished steps
   as reference; the plate board's catch-up button ticks them (`plate-board.json` `print_chapters`).

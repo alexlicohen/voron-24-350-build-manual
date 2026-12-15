@@ -1,15 +1,17 @@
 # Chapter 00a — Mains safety: read before Chapter 09
 
-Everything you must decide, buy and agree *before* the electronics bay exists: who is allowed to do the mains work, who is allowed in the room, what meter you need, where the protective earth runs in this machine, and what to do when it goes wrong. Nothing is built here — this chapter exists so that Ch 09 and Ch 10 never stop to ask a question that should already have an answer.
+<!-- style: plain -->
 
-**What you're building in this chapter:** no hardware — four decisions and one purchase, each of which has to exist before a part goes in. **A named person** for the mains connections, and a written rule about who is in the room while they are made. **A multimeter with a category rating**, proved on a live outlet, because Ch 10's Checkpoint #1 rests on meter checks of the unplugged machine, and a meter that has quietly died reads every one of them as safe. **An RCD/GFCI outlet with a labelled breaker**, so the circuit can be killed from outside the room. And **a mental map of the parts you will meet in Ch 09–10**: the combined AC inlet (socket, switch and fuse in one body), the WAGO lever blocks that fan mains out to three destinations, the Meanwell PSU that makes the machine's 24 V, the solid-state relay that switches mains to the bed heater, and the protective-earth chain that ties the frame, the plate and the PSU back to the wall socket's earth pin.
+This chapter settles everything you must decide, buy and agree *before* the electronics bay exists: who is allowed to do the mains work (the wiring that carries wall voltage), who is allowed in the room, what meter you need, where the protective earth runs in this machine, and what to do when it goes wrong. Nothing is built here. The point is that Ch 09 and Ch 10 never stop to ask a question that should already have an answer.
+
+**What you're building in this chapter:** No hardware. You come out with four decisions and one purchase, each of which has to exist before a part goes in. **A named person** for the mains connections, and a written rule about who is in the room while they are made. **A multimeter with a category rating**, proved on a live outlet, because Ch 10's Checkpoint #1 rests on meter checks of the unplugged machine, and a meter that has quietly died reads every one of them as safe. **An RCD/GFCI outlet with a labelled breaker**, so the circuit can be killed from outside the room. And **a mental map of the parts you will meet in Ch 09–10**: the combined AC inlet (socket, switch and fuse in one body), the WAGO lever blocks that fan mains out to three destinations, the Meanwell PSU that makes the machine's 24 V, the solid-state relay that switches mains to the bed heater, and the protective-earth chain that ties the frame, the plate and the PSU back to the wall socket's earth pin.
 
 ```mascot
 pose: warn
 caption: Mains can kill. Unplug at the wall and prove it dead before you touch anything.
 ```
 
-**Time:** 0.75–1.0 h hands-on, first build — reading, one shopping decision, one outlet check. No kit parts are touched.
+**Time:** 0.75–1.0 h hands-on, first build: reading, one shopping decision and one outlet check. No kit parts are touched.
 
 **Sessions:** 2 × ~30 min
 
@@ -17,15 +19,25 @@ caption: Mains can kill. Unplug at the wall and prove it dead before you touch a
 
 - **Ch 00 — Before you start**, at least through [Step 00.8](00-before-you-start.md#step-008-settle-the-tool-list-owned-vs-buy) (the tool table, where the multimeter is a "Buy if not owned" row) and [Step 00.30](00-before-you-start.md#step-0030-start-the-measurement-log) (the measurement log and your daughter's assigned jobs). This chapter turns both of those into rules.
 - **Print batches: none.** Nothing here is printed, mounted or wired.
-- Read this **before Ch 09**, not before Ch 10. Ch 09 already puts the inlet, the PSU and the SSR into the machine; by the time you open Ch 10 the decisions below are already spent.
+- Read this **before Ch 09**, not before Ch 10. Ch 09 already puts the inlet, the PSU and the SSR into the machine, so by the time you open Ch 10 the decisions below are already spent.
 
 **Tools**
 
-- Digital multimeter — see [Step 00a.3](#step-00a3-buy-a-meter-that-is-rated-for-the-job) for the minimum spec. This is the one tool in the build with a safety rating, not just a tolerance.
+- Digital multimeter: [Step 00a.3](#step-00a3-buy-a-meter-that-is-rated-for-the-job) gives the minimum spec. It is the one tool in the build with a safety rating, not just a tolerance.
 - The multimeter's own test leads, rated at or above the meter's category
 - A known-live wall outlet you can reach (for the meter self-test)
 
 **Consumables:** none.
+
+**Read first**
+
+- **Mains is the only hazard in this build that cannot be undone.** Its decisions (who wires it, which meter, which outlet) are made here, weeks before the wiring.
+- **No step in this manual has a 13-year-old touching mains wiring.** [Step 00a.2](#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall) names the stretches she is not in the room for, and what she does instead.
+- **The meter is required, and it is not a formality.** Ch 10's Checkpoint #1 is meter checks on the unplugged machine, then one plug-in. It is part of Checkpoint 10, the hard gate before the bay closes.
+- **LDO says mains wiring is for certified personnel.** If that is not you, Ch 10 Sections 1, 2 and 2b go to someone who is. Decide it now, not with the printer on its side.
+- **Where this chapter and a step disagree, the step wins.** The disagreement is a bug: log it in the corrections table in [00-index.md](00-index.md).
+
+<!-- reference -->
 
 **Printed parts:** none. No print batch gates this chapter.
 
@@ -36,7 +48,7 @@ caption: Mains can kill. Unplug at the wall and prove it dead before you touch a
 |---|---|---|
 | — nothing is consumed in this chapter — | 0 | every mains part stays in its box until [Ch 09](09-electronics-bay.md) |
 
-**Read first**
+**Notes behind "Read first"**
 
 - **Mains is the only irreversible hazard in this build.** Every other safety fact in this manual is stated at the step that needs it. This one cannot be, because the decisions — who wires it, what meter, which outlet — are made weeks earlier. [src](https://docs.vorondesign.com/build/electrical/)
 - **There is no step in this manual where a 13-year-old touches mains wiring.** [Step 00a.2](#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall) names the exact stretches she is not present for, and what she does instead.
@@ -53,17 +65,23 @@ caption: Mains can kill. Unplug at the wall and prove it dead before you touch a
 
 (no image — see text)
 
-**What you're looking at:** No parts: a decision about one stretch of the build. The conductors that carry wall voltage are the C14 inlet, the WAGO blocks, the PSU's AC terminal block, the solid-state relay, and the bed heater's L and N leads. Everything else runs on 24 V.
+**Lesson 1 — Settle the mains decisions first.** This is the adult's session: reading, one shopping decision and one outlet check, with no kit part touched. It settles who makes the mains connections, who is in the room while they are made, which meter you trust to call a wire dead, and which outlet and breaker the printer lives on. Mains is the only hazard in this build that cannot be undone, so none of this is left for the bench.
+
+**What you're looking at:** This step decides who makes the mains connections. Only a few parts carry wall voltage: the C14 inlet, the WAGO blocks, the PSU's AC terminal block, the solid-state relay and the bed heater's L and N leads. Everything else runs on 24 V.
 
 **Parts:** none.
 
-**Do:** LDO asks for a certified person, quoted below; read your local rules for mains connections in a dwelling too. If that is not you, write it down today: build the machine, mount every part, and hand over at [10.8](10-wiring.md#step-108-inlet-wago-bus).
+**Do:**
+
+1. Read LDO's rule below, which asks for a certified person, and your local rules for mains connections in a dwelling.
+2. If that person is not you, write it down today. You build the machine and mount every part, then hand over at [10.8](10-wiring.md#step-108-inlet-wago-bus).
+3. Write one dated line in the build log naming who lands the mains conductors.
 
 LDO's wiring guide opens with the rule: *"Mains wiring should only be performed by certified personnel trained in local regulations and safety standards."*
 
 The one region that can kill you is **Ch 10 Sections 1, 2 and 2b, [10.1](10-wiring.md#step-101-empty-the-bay-and-set-the-end-state)–[10.23](10-wiring.md#step-1023-first-power-on-then-off-again) and [10.82](10-wiring.md#step-1082-earth-the-ssrs-din-rail)**: the C14 inlet, the three-way WAGO bus, the Meanwell LRS-200-24's AC terminal block, the two earth leads, the Omron SSR's LOAD pair, and the bed heater's L, N and PE leads. In page order that work ends at [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered), the last step of Section 2b. The Voron community's standard advice is *"install the parts and then find a qualified electrician to do the connecting up."* Ch 10's own **Read first** says the same and names the same stopping line. Writing the decision down changes nothing else in the build order.
 
-**Check:** One line in the build log naming who lands the mains conductors, dated before the kit ships.
+**Check:** The build log has one line naming who lands the mains conductors, dated before the kit ships.
 
 Source: [LDO wiring guide, Rev D (opening note)](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) · [Ch 10 — Read first](10-wiring.md) · [Voron forum — Mains Wiring Safety](https://forum.vorondesign.com/threads/mains-wiring-safety.1998/) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/)
 
@@ -73,11 +91,15 @@ Source: [LDO wiring guide, Rev D (opening note)](https://docs.ldomotors.com/en/v
 
 (no image — see text)
 
-**What you're looking at:** No parts: a written rule for the two people building this printer. It names the step ranges where only one person is at the machine, and what the other does instead, so the rule is decided in daylight rather than at the bench.
+**What you're looking at:** This step writes one rule for the two people building this printer. It names the steps where only one person is at the machine, and what the other does instead, so the rule is decided in daylight rather than at the bench.
 
 **Parts:** none.
 
-**Do:** Write the mains carve-out to your daughter's measurement-log job, post it where you both see it, and say it out loud once before Ch 09.
+**Do:**
+
+1. Write the rule below as a mains carve-out (an exception) to your daughter's measurement-log job.
+2. Post it where you both see it.
+3. Say it out loud once before Ch 09.
 
 [Step 00.30](00-before-you-start.md#step-0030-start-the-measurement-log) gives her the measurement log, and that assignment has no carve-out for mains. The rule, in these words:
 
@@ -86,7 +108,7 @@ Source: [LDO wiring guide, Rev D (opening note)](https://docs.ldomotors.com/en/v
 - She is not beside the machine at any power-on — [10.23](10-wiring.md#step-1023-first-power-on-then-off-again), [12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate), [13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch), [13.9](13-initial-startup.md#step-139-hotend-fan-stealthburner-bottom-fan) and every later one. One adult, standing to the side, hand on the switch — nobody else within reach of the machine.
 - What she *does* own on those days: the record, and only with the printer **unplugged**. In the Section 8 sweeps at [10.74](10-wiring.md#step-1074-24-v-rails)–[10.78](10-wiring.md#step-1078-ssr-polarity-and-isolation-one-last-time), once [10.73](10-wiring.md#step-1073-confirm-dead) has read 0 V and the cord is out of the room, you hold the probes and read each value aloud, and she records it in the log. She never holds a probe. Recording every row is a real job: it is how you catch a row you skipped.
 
-**Check:** The rule is written, posted, and has been read aloud. Neither of you has to reconstruct it at 22:00 with the printer on its side.
+**Check:** The rule is written, posted and read aloud, so neither of you has to reconstruct it at 22:00 with the printer on its side.
 
 ⚠ This rule is not about competence. It is about there being only one pair of hands near a live conductor, and about that pair belonging to the person who can also reach the breaker.
 
@@ -98,11 +120,14 @@ Source: [Ch 00 Step 00.30](00-before-you-start.md#step-0030-start-the-measuremen
 
 (no image — see text)
 
-**What you're looking at:** No parts: the meter you will buy. A digital multimeter measures continuity, resistance, DC volts and AC volts. The **[CAT rating](16-glossary.md#c)** on its face says how large a surge it can survive where you use it, which is not what voltage it can display.
+**What you're looking at:** This step picks the meter you will buy. A digital multimeter measures continuity, resistance, DC volts and AC volts. The **[CAT rating](16-glossary.md#c)** on its face says how large a surge it can survive where you use it, not what voltage it can display.
 
 **Parts:** none.
 
-**Do:** Buy a meter with **CAT III 600 V** printed on its face, and leads rated at least the same category. CAT III leaves margin if you ever probe at a panel.
+**Do:**
+
+1. Buy a meter with **CAT III 600 V** printed on its face. CAT III leaves margin if you ever probe at a panel.
+2. Use leads rated at least the same category as the meter.
 
 A meter's **CAT rating** says what size transient it can survive where you are using it, not what voltage it can display; a meter with no category rating, or the wrong one, can fail violently. Fluke's definitions: **CAT II** is *"Single-phase receptacle-connected loads such as appliances and portable tools"*; **CAT III** is *"3-phase distribution including single-phase commercial lighting and equipment in fixed locations such as switchgear and polyphase motors."* This printer is a receptacle-connected appliance, so CAT II is the category; CAT III is simply the common rating on decent meters. The four functions in the table are the ones Ch 10's Checkpoint #1 asks for.
 
@@ -115,7 +140,7 @@ A meter's **CAT rating** says what size transient it can survive where you are u
 
 Two details worth getting right. **Resistance range:** Ch 10's tool list asks for *"a 2 MΩ or 20 MΩ resistance range you can select by hand"*. [10.19](10-wiring.md#step-1019-l-n-and-pe-are-isolated-from-each-other), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered) and [10.78](10-wiring.md#step-1078-ssr-polarity-and-isolation-one-last-time) read L↔N on the 2 MΩ range as 100 kΩ or more, or `OL`, because the PSU input sits across L and N; [10.13](10-wiring.md#step-1013-measure-the-bed-heater-before-you-connect-it) wants the bed heater to read `OL` to earth *"on your meter's highest Ω range"*; and [10.76](10-wiring.md#step-1076-thermistors-at-room-temperature) reads thermistors up to 162 kΩ. A meter that only autoranges may not let you hold the 2 MΩ range. **Leads:** they carry their own CAT rating, and Fluke's rule is leads that match or exceed the meter's category: the pair is only as safe as its lower-rated half. Do not put unrated leads on a rated meter. [src](https://www.fluke.com/en-us/learn/blog/digital-multimeters/testing-your-test-leads)
 
-**Check:** Meter on the bench with a printed category rating, leads rated to at least that category, fresh battery, and all four functions tried once.
+**Check:** The meter is on the bench with a printed category rating, its leads are rated to at least that category, the battery is fresh and all four functions have been tried once.
 
 Source: [Fluke — IEC category ratings](https://www.fluke.com/en-us/learn/blog/safety/iec-category-ratings-use-the-right-tools-for-the-job) · [Fluke — testing your test leads](https://www.fluke.com/en-us/learn/blog/digital-multimeters/testing-your-test-leads) · [Ch 00 Step 00.8](00-before-you-start.md#step-008-settle-the-tool-list-owned-vs-buy) · [Ch 10 — Tools](10-wiring.md)
 
@@ -125,14 +150,17 @@ Source: [Fluke — IEC category ratings](https://www.fluke.com/en-us/learn/blog/
 
 (no image — see text)
 
-**What you're looking at:** The meter, its two test leads, and a wall outlet you know is live. **[Live–dead–live](16-glossary.md#l)** means proving the meter works immediately before and immediately after the measurement that matters. A dead meter reads no voltage on a live conductor.
+**What you're looking at:** This step proves the meter works, using its two test leads and a wall outlet you know is live. **[Live–dead–live](16-glossary.md#l)** means proving the meter works immediately before and immediately after the measurement that matters, because a dead meter reads no voltage on a live conductor.
 
 **Parts:**
 
 - tool: multimeter with its rated leads
 - tool: a known-live wall outlet
 
-**Do:** Prove the meter **live–dead–live** before you trust any dead reading, and short the probes to check continuity, leads and battery.
+**Do:**
+
+1. Prove the meter **live–dead–live**, in the order below, before you trust any dead reading.
+2. Short the probes together to check continuity, the leads and the battery.
 
 A meter that has quietly died reads "no voltage" on a live conductor, which is the most dangerous reading in electrical work. A flat battery or a broken lead does it. Prove the meter on a known-live source, take your measurement, then prove it again on the same source: if it failed in between, you find out before you act on the reading. Do it in this order the first time you use the meter, and every time you are about to touch something you have declared dead:
 
@@ -142,7 +170,7 @@ A meter that has quietly died reads "no voltage" on a live conductor, which is t
 
 Then the bench self-tests you will use constantly: on continuity, short the two probes tip to tip — it must beep and read near 0 Ω; wiggle each lead at both ends while it beeps — a dropout is a broken lead. Confirm the battery symbol is not showing. If the meter has a fused current jack, check the fuse now rather than discovering it during a measurement.
 
-**Check:** Live–dead–live done once end to end. Probes shorted → beep, near 0 Ω, no dropout when the leads are wiggled. No low-battery symbol.
+**Check:** Live–dead–live is done once end to end, and the shorted probes beep and read near 0 Ω with no dropout when the leads are wiggled. No low-battery symbol shows.
 
 ⚠ [Step 10.17](10-wiring.md#step-1017-de-energise-and-set-up) opens Checkpoint #1 by shorting the probes for exactly this reason. That is the short version of this step; this is the long one, and it is the one to use before you conclude anything is dead.
 
@@ -154,7 +182,7 @@ Source: [NFPA 70E live–dead–live practice](https://www.70econsultants.com/li
 
 (no image — see text)
 
-**What you're looking at:** The wall outlet the printer will live on, and the breaker that feeds it. An **[RCD](16-glossary.md#g)**, a GFCI receptacle or GFCI breaker in a US house, compares the current on live with the current on neutral and cuts the supply when they differ.
+**What you're looking at:** This step chooses the printer's outlet and the breaker that feeds it. An **[RCD](16-glossary.md#g)** (in a US house, a GFCI receptacle or GFCI breaker) compares the current on live with that on neutral and cuts the supply when they differ.
 
 A residual-current device compares live and neutral current and cuts the supply when they differ, which is what happens when current is leaving through a person or through the frame. RepRap's safety page is blunt about it: *"If not compulsory in your country, a 20mA resident current device (RCD) shall be installed on your electrical installation."* In a US house that is a **GFCI receptacle or a GFCI breaker**, and the US Consumer Product Safety Commission says to test every GFCI at least once a month and after a power failure, for the life of the printer: a GFCI that does not trip on its own test button is a dead GFCI. A GFCI's TEST button works even on an outlet with no earth, so a plug-in outlet tester checks the earth first (our addition). The PSU alone draws about **4 A at 115 VAC** at full load (Mean Well's datasheet), and the AC bed heater is a further load on top — the Omron SSR that switches it is rated **10 A** on a heat sink ([00a.7](#step-00a7-the-ssr-is-marked-earth-the-mounting-rail-so-this-build-adds-a-lead)).
 
@@ -164,12 +192,12 @@ A residual-current device compares live and neutral current and cuts the supply 
 
 **Do:**
 
-1. Outlet tester in: lamps show correct wiring, earthed.
-2. Lamp on: **TEST** kills it, **RESET** restores it. Monthly.
-3. Label its breaker, to kill the circuit from outside the room.
-4. No space heater or microwave on this circuit.
+1. Plug in the outlet tester: its lamps must show correct wiring and earth.
+2. With the tester's lamps lit, press the outlet's **TEST**: the lamps go out. **RESET** brings them back. Test monthly.
+3. Label its breaker, so you can kill the circuit from outside the room.
+4. Keep space heaters and microwaves off this circuit.
 
-**Check:** The tester shows earth. Outlet trips on TEST and resets. Breaker identified and labelled. You can reach that breaker without passing the machine.
+**Check:** The tester shows earth, the outlet trips on TEST and resets, and its breaker is identified, labelled and reachable without passing the machine.
 
 ⚠ **No working GFCI, no plug-in.** The printer runs only on a GFCI receptacle or GFCI breaker. One that does not trip on its own TEST button is dead: replace it before the machine is plugged in.
 
@@ -178,6 +206,8 @@ A residual-current device compares live and neutral current and cuts the supply 
 Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [CPSC GFCI fact sheet (testing)](https://www.cpsc.gov/s3fs-public/099_0.pdf) · [Mean Well LRS-200 spec sheet](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF) · [Ch 09 Step 09.17](09-electronics-bay.md#step-0917-fit-the-ssr-to-its-metal-din-bracket)
 
 ---
+
+**You can now:** say who makes the mains connections and who is in the room while they are made, prove a meter live–dead–live, and show that the printer's outlet trips on TEST and its breaker is labelled.
 
 Pause: ~30 min since the last pause — this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume.
 
@@ -190,11 +220,16 @@ Pause: ~30 min since the last pause — this is the chapter's first segment. Dec
 ![LDO Rev D — the finished electronics bay, every earth branch in one frame](assets/remote/00a-mains-safety/VS9_Final.jpg)
 ![Mains path and the protective-earth chain](assets/diagrams/05-mains-and-pe-chain.svg)
 
-**What you're looking at:** LDO's finished bay. Five branches of the **[protective earth](16-glossary.md#p)** chain are in this frame: the inlet, the PE WAGO, the PSU's earth screw, the frame ring terminal and the build-plate lead. This build adds a sixth: a lead to the SSR's DIN rail.
+**Lesson 2 — What keeps the machine safe to touch.** This is the adult's session. It walks through the protective-earth chain, the SSR's rail lead, the two kinds of mains terminal, strain relief and the inlet fuse, then the two power-on rituals and the five agreed responses for when something goes wrong. Ch 09 and Ch 10 rely on all of it, so learning it now means they never stop to ask a question that should already have an answer.
+
+**What you're looking at:** The photo is LDO's finished bay. Five branches of the **[protective earth](16-glossary.md#p)** chain are in it: the inlet, the PE WAGO, the PSU's earth screw, the frame ring terminal and the build-plate lead. This build adds a sixth, a lead to the SSR's DIN rail.
 
 **Parts:** none.
 
-**Do:** Learn the six protective-earth branches in the table below, and where each is verified, before you meet them in Ch 09 and Ch 10.
+**Do:**
+
+1. Learn the six protective-earth branches in the table below before you meet them in Ch 09 and Ch 10.
+2. For each branch, learn where it is verified.
 
 Protective earth (PE) is the conductor that makes the machine safe to *touch*: if a live conductor ever reaches the frame, the bed or a motor can, PE gives that current a path with far less resistance than you, and the fault current trips the breaker or the RCD. The diagram lays out the whole mains path end to end alongside the PE branches, and which pole the fuse and rocker switch each sit in. Voron's electrical page is explicit that this is not optional on an AC-bed machine — *"If using an AC powered bed, be sure to ground the bed regardless of if the assembly manual specifies it or not"*, and *"Grounding the frame is recommended."* RepRap adds the constraint people get wrong: *"Earth shall be connected to a valid earth, never on plumbing."*
 
@@ -225,11 +260,14 @@ Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/el
 
 ![LDO — the SSR on its bracket; the body reads EARTH THE MOUNTING RAIL (Rev C photo: 20 A G3NB-220B-1, DIN terminal bus)](assets/remote/00a-mains-safety/SSR_Close_Up.jpg)
 
-**What you're looking at:** The **solid-state relay** on its bracket, with the wording on its body legible: *1 LOAD 2*, *3 + INPUT 4 −*, and *EARTH THE MOUNTING RAIL*. An **[SSR](16-glossary.md#s)** is a semiconductor switch with no moving contacts; here it switches mains to the bed heater.
+**What you're looking at:** The photo shows the **solid-state relay** on its bracket, with the wording on its body legible: *1 LOAD 2*, *3 + INPUT 4 −* and *EARTH THE MOUNTING RAIL*. An **[SSR](16-glossary.md#s)** is a semiconductor switch with no moving contacts; here it switches mains to the bed heater.
 
 **Parts:** none.
 
-**Do:** Treat the SSR's *EARTH THE MOUNTING RAIL* marking as an instruction. LDO runs no PE conductor to the rail, so this build adds one at [10.82](10-wiring.md#step-1082-earth-the-ssrs-din-rail), before the first power-on. Buy its parts before Ch 10.
+**Do:**
+
+1. Treat the SSR's *EARTH THE MOUNTING RAIL* marking as an instruction. LDO runs no PE conductor to the rail, so this build adds one at [10.82](10-wiring.md#step-1082-earth-the-ssrs-din-rail), before the first power-on.
+2. Buy that lead's parts before Ch 10.
 
 The photo is from LDO's Rev C guide, so the relay in it is the 20 A G3NB-220B-1 and the bus behind it is DIN terminal blocks; your Rev D kit ships the 10 A G3NB-210B-1 and WAGO 221 blocks, and carries the same marking. [10.10](10-wiring.md#step-1010-read-the-ssr-terminal-numbers-before-you-wire-it) records the marking as you read it off the body. Understand the gap before you are standing in front of it:
 
@@ -239,7 +277,7 @@ The photo is from LDO's Rev C guide, so the relay in it is the 20 A G3NB-220B-1 
 
 Two more facts from Omron's own datasheet that change how you handle this part. Omron fits a **terminal cover** to every G3NB-1 model except the G3NB-240B, and its caution says to *"always attach the terminal cover after completing wiring"*; LDO's Rev D photos show it, clear, on the kit's relay. Whether yours is in the box is a bench item (verify on bench): without it, two mains-carrying screw terminals and the two 24 V input screws sit exposed in your bay until Ch 11 closes it. [10.11](10-wiring.md#step-1011-live-from-the-wago-bus-ssr-load-2) takes it off to wire and [10.27](10-wiring.md#step-1027-leviathan-heatbed-ssr-input) refits it after the last lead. And the relay's internal snubber leaks: *"A leakage current flows through a snubber circuit in the G3NB even when there is no power input. Therefore, always turn OFF the power to the input or load and check that it is safe before replacing or wiring the G3NB."*
 
-**Check:** You know what the marking asks for, which step fits the rail lead, where Ch 10 meters it, and the parts are bought.
+**Check:** You know what the marking asks for, which step fits the rail lead and where Ch 10 meters it, and the parts are bought.
 
 ⚠ Omron's caution: *"Be sure to conduct wiring with the power supply turned OFF"* and *"Do not touch the G3NB's main circuit terminals immediately after the power is turned OFF."* Ch 10 makes every mains connection with the cord in another room, and after the first power-on only once the PSU has held 0 V for ten seconds at [10.10](10-wiring.md#step-1010-read-the-ssr-terminal-numbers-before-you-wire-it).
 
@@ -251,7 +289,7 @@ Source: [Omron — Solid State Relays G3NB datasheet (J164-E1)](https://www.omro
 
 ![LDO Rev D — insulated red fork lugs under the PSU's L / N / earth screws, WAGO 221 levers below](assets/remote/00a-mains-safety/S3_wago_PSU.jpg)
 
-**What you're looking at:** Two kinds of mains terminal. The PSU's three **screw terminals** each take a lead crimped into a red insulated **fork lug**, a U-shaped tag clamped flat under the screw so no loose strand reaches it. The orange **WAGO 221** lever blocks take bare stripped core.
+**What you're looking at:** The photo shows the two kinds of mains terminal. The PSU's three **screw terminals** each take a lead crimped into a red insulated **fork lug**, a U-shaped tag clamped flat under the screw so no loose strand reaches it. The orange **WAGO 221** lever blocks take bare stripped core.
 
 Two kinds of terminal carry mains in this machine and they want opposite things. **Screw terminals** — the Meanwell's L/N/⏚ block, L, N, ⏚ from the outer end, and the SSR's LOAD 1 / LOAD 2 — clamp a stranded core against a metal plate; strands splay, one escapes the clamp, and you are left with a reduced contact area that heats. The kit's pre-made mains leads arrive with an insulated fork lug already crimped on every PSU and SSR screw-terminal end, as LDO's Rev D photos show. The five loose **VE0508** [ferrules](16-glossary.md#f) in the bag are not for those: LDO's guide names the E0508 ferrule for a hotend heater lead re-terminated for the toolhead board's heater screw terminal ([08.33](08-toolhead.md#step-0833-terminate-the-hotend-leads-for-the-nitehawk-v2)), and they are laid out at Ch 09 Step 09.35. The 24 V leads into the plug-type terminals on the Leviathan and the USB adapter are not mains; how their ends are finished is not visible in LDO's photos (verify on bench). **WAGO 221 lever terminals** — the three 5-way N / L / PE blocks — clamp the core themselves; the failure there is not splaying but *escaping*, and [10.8](10-wiring.md#step-108-inlet-wago-bus) gives the test: tug each core hard, and confirm **no copper is visible outside any port**. A whisker of exposed strand next to a live terminal is the failure mode.
 
@@ -259,9 +297,13 @@ On conductor size, Voron's electrical page sets the floor: *"Use at least 18 AWG
 
 **Parts:** none.
 
-**Do:** Learn which terminal takes which, from the two rows below. Screw terminals take the crimped fork lug each lead arrives with; WAGO 221 lever terminals take bare stranded core to the stop, with **no copper visible outside any port**.
+**Do:**
 
-**Check:** The five loose ferrules found, and you know which terminals take a fork lug, which take bare core, and the pull-and-look test.
+1. Learn which terminal takes which, from the two rows below.
+2. Screw terminals take the crimped fork lug each lead arrives with.
+3. WAGO 221 lever terminals take bare stranded core to the stop, with **no copper visible outside any port**.
+
+**Check:** The five loose ferrules are found, and you know which terminals take a fork lug, which take bare core, and the pull-and-look test.
 
 - **Screw terminals** (the PSU's L / N / ⏚ block, the SSR's LOAD 1 / LOAD 2): the lead's crimped, insulated fork lug, fully under its screw, so no strand escapes the clamp.
 - **WAGO 221 levers** (the three 5-way N / L / PE blocks): core to the stop, lever shut, then tug each core hard and look: no copper outside any port ([10.8](10-wiring.md#step-108-inlet-wago-bus)).
@@ -276,7 +318,7 @@ Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/el
 
 (no image — see text)
 
-**What you're looking at:** No parts: a routing rule. Everything here keeps load off a termination: the wire ducts that carry the mains run below deck, the anchor at the deck opening, and the zip ties at both ends of every drag chain.
+**What you're looking at:** This step is a routing rule: nothing may pull on the end of a wire where it meets its terminal. Three things here keep that load off: the wire ducts that carry the mains run below deck, the anchor at the deck opening, and the zip ties at both ends of every drag chain.
 
 A terminal is a connection, not an anchor. RepRap's rule is the one to hold: *"all wires ends of moving wires and static power wires shall be secured just aside the connection, in order to release any load on connexion."* In this build that means the mains run goes inside a wire duct, not across open deck ([10.8](10-wiring.md#step-108-inlet-wago-bus)), the deck opening is strain-relieved ([10.69](10-wiring.md#step-1069-strain-relieve-the-deck-opening)), and every drag chain is zip-tied at both ends so the chain — not the connector — takes the motion ([10.66](10-wiring.md#step-1066-zip-tie-both-ends-of-every-chain)). LDO's note for the cable chains (manual p.194–195) says why: *"Pulling the wires tight inside the cable chain will result to excessive wire fatigue and possible pre-mature wire breaks."*
 
@@ -284,9 +326,13 @@ The same page sets the end state for the whole electronics bay: *"All connection
 
 **Parts:** none.
 
-**Do:** Route the mains run **inside a wire duct**, strain-relieve the deck opening, and zip-tie every drag chain at both ends, so the duct or the chain takes the pull, never a terminal.
+**Do:**
 
-**Check:** You can name the three places this manual anchors a cable near its termination, and why Ch 11 makes the mains inaccessible.
+1. Route the mains run **inside a wire duct**.
+2. Strain-relieve the deck opening.
+3. Zip-tie every drag chain at both ends. The duct or the chain then takes the pull, never a terminal.
+
+**Check:** You can name the three places this manual anchors a cable near its termination, and say why Ch 11 makes the mains inaccessible.
 
 - **Mains run** inside a wire duct, never across open deck: [10.8](10-wiring.md#step-108-inlet-wago-bus).
 - **Deck opening** strain-relieved: [10.69](10-wiring.md#step-1069-strain-relieve-the-deck-opening).
@@ -302,11 +348,15 @@ Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [LDO Build Notes 
 
 ![LDO — the combined AC inlet from the back: earth spade straight through, L and N each through one rocker pole](assets/remote/00a-mains-safety/inlet_layout.png)
 
-**What you're looking at:** LDO's wiring diagram of the inlet's back: the earth spade runs straight through, while L and N each pass through one rocker pole. The C14 socket and fuse drawer face the front. **[C14](16-glossary.md#i)** is the machine's male inlet, C13 the cord's socket.
+**What you're looking at:** The picture is LDO's wiring diagram of the inlet's back: the earth spade runs straight through, while L and N each pass through one rocker pole. The C14 socket and the fuse drawer face the front. **[C14](16-glossary.md#i)** is the machine's male inlet, and C13 is the cord's socket.
 
 **Parts:** none.
 
-**Do:** Learn the inlet's three properties, because [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it) asks you to prove all three with the meter. Keep the fuse at the rating supplied and never fit a larger one.
+**Do:**
+
+1. Learn the inlet's three properties below, because [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it) asks you to prove all three with the meter.
+2. Keep the fuse at the rating supplied. Never fit a larger one.
+3. Read the fitted fuse's rating off the drawer and write it in the build log.
 
 The kit's AC inlet is a **single module** — C14 socket, illuminated rocker switch and fuse drawer in one body — not the official manual's separate filtered inlet plus rocker ([09.11](09-electronics-bay.md#step-0911-fit-the-combined-iec-inlet-module), [10.4](10-wiring.md#step-104-fit-the-ac-inlet-into-the-printed-plug-panel)). The three properties:
 
@@ -328,15 +378,18 @@ Source: [Omron — G3NB datasheet (J164-E1)](https://www.omron-ap.com/data_pdf/c
 
 (no image — see text)
 
-**What you're looking at:** No parts: two scripted sequences, read now so neither is improvised. Checkpoint #1 is meter measurements on a completely unplugged machine followed by one deliberate plug-in. The hand-on-the-switch ritual is a ten-second listen with the chamber cleared.
+**What you're looking at:** This step reads two scripted power-on sequences now, so neither is improvised later. Checkpoint #1 is meter measurements on a completely unplugged machine, followed by one deliberate plug-in. The hand-on-the-switch ritual is a ten-second listen with the chamber cleared.
 
 Why the rituals are written this way. Nothing is measured live: the PSU's +V/−V screws share an uncovered block with live L and N, so its 24 V is proved by the boards' LEDs at 12.11, and every DC-volts reading in the build is a confirm-dead 0 V held ten seconds: 10.10, 10.24, 10.73, 11.67, 13.2, 13.8 and, for the exhaust fan, 14.30. 12.11 is the first time the Leviathan, the Pi and the toolboard are energised, so the hand-on-the-switch ritual belongs there, not only in Ch 13; [Step 13.1](13-initial-startup.md#step-131-clear-the-machine-and-stage-the-bench) formalises the cleared chamber, 13.3 repeats the ritual with the bottom panel swung down for a look at the bay's LEDs, 13.8 ends that look with a 0 V reading, and 13.9 repeats the ritual on the closed machine before the first motion. The bay is open **by design** between Checkpoint #1 and Ch 11: [10.71](10-wiring.md#step-1071-leave-the-duct-covers-off) leaves the DC duct covers off, and the AC lids that go on at [10.80](10-wiring.md#step-1080-fit-the-strip-fin-and-close-the-ac-lids) cover the mains leads only; the WAGO blocks and the PSU's terminal block stay exposed until Ch 11, and the SSR's screws have only its terminal cover, refitted at [10.27](10-wiring.md#step-1027-leviathan-heatbed-ssr-input), over them. Voron's page states the general form: *"Never plug or unplug any device while the printer is powered"*, and *"Always double check to make sure your printer is unplugged and the capacitors in the power supplies have discharged before touching any wire or terminal."* LDO's framing of the whole section: *"Incorrect wiring of AC/mains can be dangerous — therefore, always double check your work, and then triple check it once more."*
 
 **Parts:** none.
 
-**Do:** Read both rituals and the eyes-only rule below, now. The machine is live with the bay open in three windows only: [10.23](10-wiring.md#step-1023-first-power-on-then-off-again), [12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) to Checkpoint 12, and [13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch) to [13.8](13-initial-startup.md#step-138-short-heat-test-bed-to-50-c-and-watch-the-ssr).
+**Do:**
 
-**Check:** You can recite both rituals, the three live open-bay windows, and the two live touches allowed: Leviathan SW1/SW2 and Nitehawk RESET/BOOT0, recovery only.
+1. Read both rituals and the eyes-only rule below, now.
+2. Learn when the machine is live with the bay open. That happens in three windows only: [10.23](10-wiring.md#step-1023-first-power-on-then-off-again), [12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) to Checkpoint 12, and [13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch) to [13.8](13-initial-startup.md#step-138-short-heat-test-bed-to-50-c-and-watch-the-ssr).
+
+**Check:** You can recite both rituals, the three live open-bay windows, and the two live touches allowed, both recovery only: Leviathan SW1/SW2 and Nitehawk RESET/BOOT0.
 
 - **Ritual 1 · Checkpoint #1** ([10.17](10-wiring.md#step-1017-de-energise-and-set-up)–[10.23](10-wiring.md#step-1023-first-power-on-then-off-again)), with only the inlet, the WAGO bus and the PSU on the mains, as LDO orders it; the SSR and bed are wired after it, dead. Cord out of the room, meter the dead machine: colour groups shorted, L / N / PE isolated, switch switching, selector re-read. Then one plug-in: rocker off, inlet, then wall, step back, rocker on. One hand on the switch, the other behind your back, **no meter**. Rocker lit, PSU LED green, ten seconds of look, listen, smell. Off, unplug, cord out of the room.
 - **Ritual 2 · Hand on the switch** ([12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate), again at [13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch) and, bay closed, at [13.9](13-initial-startup.md#step-139-hotend-fan-stealthburner-bottom-fan)): Chamber clear, extinguisher within arm's reach. Stand to the **side**, hand on the rocker, switch on, hand stays ten seconds: PSU LED green, Pi and toolboard LEDs lit (bay closed at 13.9: toolboard LEDs and the touchscreen), no click-cycling, buzz or smell. Anything wrong: rocker off at once, then unplug at the wall.
@@ -354,11 +407,15 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 (no image — see text)
 
-**What you're looking at:** No parts: five agreed responses. Each row's *Do this first* removes energy from the machine; the *Then* column points at the existing step that owns the diagnosis, so nothing here is improvised.
+**What you're looking at:** This step agrees five responses to trouble before you need one. In the table, each row's *Do this first* removes energy from the machine, and the *Then* column points at the existing step that owns the diagnosis. Every fix is a branch an existing step already owns, so nothing here is improvised.
 
 **Parts:** none.
 
-**Do:** Agree these five responses before you need one. Every fix below is the branch an existing step already owns; none of them is improvised here.
+**Do:**
+
+1. Read the table and agree all five responses out loud.
+2. Check that the breaker from 00a.5 is labelled.
+3. Keep the extinguisher in reach of the machine, not in a cupboard.
 
 | What happens | Do this first | Then |
 |---|---|---|
@@ -370,11 +427,13 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 Two standing rules on top of the table. **Never re-energise a circuit that tripped without finding out why** — a second trip is not new information and it is not a test. And keep the extinguisher from [Step 13.1](13-initial-startup.md#step-131-clear-the-machine-and-stage-the-bench) permanently by the machine, not just on startup day: RepRap's position on unattended printing is that *"No printer shall remain unattended"*, and this one runs multi-hour ASA prints in a hot chamber. No Voron or LDO source specifies an extinguisher class. Buy an **ABC** extinguisher: A covers burning plastic, C covers live electrical equipment (NFPA 10 classes). Check the label shows the C before it goes by the machine.
 
-**Check:** All five responses agreed out loud, the breaker labelled, and the extinguisher in reach of the machine rather than in a cupboard.
+**Check:** All five responses are agreed out loud, the breaker is labelled, and the extinguisher is in reach of the machine rather than in a cupboard.
 
 Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [Ch 13 — What if](13-initial-startup.md#what-if-first-start-failures-and-what-they-actually-mean) · [Ch 10 Steps 10.19](10-wiring.md#step-1019-l-n-and-pe-are-isolated-from-each-other), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered), [10.73](10-wiring.md#step-1073-confirm-dead)
 
 ---
+
+**You can now:** trace the six protective-earth branches, say what the inlet fuse does and does not protect, tell a fork-lug terminal from a bare-core one, and recite both power-on rituals and the five agreed responses.
 
 Pause: ~25 min since the last pause — the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open.
 

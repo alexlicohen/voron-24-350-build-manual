@@ -155,7 +155,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 | Nevermore bridge PCB | 1 | the kit's "Nevermore Micro V5 Parts" bag |
 | 4mm Bowden Coupler | 1 | exhaust cover centre hole, the PTFE's way through the back panel (11.54) |
 | 6×3 mm neodymium magnet | 8 | Nevermore: 4 plenum, 4 cartridge (pockets counted in the STLs); the kit's other 8 were for the stock doors |
-| Bottom panel, acrylic, black, 469×469×4 mm | 1 | 11.21 |
+| Bottom panel, acrylic, black, 469×469 mm | 1 | 11.21 |
 | Back panel, acrylic, black, 483×503×3 mm | 1 | 11.55 |
 | Side panel, PC, clear, 483×503×3 mm | 2 | 11.57, 11.58 |
 | Top panel, PC, clear, 483×483×3 mm | 1 | 11.59 |
@@ -185,12 +185,12 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 Every count above is off the page, STL or source named in its row; rows marked *(verify on bench)* are the ones no source settles. The kit ships 283 M3×8 SHCS, 135 M3 roll-in T-nuts and 75 M3 hammerhead T-nuts, so you are not going to run short; with Part C, the Ch 13 scrubber add-on and Ch 14 Part H fitted, about 3 roll-in and 2 hammerhead M3 T-nuts are left over. The Clicky-Clack kit supplies everything in its mod BOM plus its own bag of 14 M3 T-nuts; Fabreeko's listing leaves only the panel and the printed parts to source.
 
-**The LDO panel stack for a 350** — read this table before you cut a single strip of foam tape. Thicknesses are from the [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+); the clip assignment is derived in 11.53/11.57/11.59.
+**The LDO panel stack for a 350** — read this table before you cut a single strip of foam tape. Thicknesses are from the [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+), except the two 469 × 469 panels, where the sources disagree and your caliper decides (Step 00.33); the clip assignment is derived in 11.53/11.57/11.59.
 
 | Panel | Material | Size (mm) | Thickness | Foam tape | Clips | Screw |
 |---|---|---|---|---|---|---|
-| Deck | Acrylic, black | 469 × 469 | **3 mm** (verify — see below) | — | `deck_support_*mm_x8`, fitted in **Ch 02** | — |
-| Bottom | Acrylic, black | 469 × 469 | **4 mm** | none — VHB pads instead | `bottom_panel_clip_x4` ×4 + `bottom_panel_hinge_x2` ×2 | M3×8 SHCS ×6 |
+| Deck | Acrylic, black | 469 × 469 | **4 mm** by this kit's paper sheet, 3 mm by the web BOM (see below) | — | `deck_support_*mm_x8`, fitted in **Ch 02** | — |
+| Bottom | Acrylic, black | 469 × 469 | the other one: **3 mm** by the kit sheet, 4 mm by the web BOM | none — VHB pads instead | `bottom_panel_clip_x4` ×4 + `bottom_panel_hinge_x2` ×2 | M3×8 SHCS ×6 |
 | Back | Acrylic, black | 483 × 503 | **3 mm** | **1 mm** | 4 × `corner_panel_clip_4mm` + 3 × `midspan_panel_clip_4mm` | M3×8 SHCS ×11 |
 | Side (×2) | PC, clear | 483 × 503 | **3 mm** | **3 mm** | 4 × `corner_panel_clip_6mm` + 4 × `midspan_panel_clip_6mm`, **each side** | M3×12 SHCS ×12 each |
 | Top | PC, clear | 483 × 483 | **3 mm** | **1 mm** | 4 × `corner_panel_clip_4mm` + 4 × `midspan_panel_clip_4mm` | M3×8 SHCS ×12 |
@@ -199,7 +199,7 @@ Every count above is off the page, STL or source named in its row; rows marked *
 
 Clip totals: 4 mm → 8 corner + 7 midspan = exactly `corner_panel_clip_4mm_x8` + `midspan_panel_clip_4mm_x7`. 6 mm → 8 corner + 8 midspan = exactly `corner_panel_clip_6mm_x8` + `midspan_panel_clip_6mm_x8`. Nothing short; the latch displaces one 6 mm midspan at 11.63, which becomes a spare. A corner clip takes **two** screws and two hammerhead nuts, a midspan one (p.239, p.241, p.243).
 
-⚠ **Deck panel thickness — unresolved conflict.** LDO's Build Notes for p.29–30 say *"The LDO deck panel has a 4mm nominal thickness, use deck_support_4mm instead of its 3mm counterpart"*, but LDO's own 350 Rev D+ BOM lists the deck panel as **469×469×3 mm** (and the *bottom* panel as 4 mm). One of the two documents is wrong. **Caliper the deck panel; do not resolve this from documents** (print plan §6). This is a **Ch 02** decision — if you fitted `deck_support_4mm_x8` under a 3 mm panel, the deck rattles and the skirt ring will not sit flat, and you fix it now, before the ring goes on, not later. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+⚠ **Deck panel thickness — unresolved conflict.** LDO's Build Notes for p.29–30 say *"The LDO deck panel has a 4mm nominal thickness, use deck_support_4mm instead of its 3mm counterpart"*, but LDO's own 350 Rev D+ BOM lists the deck panel as **469×469×3 mm** (and the *bottom* panel as 4 mm). The paper sheet in this kit (batch 2609) sides with the Build Notes: deck 4 mm, bottom 3 mm. One of the documents is wrong. **Caliper the deck panel; do not resolve this from documents** (print plan §6). This is a **Ch 02** decision — if you fitted `deck_support_4mm_x8` under a 3 mm panel, the deck rattles and the skirt ring will not sit flat, and you fix it now, before the ring goes on, not later. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 **Notes behind "Read first"**
 
@@ -824,11 +824,11 @@ Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 ![Voron manual p.232](assets/manual-pages/manual-p232.png){ crop="0.40 0.52 0.83 0.84" }
 ![Voron manual p.233](assets/manual-pages/manual-p233.png){ crop="0.08 0.18 0.87 0.87" }
 
-**What you're looking at:** The bottom panel is the bay's 4 mm acrylic floor and a **door**: it unclips at the front and swings down on two rear hinges.
+**What you're looking at:** The bottom panel is the bay's acrylic floor and a **door**: it unclips at the front and swings down on two rear hinges.
 
 **Parts:**
 
-- bottom panel, acrylic, black, 469×469×4 mm ×1
+- bottom panel, acrylic, black, 469×469 mm ×1
 - reused: the six taped clips and hinges
 - M3×8 SHCS ×6
 
@@ -844,7 +844,7 @@ Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Why a day: 3M's data sheet puts VHB at about 50 % of full strength after 20 minutes, 90 % after 24 hours and 100 % after 72 hours at room temperature, and slower in the cold. [src](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8651/3m-vhb-tape-595.pdf)
 
-It is the **4 mm** acrylic, not the 3 mm deck panel. If you are holding a 469×469 panel and cannot tell which one it is, caliper it: 3 mm is the deck (fitted back in Ch 02), 4 mm is this one. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+The kit has two 469×469 black acrylic panels, one 3 mm and one 4 mm. The deck is the one whose thickness you wrote on its film at Step 00.33 and fitted in Ch 02; this is the other one. If you cannot tell which you are holding, caliper it. This kit's paper sheet says deck 4 mm and bottom 3 mm; LDO's web BOM says the reverse. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 The panel goes in first and the taped parts go over its edge, as p.233 and the CAD have it: pads on the panel's outer face, clips outside it. On its head, as p.232–233 draw it, the panel lies on the ring under its own weight while you press the pads down. Stood upright, it rests on the six pads, so its weight presses them rather than peeling them. Swinging it down hangs it from the two hinge pads: that is the load the day's wait is for.
 
@@ -1365,7 +1365,7 @@ Pause: ~15 min since the last pause — Nevermore plenum mounted in the chamber 
 
 **Lesson 10 — How a hinge is built.** A hinge has to keep working without wearing loose. One half holds a steel pin that is a very tight fit, so it never moves, and the other half turns on split bushings, metal sleeves that take the wear instead of the plastic. You also build the door frame square, checking each corner with a machinist square.
 
-**What you're looking at:** The [Clicky-Clack](16-glossary.md#c) is the magnetic-latch front door: a 2020 aluminium frame around one clear acrylic panel. The shorter extrusions have tapped (threaded) ends; the longer ones have access holes for the blind-joint screws. Your panel is Fabreeko's plain acrylic, not the KB3D guide's NanoNest stack, so skip its NanoNest taping. [src](https://www.fabreeko.com/products/acrylic-pannel-for-clicky-clacky-door)
+**What you're looking at:** The [Clicky-Clack](16-glossary.md#c) is the magnetic-latch front door: a 2020 aluminium frame around one clear acrylic panel. The shorter extrusions have tapped (threaded) ends; the longer ones have access holes for the blind-joint screws. Your panel is Fabreeko's plain acrylic, not the KB3D guide's NanoNest stack, so skip its NanoNest taping. [src](https://web.archive.org/web/20260411104035/https://www.fabreeko.com/products/acrylic-pannel-for-clicky-clacky-door)
 
 **Parts:**
 
@@ -1387,7 +1387,7 @@ Pause: ~15 min since the last pause — Nevermore plenum mounted in the chamber 
 
 The hinges go on the **left** seen from the front, the latch on the right. Only if B10 printed the `Hinge-L-*` parts mirrored, swap every left and right in 11.57, 11.58 and 11.62–11.64.
 
-Source: [KB3D Clicky-Clack install guide § Frame Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod#frame-assembly) · [Clicky-Clack mod README](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door) · [Fabreeko acrylic panel](https://www.fabreeko.com/products/acrylic-pannel-for-clicky-clacky-door)
+Source: [KB3D Clicky-Clack install guide § Frame Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod#frame-assembly) · [Clicky-Clack mod README](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door) · [Fabreeko acrylic panel, archived listing](https://web.archive.org/web/20260411104035/https://www.fabreeko.com/products/acrylic-pannel-for-clicky-clacky-door)
 
 ---
 

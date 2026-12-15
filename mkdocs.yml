@@ -59,6 +59,8 @@ extra_javascript:
   # Tonight re-plans its buckets from this device's ticks (docs/assets/tonight.json,
   # written by scripts/build_tonight.py); the static plan stays without it.
   - javascripts/tonight.js
+  - javascripts/skills.js
+  - javascripts/backup.js
 
 markdown_extensions:
   # abbr: plain-style step pages end with `*[term]: meaning` lines taken from the

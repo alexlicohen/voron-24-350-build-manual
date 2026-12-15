@@ -71,6 +71,7 @@ nav:
   - Plan:
       - Manual index: manual/00-index.md
       - manual/00-tonight.md
+      - skills.md
       - voron-print-plan.md
       - voron-build-instructions-survey.md
 

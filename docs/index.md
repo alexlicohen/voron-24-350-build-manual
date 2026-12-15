@@ -31,6 +31,14 @@ Open [Tonight](manual/00-tonight.md): it starts where your ticks stop. Pick the 
   <p class="build-progress__counts"></p>
 </div>
 
+[Skills](skills.md) lists what each finished session taught, one line per lesson.
+
+## Keep your progress
+
+The ticks live only in this browser on this device. Save them to a file now and then, and load that file to bring them back or to move them to another device.
+
+<div class="progress-backup"></div>
+
 This site consolidates the Voron 2.4 R2 Rev D+ 350 build into one Prusa-style manual. Five tabs across the top (behind ☰ on a phone), and the sidebar only ever shows the tab you are in: **Build** — the 16 assembly chapters, in build order; **Print** — [slicer setup](manual/print/00-slicer-setup.md), the 13 batches of the ASA run plus B11 (bay ducting), and the [plate plans](print/plate-plans.md), [checklists](print/checklists.md) and [bin labels](print/bin-labels.md); **Plan** — the [manual index](manual/00-index.md), the [Tonight](manual/00-tonight.md) planner, the [print plan](voron-print-plan.md) (batch order and dependencies) and the [instruction survey](voron-build-instructions-survey.md) (source docs and known deviations); **Reference** — [troubleshooting](manual/15-troubleshooting.md) and [glossary](manual/16-glossary.md).
 
 !!! tip "Bench mode"

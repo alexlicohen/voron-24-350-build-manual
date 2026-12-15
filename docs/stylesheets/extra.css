@@ -1444,3 +1444,11 @@ body.step-is-done .md-typeset .step-done-label {
   display: flex; flex-wrap: wrap; gap: .5rem; margin: .2rem 0 .9rem; font-size: .8rem;
 }
 @media print { .chapter-bulk, .plate-board__bulk { display: none !important; } }
+
+/* Skills page (skills.js) and the progress backup box on Home (backup.js) */
+.skill-item { list-style: none; position: relative; }
+.skill-item::before { content: "\25CB"; position: absolute; left: -1.3em; color: var(--md-default-fg-color--light); }
+.skill-item--done::before { content: "\2713"; color: var(--md-typeset-a-color); font-weight: 700; }
+.skills-summary, .progress-backup__status { font-weight: 600; }
+.progress-backup__note { font-size: .8em; color: var(--md-default-fg-color--light); }
+@media print { .progress-backup { display: none; } }

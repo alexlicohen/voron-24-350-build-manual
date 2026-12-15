@@ -2129,7 +2129,7 @@
        "Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit."
       ]
      ],
-     "text": "Step 00.25 → Step 00.7 · ~20 min · leave-state: the kit tools are laid out and the handles are bagged for Ch 11. Nothing is open to dust. Lesson 2 empties the fastener bags into the trays."
+     "text": "Lesson 1 — Name the fasteners · Step 00.25 → Step 00.7 · ~20 min · leave-state: the kit tools are laid out and the handles are bagged for Ch 11. Nothing is open to dust. Lesson 2 empties the fastener bags into the trays."
     },
     {
      "id": "00-before-you-start#2",
@@ -2153,7 +2153,7 @@
        "Reads each bag's label aloud and points to the compartment with the same label."
       ]
      ],
-     "text": "Step 00.12 · ~25 min · leave-state: the fastener bags are emptied into trays A–C and the trays are stacked. Lesson 3 is reading: it needs the manual, the drivers and a notebook."
+     "text": "Lesson 2 — Sort the kit into the trays · Step 00.12 · ~25 min · leave-state: the fastener bags are emptied into trays A–C and the trays are stacked. Lesson 3 is reading: it needs the manual, the drivers and a notebook."
     }
    ]
   },
@@ -2188,7 +2188,7 @@
        "Rules the log columns and writes in each number you call out."
       ]
      ],
-     "text": "Step 00.27 → Step 00.30 · ~20 min · leave-state: the drivers are out and the measurement log is started. Nothing physical is in progress. Lesson 4 soaks the rails; have the IPA, gloves and masking tape on the bench before a rail leaves its bag."
+     "text": "Lesson 3 — Read the drawings · Step 00.27 → Step 00.30 · ~20 min · leave-state: the drivers are out and the measurement log is started. Nothing physical is in progress. Lesson 4 soaks the rails; have the IPA, gloves and masking tape on the bench before a rail leaves its bag."
     },
     {
      "id": "00-before-you-start#4",
@@ -2213,7 +2213,7 @@
        "Holds the rail flat on the bench while you tape the carriage and the end stops."
       ]
      ],
-     "text": "Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a real wait: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in. Build the frame, Ch 01, while they dry; the grease is Lesson 5."
+     "text": "Lesson 4 — Soak the rails · Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a real wait: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in. Build the frame, Ch 01, while they dry; the grease is Lesson 5."
     }
    ]
   },
@@ -2253,7 +2253,7 @@
        "Sorts the extrusions into piles by length and counts each pile aloud."
       ]
      ],
-     "text": "Step 01.1 → Step 01.5 · ~40 min · leave-state: extrusions sorted and labelled, ends checked, 16 screws started in eight A extrusions, one practice joint tried and taken apart. Nothing is assembled. The next session takes about 65 min and cannot be stopped halfway, so start it when you have the time."
+     "text": "Lesson 1 — The blind joint · Step 01.1 → Step 01.5 · ~40 min · leave-state: extrusions sorted and labelled, ends checked, 16 screws started in eight A extrusions, one practice joint tried and taken apart. Nothing is assembled. The next session takes about 65 min and cannot be stopped halfway, so start it when you have the time."
     },
     {
      "id": "01-frame#1",
@@ -2314,7 +2314,7 @@
        "Watches the bottom corners and calls out any that lifts as you press."
       ]
      ],
-     "text": "Step 01.6 → Step 01.15 · ~65 min · leave-state: the frame is assembled, square on all six sides, fully tightened, and sits on the stone without rocking. This is the first safe place to stop: never walk away between squaring and tightening. Leave the frame on the stone, covered."
+     "text": "Lesson 2 — What makes a box square · Step 01.6 → Step 01.15 · ~65 min · leave-state: the frame is assembled, square on all six sides, fully tightened, and sits on the stone without rocking. This is the first safe place to stop: never walk away between squaring and tightening. Leave the frame on the stone, covered."
     },
     {
      "id": "01-frame#2",
@@ -2341,7 +2341,7 @@
        "Holds the tape on the centreline mark and reads each 65 mm aloud."
       ]
      ],
-     "text": "Step 01.16 → Step 01.19 · ~35 min · leave-state: both bed extrusions are in, 65 mm either side of the centreline, all eight bracket screws tight. Do not move the frame off the stone yet: Step 01.20 checks it there once more."
+     "text": "Lesson 3 — Measuring from a centreline · Step 01.16 → Step 01.19 · ~35 min · leave-state: both bed extrusions are in, 65 mm either side of the centreline, all eight bracket screws tight. Do not move the frame off the stone yet: Step 01.20 checks it there once more."
     },
     {
      "id": "01-frame#3",
@@ -2376,7 +2376,7 @@
        "Hands over seals one at a time and ticks off each joint."
       ]
      ],
-     "text": "Step 01.20 → Step 01.23 · ~35 min · leave-state: final checks done, log filled in, every joint sealed. Go through Checkpoint 01, then the frame can come off the counter."
+     "text": "Lesson 4 — Measure again, then write it down · Step 01.20 → Step 01.23 · ~35 min · leave-state: final checks done, log filled in, every joint sealed. Go through Checkpoint 01, then the frame can come off the counter."
     }
    ]
   },
@@ -2415,7 +2415,7 @@
        "Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag."
       ]
      ],
-     "text": "Step 00.19 → Step 00.22 · ~40 min · leave-state: all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both guide sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged, never with a carriage half-packed."
+     "text": "Lesson 5 — Grease the rails · Step 00.19 → Step 00.22 · ~40 min · leave-state: all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both guide sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged, never with a carriage half-packed."
     },
     {
      "id": "00-before-you-start#6",
@@ -2437,7 +2437,7 @@
      "run": null,
      "leave_state": "Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next.",
      "helpers": [],
-     "text": "Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next."
+     "text": "Lesson 6 — Heat-set inserts · Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next."
     }
    ]
   },
@@ -2476,7 +2476,7 @@
        "Writes Z0 to Z3 on four tape flags and sticks one per corner."
       ]
      ],
-     "text": "Step 02.01 → Step 02.04 · ~40 min · leave-state: the printed parts are sorted into `a` and `b` piles and checked, the press temperature is confirmed on the first retainer insert, and all 36 heat-set inserts are in the four retainers and four main bodies. Park the press head and switch the press off. Nothing is assembled yet."
+     "text": "Lesson 1 — Mirror-image parts and heat-set inserts · Step 02.01 → Step 02.04 · ~40 min · leave-state: the printed parts are sorted into `a` and `b` piles and checked, the press temperature is confirmed on the first retainer insert, and all 36 heat-set inserts are in the four retainers and four main bodies. Park the press head and switch the press off. Nothing is assembled yet."
     },
     {
      "id": "02-z-drives#1",
@@ -2503,7 +2503,7 @@
        "Runs each carriage end to end over the bench and says smooth or notchy."
       ]
      ],
-     "text": "Step 02.05 → Step 02.08 · ~25 min · leave-state: the first Z rail is centred, tightened from the centre outward, smooth over its whole length, and its carriage is taped. A rail is a complete unit: stop only with one finished, never with half its screws started."
+     "text": "Lesson 2 — Tightening from the centre · Step 02.05 → Step 02.08 · ~25 min · leave-state: the first Z rail is centred, tightened from the centre outward, smooth over its whole length, and its carriage is taped. A rail is a complete unit: stop only with one finished, never with half its screws started."
     },
     {
      "id": "02-z-drives#2",
@@ -2528,7 +2528,7 @@
        "Tape-marks holes 2, 4 and on to 18 on each rail before its screws go in."
       ]
      ],
-     "text": "Step 02.09 → Step 02.10 · ~35 min · leave-state: all four Z rails are on, facing each other, with the same ~3 mm bottom gap and hole pattern, and every carriage is taped or stoppered. The frame is still the right way up. Do not turn it over until the carriages are secured."
+     "text": "Lesson 3 — Same job, same way, four times · Step 02.09 → Step 02.10 · ~35 min · leave-state: all four Z rails are on, facing each other, with the same ~3 mm bottom gap and hole pattern, and every carriage is taped or stoppered. The frame is still the right way up. Do not turn it over until the carriages are secured."
     },
     {
      "id": "02-z-drives#3",
@@ -2569,7 +2569,7 @@
        "Writes FRONT on the tape strip and sticks it on the front bottom extrusion."
       ]
      ],
-     "text": "Step 02.11 → Step 02.16 · ~30 min · leave-state: the printer is upside down and steady, the deck panel is in with its notch at the back and held by eight clips of the measured thickness, the four M5 T-nuts sit under the deck holes, and the FRONT tape is on. Leave the deck unscrewed: its four screws belong to Ch 09 Step 09.5."
+     "text": "Lesson 4 — When sources disagree, measure · Step 02.11 → Step 02.16 · ~30 min · leave-state: the printer is upside down and steady, the deck panel is in with its notch at the back and held by eight clips of the measured thickness, the four M5 T-nuts sit under the deck holes, and the FRONT tape is on. Leave the deck unscrewed: its four screws belong to Ch 09 Step 09.5."
     },
     {
      "id": "02-z-drives#4",
@@ -2601,7 +2601,7 @@
        "Reads the caliper aloud on each of the four shafts: 33 mm."
       ]
      ],
-     "text": "Step 02.17 → Step 02.21 · ~35 min · leave-state: four complete shaft assemblies: 20T pulleys at 33 mm, bearings and precision spacers stacked, 80T pulleys threadlocked, and the 188 mm belt loops hung on. The bearings are only slid onto the shaft, so nothing is half-done. Do not start Step 02.22 until you can close a drive in one sitting."
+     "text": "Lesson 5 — How a set screw grips a shaft · Step 02.17 → Step 02.21 · ~35 min · leave-state: four complete shaft assemblies: 20T pulleys at 33 mm, bearings and precision spacers stacked, 80T pulleys threadlocked, and the 188 mm belt loops hung on. The bearings are only slid onto the shaft, so nothing is half-done. Do not start Step 02.22 until you can close a drive in one sitting."
     },
     {
      "id": "02-z-drives#5",
@@ -2629,7 +2629,7 @@
        "Holds the drive beside the page and names any difference from the section view."
       ]
      ],
-     "text": "Step 02.22 → Step 02.26 · ~35 min · leave-state: all four drives are closed: shafts seated, each closed on six M3×40, blue baseplates on with their trapped M5 nuts, belt loops inside and free. Each drive takes about 9 minutes, so if you stop earlier, stop with a drive fully closed and its baseplate on, never with a drive half-closed."
+     "text": "Lesson 6 — Check before you close it up · Step 02.22 → Step 02.26 · ~35 min · leave-state: all four drives are closed: shafts seated, each closed on six M3×40, blue baseplates on with their trapped M5 nuts, belt loops inside and free. Each drive takes about 9 minutes, so if you stop earlier, stop with a drive fully closed and its baseplate on, never with a drive half-closed."
     },
     {
      "id": "02-z-drives#6",
@@ -2654,7 +2654,7 @@
        "Counts each pulley's teeth to 16 and reads the 10.7 mm cross-check aloud."
       ]
      ],
-     "text": "Step 02.27 → Step 02.28 · ~25 min · leave-state: four Z motors carry their 16T pulleys at 10.7 mm and are screwed to their `a` and `b` mounts with the cable exits matched. Get every leftover 16T pulley off the bench before you walk away, and leave each motor cable marked a or b."
+     "text": "Lesson 7 — Gearing and tooth counts · Step 02.27 → Step 02.28 · ~25 min · leave-state: four Z motors carry their 16T pulleys at 10.7 mm and are screwed to their `a` and `b` mounts with the cable exits matched. Get every leftover 16T pulley off the bench before you walk away, and leave each motor cable marked a or b."
     },
     {
      "id": "02-z-drives#7",
@@ -2686,7 +2686,7 @@
        "Holds the rubber foot square on the baseplate while you drive its screw."
       ]
      ],
-     "text": "Step 02.29 → Step 02.37 · ~30 min · leave-state: the Z0 corner is complete: drive body on its two M5×40, motor slid in, cam closed, both M5×10 tight, rubber foot on, and the p.46 check passed. One corner is a complete unit, and this is the natural place to stop."
+     "text": "Lesson 8 — Fixed side, moving side · Step 02.29 → Step 02.37 · ~30 min · leave-state: the Z0 corner is complete: drive body on its two M5×40, motor slid in, cam closed, both M5×10 tight, rubber foot on, and the p.46 check passed. One corner is a complete unit, and this is the natural place to stop."
     },
     {
      "id": "02-z-drives#8",
@@ -2710,7 +2710,7 @@
        "Writes Z0 to Z3 on the motor cable labels by physical corner."
       ]
      ],
-     "text": "Step 02.38 · ~55 min · leave-state: Z1, Z2 and Z3 are built and fitted the same way. Stop after any corner whose four M5 screws are tight, cam closed and foot fitted, never with a cam open and the motor free to slide. All four cables are labelled Z0–Z3 by the corner they are in, and the printer is back upright on its feet."
+     "text": "Lesson 9 — Copying a finished corner · Step 02.38 · ~55 min · leave-state: Z1, Z2 and Z3 are built and fitted the same way. Stop after any corner whose four M5 screws are tight, cam closed and foot fitted, never with a cam open and the motor free to slide. All four cables are labelled Z0–Z3 by the corner they are in, and the printer is back upright on its feet."
     },
     {
      "id": "02-z-drives#9",
@@ -2730,7 +2730,7 @@
      "run": null,
      "leave_state": "four idler cages are built, with their trapped M3 nuts and 20T idlers on M5×30 axles, and the slider screws are left a couple of turns short of tight on purpose. Nothing is on the frame yet.",
      "helpers": [],
-     "text": "Step 02.39 → Step 02.40 · ~20 min · leave-state: four idler cages are built, with their trapped M3 nuts and 20T idlers on M5×30 axles, and the slider screws are left a couple of turns short of tight on purpose. Nothing is on the frame yet."
+     "text": "Lesson 10 — What an idler does · Step 02.39 → Step 02.40 · ~20 min · leave-state: four idler cages are built, with their trapped M3 nuts and 20T idlers on M5×30 axles, and the slider screws are left a couple of turns short of tight on purpose. Nothing is on the frame yet."
     },
     {
      "id": "02-z-drives#10",
@@ -2761,7 +2761,7 @@
        "Ticks the checkpoint list while you point at each item on the machine."
       ]
      ],
-     "text": "Step 02.41 → Step 02.44 · ~25 min · leave-state: all four Z idlers are on, each lined up with the drive below it, all eight M5×30 tight, and the printer is upright on its feet. Work through Checkpoint 02 before the gantry starts hiding this."
+     "text": "Lesson 11 — Keeping a belt in one plane · Step 02.41 → Step 02.44 · ~25 min · leave-state: all four Z idlers are on, each lined up with the drive below it, all eight M5×30 tight, and the printer is upright on its feet. Work through Checkpoint 02 before the gantry starts hiding this."
     }
    ]
   },
@@ -2802,7 +2802,7 @@
        "Counts the pad screws aloud and points out any lifted corner."
       ]
      ],
-     "text": "Step 03.1 → Step 03.6 · ~30 min · leave-state: the plate is unpacked, you know its top from its bottom, the film is off, and the factory-fitted heater, thermal fuse and earth screw are inspected and left alone. The magnet is still in its liner. Do not start Step 03.9 until you can do 03.8 to 03.10 in one go: you get only one try at sticking the magnet down."
+     "text": "Lesson 1 — Inspecting what the factory fitted · Step 03.1 → Step 03.6 · ~30 min · leave-state: the plate is unpacked, you know its top from its bottom, the film is off, and the factory-fitted heater, thermal fuse and earth screw are inspected and left alone. The magnet is still in its liner. Do not start Step 03.9 until you can do 03.8 to 03.10 in one go: you get only one try at sticking the magnet down."
     },
     {
      "id": "03-build-plate#1",
@@ -2833,7 +2833,7 @@
        "Holds the plate flat on the towel and checks afterwards for missed patches."
       ]
      ],
-     "text": "Step 03.7 → Step 03.10 · ~30 min · leave-state: the top face is clean, the magnet is stuck down with no bubbles, and all four screw holes are cut clear through it and tested with an M3×20 and the hex key. The magnet is fully stuck, so nothing is half done. Lay the plate flat, magnet up, and cover it."
+     "text": "Lesson 2 — Jobs you get one try at · Step 03.7 → Step 03.10 · ~30 min · leave-state: the top face is clean, the magnet is stuck down with no bubbles, and all four screw holes are cut clear through it and tested with an M3×20 and the hex key. The magnet is fully stuck, so nothing is half done. Lay the plate flat, magnet up, and cover it."
     },
     {
      "id": "03-build-plate#2",
@@ -2871,7 +2871,7 @@
        "Reads the rule at each corner and calls the number back to you."
       ]
      ],
-     "text": "Step 03.11 → Step 03.17 · ~40 min · leave-state: the plate sits on its four thumb-nut spacers, 38 mm behind the frame's front edge and centred, with one screw tight and three loose on purpose and its cables loose above the deck. Four T-nuts wait in the inner slots for Ch 09. The plate is fastened and stable, so this is the natural place to stop. Do not tighten the other three screws."
+     "text": "Lesson 3 — Letting a hot plate grow · Step 03.11 → Step 03.17 · ~40 min · leave-state: the plate sits on its four thumb-nut spacers, 38 mm behind the frame's front edge and centred, with one screw tight and three loose on purpose and its cables loose above the deck. Four T-nuts wait in the inner slots for Ch 09. The plate is fastened and stable, so this is the natural place to stop. Do not tighten the other three screws."
     },
     {
      "id": "03-build-plate#3",
@@ -2897,7 +2897,7 @@
        "Reads the caliper at each corner and writes the four gaps down."
       ]
      ],
-     "text": "Step 03.18 → Step 03.20 · ~20 min · leave-state: the four corner gaps are checked, the plate's leads lie loose above the deck with nothing tied or connected, and the flex plate has been tried, taken off, and the bed covered with cardboard. Work through Checkpoint 03; the cover stays on for the next six chapters."
+     "text": "Lesson 4 — Equal gaps and slack leads · Step 03.18 → Step 03.20 · ~20 min · leave-state: the four corner gaps are checked, the plate's leads lie loose above the deck with nothing tied or connected, and the flex plate has been tried, taken off, and the bed covered with cardboard. Work through Checkpoint 03; the cover stays on for the next six chapters."
     }
    ]
   },
@@ -2937,7 +2937,7 @@
        "Writes each destination in marker as you call it out, then reads the caliper on both lower frames."
       ]
      ],
-     "text": "Step 04.1 → Step 04.5 · ~30 min · leave-state: the bench is split into four labelled kits and every part has its corner written on it in marker. The two inserts are in `a_drive_frame_upper`, one is in each tension arm, and both M5 nuts are seated. Switch off and unplug the insert press, and the iron if you used it. Nothing is stacked yet."
+     "text": "Lesson 1 — Telling twins apart · Step 04.1 → Step 04.5 · ~30 min · leave-state: the bench is split into four labelled kits and every part has its corner written on it in marker. The two inserts are in `a_drive_frame_upper`, one is in each tension arm, and both M5 nuts are seated. Switch off and unplug the insert press, and the iron if you used it. Nothing is stacked yet."
     },
     {
      "id": "04-ab-drives#1",
@@ -2971,7 +2971,7 @@
        "Points to each circled feature on the page while you find it on the idler."
       ]
      ],
-     "text": "Step 04.6 → Step 04.12 · ~40 min · leave-state: the A (front right) idler is complete and checked against p.68: bearings flange-out, the M5×40 axle in from the top and seated in the arm's nut, and the M3×40 tensioner with its washer snug. An idler is a self-contained unit; never stop with the temporary screw pulled out and the stack unsupported."
+     "text": "Lesson 2 — A groove made of bearings · Step 04.6 → Step 04.12 · ~40 min · leave-state: the A (front right) idler is complete and checked against p.68: bearings flange-out, the M5×40 axle in from the top and seated in the arm's nut, and the M3×40 tensioner with its washer snug. An idler is a self-contained unit; never stop with the temporary screw pulled out and the stack unsupported."
     },
     {
      "id": "04-ab-drives#2",
@@ -3005,7 +3005,7 @@
        "Points to each circled feature on the page while you find it on the idler."
       ]
      ],
-     "text": "Step 04.13 → Step 04.19 · ~35 min · leave-state: the B (front left) idler is complete and checked against p.72, and the two idlers sit side by side with visibly different bearing heights. Both are in their trays. Nothing is open."
+     "text": "Lesson 3 — Two belts on two levels · Step 04.13 → Step 04.19 · ~35 min · leave-state: the B (front left) idler is complete and checked against p.72, and the two idlers sit side by side with visibly different bearing heights. Both are in their trays. Nothing is open."
     },
     {
      "id": "04-ab-drives#3",
@@ -3032,7 +3032,7 @@
        "Reads the eight-item stack order aloud and hands you each part in turn."
       ]
      ],
-     "text": "Step 04.20 → Step 04.23 · ~25 min · leave-state: the A drive frames are closed snug over both bearing stacks; the motor and pulley are not fitted yet. Put the closed frame in the A DRIVE tray; never stop with a stack loaded and the lower frame off."
+     "text": "Lesson 4 — Screwing into plastic · Step 04.20 → Step 04.23 · ~25 min · leave-state: the A drive frames are closed snug over both bearing stacks; the motor and pulley are not fitted yet. Put the closed frame in the A DRIVE tray; never stop with a stack loaded and the lower frame off."
     },
     {
      "id": "04-ab-drives#4",
@@ -3064,7 +3064,7 @@
        "Sights along the belt at eye level and says if it tilts."
       ]
      ],
-     "text": "Step 04.24 → Step 04.28 · ~25 min · leave-state: the A drive is finished: a 2-bearing near post, a 4-bearing far post, frames closed snug, the pulley at 16.5 mm hub-down and threadlocked, the motor in with three M3×30 and its cable exit inboard, and the belt path checked straight. It is labelled A: REAR RIGHT. This is the natural stop; do not leave a bearing stack loaded with the lower frame off."
+     "text": "Lesson 5 — Jig first, caliper second · Step 04.24 → Step 04.28 · ~25 min · leave-state: the A drive is finished: a 2-bearing near post, a 4-bearing far post, frames closed snug, the pulley at 16.5 mm hub-down and threadlocked, the motor in with three M3×30 and its cable exit inboard, and the belt path checked straight. It is labelled A: REAR RIGHT. This is the natural stop; do not leave a bearing stack loaded with the lower frame off."
     },
     {
      "id": "04-ab-drives#5",
@@ -3108,7 +3108,7 @@
        "Sights along the belt at eye level and says if it tilts."
       ]
      ],
-     "text": "Step 04.29 → Step 04.37 · ~45 min · leave-state: the B drive is finished and labelled B: REAR LEFT, its pulley at 6.5 mm hub-up, and the two cable exits face each other when the drives are held in their build positions."
+     "text": "Lesson 6 — The rule, not the picture · Step 04.29 → Step 04.37 · ~45 min · leave-state: the B drive is finished and labelled B: REAR LEFT, its pulley at 6.5 mm hub-up, and the two cable exits face each other when the drives are held in their build positions."
     },
     {
      "id": "04-ab-drives#6",
@@ -3132,7 +3132,7 @@
        "Writes each corner on its bag and seals all four."
       ]
      ],
-     "text": "Step 04.38 · ~15 min · leave-state: all four assemblies are bagged and labelled with their corners, and nothing is left over on the bench. Work through Checkpoint 04 before Ch 05."
+     "text": "Lesson 7 — Counting is a check · Step 04.38 · ~15 min · leave-state: all four assemblies are bagged and labelled with their corners, and nothing is left over on the bench. Work through Checkpoint 04 before Ch 05."
     }
    ]
   },
@@ -3171,7 +3171,7 @@
        "Counts the T-nuts and bolts into their piles and checks them against the list."
       ]
      ],
-     "text": "Step 05.1 → Step 05.4 · ~25 min · leave-state: bench cleared, sub-assemblies laid out left and right, T-nuts test-rolled and counted into trays. Nothing is assembled yet. Cover the trays so nothing gets swept off."
+     "text": "Lesson 1 — Know every part by name · Step 05.1 → Step 05.4 · ~25 min · leave-state: bench cleared, sub-assemblies laid out left and right, T-nuts test-rolled and counted into trays. Nothing is assembled yet. Cover the trays so nothing gets swept off."
     },
     {
      "id": "05-gantry#1",
@@ -3194,7 +3194,7 @@
      "run": null,
      "leave_state": "E extrusion screwed to both drive units, all eight M5×10 snug, none torqued. Lay the assembly flat, motors down. Do not start a Y rail: a rail must be centred and screwed down in one sitting.",
      "helpers": [],
-     "text": "Step 05.5 → Step 05.9 · ~30 min · leave-state: E extrusion screwed to both drive units, all eight M5×10 snug, none torqued. Lay the assembly flat, motors down. Do not start a Y rail: a rail must be centred and screwed down in one sitting."
+     "text": "Lesson 2 — Partners, not copies · Step 05.5 → Step 05.9 · ~30 min · leave-state: E extrusion screwed to both drive units, all eight M5×10 snug, none torqued. Lay the assembly flat, motors down. Do not start a Y rail: a rail must be centred and screwed down in one sitting."
     },
     {
      "id": "05-gantry#2",
@@ -3224,7 +3224,7 @@
        "Holds both rail jigs steady on the extrusion while you start holes 2 and 19."
       ]
      ],
-     "text": "Step 05.10 → Step 05.12 · ~30 min · leave-state: first Y rail centred, all its M3×8 screwed down, carriage still on. Tape or stop the carriage before you walk away."
+     "text": "Lesson 3 — Fixing a rail flat and centred · Step 05.10 → Step 05.12 · ~30 min · leave-state: first Y rail centred, all its M3×8 screwed down, carriage still on. Tape or stop the carriage before you walk away."
     },
     {
      "id": "05-gantry#3",
@@ -3250,7 +3250,7 @@
        "Checks every extrusion end: two M5 on top, one M5 and one M3 in the rail slot."
       ]
      ],
-     "text": "Step 05.13 → Step 05.15 · ~30 min · leave-state: both Y rails down and tightened, end M5 and M3 T-nuts loaded, both carriages trapped. Do not start a backer now: begin one only when you can finish it."
+     "text": "Lesson 4 — Load it before you close it · Step 05.13 → Step 05.15 · ~30 min · leave-state: both Y rails down and tightened, end M5 and M3 T-nuts loaded, both carriages trapped. Do not start a backer now: begin one only when you can finish it."
     },
     {
      "id": "05-gantry#4",
@@ -3280,7 +3280,7 @@
        "Holds the backer flat on the extrusion while you start every screw."
       ]
      ],
-     "text": "Step 05.16 → Step 05.18 · ~35 min · leave-state: both titanium Y backers screwed down flat on the face opposite the rail. Before you stop, check that no screw head has been chewed by a slipping driver."
+     "text": "Lesson 5 — Why two metals bend a beam · Step 05.16 → Step 05.18 · ~35 min · leave-state: both titanium Y backers screwed down flat on the face opposite the rail. Before you stop, check that no screw head has been chewed by a slipping driver."
     },
     {
      "id": "05-gantry#5",
@@ -3309,7 +3309,7 @@
        "Reads the rule at the idler end while you read it at the drives."
       ]
      ],
-     "text": "Step 05.19 → Step 05.24 · ~40 min · leave-state: front idlers fitted and both Y axes screwed to the drives, gantry frame checked and deliberately left slightly loose. Do not tighten anything further, and do not start an XY joint: each joint is a bearing stack you must finish in one go."
+     "text": "Lesson 6 — Snug now, square later · Step 05.19 → Step 05.24 · ~40 min · leave-state: front idlers fitted and both Y axes screwed to the drives, gantry frame checked and deliberately left slightly loose. Do not tighten anything further, and do not start an XY joint: each joint is a bearing stack you must finish in one go."
     },
     {
      "id": "05-gantry#6",
@@ -3332,7 +3332,7 @@
      "run": null,
      "leave_state": "right XY joint fully built and screwed together, its 20T idler fitted and spinning. Leave the left joint's parts bagged; do not part-build it.",
      "helpers": [],
-     "text": "Step 05.25 → Step 05.29 · ~25 min · leave-state: right XY joint fully built and screwed together, its 20T idler fitted and spinning. Leave the left joint's parts bagged; do not part-build it."
+     "text": "Lesson 7 — Building a bearing stack · Step 05.25 → Step 05.29 · ~25 min · leave-state: right XY joint fully built and screwed together, its 20T idler fitted and spinning. Leave the left joint's parts bagged; do not part-build it."
     },
     {
      "id": "05-gantry#7",
@@ -3352,7 +3352,7 @@
      "run": null,
      "leave_state": "both XY joints built, screwed together and fitted with their idlers, sitting loose on the bench. Do not slide them onto the X extrusion yet.",
      "helpers": [],
-     "text": "Step 05.30 → Step 05.31 · ~20 min · leave-state: both XY joints built, screwed together and fitted with their idlers, sitting loose on the bench. Do not slide them onto the X extrusion yet."
+     "text": "Lesson 8 — One feature apart · Step 05.30 → Step 05.31 · ~20 min · leave-state: both XY joints built, screwed together and fitted with their idlers, sitting loose on the bench. Do not slide them onto the X extrusion yet."
     },
     {
      "id": "05-gantry#8",
@@ -3374,7 +3374,7 @@
      "run": null,
      "leave_state": "MGN12 rail centred and screwed down on the X extrusion, titanium X backer on the rear face, cable-chain clearance checked. Carriage taped so it cannot run off.",
      "helpers": [],
-     "text": "Step 05.32 → Step 05.35 · ~35 min · leave-state: MGN12 rail centred and screwed down on the X extrusion, titanium X backer on the rear face, cable-chain clearance checked. Carriage taped so it cannot run off."
+     "text": "Lesson 9 — When a rule stops applying · Step 05.32 → Step 05.35 · ~35 min · leave-state: MGN12 rail centred and screwed down on the X extrusion, titanium X backer on the rear face, cable-chain clearance checked. Carriage taped so it cannot run off."
     },
     {
      "id": "05-gantry#9",
@@ -3406,7 +3406,7 @@
        "Spins each bearing stack and idler and calls out any that drags."
       ]
      ],
-     "text": "Step 05.36 → Step 05.40 · ~35 min · leave-state: both XY joints screwed to the X extrusion top and bottom, cable bridge on, assembly checked against p.105. Still motors down, the way it runs. The flip is the next step: do not try it alone."
+     "text": "Lesson 10 — Lining up belt corners · Step 05.36 → Step 05.40 · ~35 min · leave-state: both XY joints screwed to the X extrusion top and bottom, cable bridge on, assembly checked against p.105. Still motors down, the way it runs. The flip is the next step: do not try it alone."
     },
     {
      "id": "05-gantry#10",
@@ -3446,7 +3446,7 @@
        "Pushes the X axis slowly end to end and reports any rough spot."
       ]
      ],
-     "text": "Step 05.41 → Step 05.44 · ~40 min · leave-state: gantry upside down (motors up), X axis in and screwed to both Y carriages, endstop pod on the right joint, running end to end without binding. It stays upside down into Ch 06. The belts are still bagged and the XY joint screws only lightly tightened: leave both alone."
+     "text": "Lesson 11 — Testing a mechanism by feel · Step 05.41 → Step 05.44 · ~40 min · leave-state: gantry upside down (motors up), X axis in and screwed to both Y carriages, endstop pod on the right joint, running end to end without binding. It stays upside down into Ch 06. The belts are still bagged and the XY joint screws only lightly tightened: leave both alone."
     },
     {
      "id": "05-gantry#11",
@@ -3477,7 +3477,7 @@
        "Writes each gantry measurement into the log as you call it out."
       ]
      ],
-     "text": "Step 05.45 → Step 05.48 · ~25 min · leave-state: gantry complete and still upside down (motors up), measurements written down, Ch 06 and Ch 07 parts bagged and labelled. Do not tension belts and do not square the gantry: both belong to Ch 06 and Ch 07, and both would be undone."
+     "text": "Lesson 12 — Knowing where to stop · Step 05.45 → Step 05.48 · ~25 min · leave-state: gantry complete and still upside down (motors up), measurements written down, Ch 06 and Ch 07 parts bagged and labelled. Do not tension belts and do not square the gantry: both belong to Ch 06 and Ch 07, and both would be undone."
     }
    ]
   },
@@ -3507,7 +3507,7 @@
      "run": null,
      "leave_state": "M5 nuts are seated in all four Z bearing blocks, and four Z belts are cut to length and labelled by corner. Do not start clipping in a belt end: each corner is one continuous clip-and-clamp job.",
      "helpers": [],
-     "text": "Step 06.1 → Step 06.4 · ~30 min · leave-state: M5 nuts are seated in all four Z bearing blocks, and four Z belts are cut to length and labelled by corner. Do not start clipping in a belt end: each corner is one continuous clip-and-clamp job."
+     "text": "Lesson 1 — Name the parts of a corner · Step 06.1 → Step 06.4 · ~30 min · leave-state: M5 nuts are seated in all four Z bearing blocks, and four Z belts are cut to length and labelled by corner. Do not start clipping in a belt end: each corner is one continuous clip-and-clamp job."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#1",
@@ -3529,7 +3529,7 @@
      "run": null,
      "leave_state": "all four first belt ends are clamped under their gantry corners, with the Z bearing blocks on. The gantry is still on the bench with its belts hanging free: coil and tape each tail so nothing gets stepped on.",
      "helpers": [],
-     "text": "Step 06.5 → Step 06.8 · ~40 min · leave-state: all four first belt ends are clamped under their gantry corners, with the Z bearing blocks on. The gantry is still on the bench with its belts hanging free: coil and tape each tail so nothing gets stepped on."
+     "text": "Lesson 2 — How a clamp holds a belt · Step 06.5 → Step 06.8 · ~40 min · leave-state: all four first belt ends are clamped under their gantry corners, with the Z bearing blocks on. The gantry is still on the bench with its belts hanging free: coil and tape each tail so nothing gets stepped on."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#2",
@@ -3554,7 +3554,7 @@
        "Reads the rule at all four corners and calls out any joint that sits higher."
       ]
      ],
-     "text": "Step 06.9 → Step 06.10 · ~25 min · leave-state: four lower Z joints are on the Z carriages and parked at a matched height. Do not try the gantry lift until your second person is there: the next segment is one unbroken two-person move."
+     "text": "Lesson 3 — Four corners at one height · Step 06.9 → Step 06.10 · ~25 min · leave-state: four lower Z joints are on the Z carriages and parked at a matched height. Do not try the gantry lift until your second person is there: the next segment is one unbroken two-person move."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#3",
@@ -3590,7 +3590,7 @@
        "Lowers the other side in step with you and lets go only when you say so."
       ]
      ],
-     "text": "Step 06.11 → Step 06.15 · ~45 min · leave-state: the gantry is lifted into the frame and screwed to all four Z joints, which still move freely. This segment could not be broken up (two-person lift). The Z belts are not routed yet; leave the idlers alone."
+     "text": "Lesson 4 — A planned two-person lift · Step 06.11 → Step 06.15 · ~45 min · leave-state: the gantry is lifted into the frame and screwed to all four Z joints, which still move freely. This segment could not be broken up (two-person lift). The Z belts are not routed yet; leave the idlers alone."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#4",
@@ -3623,7 +3623,7 @@
        "Pulls the belt tail tight and holds it while you tighten both M5×16 bolts."
       ]
      ],
-     "text": "Step 06.16 → Step 06.21 · ~40 min · leave-state: all four Z idlers are extended, the top clamps loosened, and the first Z belt is routed, clamped at both ends, trimmed and tied. Never stop with a belt half routed: finish the corner you are on."
+     "text": "Lesson 5 — Routing a belt loop · Step 06.16 → Step 06.21 · ~40 min · leave-state: all four Z idlers are extended, the top clamps loosened, and the first Z belt is routed, clamped at both ends, trimmed and tied. Never stop with a belt half routed: finish the corner you are on."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#5",
@@ -3642,7 +3642,7 @@
      "run": null,
      "leave_state": "all four Z belts are routed, clamped, trimmed and tied. The belts are about even by hand but not tensioned; do not touch the A/B front-idler tension screws, which are Ch 07's.",
      "helpers": [],
-     "text": "Step 06.22 · ~30 min · leave-state: all four Z belts are routed, clamped, trimmed and tied. The belts are about even by hand but not tensioned; do not touch the A/B front-idler tension screws, which are Ch 07's."
+     "text": "Lesson 6 — Same order, every corner · Step 06.22 · ~30 min · leave-state: all four Z belts are routed, clamped, trimmed and tied. The belts are about even by hand but not tensioned; do not touch the A/B front-idler tension screws, which are Ch 07's."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#6",
@@ -3672,7 +3672,7 @@
        "Watches the corner you turn and says whether it rises smoothly, with no slip."
       ]
      ],
-     "text": "Step 06.23 → Step 06.25 · ~35 min · leave-state: the gantry is squared against the A/B drives, the X axis is locked, the gantry is released, and everything moves freely by hand. Leave the machine powered off."
+     "text": "Lesson 7 — Rough now, measured later · Step 06.23 → Step 06.25 · ~35 min · leave-state: the gantry is squared against the A/B drives, the X axis is locked, the gantry is released, and everything moves freely by hand. Leave the machine powered off."
     },
     {
      "id": "06-z-axis-and-gantry-squaring#7",
@@ -3691,7 +3691,7 @@
      "run": null,
      "leave_state": "the Z axis is mechanically complete and logged. Stop here and go to Ch 07: Part B below cannot start until Ch 13 sends you to it at Step 13.34.",
      "helpers": [],
-     "text": "Step 06.26 · ~15 min · leave-state: the Z axis is mechanically complete and logged. Stop here and go to Ch 07: Part B below cannot start until Ch 13 sends you to it at Step 13.34."
+     "text": "Lesson 8 — Bag it for later · Step 06.26 · ~15 min · leave-state: the Z axis is mechanically complete and logged. Stop here and go to Ch 07: Part B below cannot start until Ch 13 sends you to it at Step 13.34."
     }
    ]
   },
@@ -3727,7 +3727,7 @@
        "Counts the four turns aloud on each tensioner so both idlers get the same number."
       ]
      ],
-     "text": "Step 07.1 → Step 07.5 · ~25 min · leave-state: both belt paths traced against p.126–127, and both front-idler tensioners backed out and wound back in 4 turns each. Nothing is cut. Do not start cutting belt unless you can also thread it."
+     "text": "Lesson 1 — How CoreXY moves · Step 07.1 → Step 07.5 · ~25 min · leave-state: both belt paths traced against p.126–127, and both front-idler tensioners backed out and wound back in 4 turns each. Nothing is cut. Do not start cutting belt unless you can also thread it."
     },
     {
      "id": "07-ab-belts#1",
@@ -3748,7 +3748,7 @@
      "run": null,
      "leave_state": "heat-set inserts and M3 nuts in the carriage halves, stop screws set to 3 mm, both belts cut to matched length and marked A and B. Coil the two belts and bag them: the next segment is the one that cannot be broken.",
      "helpers": [],
-     "text": "Step 07.6 → Step 07.8 · ~30 min · leave-state: heat-set inserts and M3 nuts in the carriage halves, stop screws set to 3 mm, both belts cut to matched length and marked A and B. Coil the two belts and bag them: the next segment is the one that cannot be broken."
+     "text": "Lesson 2 — Match one part against the other · Step 07.6 → Step 07.8 · ~30 min · leave-state: heat-set inserts and M3 nuts in the carriage halves, stop screws set to 3 mm, both belts cut to matched length and marked A and B. Coil the two belts and bag them: the next segment is the one that cannot be broken."
     },
     {
      "id": "07-ab-belts#2",
@@ -3795,7 +3795,7 @@
        "Reads both tail lengths off the rule and says which belt sticks out further."
       ]
      ],
-     "text": "Step 07.9 → Step 07.28 · ~80 min · leave-state: the long one, with no safe stop inside it. Both belts are routed, both ends captured in the carriage, the tails equalised and the carriage screws tightened. Only stop here once the carriage is closed and both belts are held at both ends."
+     "text": "Lesson 3 — Teeth, backs and planes · Step 07.9 → Step 07.28 · ~80 min · leave-state: the long one, with no safe stop inside it. Both belts are routed, both ends captured in the carriage, the tails equalised and the carriage screws tightened. Only stop here once the carriage is closed and both belts are held at both ends."
     },
     {
      "id": "07-ab-belts#3",
@@ -3835,7 +3835,7 @@
        "Reads each belt's lowest peak aloud after every quarter turn you make."
       ]
      ],
-     "text": "Step 07.29 → Step 07.33 · ~30 min · leave-state: belt-rub check clean at all fourteen contacts, both belts reading ~110 Hz over a 150 mm span and equal to each other after moving the gantry. This tension is provisional, so do not chase the number further: Ch 06b releases it entirely and Ch 14 sets it for the last time."
+     "text": "Lesson 4 — Measuring tension by sound · Step 07.29 → Step 07.33 · ~30 min · leave-state: belt-rub check clean at all fourteen contacts, both belts reading ~110 Hz over a 150 mm span and equal to each other after moving the gantry. This tension is provisional, so do not chase the number further: Ch 06b releases it entirely and Ch 14 sets it for the last time."
     },
     {
      "id": "07-ab-belts#4",
@@ -3868,7 +3868,7 @@
        "Slides the X carriage slowly end to end while you watch the probe cable."
       ]
      ],
-     "text": "Step 07.34 → Step 07.39 · ~30 min · leave-state: inductive probe taped, fitted, set to height and its cable routed; endstop magnet correctly skipped; cable cover dry-fitted and bagged for Ch 10. The gantry is a working XY system. Do not tension further and do not square the gantry."
+     "text": "Lesson 5 — Fitting a sensor · Step 07.34 → Step 07.39 · ~30 min · leave-state: inductive probe taped, fitted, set to height and its cable routed; endstop magnet correctly skipped; cable cover dry-fitted and bagged for Ch 10. The gantry is a working XY system. Do not tension further and do not square the gantry."
     }
    ]
   },
@@ -3907,7 +3907,7 @@
        "Reads the moulded code on each printhead half aloud and sorts the prints into build order."
       ]
      ],
-     "text": "Step 08.1 → Step 08.8 · ~35 min · leave-state: all 17 heat-set inserts are in and cool, the printed parts are sorted in build order, and the carriage is checked. Nothing is assembled yet. Park the press head, switch it off and let the tip cool. Do not start the extruder with any insert still missing: from Step 08.12 on they are buried under a bearing and a gear train."
+     "text": "Lesson 1 — Metal threads in plastic · Step 08.1 → Step 08.8 · ~35 min · leave-state: all 17 heat-set inserts are in and cool, the printed parts are sorted in build order, and the carriage is checked. Nothing is assembled yet. Park the press head, switch it off and let the tip cool. Do not start the extruder with any insert still missing: from Step 08.12 on they are buried under a bearing and a gear train."
     },
     {
      "id": "08-toolhead#1",
@@ -3944,7 +3944,7 @@
        "Shines a torch down the filament path and says whether the filament meets the teeth."
       ]
      ],
-     "text": "Step 08.9 → Step 08.18 · ~30 min · leave-state: the drive train is closed between the main body and the motor plate, and threadlocker is curing on the drive-gear set screw if your gear has one. Do not loosen the set screw again or work the drive gear against a tight spot while the threadlocker sets. The motor is not on yet, so nothing is under load."
+     "text": "Lesson 2 — Bearings and a free-turning shaft · Step 08.9 → Step 08.18 · ~30 min · leave-state: the drive train is closed between the main body and the motor plate, and threadlocker is curing on the drive-gear set screw if your gear has one. Do not loosen the set screw again or work the drive gear against a tight spot while the threadlocker sets. The motor is not on yet, so nothing is under load."
     },
     {
      "id": "08-toolhead#2",
@@ -3970,7 +3970,7 @@
      "run": null,
      "leave_state": "the Clockwork 2.5 is a complete sub-assembly that holds itself together: mesh set, both motor screws tight, chain anchor fitted with both its screws. The tension arm's M3×25 is loose on purpose because it is a hinge pin. Do not tighten it to tidy the assembly up before you walk away.",
      "helpers": [],
-     "text": "Step 08.19 → Step 08.26 · ~25 min · leave-state: the Clockwork 2.5 is a complete sub-assembly that holds itself together: mesh set, both motor screws tight, chain anchor fitted with both its screws. The tension arm's M3×25 is loose on purpose because it is a hinge pin. Do not tighten it to tidy the assembly up before you walk away."
+     "text": "Lesson 3 — Clamp, pivot or wait · Step 08.19 → Step 08.26 · ~25 min · leave-state: the Clockwork 2.5 is a complete sub-assembly that holds itself together: mesh set, both motor screws tight, chain anchor fitted with both its screws. The tension arm's M3×25 is loose on purpose because it is a hinge pin. Do not tighten it to tidy the assembly up before you walk away."
     },
     {
      "id": "08-toolhead#3",
@@ -3999,7 +3999,7 @@
        "Checks that the four bolt heads stand at the same height and points at any that sits high."
       ]
      ],
-     "text": "Step 08.27 → Step 08.32 · ~20 min · leave-state: the tool cartridge is closed around the Revo, its four M3×8 are in, and the PTFE is cut to 11 mm. Bag it nozzle-up. Do not put a tool on the nozzle and do not stand the cartridge on its nozzle: both undo the hand-tight seat you just set."
+     "text": "Lesson 4 — How a hotend stays sealed · Step 08.27 → Step 08.32 · ~20 min · leave-state: the tool cartridge is closed around the Revo, its four M3×8 are in, and the PTFE is cut to 11 mm. Bag it nozzle-up. Do not put a tool on the nozzle and do not stand the cartridge on its nozzle: both undo the hand-tight seat you just set."
     },
     {
      "id": "08-toolhead#4",
@@ -4021,7 +4021,7 @@
      "run": null,
      "leave_state": "the hotend leads are terminated, the 5015 ears are trimmed and filed, and the three-LED chain is soldered and checked for continuity. Nothing is in the Stealthburner body yet. Switch the iron off and let it cool. Do not coil the chain tightly: the 120, 100 and 75 mm leads are cut to fit the printed channels, and kinking them loses that length.",
      "helpers": [],
-     "text": "Step 08.33 → Step 08.36 · ~25 min · leave-state: the hotend leads are terminated, the 5015 ears are trimmed and filed, and the three-LED chain is soldered and checked for continuity. Nothing is in the Stealthburner body yet. Switch the iron off and let it cool. Do not coil the chain tightly: the 120, 100 and 75 mm leads are cut to fit the printed channels, and kinking them loses that length."
+     "text": "Lesson 5 — Wire ends and a data chain · Step 08.33 → Step 08.36 · ~25 min · leave-state: the hotend leads are terminated, the 5015 ears are trimmed and filed, and the three-LED chain is soldered and checked for continuity. Nothing is in the Stealthburner body yet. Switch the iron off and let it cool. Do not coil the chain tightly: the 120, 100 and 75 mm leads are cut to fit the printed channels, and kinking them loses that length."
     },
     {
      "id": "08-toolhead#5",
@@ -4050,7 +4050,7 @@
        "Finds the airflow arrow on the fan frame and checks that it points into the body."
       ]
      ],
-     "text": "Step 08.37 → Step 08.42 · ~20 min · leave-state: the Stealthburner body is fully loaded: three LEDs seated, diffusers pushed forward, both fans in, the blower loose in its pocket until its screws go in at 08.44, and every wire leaving on the right. Rest it face-down on a soft cloth. Do not put weight on the diffuser faces, and spin the impellers with nothing but a finger."
+     "text": "Lesson 6 — Airflow and clear wires · Step 08.37 → Step 08.42 · ~20 min · leave-state: the Stealthburner body is fully loaded: three LEDs seated, diffusers pushed forward, both fans in, the blower loose in its pocket until its screws go in at 08.44, and every wire leaving on the right. Rest it face-down on a soft cloth. Do not put weight on the diffuser faces, and spin the impellers with nothing but a finger."
     },
     {
      "id": "08-toolhead#6",
@@ -4077,7 +4077,7 @@
        "Reads the meter aloud at each selector while you hold the probes."
       ]
      ],
-     "text": "Step 08.43 → Step 08.46 · ~20 min · leave-state: the Nitehawk-SB V2 and the fan adapter are mounted, both fan-voltage selectors are confirmed at 24 V, and the three PH2.0 fan and LED plugs are in. Do not mate the board-to-board header yet: that happens with the Stealthburner body at Step 08.62. Do not cut or bridge a voltage-selector pad."
+     "text": "Lesson 7 — Trust the meter, then the label · Step 08.43 → Step 08.46 · ~20 min · leave-state: the Nitehawk-SB V2 and the fan adapter are mounted, both fan-voltage selectors are confirmed at 24 V, and the three PH2.0 fan and LED plugs are in. Do not mate the board-to-board header yet: that happens with the Stealthburner body at Step 08.62. Do not cut or bridge a voltage-selector pad."
     },
     {
      "id": "08-toolhead#7",
@@ -4111,7 +4111,7 @@
        "Reads each port name from the table aloud while you find it on the board."
       ]
      ],
-     "text": "Step 08.47 → Step 08.53 · ~25 min · leave-state: the extruder motor and chamber thermistor are plugged in, the ground wire runs from the toolboard to the motor body, and the cable cover is set aside, still off. The heater, hotend thermistor and probe leads are not plugged in yet: they wait for the carriage. Nothing is powered and nothing is on the carriage. Do not plug the umbilical's far end into anything and do not power the printer to \"just check\": Checkpoint 08 and Ch 13 do that, in that order."
+     "text": "Lesson 8 — Reading a board port by port · Step 08.47 → Step 08.53 · ~25 min · leave-state: the extruder motor and chamber thermistor are plugged in, the ground wire runs from the toolboard to the motor body, and the cable cover is set aside, still off. The heater, hotend thermistor and probe leads are not plugged in yet: they wait for the carriage. Nothing is powered and nothing is on the carriage. Do not plug the umbilical's far end into anything and do not power the printer to \"just check\": Checkpoint 08 and Ch 13 do that, in that order."
     },
     {
      "id": "08-toolhead#8",
@@ -4137,7 +4137,7 @@
        "Reads the caliper aloud from the probe tip to the plastic; about 6 mm passes."
       ]
      ],
-     "text": "Step 08.54 → Step 08.56 · ~10 min · leave-state: the probe decision is recorded, the inductive probe from Ch 07 is confirmed on the carriage, and the nozzle-probe bag is still closed for Ch 09. The Klicky bag stays closed. Do not open either bag to \"get ahead\": the nozzle probe is built and mounted in Ch 09."
+     "text": "Lesson 9 — Two probes, two jobs · Step 08.54 → Step 08.56 · ~10 min · leave-state: the probe decision is recorded, the inductive probe from Ch 07 is confirmed on the carriage, and the nozzle-probe bag is still closed for Ch 09. The Klicky bag stays closed. Do not open either bag to \"get ahead\": the nozzle probe is built and mounted in Ch 09."
     },
     {
      "id": "08-toolhead#9",
@@ -4173,7 +4173,7 @@
        "Checks that one screw head shows through the cover, then labels the bag for Ch 09."
       ]
      ],
-     "text": "Step 08.57 → Step 08.65 · ~35 min · leave-state: the toolhead is on the carriage, the body is on with the board-to-board header mated, and the umbilical is parked on the chain anchor with one loose tie, its free end coiled and labelled. This is the end of the hands-on work in this chapter. Do not apply power: Checkpoint 08 below is a test on the cold bench, and it is the last cheap chance to find a toolhead fault."
+     "text": "Lesson 10 — Joining finished assemblies · Step 08.57 → Step 08.65 · ~35 min · leave-state: the toolhead is on the carriage, the body is on with the board-to-board header mated, and the umbilical is parked on the chain anchor with one loose tie, its free end coiled and labelled. This is the end of the hands-on work in this chapter. Do not apply power: Checkpoint 08 below is a test on the cold bench, and it is the last cheap chance to find a toolhead fault."
     }
    ]
   },
@@ -4201,7 +4201,7 @@
      "run": null,
      "leave_state": "the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit.",
      "helpers": [],
-     "text": "Step 12.2 → Step 12.3 · ~15 min · leave-state: the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit."
+     "text": "Lesson 1 — Writing a disk image · Step 12.2 → Step 12.3 · ~15 min · leave-state: the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit."
     },
     {
      "id": "12-software#1",
@@ -4223,7 +4223,7 @@
      "run": null,
      "leave_state": "MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed.",
      "helpers": [],
-     "text": "Step 12.1 → Step 12.6 · ~15 min · leave-state: MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed."
+     "text": "Lesson 2 — Settle the foundation first · Step 12.1 → Step 12.6 · ~15 min · leave-state: MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed."
     },
     {
      "id": "12-software#2",
@@ -4250,7 +4250,7 @@
        "Copies the version string into the build notes and reads it back, character by character."
       ]
      ],
-     "text": "Step 12.7 → Step 12.10 · ~20 min · leave-state: KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet."
+     "text": "Lesson 3 — Two halves that must match · Step 12.7 → Step 12.10 · ~20 min · leave-state: KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet."
     },
     {
      "id": "12-software#3",
@@ -4275,7 +4275,7 @@
      "run": null,
      "leave_state": "still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected.",
      "helpers": [],
-     "text": "Step 12.21 → Step 12.28 · ~25 min · leave-state: still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected."
+     "text": "Lesson 4 — How a config file switches things on · Step 12.21 → Step 12.28 · ~25 min · leave-state: still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected."
     },
     {
      "id": "12-software#4",
@@ -4297,7 +4297,7 @@
      "run": null,
      "leave_state": "probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered.",
      "helpers": [],
-     "text": "Step 12.29 → Step 12.32 · ~15 min · leave-state: probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered."
+     "text": "Lesson 5 — Describe the part you actually have · Step 12.29 → Step 12.32 · ~15 min · leave-state: probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered."
     },
     {
      "id": "12-software#5",
@@ -4319,7 +4319,7 @@
      "run": null,
      "leave_state": "Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2.",
      "helpers": [],
-     "text": "Step 12.33 → Step 12.36 · ~15 min · leave-state: Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2."
+     "text": "Lesson 6 — A refusal is a safety catch · Step 12.33 → Step 12.36 · ~15 min · leave-state: Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2."
     }
    ]
   },
@@ -4350,7 +4350,7 @@
      "run": null,
      "leave_state": "this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume.",
      "helpers": [],
-     "text": "Step 00a.1 → Step 00a.5 · ~30 min · leave-state: this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume."
+     "text": "Lesson 1 — Settle the mains decisions first · Step 00a.1 → Step 00a.5 · ~30 min · leave-state: this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume."
     },
     {
      "id": "00a-mains-safety#1",
@@ -4375,7 +4375,7 @@
      "run": null,
      "leave_state": "the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open.",
      "helpers": [],
-     "text": "Step 00a.6 → Step 00a.12 · ~25 min · leave-state: the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open."
+     "text": "Lesson 2 — What keeps the machine safe to touch · Step 00a.6 → Step 00a.12 · ~25 min · leave-state: the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open."
     }
    ]
   },
@@ -4419,7 +4419,7 @@
        "Reads the caliper at the deck edge aloud and writes the thickness down."
       ]
      ],
-     "text": "Step 09.1 → Step 09.5 · ~30 min · leave-state: the printer is on its top, the rear T-nuts are in, the deck panel is checked, and both DIN rails are screwed through the deck holes with their end caps on. Nothing is laid on the deck or clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access."
+     "text": "Lesson 1 — Which picture to trust · Step 09.1 → Step 09.5 · ~30 min · leave-state: the printer is on its top, the rear T-nuts are in, the deck panel is checked, and both DIN rails are screwed through the deck holes with their end caps on. Nothing is laid on the deck or clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access."
     },
     {
      "id": "09-electronics-bay#1",
@@ -4448,7 +4448,7 @@
        "Practises hook, rotate and snap on the spare clip until it clicks on first time."
       ]
      ],
-     "text": "Step 09.6 → Step 09.7 · ~25 min · waits for plates B11-P2, B11-P4, B11-P5, B11-P6, B11-P7 · leave-state: both DIN rails are on and the DC loop is laid out on its tape marks, not stuck; the VHB, lids and AC parts wait for 09.36. A piece knocked out of place goes back to its marks. Slide the middle run aside if a board needs room to clip on, since 09.36 centres it again. Nothing is clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access.",
+     "text": "Lesson 2 — Dry-fit, mark, then commit · Step 09.6 → Step 09.7 · ~25 min · waits for plates B11-P2, B11-P4, B11-P5, B11-P6, B11-P7 · leave-state: both DIN rails are on and the DC loop is laid out on its tape marks, not stuck; the VHB, lids and AC parts wait for 09.36. A piece knocked out of place goes back to its marks. Slide the middle run aside if a board needs room to clip on, since 09.36 centres it again. Nothing is clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access.",
      "needs": {
       "steps": [],
       "plates": [
@@ -4482,7 +4482,7 @@
      "run": null,
      "leave_state": "the Pi bracket and 5 V PSU are correctly skipped, the inlet panel has its inserts and the IEC module, the panel is screwed to the rear extrusion, and the mains WAGO block is built and mounted. Nothing is terminated and the C13 cord stays in its bag: do not connect anything to the inlet.",
      "helpers": [],
-     "text": "Step 09.8 → Step 09.13 · ~30 min · leave-state: the Pi bracket and 5 V PSU are correctly skipped, the inlet panel has its inserts and the IEC module, the panel is screwed to the rear extrusion, and the mains WAGO block is built and mounted. Nothing is terminated and the C13 cord stays in its bag: do not connect anything to the inlet."
+     "text": "Lesson 3 — How mains gets into the machine · Step 09.8 → Step 09.13 · ~30 min · leave-state: the Pi bracket and 5 V PSU are correctly skipped, the inlet panel has its inserts and the IEC module, the panel is screwed to the rear extrusion, and the mains WAGO block is built and mounted. Nothing is terminated and the C13 cord stays in its bag: do not connect anything to the inlet."
     },
     {
      "id": "09-electronics-bay#3",
@@ -4505,7 +4505,7 @@
      "run": null,
      "leave_state": "the PSU voltage selector is confirmed at 115 V, and the PSU and SSR are both on their DIN brackets and clipped to the rear rail. The mains terminals are still bare; leave the PSU cover on and the cord bagged.",
      "helpers": [],
-     "text": "Step 09.14 → Step 09.18 · ~30 min · leave-state: the PSU voltage selector is confirmed at 115 V, and the PSU and SSR are both on their DIN brackets and clipped to the rear rail. The mains terminals are still bare; leave the PSU cover on and the cord bagged."
+     "text": "Lesson 4 — Keeping mains on one side · Step 09.14 → Step 09.18 · ~30 min · leave-state: the PSU voltage selector is confirmed at 115 V, and the PSU and SSR are both on their DIN brackets and clipped to the rear rail. The mains terminals are still bare; leave the PSU cover on and the cord bagged."
     },
     {
      "id": "09-electronics-bay#4",
@@ -4538,7 +4538,7 @@
        "Holds each bracket steady on the bench while the adult drives the M2 screws."
       ]
      ],
-     "text": "Step 09.19 → Step 09.24 · ~30 min · leave-state: every voltage-selection jumper is off the Leviathan and bagged, and the board is on its brackets with the Pi and its HAT adapter, the whole stack clipped to the front rail. Do not put a jumper back: they go in one at a time in Ch 10."
+     "text": "Lesson 5 — Start from a safe default · Step 09.19 → Step 09.24 · ~30 min · leave-state: every voltage-selection jumper is off the Leviathan and bagged, and the board is on its brackets with the Pi and its HAT adapter, the whole stack clipped to the front rail. Do not put a jumper back: they go in one at a time in Ch 10."
     },
     {
      "id": "09-electronics-bay#5",
@@ -4579,7 +4579,7 @@
        "Tries the 2 mm and 3 mm hex keys between pin and plate and says which one fits."
       ]
      ],
-     "text": "Step 09.25 → Step 09.30 · ~30 min · leave-state: the USB adapter stack is confirmed and clipped, and the nozzle probe is assembled (collar, PCB, 5 mm shaft) and mounted above the deck on the right bed extrusion's inner slot, pin just behind the plate's rear edge. The printer is still on its head. No mains is wired and nothing is powered."
+     "text": "Lesson 6 — A switch that sets zero · Step 09.25 → Step 09.30 · ~30 min · leave-state: the USB adapter stack is confirmed and clipped, and the nozzle probe is assembled (collar, PCB, 5 mm shaft) and mounted above the deck on the right bed extrusion's inner slot, pin just behind the plate's rear edge. The printer is still on its head. No mains is wired and nothing is powered."
     },
     {
      "id": "09-electronics-bay#6",
@@ -4610,7 +4610,7 @@
        "Watches the pod while the adult moves the toolhead through X and Y, and calls out any touch."
       ]
      ],
-     "text": "Step 09.31 → Step 09.34 · ~20 min · leave-state: the XY endstop pod is checked and its cable labels read, and the bed WAGO breakout is built and mounted above the deck on the left bed extrusion. The plate's three leads reach it with slack; none of them is terminated."
+     "text": "Lesson 7 — Checking old work in its new place · Step 09.31 → Step 09.34 · ~20 min · leave-state: the XY endstop pod is checked and its cable labels read, and the bed WAGO breakout is built and mounted above the deck on the left bed extrusion. The plate's three leads reach it with slack; none of them is terminated."
     },
     {
      "id": "09-electronics-bay#7",
@@ -4630,7 +4630,7 @@
      "run": null,
      "leave_state": "both conduits stuck down with their lids off, bay fully populated, tagged and checked against the v3 overlay and LDO's layout, printer still on its head, mains-safety hardware staged in one labelled bag, meter beside it. Ch 10 starts above the deck: two people stand the printer upright before 10.30. Its mains work comes after the chains, in a fresh session of its own.",
      "helpers": [],
-     "text": "Step 09.36 → Step 09.35 · ~45 min · waits for plates B11-P3, B11-P4 · leave-state: both conduits stuck down with their lids off, bay fully populated, tagged and checked against the v3 overlay and LDO's layout, printer still on its head, mains-safety hardware staged in one labelled bag, meter beside it. Ch 10 starts above the deck: two people stand the printer upright before 10.30. Its mains work comes after the chains, in a fresh session of its own.",
+     "text": "Lesson 8 — Check before it is permanent, then stop · Step 09.36 → Step 09.35 · ~45 min · waits for plates B11-P3, B11-P4 · leave-state: both conduits stuck down with their lids off, bay fully populated, tagged and checked against the v3 overlay and LDO's layout, printer still on its head, mains-safety hardware staged in one labelled bag, meter beside it. Ch 10 starts above the deck: two people stand the printer upright before 10.30. Its mains work comes after the chains, in a fresh session of its own.",
      "needs": {
       "steps": [],
       "plates": [
@@ -4677,7 +4677,7 @@
        "Presses the probe shaft down and says when the switch clicks and the shaft springs back."
       ]
      ],
-     "text": "Step 10.30 → Step 10.34 · ~25 min · leave-state: probe tape confirmed, XY endstop cable read (and repinned if needed) and plugged into the gantry PCB, nozzle-probe lead run to the Z-chain notch. Both cables are loose on the gantry, not yet in a chain."
+     "text": "Lesson 1 — Read a cable before you trust it · Step 10.30 → Step 10.34 · ~25 min · leave-state: probe tape confirmed, XY endstop cable read (and repinned if needed) and plugged into the gantry PCB, nozzle-probe lead run to the Z-chain notch. Both cables are loose on the gantry, not yet in a chain."
     },
     {
      "id": "10-wiring#1",
@@ -4710,7 +4710,7 @@
        "Feeds the cable along each slot from the corner while the adult seats it."
       ]
      ],
-     "text": "Step 10.35 → Step 10.39 · ~35 min · leave-state: eight COB mounts built, both strips mounted and plugged into the junction PCB on its spacer, LED lead routed, the camera cable too if fitted, and every occupied extrusion slot covered. Do not leave a slot open: Ch 11's top panel and Z-belt covers close this route for good."
+     "text": "Lesson 2 — A route you close behind you · Step 10.35 → Step 10.39 · ~35 min · leave-state: eight COB mounts built, both strips mounted and plugged into the junction PCB on its spacer, LED lead routed, the camera cable too if fitted, and every occupied extrusion slot covered. Do not leave a slot open: Ch 11's top panel and Z-belt covers close this route for good."
     },
     {
      "id": "10-wiring#2",
@@ -4734,7 +4734,7 @@
      "run": null,
      "leave_state": "X, Y and Z chains all mounted at both ends, A/B motor cables bundled, retainer bracket on the A drive. Chains are empty and latched. Do not part-fill a chain and walk away: the next segment fills all three in one go.",
      "helpers": [],
-     "text": "Step 10.59 → Step 10.64 · ~35 min · leave-state: X, Y and Z chains all mounted at both ends, A/B motor cables bundled, retainer bracket on the A drive. Chains are empty and latched. Do not part-fill a chain and walk away: the next segment fills all three in one go."
+     "text": "Lesson 3 — How a cable follows motion · Step 10.59 → Step 10.64 · ~35 min · leave-state: X, Y and Z chains all mounted at both ends, A/B motor cables bundled, retainer bracket on the A drive. Chains are empty and latched. Do not part-fill a chain and walk away: the next segment fills all three in one go."
     },
     {
      "id": "10-wiring#3",
@@ -4759,7 +4759,7 @@
        "Holds each chain latch open with the flat screwdriver while the adult lays the cables in."
       ]
      ],
-     "text": "Step 10.65 → Step 10.66 · ~20 min · leave-state: all three chains filled and every end zip-tied, every latch clicked shut, the cable cover over the Z bundle; the gantry moves through full X, Y and Z travel by hand. The umbilical, A/B, XY endstop, LED, nozzle-probe and camera leads hang through the deck into the bay, every one unplugged. Before you stop, with two people, lay the printer on its right side on a blanket, the underside of the deck facing you: it stays there for the rest of the chapter. Then the helper leaves the room; Sections 1, 2 and 2b are one adult alone. Do not start Section 1 in a leftover ten minutes: mains work is a fresh session with a clear head, through LDO's Checkpoint #1 to the SSR and bed leads after it."
+     "text": "Lesson 4 — Loose in the middle, tied at the ends · Step 10.65 → Step 10.66 · ~20 min · leave-state: all three chains filled and every end zip-tied, every latch clicked shut, the cable cover over the Z bundle; the gantry moves through full X, Y and Z travel by hand. The umbilical, A/B, XY endstop, LED, nozzle-probe and camera leads hang through the deck into the bay, every one unplugged. Before you stop, with two people, lay the printer on its right side on a blanket, the underside of the deck facing you: it stays there for the rest of the chapter. Then the helper leaves the room; Sections 1, 2 and 2b are one adult alone. Do not start Section 1 in a leftover ten minutes: mains work is a fresh session with a clear head, through LDO's Checkpoint #1 to the SSR and bed leads after it."
     },
     {
      "id": "10-wiring#4",
@@ -4781,7 +4781,7 @@
      "run": null,
      "leave_state": "printer on its right side, PSU switch set, Leviathan jumpers off, the Ch 09 inlet panel confirmed. No mains wiring started. Do not start the inlet-to-WAGO run until you can finish it: the next segment ends with the whole inlet→WAGO→PSU chain connected at both ends.",
      "helpers": [],
-     "text": "Step 10.1 → Step 10.4 · ~15 min · leave-state: printer on its right side, PSU switch set, Leviathan jumpers off, the Ch 09 inlet panel confirmed. No mains wiring started. Do not start the inlet-to-WAGO run until you can finish it: the next segment ends with the whole inlet→WAGO→PSU chain connected at both ends."
+     "text": "Lesson 5 — Set the safe state first · Step 10.1 → Step 10.4 · ~15 min · leave-state: printer on its right side, PSU switch set, Leviathan jumpers off, the Ch 09 inlet panel confirmed. No mains wiring started. Do not start the inlet-to-WAGO run until you can finish it: the next segment ends with the whole inlet→WAGO→PSU chain connected at both ends."
     },
     {
      "id": "10-wiring#5",
@@ -4804,7 +4804,7 @@
      "run": null,
      "leave_state": "inlet checked, plug panel confirmed on the frame, WAGO bus labelled N/L/PE, and the inlet→WAGO→PSU run connected at both ends. Nothing plugged in, cord out of the room. Do not walk away with a stripped mains core outside a WAGO lever. The next segment fits the two earth leads and then runs LDO's Checkpoint #1 to its one power-on: start it only when you have an uninterrupted 40 minutes.",
      "helpers": [],
-     "text": "Step 10.5 → Step 10.9 · ~30 min · leave-state: inlet checked, plug panel confirmed on the frame, WAGO bus labelled N/L/PE, and the inlet→WAGO→PSU run connected at both ends. Nothing plugged in, cord out of the room. Do not walk away with a stripped mains core outside a WAGO lever. The next segment fits the two earth leads and then runs LDO's Checkpoint #1 to its one power-on: start it only when you have an uninterrupted 40 minutes."
+     "text": "Lesson 6 — Prove it, then build on it · Step 10.5 → Step 10.9 · ~30 min · leave-state: inlet checked, plug panel confirmed on the frame, WAGO bus labelled N/L/PE, and the inlet→WAGO→PSU run connected at both ends. Nothing plugged in, cord out of the room. Do not walk away with a stripped mains core outside a WAGO lever. The next segment fits the two earth leads and then runs LDO's Checkpoint #1 to its one power-on: start it only when you have an uninterrupted 40 minutes."
     },
     {
      "id": "10-wiring#6",
@@ -4830,7 +4830,7 @@
      "run": null,
      "leave_state": "both earth leads fitted, Checkpoint #1 passed end to end, and the machine was powered once and switched off. Cord unplugged and back out of the room. Everything from here is done dead. The SSR and bed are still unwired: Section 2b wires them next, with the printer still on its right side.",
      "helpers": [],
-     "text": "Step 10.16 → Step 10.23 · ~40 min · leave-state: both earth leads fitted, Checkpoint #1 passed end to end, and the machine was powered once and switched off. Cord unplugged and back out of the room. Everything from here is done dead. The SSR and bed are still unwired: Section 2b wires them next, with the printer still on its right side."
+     "text": "Lesson 7 — What a dead test proves · Step 10.16 → Step 10.23 · ~40 min · leave-state: both earth leads fitted, Checkpoint #1 passed end to end, and the machine was powered once and switched off. Cord unplugged and back out of the room. Everything from here is done dead. The SSR and bed are still unwired: Section 2b wires them next, with the printer still on its right side."
     },
     {
      "id": "10-wiring#7",
@@ -4855,7 +4855,7 @@
      "run": null,
      "leave_state": "SSR LOAD 1/2 and bed L, N and PE wired dead and pull-tested, each proved in its own Check, the SSR open and the bus still isolated. Cord out of the room, the DC leads still parked at the notch, nothing on the DC side connected. The printer stays on its right side, bay toward you, for Section 5 and the rest of the chapter; the helper can come back for 10.40.",
      "helpers": [],
-     "text": "Step 10.10 → Step 10.21 · ~30 min · leave-state: SSR LOAD 1/2 and bed L, N and PE wired dead and pull-tested, each proved in its own Check, the SSR open and the bus still isolated. Cord out of the room, the DC leads still parked at the notch, nothing on the DC side connected. The printer stays on its right side, bay toward you, for Section 5 and the rest of the chapter; the helper can come back for 10.40."
+     "text": "Lesson 8 — Add one part, prove it again · Step 10.10 → Step 10.21 · ~30 min · leave-state: SSR LOAD 1/2 and bed L, N and PE wired dead and pull-tested, each proved in its own Check, the SSR open and the bus still isolated. Cord out of the room, the DC leads still parked at the notch, nothing on the DC side connected. The printer stays on its right side, bay toward you, for Section 5 and the rest of the chapter; the helper can come back for 10.40."
     },
     {
      "id": "10-wiring#8",
@@ -4893,7 +4893,7 @@
        "Presses each microswitch on the gantry PCB and says when it clicks."
       ]
      ],
-     "text": "Step 10.40 → Step 10.46 · ~30 min · leave-state: six steppers tagged and plugged into their mapped ports, `STEPPER-4` empty, bed thermistor on TH1, XY endstops and the nozzle probe on their headers. The chains are as 10.66 left them; do not open one."
+     "text": "Lesson 9 — Connect from a map, not from memory · Step 10.40 → Step 10.46 · ~30 min · leave-state: six steppers tagged and plugged into their mapped ports, `STEPPER-4` empty, bed thermistor on TH1, XY endstops and the nozzle probe on their headers. The chains are as 10.66 left them; do not open one."
     },
     {
      "id": "10-wiring#9",
@@ -4918,7 +4918,7 @@
      "run": null,
      "leave_state": "bay-fan splicer, filter fan and LED strip on their Leviathan ports, the touchscreen module built (Ch 11 Steps 11.5–11.6, done from 10.50) with its DSI ribbon latched at both ends and taped to the front extrusion (or, without the mount, the screen end only and the Pi end taped for 11.8), Ethernet and both USB links made. The umbilical lies in its chains, unplugged at the bay.",
      "helpers": [],
-     "text": "Step 10.47 → Step 10.53 · ~40 min · leave-state: bay-fan splicer, filter fan and LED strip on their Leviathan ports, the touchscreen module built (Ch 11 Steps 11.5–11.6, done from 10.50) with its DSI ribbon latched at both ends and taped to the front extrusion (or, without the mount, the screen end only and the Pi end taped for 11.8), Ethernet and both USB links made. The umbilical lies in its chains, unplugged at the bay."
+     "text": "Lesson 10 — Power ports and data links · Step 10.47 → Step 10.53 · ~40 min · leave-state: bay-fan splicer, filter fan and LED strip on their Leviathan ports, the touchscreen module built (Ch 11 Steps 11.5–11.6, done from 10.50) with its DSI ribbon latched at both ends and taped to the front extrusion (or, without the mount, the screen end only and the Pi end taped for 11.8), Ethernet and both USB links made. The umbilical lies in its chains, unplugged at the bay."
     },
     {
      "id": "10-wiring#10",
@@ -4942,7 +4942,7 @@
      "run": null,
      "leave_state": "24 V wiring complete: board supply, HV stepper supply, USB-adapter feed, HEATBED→SSR control pair, Fan2/Fan3 jumpers at 24 V, and every rail metered with no short. The umbilical is still unplugged at the bay.",
      "helpers": [],
-     "text": "Step 10.24 → Step 10.29 · ~25 min · leave-state: 24 V wiring complete: board supply, HV stepper supply, USB-adapter feed, HEATBED→SSR control pair, Fan2/Fan3 jumpers at 24 V, and every rail metered with no short. The umbilical is still unplugged at the bay."
+     "text": "Lesson 11 — Polarity, and a rail with no short · Step 10.24 → Step 10.29 · ~25 min · leave-state: 24 V wiring complete: board supply, HV stepper supply, USB-adapter feed, HEATBED→SSR control pair, Fan2/Fan3 jumpers at 24 V, and every rail metered with no short. The umbilical is still unplugged at the bay."
     },
     {
      "id": "10-wiring#11",
@@ -4966,7 +4966,7 @@
      "run": null,
      "leave_state": "the three Rev D+ toolhead deviations checked (PH2.0 housings, keyed 2×5 fan-adapter header, V2 partial cover), both ESD grounding cables confirmed and the bay cable fixed to the frame, umbilical Micro-Fit seated in the USB adapter, and the ESD path read end to end.",
      "helpers": [],
-     "text": "Step 10.54 → Step 10.67 · ~30 min · leave-state: the three Rev D+ toolhead deviations checked (PH2.0 housings, keyed 2×5 fan-adapter header, V2 partial cover), both ESD grounding cables confirmed and the bay cable fixed to the frame, umbilical Micro-Fit seated in the USB adapter, and the ESD path read end to end."
+     "text": "Lesson 12 — When the guide is older than the part · Step 10.54 → Step 10.67 · ~30 min · leave-state: the three Rev D+ toolhead deviations checked (PH2.0 housings, keyed 2×5 fan-adapter header, V2 partial cover), both ESD grounding cables confirmed and the bay cable fixed to the frame, umbilical Micro-Fit seated in the USB adapter, and the ESD path read end to end."
     },
     {
      "id": "10-wiring#12",
@@ -4999,7 +4999,7 @@
        "Reads each row of the walk table aloud and ticks it off when the adult points to it."
       ]
      ],
-     "text": "Step 10.68 → Step 10.80 · ~30 min · leave-state: below-deck runs dressed, mains in the AC conduit and DC in the loop, both deck openings strain-relieved, every cable tagged, bay walked against LDO's photo and the overlay, strip fin fitted and every AC lid on; DC lids still off. Do not fit a DC lid or any skirt."
+     "text": "Lesson 13 — Keep mains and DC apart · Step 10.68 → Step 10.80 · ~30 min · leave-state: below-deck runs dressed, mains in the AC conduit and DC in the loop, both deck openings strain-relieved, every cable tagged, bay walked against LDO's photo and the overlay, strip fin fitted and every AC lid on; DC lids still off. Do not fit a DC lid or any skirt."
     },
     {
      "id": "10-wiring#13",
@@ -5049,7 +5049,7 @@
        "Reads the connector list aloud, one port at a time, and ticks each one pressed home."
       ]
      ],
-     "text": "Step 10.73 → Step 10.79 · ~20 min · leave-state: the dead meter sweep is complete and every reading is in range. The machine is unplugged, open and ready for Checkpoint 10. Do not plug the cord in again until Ch 12 Step 12.11, the next power-on, done with the same hand-on-the-switch routine as 10.23."
+     "text": "Lesson 14 — Read the whole machine dead · Step 10.73 → Step 10.79 · ~20 min · leave-state: the dead meter sweep is complete and every reading is in range. The machine is unplugged, open and ready for Checkpoint 10. Do not plug the cord in again until Ch 12 Step 12.11, the next power-on, done with the same hand-on-the-switch routine as 10.23."
     }
    ]
   },
@@ -5078,7 +5078,7 @@
      "run": null,
      "leave_state": "the bay has been powered once, both MCUs enumerate on `/dev/serial/by-id/`, both IDs are written down, and you have read the Leviathan's processor marking. Nothing has been flashed yet. Do not start a firmware build you cannot finish and flash in the same sitting. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on.",
      "helpers": [],
-     "text": "Step 12.11 → Step 12.13 · ~15 min · leave-state: the bay has been powered once, both MCUs enumerate on `/dev/serial/by-id/`, both IDs are written down, and you have read the Leviathan's processor marking. Nothing has been flashed yet. Do not start a firmware build you cannot finish and flash in the same sitting. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on."
+     "text": "Lesson 7 — First power, eyes only · Step 12.11 → Step 12.13 · ~15 min · leave-state: the bay has been powered once, both MCUs enumerate on `/dev/serial/by-id/`, both IDs are written down, and you have read the Leviathan's processor marking. Nothing has been flashed yet. Do not start a firmware build you cannot finish and flash in the same sitting. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on."
     },
     {
      "id": "12-software#7",
@@ -5099,7 +5099,7 @@
      "run": null,
      "leave_state": "the Leviathan passed the factory-firmware test or is running your own Klipper build, and still shows up by its serial ID. Never stop between `make` and the flash: `out/` is shared between the two boards, so a built binary that never reaches its board is rebuilt from `config.leviathan` before you go on. That is one `make`, but do it before touching the toolboard. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on.",
      "helpers": [],
-     "text": "Step 12.14 → Step 12.16 · ~20 min · leave-state: the Leviathan passed the factory-firmware test or is running your own Klipper build, and still shows up by its serial ID. Never stop between `make` and the flash: `out/` is shared between the two boards, so a built binary that never reaches its board is rebuilt from `config.leviathan` before you go on. That is one `make`, but do it before touching the toolboard. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on."
+     "text": "Lesson 8 — Test before you flash · Step 12.14 → Step 12.16 · ~20 min · leave-state: the Leviathan passed the factory-firmware test or is running your own Klipper build, and still shows up by its serial ID. Never stop between `make` and the flash: `out/` is shared between the two boards, so a built binary that never reaches its board is rebuilt from `config.leviathan` before you go on. That is one `make`, but do it before touching the toolboard. To stop here, never leave the bay live: Mainsail Shutdown, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on."
     },
     {
      "id": "12-software#8",
@@ -5123,7 +5123,7 @@
      "run": null,
      "leave_state": "both boards flashed and re-read, your bench `printer-350.cfg` is now `printer.cfg` with both serial paths pasted in, and the config compiles with no error and no warning. Ready for Checkpoint 12, then 11.67 shuts the machine down. To stop before Checkpoint 12, never leave the bay live: shut down as at 11.67 now, Pi first, and resume with 12.11's hand-on-the-switch power-on.",
      "helpers": [],
-     "text": "Step 12.17 → Step 12.37 · ~30 min · leave-state: both boards flashed and re-read, your bench `printer-350.cfg` is now `printer.cfg` with both serial paths pasted in, and the config compiles with no error and no warning. Ready for Checkpoint 12, then 11.67 shuts the machine down. To stop before Checkpoint 12, never leave the bay live: shut down as at 11.67 now, Pi first, and resume with 12.11's hand-on-the-switch power-on."
+     "text": "Lesson 9 — Read the whole result · Step 12.17 → Step 12.37 · ~30 min · leave-state: both boards flashed and re-read, your bench `printer-350.cfg` is now `printer.cfg` with both serial paths pasted in, and the config compiles with no error and no warning. Ready for Checkpoint 12, then 11.67 shuts the machine down. To stop before Checkpoint 12, never leave the bay live: shut down as at 11.67 now, Pi first, and resume with 12.11's hand-on-the-switch power-on."
     }
    ]
   },
@@ -5163,7 +5163,7 @@
        "Looks through the skirt bins for any mini12864 part and reads out what is there."
       ]
      ],
-     "text": "Step 11.67 → Step 11.4 · ~25 min · leave-state: machine unplugged and proved dead at 11.67, every skirt segment dry-fitted and checked for rock, and inserts melted into the segments, both bay fans and the two grill retainers. The mini12864 parts are set aside unbuilt, nothing is screwed to the frame yet, and the machine is still on its right side, as Ch 12 left it."
+     "text": "Lesson 1 — Prove it, do not assume it · Step 11.67 → Step 11.4 · ~25 min · leave-state: machine unplugged and proved dead at 11.67, every skirt segment dry-fitted and checked for rock, and inserts melted into the segments, both bay fans and the two grill retainers. The mini12864 parts are set aside unbuilt, nothing is screwed to the frame yet, and the machine is still on its right side, as Ch 12 left it."
     },
     {
      "id": "11-skirts-panels-door#1",
@@ -5210,7 +5210,7 @@
        "Counts twelve M3 and two M5 T-nuts into a tray and hands them over one at a time."
       ]
      ],
-     "text": "Step 11.5 → Step 11.12 · ~20 min · leave-state: the machine is on its head with the gantry strapped; the touchscreen module (built at 10.50) is screwed into the front of the ring, snug, and its FFC run is checked end to end and latched at both ends; three belt guards are on their segments (the fourth waits for the plug panel at 11.14), the keystone panel is filled, the right-hand fan support is built with both fans and the left one with its two retainers, and every skirt T-nut is pre-loaded in the right slot. The rest of the ring is still off the machine. Do not leave an FFC half-latched: the latch is what holds the contacts."
+     "text": "Lesson 2 — Which way round it goes · Step 11.5 → Step 11.12 · ~20 min · leave-state: the machine is on its head with the gantry strapped; the touchscreen module (built at 10.50) is screwed into the front of the ring, snug, and its FFC run is checked end to end and latched at both ends; three belt guards are on their segments (the fourth waits for the plug panel at 11.14), the keystone panel is filled, the right-hand fan support is built with both fans and the left one with its two retainers, and every skirt T-nut is pre-loaded in the right slot. The rest of the ring is still off the machine. Do not leave an FFC half-latched: the latch is what holds the contacts."
     },
     {
      "id": "11-skirts-panels-door#2",
@@ -5254,7 +5254,7 @@
        "Holds the right fan support in its gap while you close the run."
       ]
      ],
-     "text": "Step 11.13 → Step 11.17 · ~20 min · leave-state: front, rear and both side skirt runs are mounted, both bay fans in the right-hand run and grills on retainers in the left. The ring is complete all the way round, and no run is half-fastened. The machine is still on its head, the gantry strapped."
+     "text": "Lesson 3 — Closing a seam · Step 11.13 → Step 11.17 · ~20 min · leave-state: front, rear and both side skirt runs are mounted, both bay fans in the right-hand run and grills on retainers in the left. The ring is complete all the way round, and no run is half-fastened. The machine is still on its head, the gantry strapped."
     },
     {
      "id": "11-skirts-panels-door#3",
@@ -5289,7 +5289,7 @@
        "Holds the panel square to the frame while you press it onto the pads."
       ]
      ],
-     "text": "Step 11.18 → Step 11.21 · ~20 min · leave-state: bay-fan wiring checked against Ch 10, bestagon insert decided, VHB pads pressed on, and the bottom panel fixed by its rear hinges and front clips, the machine upright again and the gantry strap off. Leave the VHB to cure undisturbed: do not swing the door open for a day (3M: about 90 % strength after 24 hours). Do not press a pad on and walk away before the panel is on it."
+     "text": "Lesson 4 — Tape that needs time · Step 11.18 → Step 11.21 · ~20 min · leave-state: bay-fan wiring checked against Ch 10, bestagon insert decided, VHB pads pressed on, and the bottom panel fixed by its rear hinges and front clips, the machine upright again and the gantry strap off. Leave the VHB to cure undisturbed: do not swing the door open for a day (3M: about 90 % strength after 24 hours). Do not press a pad on and walk away before the panel is on it."
     },
     {
      "id": "11-skirts-panels-door#4",
@@ -5324,7 +5324,7 @@
        "Watches each cover and calls out any rub while you move the gantry."
       ]
      ],
-     "text": "Step 11.22 → Step 11.25 · ~15 min · leave-state: all four Z belt covers are on, each with its hammerhead nut, and the gantry runs its full Z travel without touching one."
+     "text": "Lesson 5 — A nut that turns to grip · Step 11.22 → Step 11.25 · ~15 min · leave-state: all four Z belt covers are on, each with its hammerhead nut, and the gantry runs its full Z travel without touching one."
     },
     {
      "id": "11-skirts-panels-door#5",
@@ -5346,7 +5346,7 @@
      "run": null,
      "leave_state": "Nevermore supports broken off, both 5015 housings trimmed, inserts melted in, and the long-wire fan's connector cut off. Nothing is glued and nothing is soldered to the bridge PCB yet.",
      "helpers": [],
-     "text": "Step 11.26 → Step 11.29 · ~15 min · leave-state: Nevermore supports broken off, both 5015 housings trimmed, inserts melted in, and the long-wire fan's connector cut off. Nothing is glued and nothing is soldered to the bridge PCB yet."
+     "text": "Lesson 6 — Why a filter needs a blower · Step 11.26 → Step 11.29 · ~15 min · leave-state: Nevermore supports broken off, both 5015 housings trimmed, inserts melted in, and the long-wire fan's connector cut off. Nothing is glued and nothing is soldered to the bridge PCB yet."
     },
     {
      "id": "11-skirts-panels-door#6",
@@ -5368,7 +5368,7 @@
      "run": null,
      "leave_state": "both fans seated in the plenum, leads trimmed to length and soldered to the bridge PCB, and the pair metered for a short. The plenum is open and unglued.",
      "helpers": [],
-     "text": "Step 11.30 → Step 11.33 · ~20 min · leave-state: both fans seated in the plenum, leads trimmed to length and soldered to the bridge PCB, and the pair metered for a short. The plenum is open and unglued."
+     "text": "Lesson 7 — Testing for a short · Step 11.30 → Step 11.33 · ~20 min · leave-state: both fans seated in the plenum, leads trimmed to length and soldered to the bridge PCB, and the pair metered for a short. The plenum is open and unglued."
     },
     {
      "id": "11-skirts-panels-door#7",
@@ -5403,7 +5403,7 @@
        "Writes the fill state and the date on the cartridge lid."
       ]
      ],
-     "text": "Step 11.34 → Step 11.37 · ~20 min · leave-state: plenum and cartridge magnets glued in matching polarity, both lids closed, and the cartridge's fill state written on its lid. Never stop between gluing the plenum magnets and the cartridge magnets: the second set has to be matched to the first while you still know which way round they went."
+     "text": "Lesson 8 — Magnet polarity · Step 11.34 → Step 11.37 · ~20 min · leave-state: plenum and cartridge magnets glued in matching polarity, both lids closed, and the cartridge's fill state written on its lid. Never stop between gluing the plenum magnets and the cartridge magnets: the second set has to be matched to the first while you still know which way round they went."
     },
     {
      "id": "11-skirts-panels-door#8",
@@ -5435,7 +5435,7 @@
        "Writes the tag and tapes it to the plenum."
       ]
      ],
-     "text": "Step 11.38 → Step 11.43 · ~15 min · leave-state: Nevermore plenum mounted in the chamber (its cartridge waits on the bench for 11.39, after Ch 13), filter fan connected to the Ch 10 lead, and bowden retainer and spool holder arm fitted. Its config is `[fan_generic nevermore]` on PF9 (11.41), which Ch 12 Step 12.32 already wrote; check it against your Ch 12 notes or Checkpoint 12, not a live Mainsail, because the machine stays unplugged until 13.3."
+     "text": "Lesson 9 — A guide written for another machine · Step 11.38 → Step 11.43 · ~15 min · leave-state: Nevermore plenum mounted in the chamber (its cartridge waits on the bench for 11.39, after Ch 13), filter fan connected to the Ch 10 lead, and bowden retainer and spool holder arm fitted. Its config is `[fan_generic nevermore]` on PF9 (11.41), which Ch 12 Step 12.32 already wrote; check it against your Ch 12 notes or Checkpoint 12, not a live Mainsail, because the machine stays unplugged until 13.3."
     },
     {
      "id": "11-skirts-panels-door#9",
@@ -5462,7 +5462,7 @@
        "Holds the machinist square in each corner while you tighten it."
       ]
      ],
-     "text": "Step 11.44 → Step 11.47 · ~20 min · leave-state: the door frame is squared with its blind joints tightened, the rubber retainer strip is in, and both hinges have their dowels and bushings. The acrylic is held in the frame and nothing is glued."
+     "text": "Lesson 10 — How a hinge is built · Step 11.44 → Step 11.47 · ~20 min · leave-state: the door frame is squared with its blind joints tightened, the rubber retainer strip is in, and both hinges have their dowels and bushings. The acrylic is held in the frame and nothing is glued."
     },
     {
      "id": "11-skirts-panels-door#10",
@@ -5493,7 +5493,7 @@
        "Peels the foam tape backing a hand's length ahead as you press it down."
       ]
      ],
-     "text": "Step 11.48 → Step 11.51 · ~20 min · leave-state: end of Part A. Handle, latch and handle-hinge magnets glued and curing, the latch insert and panel clip fitted, and the front opening foam-taped. Do not fit the back, side or top panels: Ch 13 needs every face open. Go to Ch 13."
+     "text": "Lesson 11 — How a door seals · Step 11.48 → Step 11.51 · ~20 min · leave-state: end of Part A. Handle, latch and handle-hinge magnets glued and curing, the latch insert and panel clip fitted, and the front opening foam-taped. Do not fit the back, side or top panels: Ch 13 needs every face open. Go to Ch 13."
     }
    ]
   },
@@ -5521,7 +5521,7 @@
      "run": null,
      "leave_state": "bench cleared, tools and meter staged, Checkpoint #1 re-read and the PSU voltage selector confirmed for the third time. The cord is out of the room, the machine on its side with the bottom door swung down, proven dead. The next segment is the power-on and runs straight through to the fan and light checks: do not start it with less than 45 minutes free.",
      "helpers": [],
-     "text": "Step 13.1 → Step 13.2 · ~15 min · leave-state: bench cleared, tools and meter staged, Checkpoint #1 re-read and the PSU voltage selector confirmed for the third time. The cord is out of the room, the machine on its side with the bottom door swung down, proven dead. The next segment is the power-on and runs straight through to the fan and light checks: do not start it with less than 45 minutes free."
+     "text": "Lesson 1 — Prove it dead before you trust it · Step 13.1 → Step 13.2 · ~15 min · leave-state: bench cleared, tools and meter staged, Checkpoint #1 re-read and the PSU voltage selector confirmed for the third time. The cord is out of the room, the machine on its side with the bottom door swung down, proven dead. The next segment is the power-on and runs straight through to the fan and light checks: do not start it with less than 45 minutes free."
     },
     {
      "id": "13-initial-startup#1",
@@ -5554,7 +5554,7 @@
        "Presses the light buttons in Mainsail and says which lamps came on."
       ]
      ],
-     "text": "Step 13.3 → Step 13.12 · ~40 min · leave-state: the machine has been powered, Klipper reports `Ready` with both MCUs, all three temperatures read room temperature, both heaters proved they climb and stop, every fan has been switched on and off, and every light has been switched on. Nothing has moved yet. Heaters off, machine idle."
+     "text": "Lesson 2 — One suspect at a time · Step 13.3 → Step 13.12 · ~40 min · leave-state: the machine has been powered, Klipper reports `Ready` with both MCUs, all three temperatures read room temperature, both heaters proved they climb and stop, every fan has been switched on and off, and every light has been switched on. Nothing has moved yet. Heaters off, machine idle."
     },
     {
      "id": "13-initial-startup#2",
@@ -5589,7 +5589,7 @@
        "Watches the Clockwork 2.5 gears and says whether they turned both ways."
       ]
      ],
-     "text": "Step 13.13 → Step 13.16 · ~20 min · leave-state: every motor buzzed, identified and turning the right way, and any swap has been fixed at the connector, not in the config. The machine still has not homed."
+     "text": "Lesson 3 — Right socket, right way round · Step 13.13 → Step 13.16 · ~20 min · leave-state: every motor buzzed, identified and turning the right way, and any swap has been fixed at the connector, not in the config. The machine still has not homed."
     },
     {
      "id": "13-initial-startup#3",
@@ -5633,7 +5633,7 @@
        "Reads the probe state off the screen after each QUERY_PROBE and calls it back."
       ]
      ],
-     "text": "Step 13.17 → Step 13.21 · ~20 min · leave-state: all three endstops and the inductive probe answer correctly to `QUERY_ENDSTOPS` / `QUERY_PROBE`, tested by hand with nothing homed. Do not stop halfway through the endstop set: the value of this pass is seeing all four in one sitting."
+     "text": "Lesson 4 — What a switch is telling you · Step 13.17 → Step 13.21 · ~20 min · leave-state: all three endstops and the inductive probe answer correctly to `QUERY_ENDSTOPS` / `QUERY_PROBE`, tested by hand with nothing homed. Do not stop halfway through the endstop set: the value of this pass is seeing all four in one sitting."
     },
     {
      "id": "13-initial-startup#4",
@@ -5662,7 +5662,7 @@
        "Reads the M114 X and Y values aloud while the adult types them into safe_z_home."
       ]
      ],
-     "text": "Step 13.22 → Step 13.27 · ~30 min · leave-state: homing works. X, Y and Z home, the bed is located, 0,0 is defined, the `[safe_z_home]` position is written into `printer.cfg`, and a full `G28` completes without a crash. Klipper came back clean after the edits (commit them: `cd ~/printer_data/config && git add -A && git commit -m \"13.26 safe_z_home\"`). This is the biggest milestone in the chapter, and a good place to stop."
+     "text": "Lesson 5 — Homing, with the stop in your hand · Step 13.22 → Step 13.27 · ~30 min · leave-state: homing works. X, Y and Z home, the bed is located, 0,0 is defined, the `[safe_z_home]` position is written into `printer.cfg`, and a full `G28` completes without a crash. Klipper came back clean after the edits (commit them: `cd ~/printer_data/config && git add -A && git commit -m \"13.26 safe_z_home\"`). This is the biggest milestone in the chapter, and a good place to stop."
     },
     {
      "id": "13-initial-startup#5",
@@ -5689,7 +5689,7 @@
        "Reads the range and the standard deviation off the screen and writes them down."
       ]
      ],
-     "text": "Step 13.28 → Step 13.31 · ~20 min · leave-state: cold `PROBE_ACCURACY` is in range, both PID tunes are saved, and the machine is holding its heat soak at bed 100 °C / hotend 150 °C. The soak is a real wait: leave it soaking, but do not leave the room with the heaters on."
+     "text": "Lesson 6 — Scatter, drift and steady heat · Step 13.28 → Step 13.31 · ~20 min · leave-state: cold `PROBE_ACCURACY` is in range, both PID tunes are saved, and the machine is holding its heat soak at bed 100 °C / hotend 150 °C. The soak is a real wait: leave it soaking, but do not leave the room with the heaters on."
     },
     {
      "id": "13-initial-startup#6",
@@ -5709,7 +5709,7 @@
      "run": null,
      "leave_state": "hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first.",
      "helpers": [],
-     "text": "Step 13.32 → Step 13.33 · ~15 min · leave-state: hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first."
+     "text": "Lesson 7 — Gates and shrinking numbers · Step 13.32 → Step 13.33 · ~15 min · leave-state: hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first."
     },
     {
      "id": "13-initial-startup#7",
@@ -5728,7 +5728,7 @@
      "run": null,
      "leave_state": "you are handed off to Ch 06b: A/B tension fully released, Z joints dropped, gantry squared cold to the manual's procedure and the A/B belts back at a provisional tension. Come back to 13.35 with Checkpoint 06b ticked. Do not re-run QGL until A/B tension is restored.",
      "helpers": [],
-     "text": "Step 13.34 · ~10 min · leave-state: you are handed off to Ch 06b: A/B tension fully released, Z joints dropped, gantry squared cold to the manual's procedure and the A/B belts back at a provisional tension. Come back to 13.35 with Checkpoint 06b ticked. Do not re-run QGL until A/B tension is restored."
+     "text": "Lesson 8 — What levelling cannot fix · Step 13.34 · ~10 min · leave-state: you are handed off to Ch 06b: A/B tension fully released, Z joints dropped, gantry squared cold to the manual's procedure and the A/B belts back at a provisional tension. Come back to 13.35 with Checkpoint 06b ticked. Do not re-run QGL until A/B tension is restored."
     },
     {
      "id": "13-initial-startup#8",
@@ -5751,7 +5751,7 @@
      "run": null,
      "leave_state": "re-heated and re-QGL'd after squaring, Z=0 set by the paper test and a hot mesh taken, both saved in one `SAVE_CONFIG` and committed, and Z=0 checked at the bed centre. Heaters off; the machine now knows where the bed is.",
      "helpers": [],
-     "text": "Step 13.35 → Step 13.37 · ~30 min · leave-state: re-heated and re-QGL'd after squaring, Z=0 set by the paper test and a hot mesh taken, both saved in one `SAVE_CONFIG` and committed, and Z=0 checked at the bed centre. Heaters off; the machine now knows where the bed is."
+     "text": "Lesson 9 — Measure the machine as it will print · Step 13.35 → Step 13.37 · ~30 min · leave-state: re-heated and re-QGL'd after squaring, Z=0 set by the paper test and a hot mesh taken, both saved in one `SAVE_CONFIG` and committed, and Z=0 checked at the bed centre. Heaters off; the machine now knows where the bed is."
     },
     {
      "id": "13-initial-startup#9",
@@ -5778,7 +5778,7 @@
        "Watches Mainsail, says when it loses the printer, and times the minute."
       ]
      ],
-     "text": "Step 13.40 → Step 13.43 · ~30 min · leave-state: extruder rotation distance set, the Voron cube sliced, printed and its first-layer squish dialled in, and the machine shut down properly. Ready for Checkpoint 13, then Ch 11 Part B."
+     "text": "Lesson 10 — Every flow number rests on one measurement · Step 13.40 → Step 13.43 · ~30 min · leave-state: extruder rotation distance set, the Voron cube sliced, printed and its first-layer squish dialled in, and the machine shut down properly. Ready for Checkpoint 13, then Ch 11 Part B."
     },
     {
      "id": "13-initial-startup#10",
@@ -5817,7 +5817,7 @@
        "Reads each number off the record card while the adult types it in."
       ]
      ],
-     "text": "Step 13.44 → Step 13.47 · ~35 min · leave-state: H, w, d, G and O measured and written down, the decision made, the chosen files in `measured/` or NO-GO recorded, and the Voron shut down as at Step 13.43. Nothing printed yet."
+     "text": "Lesson 11 — Decide from your own numbers · Step 13.44 → Step 13.47 · ~35 min · leave-state: H, w, d, G and O measured and written down, the decision made, the chosen files in `measured/` or NO-GO recorded, and the Voron shut down as at Step 13.43. Nothing printed yet."
     },
     {
      "id": "13-initial-startup#11",
@@ -5841,7 +5841,7 @@
        "Checks each file name on the bed against the printout and ticks it."
       ]
      ],
-     "text": "Step 13.48 · ~15 min · leave-state: the add-on print is running on the Core One+, about 2.5 h. Leave the parts on the sheet until it has cooled."
+     "text": "Lesson 12 — Print to the decision · Step 13.48 · ~15 min · leave-state: the add-on print is running on the Core One+, about 2.5 h. Leave the parts on the sheet until it has cooled."
     },
     {
      "id": "13-initial-startup#12",
@@ -5870,7 +5870,7 @@
        "Holds each bracket against the plate edge while the adult tightens it."
       ]
      ],
-     "text": "Step 13.49 → Step 13.50 · ~25 min · leave-state: the add-on is fastened on, the bucket hangs on its magnets, and Klipper does not know about it yet. Do not run any scrub command before Step 13.52."
+     "text": "Lesson 13 — Inspect, then fit · Step 13.49 → Step 13.50 · ~25 min · leave-state: the add-on is fastened on, the bucket hangs on its magnets, and Klipper does not know about it yet. Do not run any scrub command before Step 13.52."
     },
     {
      "id": "13-initial-startup#13",
@@ -5901,7 +5901,7 @@
        "Watches the Omron from the side and calls out if it touches anything."
       ]
      ],
-     "text": "Step 13.51 → Step 13.54 · ~30 min · leave-state: the scrubber runs inside `PRINT_START`, the config is committed and copied off the Pi, and the machine is shut down. Ready for Checkpoint 13, then Ch 11 Part B."
+     "text": "Lesson 14 — Numbers read off the machine · Step 13.51 → Step 13.54 · ~30 min · leave-state: the scrubber runs inside `PRINT_START`, the config is committed and copied off the Pi, and the machine is shut down. Ready for Checkpoint 13, then Ch 11 Part B."
     }
    ]
   },
@@ -5960,7 +5960,7 @@
        "Holds the phone at each belt span and reads the lowest peak aloud after each pluck."
       ]
      ],
-     "text": "Step 06b.1 → Step 06b.16 · ~60 min · leave-state: the gantry is squared and de-racked cold, the A/B belts are at a provisional 110 Hz, the four Z joint M5×40 are still light, and `RESTART` has been run. Part B is one session by design: it starts by releasing all A/B tension, so stopping part-way leaves the machine unusable. Do not tighten the Z joints and do not chase the belt numbers; both are Ch 14's (belts cold at 14.4–14.5, joints hot at 14.6)."
+     "text": "Lesson 9 — Level is not square · Step 06b.1 → Step 06b.16 · ~60 min · leave-state: the gantry is squared and de-racked cold, the A/B belts are at a provisional 110 Hz, the four Z joint M5×40 are still light, and `RESTART` has been run. Part B is one session by design: it starts by releasing all A/B tension, so stopping part-way leaves the machine unusable. Do not tighten the Z joints and do not chase the belt numbers; both are Ch 14's (belts cold at 14.4–14.5, joints hot at 14.6)."
     }
    ]
   },
@@ -6000,7 +6000,7 @@
        "Holds the panel square in the clips while you tighten opposite corners."
       ]
      ],
-     "text": "Step 11.52 → Step 11.55 · ~25 min · leave-state: DC lids on, the filter cartridge on its plenum, back panel foam-taped, its seven clips on, exhaust cover and grill sealed into the cut-out, panel hung and screwed down, cover tabs screwed on, and the PTFE through the cover's coupler. A panel is either fully clipped or off the machine: never leave one hanging on half its clips."
+     "text": "Lesson 12 — Adding up a stack · Step 11.52 → Step 11.55 · ~25 min · leave-state: DC lids on, the filter cartridge on its plenum, back panel foam-taped, its seven clips on, exhaust cover and grill sealed into the cut-out, panel hung and screwed down, cover tabs screwed on, and the PTFE through the cover's coupler. A panel is either fully clipped or off the machine: never leave one hanging on half its clips."
     },
     {
      "id": "11-skirts-panels-door#12",
@@ -6034,7 +6034,7 @@
        "Holds the side panel against the clips while you tighten them."
       ]
      ],
-     "text": "Step 11.56 → Step 11.58 · ~25 min · leave-state: both side panels foam-taped, clipped and screwed, all twenty-four M3×12 in. Both sides are fully on."
+     "text": "Lesson 13 — Keeping clear of what moves · Step 11.56 → Step 11.58 · ~25 min · leave-state: both side panels foam-taped, clipped and screwed, all twenty-four M3×12 in. Both sides are fully on."
     },
     {
      "id": "11-skirts-panels-door#13",
@@ -6068,7 +6068,7 @@
        "Bags the two stock door panels and the spare magnets and labels the bag."
       ]
      ],
-     "text": "Step 11.59 → Step 11.61 · ~15 min · leave-state: top panel on its eight clips, handlebars screwed down through their spacers, and the stock front doors confirmed as not fitted. The machine is closed on five faces; the front is still open."
+     "text": "Lesson 14 — Where the load goes · Step 11.59 → Step 11.61 · ~15 min · leave-state: top panel on its eight clips, handlebars screwed down through their spacers, and the stock front doors confirmed as not fitted. The machine is closed on five faces; the front is still open."
     },
     {
      "id": "11-skirts-panels-door#14",
@@ -6098,7 +6098,7 @@
        "Holds the paper shim between the magnets while you slide the handle into line."
       ]
      ],
-     "text": "Step 11.62 → Step 11.64 · ~25 min · leave-state: door hinges hung, latch fitted, handle on, and the door swings and closes on its magnets. Do not stop with the door hanging on one hinge; it will twist the frame and the acrylic."
+     "text": "Lesson 15 — Hanging a door · Step 11.62 → Step 11.64 · ~25 min · leave-state: door hinges hung, latch fitted, handle on, and the door swings and closes on its magnets. Do not stop with the door hanging on one hinge; it will twist the frame and the acrylic."
     },
     {
      "id": "11-skirts-panels-door#15",
@@ -6123,7 +6123,7 @@
        "Runs a finger round every panel seam and calls out any gap found."
       ]
      ],
-     "text": "Step 11.65 → Step 11.66 · ~15 min · leave-state: hammerhead nuts thread-locked, every seal and clearance checked, machine closed. Ready for Part C, then Checkpoint 11."
+     "text": "Lesson 16 — Threadlocker as a quick release · Step 11.65 → Step 11.66 · ~15 min · leave-state: hammerhead nuts thread-locked, every seal and clearance checked, machine closed. Ready for Part C, then Checkpoint 11."
     },
     {
      "id": "11-skirts-panels-door#16",
@@ -6148,7 +6148,7 @@
        "Reads each caliper value aloud and types it into the calculator."
       ]
      ],
-     "text": "Step 11.68 → Step 11.69 · ~20 min · leave-state: stack and board measured; a frame reprint started only if the stack was thick. Leave a reprint on the sheet until it has cooled."
+     "text": "Lesson 17 — Measure the machine, not the drawing · Step 11.68 → Step 11.69 · ~20 min · leave-state: stack and board measured; a frame reprint started only if the stack was thick. Leave a reprint on the sheet until it has cooled."
     },
     {
      "id": "11-skirts-panels-door#17",
@@ -6183,7 +6183,7 @@
        "Holds the spool while the adult locks the spindle and feeds the filament."
       ]
      ],
-     "text": "Step 11.70 → Step 11.73 · ~40 min · leave-state: puck screwed to the frame, frame on the right side, tube holder on, one new PTFE from the spool to the CW2.5, and a spool loaded. Nothing is half-fastened."
+     "text": "Lesson 18 — Plastic threads and moving tubes · Step 11.70 → Step 11.73 · ~40 min · leave-state: puck screwed to the frame, frame on the right side, tube holder on, one new PTFE from the spool to the CW2.5, and a spool loaded. Nothing is half-fastened."
     },
     {
      "id": "11-skirts-panels-door#18",
@@ -6213,7 +6213,7 @@
        "Watches the gap between toolhead and camera and calls stop if it closes."
       ]
      ],
-     "text": "Step 11.74 → Step 11.76 · ~40 min · leave-state: camera screwed in, the toolhead proven clear of it at Z max, and the stream live in Mainsail. Ready for Checkpoint 11."
+     "text": "Lesson 19 — The first slow pass · Step 11.74 → Step 11.76 · ~40 min · leave-state: camera screwed in, the toolhead proven clear of it at Z max, and the stream live in Mainsail. Ready for Checkpoint 11."
     }
    ]
   },
@@ -6250,7 +6250,7 @@
        "Counts the five parts against the bin label and reads each name aloud."
       ]
      ],
-     "text": "Step 14.25 → Step 14.26 · ~30 min · leave-state: the back of the machine inspected and the calculator passed, the Step 00.8 row ordered, and the five B13 parts checked and back in bin 14-exhaust. Nothing on the Voron has changed. Carry on with Part A while the delivery comes; Part H picks up again at Step 14.27, after Part G."
+     "text": "Lesson 1 — Check the fit before you buy · Step 14.25 → Step 14.26 · ~30 min · leave-state: the back of the machine inspected and the calculator passed, the Step 00.8 row ordered, and the five B13 parts checked and back in bin 14-exhaust. Nothing on the Voron has changed. Carry on with Part A while the delivery comes; Part H picks up again at Step 14.27, after Part G."
     },
     {
      "id": "14-calibration#1",
@@ -6275,7 +6275,7 @@
        "Reads each Must hold value aloud while the adult finds it in printer.cfg."
       ]
      ],
-     "text": "Step 14.1 → Step 14.2 · ~15 min · leave-state: config checked against the `-sbv2` file and both PID sections confirmed. Nothing has heated and nothing mechanical has been touched: the heaters are read during the one closed soak, at Step 14.3, after the belts."
+     "text": "Lesson 2 — Check the inputs before the numbers · Step 14.1 → Step 14.2 · ~15 min · leave-state: config checked against the `-sbv2` file and both PID sections confirmed. Nothing has heated and nothing mechanical has been touched: the heaters are read during the one closed soak, at Step 14.3, after the belts."
     },
     {
      "id": "14-calibration#2",
@@ -6299,7 +6299,7 @@
        "Holds the phone by the span and reads the lowest peak aloud after each pluck."
       ]
      ],
-     "text": "Step 14.4 · ~20 min · leave-state: A and B are both at final tension and equal. The belts are one calibration item: never stop with one of the pair adjusted and the other not. Leave the gantry parked mid-travel with the Z motors holding and the idle timeout still raised; Step 14.6 sets it back to 1800 at the end, once the last hot check has passed."
+     "text": "Lesson 3 — Belt tension by pitch and span · Step 14.4 · ~20 min · leave-state: A and B are both at final tension and equal. The belts are one calibration item: never stop with one of the pair adjusted and the other not. Leave the gantry parked mid-travel with the Z motors holding and the idle timeout still raised; Step 14.6 sets it back to 1800 at the end, once the last hot check has passed."
     },
     {
      "id": "14-calibration#3",
@@ -6325,7 +6325,7 @@
        "Holds the phone by each Z belt and reads the lowest peak aloud after each pluck."
       ]
      ],
-     "text": "Step 14.5 → Step 14.6 · ~25 min · leave-state: all six belts at final tension and even, the heaters held steady on the way up, the machine soaked closed with its settled `chamber_temp` logged, QGL settled over 3–5 runs, the four Z joint screws locked hot, `PROBE_ACCURACY` checked hot again afterwards, the hot mesh Range logged and the idle timeout set back to 1800, then the heaters off, the machine shut down and proved dead for the SSR bracket reading, which is in the tuning log, and stood up again, unplugged. The whole belt-and-shape item is closed. Shutting down lets go of every motor, and the gantry may sink onto the bed: clear the plate before you shut down, and `G28` after the next power-on. Steps 14.8 and 14.22 read this soak instead of heating again. The next item is the extruder."
+     "text": "Lesson 4 — Lock it in at working temperature · Step 14.5 → Step 14.6 · ~25 min · leave-state: all six belts at final tension and even, the heaters held steady on the way up, the machine soaked closed with its settled `chamber_temp` logged, QGL settled over 3–5 runs, the four Z joint screws locked hot, `PROBE_ACCURACY` checked hot again afterwards, the hot mesh Range logged and the idle timeout set back to 1800, then the heaters off, the machine shut down and proved dead for the SSR bracket reading, which is in the tuning log, and stood up again, unplugged. The whole belt-and-shape item is closed. Shutting down lets go of every motor, and the gantry may sink onto the bed: clear the plate before you shut down, and `G28` after the next power-on. Steps 14.8 and 14.22 read this soak instead of heating again. The next item is the extruder."
     },
     {
      "id": "14-calibration#4",
@@ -6344,7 +6344,7 @@
      "run": null,
      "leave_state": "rotation distance measured, adjusted and written into `[extruder]`, and Klipper restarted on the new value. Unload or park the filament, and do not leave the hotend hot.",
      "helpers": [],
-     "text": "Step 14.7 · ~20 min · leave-state: rotation distance measured, adjusted and written into `[extruder]`, and Klipper restarted on the new value. Unload or park the filament, and do not leave the hotend hot."
+     "text": "Lesson 5 — A measurement you can repeat · Step 14.7 · ~20 min · leave-state: rotation distance measured, adjusted and written into `[extruder]`, and Klipper restarted on the new value. Unload or park the filament, and do not leave the hotend hot."
     },
     {
      "id": "14-calibration#5",
@@ -6364,7 +6364,7 @@
      "run": null,
      "leave_state": "the chamber's behaviour taken from the soak and written down, and `PRINT_START`'s Ch 12 TODO closed with the real purge line. `CHAMBER` is still set from a measured number, not a guess. The config restarts clean.",
      "helpers": [],
-     "text": "Step 14.8 → Step 14.9 · ~10 min · leave-state: the chamber's behaviour taken from the soak and written down, and `PRINT_START`'s Ch 12 TODO closed with the real purge line. `CHAMBER` is still set from a measured number, not a guess. The config restarts clean."
+     "text": "Lesson 6 — Ask only for what the machine can reach · Step 14.8 → Step 14.9 · ~10 min · leave-state: the chamber's behaviour taken from the soak and written down, and `PRINT_START`'s Ch 12 TODO closed with the real purge line. `CHAMBER` is still set from a measured number, not a guess. The config restarts clean."
     },
     {
      "id": "14-calibration#6",
@@ -6393,7 +6393,7 @@
        "Writes each caliper reading into the comparison table as the adult calls it out."
       ]
      ],
-     "text": "Step 14.10 → Step 14.11 · ~15 min · leave-state: the Ch 13 cube is measured against the Prusa-printed reference and the numbers are in the tuning log. No config has changed; the multiplier is set later by eye, at 14.19–14.20, not from these numbers."
+     "text": "Lesson 7 — Measure, compare, and leave it alone · Step 14.10 → Step 14.11 · ~15 min · leave-state: the Ch 13 cube is measured against the Prusa-printed reference and the numbers are in the tuning log. No config has changed; the multiplier is set later by eye, at 14.19–14.20, not from these numbers."
     },
     {
      "id": "14-calibration#7",
@@ -6417,7 +6417,7 @@
        "Reads the MEASURE_AXES_NOISE figures aloud and checks each one is under 100."
       ]
      ],
-     "text": "Step 14.12 · ~15 min · leave-state: the accelerometer answers, the noise is in the 1–100 band, and the 350 mm `[resonance_tester]` probe point is confirmed live. Nothing has been shaped yet."
+     "text": "Lesson 8 — Check the sensor before the measurement · Step 14.12 · ~15 min · leave-state: the accelerometer answers, the noise is in the 1–100 band, and the 350 mm `[resonance_tester]` probe point is confirmed live. Nothing has been shaped yet."
     },
     {
      "id": "14-calibration#8",
@@ -6443,7 +6443,7 @@
        "Finds the tallest peak on each graph and reads its frequency aloud."
       ]
      ],
-     "text": "Step 14.13 → Step 14.15 · ~25 min · leave-state: `SHAPER_CALIBRATE` run, the graphs read, `[input_shaper]` saved and `max_accel` brought down from the 10000 placeholder. Never stop between running the calibration and saving it: the CSVs live in `/tmp`, and a reboot loses them."
+     "text": "Lesson 9 — Every machine rings at its own note · Step 14.13 → Step 14.15 · ~25 min · leave-state: `SHAPER_CALIBRATE` run, the graphs read, `[input_shaper]` saved and `max_accel` brought down from the 10000 placeholder. Never stop between running the calibration and saving it: the CSVs live in `/tmp`, and a reboot loses them."
     },
     {
      "id": "14-calibration#9",
@@ -6462,7 +6462,7 @@
      "run": null,
      "leave_state": "optional Z shaping either done or skipped, and `max_z_velocity` / `max_z_accel` back at 15 and 350. Confirm those two numbers before you walk away; leaving them raised is how you skip Z steps on the next print.",
      "helpers": [],
-     "text": "Step 14.16 · ~10 min · leave-state: optional Z shaping either done or skipped, and `max_z_velocity` / `max_z_accel` back at 15 and 350. Confirm those two numbers before you walk away; leaving them raised is how you skip Z steps on the next print."
+     "text": "Lesson 10 — Undo every temporary change · Step 14.16 · ~10 min · leave-state: optional Z shaping either done or skipped, and `max_z_velocity` / `max_z_accel` back at 15 and 350. Confirm those two numbers before you walk away; leaving them raised is how you skip Z steps on the next print."
     },
     {
      "id": "14-calibration#10",
@@ -6487,7 +6487,7 @@
        "Once the pattern has cooled off the plate, counts lines from its start to the sharpest corner with the loupe."
       ]
      ],
-     "text": "Step 14.17 → Step 14.18 · ~20 min · leave-state: the PA pattern printed and read, and the chosen value saved in the ASA filament profile. One calibration item closed; the extrusion multiplier is next."
+     "text": "Lesson 11 — Plastic acts like a spring · Step 14.17 → Step 14.18 · ~20 min · leave-state: the PA pattern printed and read, and the chosen value saved in the ASA filament profile. One calibration item closed; the extrusion multiplier is next."
     },
     {
      "id": "14-calibration#11",
@@ -6507,7 +6507,7 @@
      "run": null,
      "leave_state": "both extrusion-multiplier passes done, eight single-cube prints, and the final number left in `Voron ASA`. It was chosen by the top surface, not by a caliper.",
      "helpers": [],
-     "text": "Step 14.19 → Step 14.20 · ~30 min · leave-state: both extrusion-multiplier passes done, eight single-cube prints, and the final number left in `Voron ASA`. It was chosen by the top surface, not by a caliper."
+     "text": "Lesson 12 — Coarse pass, then fine pass · Step 14.19 → Step 14.20 · ~30 min · leave-state: both extrusion-multiplier passes done, eight single-cube prints, and the final number left in `Voron ASA`. It was chosen by the top surface, not by a caliper."
     },
     {
      "id": "14-calibration#12",
@@ -6526,7 +6526,7 @@
      "run": null,
      "leave_state": "first-layer squish set again after the extrusion-multiplier change, and saved with `Z_OFFSET_APPLY_ENDSTOP` + `SAVE_CONFIG`. The essentials loop is closed.",
      "helpers": [],
-     "text": "Step 14.21 · ~10 min · leave-state: first-layer squish set again after the extrusion-multiplier change, and saved with `Z_OFFSET_APPLY_ENDSTOP` + `SAVE_CONFIG`. The essentials loop is closed."
+     "text": "Lesson 13 — Settings that move each other · Step 14.21 · ~10 min · leave-state: first-layer squish set again after the extrusion-multiplier change, and saved with `Z_OFFSET_APPLY_ENDSTOP` + `SAVE_CONFIG`. The essentials loop is closed."
     },
     {
      "id": "14-calibration#13",
@@ -6546,7 +6546,7 @@
      "run": null,
      "leave_state": "the soak's mesh Range recorded, `printer.cfg` backed up off the Pi, and the tuning log filled in. Ready for Checkpoint 14; everything after this is Ellis, at your own pace.",
      "helpers": [],
-     "text": "Step 14.22 → Step 14.23 · ~10 min · leave-state: the soak's mesh Range recorded, `printer.cfg` backed up off the Pi, and the tuning log filled in. Ready for Checkpoint 14; everything after this is Ellis, at your own pace."
+     "text": "Lesson 14 — Read the number, not the picture · Step 14.22 → Step 14.23 · ~10 min · leave-state: the soak's mesh Range recorded, `printer.cfg` backed up off the Pi, and the tuning log filled in. Ready for Checkpoint 14; everything after this is Ellis, at your own pace."
     },
     {
      "id": "14-calibration#14",
@@ -6570,7 +6570,7 @@
        "Reads the serial back from the post and checks every character on the printed plate."
       ]
      ],
-     "text": "Step 14.24 · ~20 min · leave-state: the serial request is posted; the nameplate is generated, printed and fitted once the serial arrives, since the plate carries it. The plate mounts on the front top rail because the skirt ring covers the front bottom rail and the front verticals are only 20 mm wide; do not screw anything to the left vertical, which carries the door hinges."
+     "text": "Lesson 15 — A serial number from the community · Step 14.24 · ~20 min · leave-state: the serial request is posted; the nameplate is generated, printed and fitted once the serial arrives, since the plate carries it. The plate mounts on the front top rail because the skirt ring covers the front bottom rail and the front verticals are only 20 mm wide; do not screw anything to the left vertical, which carries the door hinges."
     },
     {
      "id": "14-calibration#15",
@@ -6590,7 +6590,7 @@
      "run": null,
      "leave_state": "eight inserts set, and the fan, its grill, the mat and the access cover on the housing. The Voron is untouched and still has its exhaust cover.",
      "helpers": [],
-     "text": "Step 14.27 → Step 14.28 · ~40 min · leave-state: eight inserts set, and the fan, its grill, the mat and the access cover on the housing. The Voron is untouched and still has its exhaust cover."
+     "text": "Lesson 16 — Building around the airflow · Step 14.27 → Step 14.28 · ~40 min · leave-state: eight inserts set, and the fan, its grill, the mat and the access cover on the housing. The Voron is untouched and still has its exhaust cover."
     },
     {
      "id": "14-calibration#16",
@@ -6614,7 +6614,7 @@
        "Holds the housing square on the panel while the adult drives the two screws from inside."
       ]
      ],
-     "text": "Step 14.29 · ~30 min · leave-state: the housing on the back panel, the exhaust cover kept as a spare, and the fan lead inside the chamber and unplugged. Leave the tape for an hour before anything leans on the housing."
+     "text": "Lesson 17 — Fit it so it can come off · Step 14.29 · ~30 min · leave-state: the housing on the back panel, the exhaust cover kept as a spare, and the fan lead inside the chamber and unplugged. Leave the tape for an hour before anything leans on the housing."
     },
     {
      "id": "14-calibration#17",
@@ -6635,7 +6635,7 @@
      "run": null,
      "leave_state": "FAN0 wired and jumpered for 24 V, the bay closed, and the machine on and Ready with the exhaust fan still. Klipper does not know about the fan yet.",
      "helpers": [],
-     "text": "Step 14.30 → Step 14.32 · ~45 min · leave-state: FAN0 wired and jumpered for 24 V, the bay closed, and the machine on and Ready with the exhaust fan still. Klipper does not know about the fan yet."
+     "text": "Lesson 18 — Dead before the bay opens · Step 14.30 → Step 14.32 · ~45 min · leave-state: FAN0 wired and jumpered for 24 V, the bay closed, and the machine on and Ready with the exhaust fan still. Klipper does not know about the fan yet."
     },
     {
      "id": "14-calibration#18",
@@ -6660,7 +6660,7 @@
        "Reads the pin line back off the screen: PB7, not PF7."
       ]
      ],
-     "text": "Step 14.33 → Step 14.34 · ~35 min · leave-state: the exhaust in `printer.cfg`, the fan proved by target and on a hot chamber, heaters off, ceiling 0, and the idle timeout back at 1800."
+     "text": "Lesson 19 — A fan with a ceiling · Step 14.33 → Step 14.34 · ~35 min · leave-state: the exhaust in `printer.cfg`, the fan proved by target and on a hot chamber, heaters off, ceiling 0, and the idle timeout back at 1800."
     },
     {
      "id": "14-calibration#19",
@@ -6685,7 +6685,7 @@
        "Reads each Nominal and Minimal value back from the preset while the adult types."
       ]
      ],
-     "text": "Step 14.35 → Step 14.36 · ~30 min · leave-state: PLA printed under the ceiling with the chamber logged, the purge run and stopped, the config committed and copied off the Pi, and the machine shut down properly."
+     "text": "Lesson 20 — Each material carries its own settings · Step 14.35 → Step 14.36 · ~30 min · leave-state: PLA printed under the ceiling with the chamber logged, the purge run and stopped, the config committed and copied off the Pi, and the machine shut down properly."
     }
    ]
   }
