@@ -142,6 +142,8 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 ![Stealthburner manual p.45](assets/sb-pages/sb-p045.png){ crop="0.12 0.24 0.68 0.84" }
 
+**Lesson 1 — Metal threads in plastic.** The heat-set insert is a brass sleeve melted into a printed part so a screw threads into metal instead of plastic. Every insert goes in before anything is assembled, because a missed one under a bearing and a gear train means taking the extruder back apart. Depth matters too: an insert that sticks up stops a part sitting flat, and the press tip and every fresh insert stay hot enough to burn for minutes.
+
 **What you're looking at:** [Stealthburner](16-glossary.md#s) is the toolhead: a shell carrying two fans and three LEDs around a removable **tool cartridge** that holds the hotend. The two printhead halves make up that cartridge, and a code moulded into each, circled on SB p.45, says which hotend they fit.
 
 **Parts:**
@@ -343,6 +345,8 @@ If an insert is missing, fit it now, before the extruder goes on, with that carr
 
 Source: [Voron manual p.129](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=129) · [Voron manual p.130](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=130) · [SB manual p.68](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=68)
 
+**You can now:** set a heat-set insert square and to the right depth, and say why every insert goes in before any part is assembled.
+
 Pause: ~35 min since the last pause — all 17 heat-set inserts are in and cool, the printed parts are sorted in build order, and the carriage is checked. Nothing is assembled yet. Park the press head, switch it off and let the tip cool. Do not start the extruder with any insert still missing: from Step 08.12 on they are buried under a bearing and a gear train.
 
 ---
@@ -352,6 +356,8 @@ Pause: ~35 min since the last pause — all 17 heat-set inserts are in and cool,
 ### Step 08.9 — Build the BMG idler assembly and grease it
 
 ![Stealthburner manual p.17](assets/sb-pages/sb-p017.png){ crop="0.10 0.19 0.92 0.84" }
+
+**Lesson 2 — Bearings and a free-turning shaft.** A small drive train has to be built so it turns freely. A ball bearing goes in by its outer ring only, because pushing on the inner ring drives the load through the balls and dents their tracks, and the shaft must slide through its bearings by hand so the gears can find their own centre. Once it is closed you test with real filament, because a measured position is only a starting point.
 
 **What you're looking at:** A Bondtech dual-drive extruder grips filament between **two** geared wheels, not one wheel and a plain bearing. This is the second wheel, the BMG idler gear. It turns on needle bearings (tiny roller bearings) on its own shaft. One half is a small gear, the other a groove the filament runs in.
 
@@ -591,6 +597,8 @@ Source: [SB manual p.25](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 Source: [SB manual p.27](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=27)
 
+**You can now:** fit a ball bearing without damaging it, and tell by feel that a shaft turns on bearing drag alone.
+
 Pause: ~30 min since the last pause — the drive train is closed between the main body and the motor plate, and threadlocker is curing on the drive-gear set screw if your gear has one. Do not loosen the set screw again or work the drive gear against a tight spot while the threadlocker sets. The motor is not on yet, so nothing is under load.
 
 ---
@@ -598,6 +606,8 @@ Pause: ~30 min since the last pause — the drive train is closed between the ma
 ### Step 08.19 — Hang the tension arm — and leave it loose
 
 ![Stealthburner manual p.28](assets/sb-pages/sb-p028.png){ crop="0.08 0.17 0.92 0.88" }
+
+**Lesson 3 — Clamp, pivot or wait.** A screw does one of three jobs: it clamps a joint, it holds a part that must still pivot, or it waits loose while you adjust something. The tension arm's screw is a hinge pin, and the motor's screws stay loose until you have set the gear mesh, how deeply the small gear's teeth overlap the large one's. Knowing a screw's job tells you when to stop turning it.
 
 **What you're looking at:** The tension arm's M3×25 is a **hinge pin**, not a fastener. Tightened, the arm cannot swing and the extruder cannot grip filament at all. Left loose, the arm swings and the spring does the work it was fitted for.
 
@@ -767,6 +777,8 @@ Source: [SB manual p.34](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 Source: [SB manual p.35](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=35)
 
+**You can now:** say for each screw whether it clamps, pivots or waits, and set two gears to mesh with a faint free play.
+
 Pause: ~25 min since the last pause — the Clockwork 2.5 is a complete sub-assembly that holds itself together: mesh set, both motor screws tight, chain anchor fitted with both its screws. The tension arm's M3×25 is loose on purpose because it is a hinge pin. Do not tighten it to tidy the assembly up before you walk away.
 
 ---
@@ -776,6 +788,8 @@ Pause: ~25 min since the last pause — the Clockwork 2.5 is a complete sub-asse
 ### Step 08.27 — Assemble the Revo HF hotend
 
 ![Stealthburner manual p.47](assets/sb-pages/sb-p047.png){ crop="0.18 0.20 0.76 0.82" }
+
+**Lesson 4 — How a hotend stays sealed.** A hotend's small details decide whether it leaks. The nozzle goes in by hand only and must reach its last part-turn, so anything that stops it seating, such as a strain relief left unbent, lets molten plastic out on the first hot print. The PTFE liner is cut square to an exact length, so filament has no gap to buckle into.
 
 **What you're looking at:** The [Revo HF](16-glossary.md#r) is E3D's quick-change hotend, in three pieces: the **heatsink**, the finned top the filament enters; the **HeaterCore**, with the heater and thermistor (temperature sensor) in one module; and a **nozzle** that screws in by hand. A retaining spring holds the HeaterCore captive.
 
@@ -908,6 +922,8 @@ Source: [SB manual p.50](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 Source: [SB manual p.51](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=51) · [Video: Part 5 @2:06:01](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7561s) (differs: builds Afterburner + Clockwork 1; this kit is Stealthburner + Clockwork 2.5 + Revo HF)
 
+**You can now:** assemble a quick-change hotend, explain what a nozzle that is not fully seated does, and cut a PTFE liner square to length.
+
 Pause: ~20 min since the last pause — the tool cartridge is closed around the Revo, its four M3×8 are in, and the PTFE is cut to 11 mm. Bag it nozzle-up. Do not put a tool on the nozzle and do not stand the cartridge on its nozzle: both undo the hand-tight seat you just set.
 
 ---
@@ -916,6 +932,8 @@ Pause: ~20 min since the last pause — the tool cartridge is closed around the 
 
 ![The HeaterCore's two Micro-Fit plugs kept as they are; if LDO's cables do not mate, E3D's extension cables are cut at the board end and get two E0508 ferrules on the heater and a 2-pin PH2.0 housing on the thermistor](assets/diagrams/805-revo-lead-ends.svg)
 ![Nitehawk-SB V2 board pinout (© LDO Motors)](assets/remote/08-toolhead/nhsbv2_pcb_pinout.jpg)
+
+**Lesson 5 — Wire ends and a data chain.** Two things here: how a wire's end is prepared for what it plugs into, and how addressable LEDs pass data along a line. A ferrule keeps stranded wire from splaying in a screw terminal, and in a chain where data goes into one LED and out to the next, each LED's place in the line is its address. If you solder the chain yourself, the iron tip and every fresh joint burn, so the warning in that step applies in full.
 
 **What you're looking at:** On the [Nitehawk-SB V2](16-glossary.md#n) toolboard, `HE0` is the heater screw terminal and `TH0` the thermistor's 2-pin [JST-PH2.0](16-glossary.md#j) socket. A [ferrule](16-glossary.md#f) is a sleeve that stops stranded wire splaying in a screw terminal.
 
@@ -1018,6 +1036,8 @@ The Rev D+ config declares `chain_count: 3` and `color_order: GRBW`. A colour-or
 
 Source: [SB manual p.54](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=54)
 
+**You can now:** explain what a ferrule is for, and trace the data through an LED chain from the plug to the last LED.
+
 Pause: ~25 min since the last pause — the hotend leads are terminated, the 5015 ears are trimmed and filed, and the three-LED chain is soldered and checked for continuity. Nothing is in the Stealthburner body yet. Switch the iron off and let it cool. Do not coil the chain tightly: the 120, 100 and 75 mm leads are cut to fit the printed channels, and kinking them loses that length.
 
 ---
@@ -1026,6 +1046,8 @@ Pause: ~25 min since the last pause — the hotend leads are terminated, the 501
 
 ![The Stealthburner from the front: toolhead LED index 2 on your right, index 3 on your left, either side of the nozzle](assets/diagrams/806-toolhead-led-index.svg)
 ![Stealthburner manual p.56](assets/sb-pages/sb-p056.png){ crop="0.30 0.18 0.72 0.82" }
+
+**Lesson 6 — Airflow and clear wires.** Anything with fans needs two habits: check which way the air flows, and keep every wire out of a fan's path. The moulded arrow on an axial fan shows its airflow, and the hotend fan must blow into the heatsink to keep its cold side cold. Wires leave the body on one side as one bundle, because a wire crossing a fan opening is one the spinning impeller will find sooner or later.
 
 **What you're looking at:** The two toolhead LEDs sit in the bottom corners of the body, either side of the nozzle, and light the print. SB p.56 draws the body from behind and upside down, so its RIGHT pocket, index 2, is on **your right** when you face the printer.
 
@@ -1150,6 +1172,8 @@ Source: [SB manual p.62](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 Source: [SB manual p.64](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=64) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb)
 
+**You can now:** read a fan's airflow arrow, keep wires clear of its impeller, and turn a drawing made from behind into your own left and right.
+
 Pause: ~20 min since the last pause — the Stealthburner body is fully loaded: three LEDs seated, diffusers pushed forward, both fans in, the blower loose in its pocket until its screws go in at 08.44, and every wire leaving on the right. Rest it face-down on a soft cloth. Do not put weight on the diffuser faces, and spin the impellers with nothing but a finger.
 
 ---
@@ -1161,6 +1185,8 @@ Pause: ~20 min since the last pause — the Stealthburner body is fully loaded: 
 ![Stealthburner manual p.36](assets/sb-pages/sb-p036.png){ crop="0.08 0.18 0.86 0.80" }
 ![LDO Nitehawk-SB V2 toolboard and the SBurnerFanAdapter V2.0 (© LDO Motors)](assets/remote/08-toolhead/nitehawk-sb_title_img.jpg)
 ![Nitehawk-SB V2 on LDO's Clockwork 2, ground lug under the lower board screw (© LDO Motors)](assets/remote/08-toolhead/toolboard_ground_routing.jpg)
+
+**Lesson 7 — Trust the meter, then the label.** Check a board's settings with a multimeter before anything is powered. A solder jumper picks 24 V or 5 V for a fan port by which outer pad is joined to the middle one, and a photo of someone else's board is no proof of how yours is set. You also plug by what a port is for, reading the printed label beside it, not by the colours of a fan's wires.
 
 **What you're looking at:** The [Nitehawk-SB V2](16-glossary.md#n) toolboard is the larger board in LDO's first photo; the triangular one is the fan adapter, fitted next. SB p.36 draws the spacer and two screws on the 2.5; LDO's second photo, on a Clockwork 2, shows the ground lug.
 
@@ -1261,6 +1287,8 @@ If you ever re-crimp a fan lead, take the polarity from the silkscreen next to t
 
 Source: [SB V2 fan adapter pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/sbv2_fan_adapter_pcb_pinout.jpg)
 
+**You can now:** use a multimeter to confirm how a solder jumper is set, and match each plug to its port by function and silkscreen.
+
 Pause: ~20 min since the last pause — the Nitehawk-SB V2 and the fan adapter are mounted, both fan-voltage selectors are confirmed at 24 V, and the three PH2.0 fan and LED plugs are in. Do not mate the board-to-board header yet: that happens with the Stealthburner body at Step 08.62. Do not cut or bridge a voltage-selector pad.
 
 ---
@@ -1268,6 +1296,8 @@ Pause: ~20 min since the last pause — the Nitehawk-SB V2 and the fan adapter a
 ### Step 08.47 — Ready the HE0 terminal for the heater leads
 
 ![Nitehawk-SB V2 board pinout — HE0 screw terminal (© LDO Motors)](assets/remote/08-toolhead/nhsbv2_pcb_pinout.jpg)
+
+**Lesson 8 — Reading a board port by port.** Read a circuit board one port at a time: what it is for, what connector it takes and what it carries. A thermistor's resistance falls as it warms, so a meter tells you whether its lead is whole before it is plugged in, and a stepper motor, a pair of coils, is never plugged or unplugged with the printer powered. You also fit one short wire that gives static a single path to earth.
 
 **What you're looking at:** `HE0` is the heater output, the highest-current thing on this board, which is why it is a screw terminal and not a plug. A cartridge heater is a plain resistor, so polarity does not matter. What matters is that no stray strand escapes a ferrule and bridges the terminals.
 
@@ -1439,6 +1469,8 @@ If the screw tip is too short for the nut, do not guess at a longer screw: ask i
 
 Source: [`grounding_scheme.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/grounding_scheme.jpg) · [`toolboard_ground_routing.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/toolboard_ground_routing.jpg)
 
+**You can now:** find a port by its printed label, say what it carries, and check a thermistor with a meter before trusting it.
+
 Pause: ~25 min since the last pause — the extruder motor and chamber thermistor are plugged in, the ground wire runs from the toolboard to the motor body, and the cable cover is set aside, still off. The heater, hotend thermistor and probe leads are not plugged in yet: they wait for the carriage. Nothing is powered and nothing is on the carriage. Do not plug the umbilical's far end into anything and do not power the printer to "just check": Checkpoint 08 and Ch 13 do that, in that order.
 
 ---
@@ -1448,6 +1480,8 @@ Pause: ~25 min since the last pause — the extruder motor and chamber thermisto
 ### Step 08.54 — Confirm the probe decision and bag the Klicky set
 
 (no image — decision step; the probe itself was fitted in Ch 07 Steps 07.34–07.37)
+
+**Lesson 9 — Two probes, two jobs.** Why does this printer use two sensors? They do different jobs. The inductive probe on the carriage is used for levelling the gantry and for the bed mesh, while the nozzle probe on the frame measures the real nozzle tip, so Z zero survives a nozzle change. It is a short session of checking and deciding, and the decision is to build nothing new.
 
 **What you're looking at:** [Klicky](16-glossary.md#k) is a microswitch probe (a tiny click switch) that docks with magnets: the toolhead picks it up from a dock, probes with it and puts it back. This build uses the [inductive probe](16-glossary.md#i) instead, fitted in Ch 07, with Z zero from the [nozzle probe](16-glossary.md#n) built in Ch 09.
 
@@ -1525,6 +1559,8 @@ LDO's nozzle probe replaces the official Voron endstop and uses LDO's own printe
 
 Source: [LDO wiring guide § Assembling the Nozzle Probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
 
+**You can now:** explain which probe sets Z zero, which one levels the gantry, and why the Klicky parts stay in their bag.
+
 Pause: ~10 min since the last pause — the probe decision is recorded, the inductive probe from Ch 07 is confirmed on the carriage, and the nozzle-probe bag is still closed for Ch 09. The Klicky bag stays closed. Do not open either bag to "get ahead": the nozzle probe is built and mounted in Ch 09.
 
 ---
@@ -1534,6 +1570,8 @@ Pause: ~10 min since the last pause — the probe decision is recorded, the indu
 ### Step 08.57 — Read the handoff page and get help for the lift
 
 ![Voron manual p.146](assets/manual-pages/manual-p146.png){ crop="0.28 0.24 0.58 0.76" }
+
+**Lesson 10 — Joining finished assemblies.** Finished assemblies now join a moving part, and the skill is doing it without damaging or dropping them. Your helper steadies the carriage and your hand carries the toolhead until the first screw is snug, and a keyed connector that resists is telling you it is backwards, never that it needs more force. The cable you park is left loose on purpose, because a cable that moves with the toolhead must never be pulled tight at either end of its travel.
 
 **What you're looking at:** Page 146 is the printer manual's Stealthburner title page. The printer manual has no toolhead content of its own, so everything from Step 08.1 to here came from the Stealthburner manual; the one-line pointer on p.147, at 08.65, sends you there and back.
 
@@ -1751,6 +1789,8 @@ Source: [`usb_adapter_gnd.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-
 **Check:** Nothing on the toolhead is loose, nothing is left unplugged, and the umbilical's free end is coiled and labelled.
 
 Source: [Voron manual p.147](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=147)
+
+**You can now:** hang a finished assembly on a moving part without letting it drop, and mate a keyed connector without forcing it.
 
 Pause: ~35 min since the last pause — the toolhead is on the carriage, the body is on with the board-to-board header mated, and the umbilical is parked on the chain anchor with one loose tie, its free end coiled and labelled. This is the end of the hands-on work in this chapter. Do not apply power: Checkpoint 08 below is a test on the cold bench, and it is the last cheap chance to find a toolhead fault.
 

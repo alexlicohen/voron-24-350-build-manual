@@ -105,6 +105,10 @@ All ten are in Voron-2 `STLs/Gantry/AB_Drive_Units/` and `STLs/Gantry/Front_Idle
 
 ---
 
+## Lesson 1 — Telling twins apart
+
+Many parts in this chapter come in mirror-image pairs that look alike but fit only one corner. This session teaches you to tell a pair apart by a feature you can see or measure, such as a cutout, insert holes or a frame's height, and to label each part before it can mix with its twin. You also set four heat-set inserts, brass sleeves with a thread inside that the hot press sinks into the plastic.
+
 ### Step 04.1 — Lay the chapter out as four separate kits
 
 ![Voron manual p.62](assets/manual-pages/manual-p062.png)
@@ -233,9 +237,15 @@ Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=64)
 
+**You can now:** tell a mirror-image pair apart by a feature you can see or measure, and label each part with its corner before it leaves your hands.
+
 Pause: ~30 min since the last pause — the bench is split into four labelled kits and every part has its corner written on it in marker. The two inserts are in `a_drive_frame_upper`, one is in each tension arm, and both M5 nuts are seated. Switch off and unplug the insert press, and the iron if you used it. Nothing is stacked yet.
 
 ---
+
+## Lesson 2 — A groove made of bearings
+
+Two flanged bearings fitted plain face to plain face, flanges outward, make a groove one belt wide, and a spacer at each end sets its height. This session builds that stack on the A idler. It also teaches the difference between its two long screws: the M5×40 is the axle the bearings ride on and is seated, not cranked, while the M3×40 is the tensioner that later pulls the arm to tighten the belt.
 
 ### Step 04.6 — A idler: stand the assembly-aid bolt in the lower frame
 
@@ -381,9 +391,15 @@ Source: [Voron manual p.67](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.68](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=68)
 
+**You can now:** build a flange-out bearing stack and check it from the side, and say which screw is the axle and which is the tensioner.
+
 Pause: ~40 min since the last pause — the A (front right) idler is complete and checked against p.68: bearings flange-out, the M5×40 axle in from the top and seated in the arm's nut, and the M3×40 tensioner with its washer snug. An idler is a self-contained unit; never stop with the temporary screw pulled out and the stack unsupported.
 
 ---
+
+## Lesson 3 — Two belts on two levels
+
+The B idler uses exactly the same hardware as the A idler; only the frame height differs. This session is about what that difference does: the short lower frame puts the B bearings lower, so the B belt runs on a lower level than the A belt and the two do not rub. Holding the two finished idlers side by side is the test that catches a mixed-up pair.
 
 ### Step 04.13 — B idler: stand the assembly-aid bolt in the lower frame
 
@@ -520,9 +536,15 @@ Source: [Voron manual p.71](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.72](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=72)
 
+**You can now:** explain how a 10 mm difference in frame height puts the two belts on separate levels, and spot a swapped idler by comparing the pair.
+
 Pause: ~35 min since the last pause — the B (front left) idler is complete and checked against p.72, and the two idlers sit side by side with visibly different bearing heights. Both are in their trays. Nothing is open.
 
 ---
+
+## Lesson 4 — Screwing into plastic
+
+In a drive unit the posts are standing screws, and the bearing stacks thread onto them. The near post carries one belt and takes one bearing pair; the far post carries both belts and takes two. The two M5×30 screws then thread straight into the printed plastic, which strips for good if you keep turning, so this session teaches you to stop at closed and snug.
 
 ### Step 04.20 — A drive: upper frame face down, two M5×30 BHCS
 
@@ -621,9 +643,15 @@ Source: [Voron manual p.74](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.74](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=74)
 
+**You can now:** put the four-bearing stack on the post that carries both belts, and close a part screwed into plastic without stripping its thread.
+
 Pause: ~25 min since the last pause — the A drive frames are closed snug over both bearing stacks; the motor and pulley are not fitted yet. Put the closed frame in the **A DRIVE** tray; never stop with a stack loaded and the lower frame off.
 
 ---
+
+## Lesson 5 — Jig first, caliper second
+
+A pulley is held on its motor shaft by two set screws, and its height decides which belt level it drives. This session sets that height with the printed jig and then confirms it with a caliper, so two different tools have to agree. It also shows how a set screw grips: the first one goes onto the flat side of the shaft where there is one, and threadlocker keeps the pulley from slipping later.
 
 ### Step 04.24 — A drive: set the pulley on the A motor at 16.5 mm
 
@@ -752,9 +780,15 @@ The far post's lower pair sits 10 mm below the belt. That is correct: it carries
 
 Source: [Voron manual p.76](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=76) · [Video: Part 5 @1:12:36](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4356s)
 
+**You can now:** set a part to a height with a jig, confirm it with a caliper, and lock a pulley so it cannot slip on its shaft.
+
 Pause: ~25 min since the last pause — the A drive is finished: a 2-bearing near post, a 4-bearing far post, frames closed snug, the pulley at 16.5 mm hub-down and threadlocked, the motor in with three M3×30 and its cable exit inboard, and the belt path checked straight. It is labelled **A: REAR RIGHT**. This is the natural stop; do not leave a bearing stack loaded with the lower frame off.
 
 ---
+
+## Lesson 6 — The rule, not the picture
+
+The B drive is the mirror of the A drive, so the manual draws its four-bearing post on the left instead of the right. This session teaches you to build from the rule rather than from where something sits on the page: the four-bearing stack goes on the post farther from the motor bore, and you measure to find it. The pulley goes on the other way up, at 6.5 mm instead of 16.5 mm, to keep the two belts on their separate levels.
 
 ### Step 04.29 — B drive: upper frame face down, two M5×30 BHCS
 
@@ -967,9 +1001,15 @@ The far post's upper pair sits 10 mm above the belt. That is correct: it carries
 
 Source: [Voron manual p.80](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=80)
 
+**You can now:** build a mirror-image assembly from the rule rather than from the drawing, and check it against its twin.
+
 Pause: ~45 min since the last pause — the B drive is finished and labelled **B: REAR LEFT**, its pulley at 6.5 mm hub-up, and the two cable exits face each other when the drives are held in their build positions.
 
 ---
+
+## Lesson 7 — Counting is a check
+
+Each of the four assemblies fits only one corner of the machine, and none is fitted until Ch 05. This session teaches you to finish a job so a later session can trust it: one bag per assembly, its corner written on it, and nothing left on the bench. A bearing or spacer left over means a stack somewhere is short.
 
 ### Step 04.38 — Bag, label and hand off to Ch 05
 
@@ -990,6 +1030,8 @@ Pause: ~45 min since the last pause — the B drive is finished and labelled **B
 **Helper:** Writes each corner on its bag and seals all four.
 
 Source: [Voron manual p.81](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=81)
+
+**You can now:** pack finished work so it can be found and fitted later, and use a count of leftovers as a check.
 
 Pause: ~15 min since the last pause — all four assemblies are bagged and labelled with their corners, and nothing is left over on the bench. Work through Checkpoint 04 before Ch 05.
 

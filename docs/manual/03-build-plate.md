@@ -86,6 +86,10 @@ caption: The bed is your datum. A wave you ignore today will introduce itself in
 
 ---
 
+## Lesson 1 — Inspecting what the factory fitted
+
+This session teaches you to read a part before you work on it: which face is the top, and what is already fitted underneath. The heater pad runs on mains power, the thermal fuse cuts that power for good if the plate overheats, and the earth screw bonds the plate to earth. On this kit all three come fitted, so your job is to look at each one and leave it exactly as you found it, and to stop and ask if something looks wrong.
+
 ### Step 03.1 — Unpack the plate and read the end state
 
 ![Voron manual p.52](assets/manual-pages/manual-p052.png)
@@ -224,9 +228,15 @@ The bed wiring is a breakout design. The plate's L and N land on the bed WAGO mo
 
 Source: [Voron manual p.57](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=57) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO wiring guide § Wiring the Bed Heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater)
 
+**You can now:** tell the top of the plate from the bottom, and inspect a factory-fitted part by looking at it, without loosening, re-seating or wiring anything.
+
 Pause: ~30 min since the last pause — the plate is unpacked, you know its top from its bottom, the film is off, and the factory-fitted heater, thermal fuse and earth screw are inspected and left alone. The magnet is still in its liner. Do not start Step 03.9 until you can do 03.8 to 03.10 in one go: you get only one try at sticking the magnet down.
 
 ---
+
+## Lesson 2 — Jobs you get one try at
+
+Some jobs cannot be undone, and sticking the magnet down is one of them. This session teaches the habit that goes with such a job: check what it will hide, clean the surface, read the whole step first, and do the follow-up work while it is still easy. Once the magnet is on, a dip in the plate is hidden for good, and a screw hole left covered costs you the magnet.
 
 ### Step 03.7 — Check the plate for flatness before the magnet goes on
 
@@ -341,9 +351,15 @@ A factory-fitted magnet may come with its holes already cut (verify on bench). C
 
 Source: [Voron manual p.54](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=54) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq)
 
+**You can now:** prepare for a job you cannot undo: check what it will hide, clean the surface, and finish the follow-up work before you move on.
+
 Pause: ~30 min since the last pause — the top face is clean, the magnet is stuck down with no bubbles, and all four screw holes are cut clear through it and tested with an M3×20 and the hex key. The magnet is fully stuck, so nothing is half done. Lay the plate flat, magnet up, and cover it.
 
 ---
+
+## Lesson 3 — Letting a hot plate grow
+
+Aluminium grows as it heats, while the frame under the plate stays cooler. This session teaches how to fasten something that changes size: one screw fixes its position, and the other three only locate it, so the plate can grow without extra stress. You start by checking the bed extrusions again, because everything in this session sits on them.
 
 ### Step 03.11 — Verify the bed extrusion position
 
@@ -514,9 +530,15 @@ Source: [Voron manual p.60](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.59](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=59)
 
+**You can now:** explain why one screw is tight and three are left slightly loose, and fasten a plate so it can grow as it heats.
+
 Pause: ~40 min since the last pause — the plate sits on its four thumb-nut spacers, 38 mm behind the frame's front edge and centred, with one screw tight and three loose on purpose and its cables loose above the deck. Four T-nuts wait in the inner slots for Ch 09. The plate is fastened and stable, so this is the natural place to stop. Do not tighten the other three screws.
 
 ---
+
+## Lesson 4 — Equal gaps and slack leads
+
+A check is strongest when it compares things that should match. This session measures the same gap at all four corners, so a tipped spacer shows up as one number that differs from the rest. Then you lay the plate's three leads along their route with slack, connecting nothing, and cover the bed for the chapters that follow.
 
 ### Step 03.18 — Verify the plate floats level
 
@@ -592,6 +614,8 @@ Source: [Voron manual p.60](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 Lift the cardboard off before the printer is turned over in Ch 09, or it falls inside the frame.
 
 Source: [Voron manual p.52](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=52) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+
+**You can now:** check that a part sits evenly by comparing four measurements, and dress a lead along its route with slack and without connecting it.
 
 Pause: ~20 min since the last pause — the four corner gaps are checked, the plate's leads lie loose above the deck with nothing tied or connected, and the flex plate has been tried, taken off, and the bed covered with cardboard. Work through Checkpoint 03; the cover stays on for the next six chapters.
 

@@ -132,6 +132,10 @@ Quantities cross-checked against the LDO Rev D+ 350 BOM ([350_BOM/Rev_D+](https:
 
 ## Steps
 
+## Lesson 1 — Mirror-image parts and heat-set inserts
+
+Two ideas run all through this chapter. Many printed parts come as mirror-image `_a` and `_b` pairs, like gloves, and a wrong-hand part screws on fine but ends up on the wrong side, so you sort and mark every part before anything is built. Then you set heat-set inserts, brass sleeves pressed in hot so the plastic melts around them and gives it a metal thread, and you prove the press temperature on a real part before doing the rest.
+
 ### Step 02.01 — Lay out and label the chapter's printed parts
 
 ![Voron manual p.22](assets/manual-pages/manual-p022.png)
@@ -239,7 +243,13 @@ Before you start, count the insert pockets on your own parts. A pocket is **Ø4.
 
 Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
 
+**You can now:** tell an `_a` part from its `_b` mirror, and set a heat-set insert straight and flush, with no bulge in the plastic around it.
+
 Pause: ~40 min since the last pause — the printed parts are sorted into `a` and `b` piles and checked, the press temperature is confirmed on the first retainer insert, and all 36 heat-set inserts are in the four retainers and four main bodies. Park the press head and switch the press off. Nothing is assembled yet.
+
+## Lesson 2 — Tightening from the centre
+
+How do you fasten something long and thin without bending it? A linear rail has to lie flat on its extrusion, and the order you tighten its screws decides whether it does: from the middle outward presses it flat, while starting at one end pushes a slight bend along it. You also learn to feel for a tight spot by running the carriage, which is how you know the rail is right.
 
 ### Step 02.05 — Confirm the four Z rails are already cleaned and greased
 
@@ -332,7 +342,13 @@ Source: [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=26)
 
+**You can now:** fit a linear rail so it lies flat by tightening from the centre outward, and find a tight spot by feel.
+
 Pause: ~25 min since the last pause — the first Z rail is centred, tightened from the centre outward, smooth over its whole length, and its carriage is taped. A rail is a complete unit: stop only with one finished, never with half its screws started.
+
+## Lesson 3 — Same job, same way, four times
+
+The skill here is repeating a job exactly. The other three rails go on like the first, with the same bottom gap and the same holes, and the one new thing to get right is direction: the two rails on each side face each other across the printer. When four parts have to work together, you check each one against the first rather than against memory.
 
 ### Step 02.09 — Install the remaining three Z rails
 
@@ -386,7 +402,13 @@ The CAD picture shows the 250 machine: an MGN9 300 mm rail on a 430 mm vertical,
 
 Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [CAD render — assets/cad/PILOT.md](assets/cad/PILOT.md) · [Video: Part 4 @1:27:15](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5235s) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** repeat a fitting four times the same way, and say which face each Z rail goes on and which rail it faces.
+
 Pause: ~35 min since the last pause — all four Z rails are on, facing each other, with the same ~3 mm bottom gap and hole pattern, and every carriage is taped or stoppered. The frame is still the right way up. Do not turn it over until the carriages are secured.
+
+## Lesson 4 — When sources disagree, measure
+
+What do you do when two sources disagree? LDO's notes and the kit's paper sheet say the deck panel is 4 mm, LDO's web parts list says 3 mm, and a caliper on the real panel decides which clips you fit. You also learn to keep your bearings with the printer upside down, where front and back stop being obvious, by marking the front and naming every corner against it.
 
 ### Step 02.11 — Turn the printer upside down and pre-load the deck T-nuts
 
@@ -523,7 +545,13 @@ Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.30](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=30)
 
+**You can now:** settle a disagreement between two sources by measuring the real part, and name every corner of the printer while it is upside down.
+
 Pause: ~30 min since the last pause — the printer is upside down and steady, the deck panel is in with its notch at the back and held by eight clips of the measured thickness, the four M5 T-nuts sit under the deck holes, and the FRONT tape is on. Leave the deck unscrewed: its four screws belong to Ch 09 Step 09.5.
+
+## Lesson 5 — How a set screw grips a shaft
+
+A pulley has to hold on to its shaft, and a set screw is how. A set screw is a small headless screw that presses on the shaft's one flat side, the D-cut, and threadlocker keeps it from shaking loose, which matters because loose set screws are the most reported failure on this machine. You also learn to build in order: the short belt is a closed loop with no join, so it goes on before the shaft is shut inside its housing.
 
 ### Step 02.17 — Fit the 20T pulley to the 5×60 shaft, 33 mm out
 
@@ -641,7 +669,13 @@ Use the 188 mm loops as supplied. LDO publishes **no** change from the manual fo
 
 Source: [Voron manual p.34](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=34) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [Video: Part 1 @3:29:28](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=12568s)
 
+**You can now:** fix a pulley to a shaft with a set screw on the flat at a measured distance, and say why the belt loop has to go on before the housing closes.
+
 Pause: ~35 min since the last pause — four complete shaft assemblies: 20T pulleys at 33 mm, bearings and precision spacers stacked, 80T pulleys threadlocked, and the 188 mm belt loops hung on. The bearings are only slid onto the shaft, so nothing is half-done. Do not start Step 02.22 until you can close a drive in one sitting.
+
+## Lesson 6 — Check before you close it up
+
+Check an assembly while you can still see inside it. Once the main body goes on, the shaft, bearings and belt are hidden, and any mistake means six long screws out again, so you compare your work with the manual's section view first. Then you close the two halves on screws driven in a criss-cross order, snug and no more, and a shaft that still turns freely tells you nothing is trapped crooked.
 
 ### Step 02.22 — Seat the shaft assembly into `z_drive_retainer` (the shallow half)
 
@@ -751,7 +785,13 @@ Source: [Voron manual p.37](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.37](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=37)
 
+**You can now:** check a hidden assembly against a drawing before you close it, and close a two-part housing so the shaft still turns freely.
+
 Pause: ~35 min since the last pause — all four drives are closed: shafts seated, each closed on six M3×40, blue baseplates on with their trapped M5 nuts, belt loops inside and free. Each drive takes about 9 minutes, so if you stop earlier, stop with a drive fully closed and its baseplate on, never with a drive half-closed.
+
+## Lesson 7 — Gearing and tooth counts
+
+Gearing is the idea here. The motor's 16-tooth pulley turns the drive's 80-tooth pulley through the short belt, a gearing of 80:16, and that slowing-down is what makes Z fine enough to print with. The printer's settings expect exactly that ratio, so a 20-tooth pulley here would not jam anything; it would quietly make every Z move wrong, which is why you count teeth and clear the spares off the bench.
 
 ### Step 02.27 — Fit the 16T pulley to a Z motor at 10.7 mm
 
@@ -814,7 +854,13 @@ In Ch 10 the four motor cables look the same; each gets its corner name at Step 
 
 Source: [Voron manual p.39](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=39) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 2 @1:19:26](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4766s)
 
+**You can now:** explain what the 80:16 gearing does for Z, and why a pulley with the wrong tooth count is a mistake you cannot see.
+
 Pause: ~25 min since the last pause — four Z motors carry their 16T pulleys at 10.7 mm and are screwed to their `a` and `b` mounts with the cable exits matched. Get every leftover 16T pulley off the bench before you walk away, and leave each motor cable marked a or b.
+
+## Lesson 8 — Fixed side, moving side
+
+A cam tensions the short belt, and this session shows how. The drive body is the half that never moves, so its screws go fully tight first; the motor foot is left loose so the cam's off-centre lobe can push it away and pull the short belt tight, and only then are its screws locked. You finish by checking that the fixed half really stayed put, because the cam pushes both ways.
 
 ### Step 02.29 — Identify Z0 and start there
 
@@ -995,7 +1041,13 @@ Source: [Voron manual p.45](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.46](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=46)
 
+**You can now:** tension a belt with a cam by fixing one side first, letting the other slide, and locking it only after the cam has closed.
+
 Pause: ~30 min since the last pause — the Z0 corner is complete: drive body on its two M5×40, motor slid in, cam closed, both M5×10 tight, rubber foot on, and the p.46 check passed. One corner is a complete unit, and this is the natural place to stop.
+
+## Lesson 9 — Copying a finished corner
+
+One finished corner now becomes three more. Diagonal corners share a hand, so Z2 repeats Z0 with the other `_a` parts while Z1 and Z3 are its mirror image in `_b`. Each motor cable is labelled by the corner it is actually in, because the four cables look the same when they reach the main board in Ch 10.
 
 ### Step 02.38 — Build and fit the other three Z drives
 
@@ -1027,7 +1079,13 @@ Pause: ~30 min since the last pause — the Z0 corner is complete: drive body on
 
 Source: [Voron manual p.47](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=47) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 2 @0:02:14](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=134s)
 
+**You can now:** build the mirror image of a finished assembly at the right corner, and label each part by where it really is.
+
 Pause: ~55 min since the last pause, in three ~18-min corners — Z1, Z2 and Z3 are built and fitted the same way. Stop after any corner whose four M5 screws are tight, cam closed and foot fitted, never with a cam open and the motor free to slide. All four cables are labelled Z0–Z3 by the corner they are in, and the printer is back upright on its feet.
+
+## Lesson 10 — What an idler does
+
+Some pulleys drive a belt and some only guide it. An idler spins freely on its axle and turns the belt back down, and the blue slider it rides in is the adjuster that tightens the long belt in Ch 06. That is why you leave the slider screw a couple of turns short of tight on purpose: stopping short is part of building in the right order.
 
 ### Step 02.39 — Assemble a Z idler cage
 
@@ -1076,7 +1134,13 @@ Source: [Voron manual p.48](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.48](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=48)
 
+**You can now:** say what an idler does that a drive pulley does not, and build one that spins freely and stays centred.
+
 Pause: ~20 min since the last pause — four idler cages are built, with their trapped M3 nuts and 20T idlers on M5×30 axles, and the slider screws are left a couple of turns short of tight on purpose. Nothing is on the frame yet.
+
+## Lesson 11 — Keeping a belt in one plane
+
+Parts that are far apart still have to line up. Each idler at the top has to lie in one upright plane with the 20T pulley in the drive straight below it, so the belt between them runs straight, and a bracket not pressed hard into its corner leaves a twist. You check the line by sighting down both pulleys, then go over the whole chapter's work while it is still in view.
 
 ### Step 02.41 — Pre-load two M5 T-nuts at a top corner
 
@@ -1158,6 +1222,8 @@ Source: [Voron manual p.50](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 **Helper:** Ticks the checkpoint list while you point at each item on the machine.
 
 Source: [Voron manual p.51](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=51)
+
+**You can now:** line up two pulleys far apart so the belt between them runs straight, and check it by sighting along the line.
 
 Pause: ~25 min since the last pause — all four Z idlers are on, each lined up with the drive below it, all eight M5×30 tight, and the printer is upright on its feet. Work through Checkpoint 02 before the gantry starts hiding this.
 

@@ -85,6 +85,10 @@ C, D and E extrusions are sorted here but **not used** in this chapter — they 
 
 ---
 
+## Lesson 1 — The blind joint
+
+The blind joint is the one connection that holds the whole frame together, with a single hidden screw. You sort the eighteen extrusions, learn their letters, and make one joint just to take it apart again. Nothing is built for keeps yet.
+
 ### Step 01.1 — Verify the flat reference surface
 
 ![Voron manual p.12](assets/manual-pages/manual-p012.png){ crop="0.30 0.18 0.76 0.80" }
@@ -211,9 +215,15 @@ Source: [Voron manual p.14](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.15](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=15) · [Voron manual p.10](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=10) · [blind-joint video](https://voron.link/onjwmcd) · [Video: Part 1 @0:54:58](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3298s)
 
+**You can now:** name an extrusion by its letter, drop a T-nut into a slot, and make a blind joint and say why its screw is tightened through a hole on the far side.
+
 Pause: ~40 min since the last pause — extrusions sorted and labelled, ends checked, 16 screws started in eight A extrusions, one practice joint tried and taken apart. Nothing is assembled. The next session takes about 65 min and cannot be stopped halfway, so start it when you have the time.
 
 ---
+
+## Lesson 2 — What makes a box square
+
+A box can look right and still lean or twist, and a printer built on it copies that error into every print. You build the frame loose, then measure its diagonals with a tape to prove it is square before anything is tightened for good. It is the one session that cannot be stopped halfway.
 
 ### Step 01.6 — Lay out the bottom square on the reference surface
 
@@ -442,9 +452,15 @@ Source: [Voron manual p.21](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.21](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=21) · [Voron manual p.15](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=15) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** check any four-sided frame for square with nothing but a tape measure, and say why you tighten only after measuring.
+
 Pause: ~65 min since the last pause — the frame is assembled, square on all six sides, fully tightened, and sits on the stone without rocking. This is the first safe place to stop: never walk away between squaring and tightening. Leave the frame on the stone, covered.
 
 ---
+
+## Lesson 3 — Measuring from a centreline
+
+Some parts are placed from the middle of the machine, not from an edge. The two bed extrusions must sit the same distance either side of the centreline, so the bed lands centred under the nozzle.
 
 ### Step 01.16 — Fit corner brackets to the two bed extrusions
 
@@ -535,9 +551,15 @@ If the bed's own holes disagree with these numbers later, trust the bed.
 
 Source: [Voron manual p.20](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=20) · [Voron manual p.58](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=58) · [Video: Part 1 @1:46:36](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6396s)
 
+**You can now:** set a part the same distance either side of a centreline and check it at both ends.
+
 Pause: ~35 min since the last pause — both bed extrusions are in, 65 mm either side of the centreline, all eight bracket screws tight. Do not move the frame off the stone yet: Step 01.20 checks it there once more.
 
 ---
+
+## Lesson 4 — Measure again, then write it down
+
+The habit that saves builds is simple: measure once more after the last change, then write the numbers down. The log you fill in is what tells you, chapters later, whether a problem started in the frame.
 
 ### Step 01.20 — Final squareness verification
 
@@ -638,6 +660,8 @@ LDO gives no dimensions for the seals. In Ch 02, check that the T-nuts for the Z
 
 Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO seal listing (DREMC)](https://store.dremc.com.au/products/ldo-motion-extrusion-blind-joint-seal) · [LDO seal listing (West3D)](https://west3d.com/products/extrusion-blind-joint-seals-20-pieces-by-ldo-motors)
 
+**You can now:** say, with numbers, how square this frame is.
+
 Pause: ~35 min since the last pause — final checks done, log filled in, every joint sealed. Go through Checkpoint 01, then the frame can come off the counter.
 
 ---
@@ -661,6 +685,8 @@ Pause: ~35 min since the last pause — final checks done, log filled in, every 
 - [ ] The frame log table is filled in
 - [ ] 16 blind joint seals are in, each against its horizontal on the inside of the frame; 4 spares are bagged
 
+**Next:** [Ch 00 Lesson 5, Step 00.19](00-before-you-start.md#step-0019-flip-and-pack): grease the rails and learn heat-set inserts, then Ch 02.
+
 ## Common mistakes
 
 - **Tightening as you go.** Assemble snug, square the frame, then tighten. A screw tightened fully too early locks in whatever error was there, and the mallet cannot fix it afterwards.
@@ -672,4 +698,4 @@ Pause: ~35 min since the last pause — final checks done, log filled in, every 
 
 ## Next
 
-Ch 02 — Z drives, Z idlers, Z rails and deck panel (manual p.22–51); gated on batches **B00 + B01 + B02**, B02 plates P1 to P3, sorted into bins 02-Z0 … 02-deck (print plan §2).
+[Ch 00 Lesson 5, Step 00.19](00-before-you-start.md#step-0019-flip-and-pack): grease the rails, now dry, and learn heat-set inserts. Then Ch 02 — Z drives, Z idlers, Z rails and deck panel (manual p.22–51); gated on batches **B00 + B01 + B02**, B02 plates P1 to P3, sorted into bins 02-Z0 … 02-deck (print plan §2).

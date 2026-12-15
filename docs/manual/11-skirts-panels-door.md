@@ -236,6 +236,8 @@ Part A is done with the machine open and **unplugged**: Ch 12 Part 2 left it on,
 
 (no image — see text)
 
+**Lesson 1 — Prove it, do not assume it.** This session teaches proof over assumption. A switched-off machine counts as dead only once a meter reads 0 V and holds it, and that reading is the adult's job, with the helper out of the room until it passes. The same habit checks every skirt segment for rock on the flat reference, and every insert for flush, before anything is fitted.
+
 **What you're looking at:** Checkpoint 12 left the machine on with the bay open. Part A reaches into the bay to plug in the bay fans, so it starts with the power proven off. The PSU's green LED sits beside its voltage-adjust pot, a small trim screw.
 
 **Parts:**
@@ -357,6 +359,8 @@ LDO's note: *"For Rev C/D please use The BigTreeTech touchscreen, print the moun
 
 Source: [Voron manual p.211](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=211) · [Voron manual p.214–216](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=214) · [LDO Build Notes p.214–216](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [LDO BTT Pi TFT4.3 mount README](https://github.com/MotorDynamicsLab/LDOVoronTrident/tree/5b0496a/STLs/BTT%20Pi%20TFT4.3%20Mount)
 
+**You can now:** prove a machine is dead with a meter instead of trusting its switch, and check a printed part for flatness before you fit it.
+
 Pause: ~25 min since the last pause — machine unplugged and proved dead at 11.67, every skirt segment dry-fitted and checked for rock, and inserts melted into the segments, both bay fans and the two grill retainers. The mini12864 parts are set aside unbuilt, nothing is screwed to the frame yet, and the machine is still on its right side, as Ch 12 left it.
 
 ---
@@ -364,6 +368,8 @@ Pause: ~25 min since the last pause — machine unplugged and proved dead at 11.
 ### Step 11.5 — Heat-set and face the BTT TFT4.3 mount
 
 (no image — see [mount README](https://github.com/MotorDynamicsLab/LDOVoronTrident/tree/master/STLs/BTT%20Pi%20TFT4.3%20Mount))
+
+**Lesson 2 — Which way round it goes.** Look for the clue that says which way round a part goes. A ribbon cable has no key, so its metal contacts are the only clue; mirror-image parts come as an a and a b; a fan carries an arrow for its airflow. Find the clue before you fit, because a ribbon in backwards can damage the screen or the Pi, and a fan turned round leaves its inserts on the wrong side.
 
 **What you're looking at:** `mount.stl` is the black printed carrier that holds the BTT Pi TFT4.3 touchscreen and fills the centre-front position in the ring. `[a]_faceplate.stl` is the blue frame (bezel) around the screen opening. You build this module at [Ch 10 Step 10.50](10-wiring.md#step-1050-dsi-ribbon-raspberry-pi-touchscreen), before the ribbon is latched.
 
@@ -583,6 +589,8 @@ LDO: *"Due to the tight tolerances of the extrusions and roll-in t-nuts it is ad
 
 Source: [Voron manual p.218](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=218) · [Voron manual p.226](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=226) · [Voron manual p.229](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=229) · [LDO Build Notes p.218](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [Video: Part 5 @4:24:04](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=15844s)
 
+**You can now:** find the orientation clue on a ribbon cable, a mirror-image pair and a fan before you fit them, and say why the skirt T-nuts go in before any segment covers their slot.
+
 Pause: ~20 min since the last pause — the machine is on its head with the gantry strapped; the touchscreen module (built at 10.50) is screwed into the front of the ring, snug, and its FFC run is checked end to end and latched at both ends; three belt guards are on their segments (the fourth waits for the plug panel at 11.14), the keystone panel is filled, the right-hand fan support is built with both fans and the left one with its two retainers, and every skirt T-nut is pre-loaded in the right slot. The rest of the ring is still off the machine. Do not leave an FFC half-latched: the latch is what holds the contacts.
 
 ---
@@ -590,6 +598,8 @@ Pause: ~20 min since the last pause — the machine is on its head with the gant
 ### Step 11.13 — Mount the front skirt segments
 
 ![Voron manual p.219](assets/manual-pages/manual-p219.png){ crop="0.11 0.19 0.82 0.84" }
+
+**Lesson 3 — Closing a seam.** Two parts can be made to meet with no visible gap. You snug the screws, back them off a quarter turn, push the parts hard together and only then tighten, because a screw tightened first locks in whatever gap was there. A part trapped between two others, like the fan support, closes both its joints when you push its neighbours against it.
 
 **What you're looking at:** The front run is the most looked-at part of a finished Voron: skirt, touchscreen module, skirt, reading as one band. Snugging the screws first and only then closing the joints is what makes the two seams disappear.
 
@@ -727,6 +737,8 @@ Source: [Voron manual p.227](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.229](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=229) · [Voron manual p.230](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=230)
 
+**You can now:** close a joint between two parts so the seam disappears, and say why you push before you tighten.
+
 Pause: ~20 min since the last pause — front, rear and both side skirt runs are mounted, both bay fans in the right-hand run and grills on retainers in the left. The ring is complete all the way round, and no run is half-fastened. The machine is still on its head, the gantry strapped.
 
 ---
@@ -735,6 +747,8 @@ Pause: ~20 min since the last pause — front, rear and both side skirt runs are
 
 ![Voron manual p.228](assets/manual-pages/manual-p228.png)
 ![Voron manual p.231](assets/manual-pages/manual-p231.png)
+
+**Lesson 4 — Tape that needs time.** An adhesive tape takes time to hold. VHB grips on a surface wiped clean with IPA, and it reaches about 90 % of its strength only after a day, so the bottom panel waits that long before it swings down and hangs from its hinge pads. You also check the bay-fan wiring against this kit rather than the manual's pages, which show a different controller.
 
 **What you're looking at:** The two manual pages describe a BTT Octopus controller this kit does not have. You check this kit's wiring instead: both fans on one 3×2 splicer PCB, that PCB on its printed spacer, and the run landing on the Leviathan's `FAN2` port.
 
@@ -836,6 +850,8 @@ The panel goes in first and the taped parts go over its edge, as p.233 and the C
 
 Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=232) · [Voron manual p.233](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=233) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** prepare a surface for adhesive tape, and say why a taped part waits a day before it takes a load.
+
 Pause: ~20 min since the last pause — bay-fan wiring checked against Ch 10, bestagon insert decided, VHB pads pressed on, and the bottom panel fixed by its rear hinges and front clips, the machine upright again and the gantry strap off. **Leave the VHB to cure undisturbed:** do not swing the door open for a day (3M: about 90 % strength after 24 hours). Do not press a pad on and walk away before the panel is on it.
 
 ---
@@ -844,6 +860,8 @@ Pause: ~20 min since the last pause — bay-fan wiring checked against Ch 10, be
 
 ![Voron manual p.234](assets/manual-pages/manual-p234.png){ crop="0.16 0.25 0.87 0.68" }
 ![Z belt covers a and b, side by side](assets/parts/pair-z_belt_cover_x2.png)
+
+**Lesson 5 — A nut that turns to grip.** Meet the hammerhead T-nut, which drops into a slot from the face and turns a quarter turn to lock as the screw pulls on it. Starting the screw only two or three turns keeps the nut held but free to turn, and if it spins instead of gripping, you back the screw off and seat the nut again. Then you move the gantry through its full travel by hand, because that run is the real test of a cover beside a moving belt.
 
 **What you're looking at:** A Z belt cover is a printed plate that clips over a Z belt at each of the four frame corners, so nothing can be drawn into the belt. LDO's alternative `_a_led` version adds a cable slot for LED wiring routed through a Z-motor opening.
 
@@ -926,6 +944,8 @@ Source: [Voron manual p.235](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.236](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=236) · [Voron manual p.237](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=237)
 
+**You can now:** fit a hammerhead T-nut so it locks in its slot, and test a part beside a belt through the full travel.
+
 Pause: ~15 min since the last pause — all four Z belt covers are on, each with its hammerhead nut, and the gantry runs its full Z travel without touching one.
 
 ---
@@ -933,6 +953,8 @@ Pause: ~15 min since the last pause — all four Z belt covers are on, each with
 ### Step 11.26 — Break out the Nevermore printed supports
 
 (no image — see [LDO Nevermore V5 Duo guide](https://ldomotion.com/guides/nevermore-v5-duo---v24))
+
+**Lesson 6 — Why a filter needs a blower.** How does the carbon filter move air? A 5015 blower makes pressure rather than a free flow of air, and pressure is what pushes chamber air through packed carbon. You prepare the parts for that job: the support broken out, both fan housings trimmed with snips, and inserts pressed slowly into thin plastic.
 
 **What you're looking at:** The [Nevermore](16-glossary.md#n) is an activated-carbon filter inside the chamber that cleans the air in a loop, taking out ASA's fumes but not its ultrafine particles. Four printed parts make it: a plenum (an air box) with two blower fans, its lid, and a magnetic carbon cartridge with a lid. Build the **Regular** cartridge, not the XL, which wants a louder fan. [src](https://github.com/nevermore3d/Nevermore_Micro)
 
@@ -1012,6 +1034,8 @@ Source: [LDO Nevermore V5 Duo guide § Preparation](https://ldomotion.com/guides
 
 Source: [LDO Nevermore V5 Duo guide § Preparation](https://ldomotion.com/guides/nevermore-v5-duo---v24)
 
+**You can now:** explain why the filter uses blowers that make pressure, and prepare a thin fan housing without cracking it.
+
 Pause: ~15 min since the last pause — Nevermore supports broken off, both 5015 housings trimmed, inserts melted in, and the long-wire fan's connector cut off. Nothing is glued and nothing is soldered to the bridge PCB yet.
 
 ---
@@ -1019,6 +1043,8 @@ Pause: ~15 min since the last pause — Nevermore supports broken off, both 5015
 ### Step 11.30 — Fit the first fan into the plenum
 
 (no image — see [LDO Nevermore guide § Install Fans](https://ldomotion.com/guides/nevermore-v5-duo---v24))
+
+**Lesson 7 — Testing for a short.** What is a short, and how do you find one before it does damage? A short is a path that lets current run straight from positive to negative, and a solder bridge on the bridge PCB makes one across the mainboard's 24 V fan output. A meter on continuity finds it while nothing is connected, which is why the meter check comes before anything gets plugged in.
 
 **What you're looking at:** The plenum's wire channel is a moulded groove that carries both fans' leads to one corner. Route the wire before you seat the fan; it is the only order that works, because once the fan is in, the channel is behind it.
 
@@ -1103,6 +1129,8 @@ Source: [LDO Nevermore V5 Duo guide § Install Fans](https://ldomotion.com/guide
 
 Source: [LDO Nevermore V5 Duo guide § Install Fans](https://ldomotion.com/guides/nevermore-v5-duo---v24) · [Video: Extras! @2:36:20](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=9380s)
 
+**You can now:** say what a short is, and check a soldered board for one with a meter before it gets power.
+
 Pause: ~20 min since the last pause — both fans seated in the plenum, leads trimmed to length and soldered to the bridge PCB, and the pair metered for a short. The plenum is open and unglued.
 
 ---
@@ -1110,6 +1138,8 @@ Pause: ~20 min since the last pause — both fans seated in the plenum, leads tr
 ### Step 11.34 — Glue the plenum magnets
 
 (no image — see [LDO Nevermore guide § Nevermore Assembly](https://ldomotion.com/guides/nevermore-v5-duo---v24))
+
+**Lesson 8 — Magnet polarity.** Every magnet has two poles: matching poles push apart and opposite poles pull together, and once a magnet is glued into its pocket you can no longer see which way round it went. So you test each one against a spare before gluing, and mark the face that matters.
 
 **What you're looking at:** The plenum and cartridge hold together with magnets rather than screws, so the cartridge can be pulled off to renew the carbon. Every magnet in the plenum must go in with the same pole facing out, or half of them will push the cartridge away.
 
@@ -1196,6 +1226,8 @@ Source: [LDO Nevermore V5 Duo guide § Cartridge Assembly](https://ldomotion.com
 
 Source: [LDO Nevermore V5 Duo guide § Cartridge Assembly](https://ldomotion.com/guides/nevermore-v5-duo---v24) · [Nevermore Micro README § Sourcing the proper acid-free carbon](https://github.com/nevermore3d/Nevermore_Micro#sourcing-the-proper-acid-free-carbon)
 
+**You can now:** find which way round a magnet faces with a spare magnet and a marker, and glue a matching set so it pulls instead of pushing.
+
 Pause: ~20 min since the last pause — plenum and cartridge magnets glued **in matching polarity**, both lids closed, and the cartridge's fill state written on its lid. Never stop between gluing the plenum magnets and the cartridge magnets: the second set has to be matched to the first while you still know which way round they went.
 
 ---
@@ -1204,6 +1236,8 @@ Pause: ~20 min since the last pause — plenum and cartridge magnets glued **in 
 
 ![Top view, front at the bottom: the plenum fills the 130 mm gap between the bed extrusions just behind the front corner brackets, one M3×12 out through each end wall into a T-nut in the extrusion's inside face; the top slot is wrong](assets/diagrams/1105-plenum-on-bed-extrusions.svg)
 ![LDO photo of an older Nevermore base, not the V5 Duo plenum, placed between the bed extrusions with two T-nuts beside it](assets/remote/11-skirts-panels-door/nevermore_base_placement.jpg)
+
+**Lesson 9 — A guide written for another machine.** Sometimes the only guide was written for a different machine. The Nevermore guide was written for another mainboard, so you keep its shape but check every connection against this kit, then tag the plenum so the label and the config can be compared. The spool holder arm also goes on earlier than the manual shows, because Ch 13 prints from it.
 
 **What you're looking at:** The plenum fills the 130 mm gap between the two bed extrusions at their front end, just behind the corner brackets, below the bed and clear of the gantry. LDO's photo shows an older Nevermore base in that spot, not this plenum: use it for position only.
 
@@ -1319,6 +1353,8 @@ Source: [Voron manual p.257](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.259](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=259) · [Video: Part 9 @3:11:11](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11471s)
 
+**You can now:** follow a guide written for another machine while checking each connection against your own, and label a part so it can be matched to its config.
+
 Pause: ~15 min since the last pause — Nevermore plenum mounted in the chamber (its cartridge waits on the bench for 11.39, after Ch 13), filter fan connected to the Ch 10 lead, and bowden retainer and spool holder arm fitted. Its config is `[fan_generic nevermore]` on PF9 (11.41), which Ch 12 Step 12.32 already wrote; check it against your Ch 12 notes or Checkpoint 12, not a live Mainsail, because the machine stays unplugged until 13.3.
 
 ---
@@ -1326,6 +1362,8 @@ Pause: ~15 min since the last pause — Nevermore plenum mounted in the chamber 
 ### Step 11.44 — Assemble the Clicky-Clack door frame
 
 ![The door frame in three steps: a screw started halfway into each tapped end of the 470 mm pieces; both 530 mm pieces fitted to one 470 mm piece through their access holes and squared; the acrylic slid into the slots, then the second 470 mm piece closing the fourth side](assets/diagrams/1104-door-frame-order.svg)
+
+**Lesson 10 — How a hinge is built.** A hinge has to keep working without wearing loose. One half holds a steel pin that is a very tight fit, so it never moves, and the other half turns on split bushings, metal sleeves that take the wear instead of the plastic. You also build the door frame square, checking each corner with a machinist square.
 
 **What you're looking at:** The [Clicky-Clack](16-glossary.md#c) is the magnetic-latch front door: a 2020 aluminium frame around one clear acrylic panel. The shorter extrusions have tapped (threaded) ends; the longer ones have access holes for the blind-joint screws. Your panel is Fabreeko's plain acrylic, not the KB3D guide's NanoNest stack, so skip its NanoNest taping. [src](https://www.fabreeko.com/products/acrylic-pannel-for-clicky-clacky-door)
 
@@ -1410,6 +1448,8 @@ Source: [Clicky-Clack mod README § Assembly](https://github.com/tanaes/whopping
 
 Source: [Clicky-Clack mod README § Assembly](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door)
 
+**You can now:** explain why a hinge pin is a tight fit in one half and turns on a bushing in the other, and square a frame corner with a machinist square.
+
 Pause: ~20 min since the last pause — the door frame is squared with its blind joints tightened, the rubber retainer strip is in, and both hinges have their dowels and bushings. The acrylic is held in the frame and nothing is glued.
 
 ---
@@ -1417,6 +1457,8 @@ Pause: ~20 min since the last pause — the door frame is squared with its blind
 ### Step 11.48 — Glue the handle, latch and handle-hinge magnets
 
 (no image — see [KB3D guide § Hinge & Handle Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod))
+
+**Lesson 11 — How a door seals.** For a door to seal, something must pull it evenly onto a soft strip: here the magnets in the handle and latch do the pulling, and 3 mm foam is the strip. The foam's corners are butted, never overlapped, so the seal stays one thickness all the way round.
 
 **What you're looking at:** Twelve 6 × 3 mm magnets go in: six in the handle, four in the latch and one in each handle hinge. The handle pulls to the latch, and the hinges to the handle ends.
 
@@ -1511,6 +1553,8 @@ Source: [Clicky-Clack mod README § Assembly](https://github.com/tanaes/whopping
 
 Source: [KB3D Clicky-Clack install guide § Frame Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod#frame-assembly)
 
+**You can now:** say what makes a door seal, and lay a foam seal with butted corners.
+
 Pause: ~20 min since the last pause — **end of Part A.** Handle, latch and handle-hinge magnets glued and curing, the latch insert and panel clip fitted, and the front opening foam-taped. Do not fit the back, side or top panels: Ch 13 needs every face open. Go to Ch 13.
 
 ---
@@ -1533,6 +1577,8 @@ Come back here at **11.52** once Checkpoint 13 is ticked. The rest of this chapt
 
 ![Voron manual p.238](assets/manual-pages/manual-p238.png)
 ![Voron manual p.239](assets/manual-pages/manual-p239.png){ crop="0.15 0.17 0.36 0.86" }
+
+**Lesson 12 — Adding up a stack.** Thicknesses stack, and you have to add them up. A clip's groove has to take the panel and its foam together, so a 3 mm panel on 1 mm foam needs the 4 mm clip, and the wrong sum leaves a panel standing out of its clips. You also hang the panel by tightening opposite corners first, which keeps the sheet flat.
 
 **What you're looking at:** The back panel is 3 mm black acrylic. Its 1 mm foam is a noise damper between acrylic and aluminium, not a seal.
 
@@ -1680,6 +1726,8 @@ Source: [Voron manual p.250–256](https://github.com/VoronDesign/Voron-2/blob/d
 
 Source: [Voron manual p.240](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=240) · [Voron manual p.255](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=255) · [Voron manual p.258](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=258) · [LDOVoron2 `exhaust_cover.stl`](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/STLs)
 
+**You can now:** add up a panel, its foam and a clip's groove, and choose the clip that fits.
+
 Pause: ~25 min since the last pause — DC lids on, the filter cartridge on its plenum, back panel foam-taped, its seven clips on, exhaust cover and grill sealed into the cut-out, panel hung and screwed down, cover tabs screwed on, and the PTFE through the cover's coupler. A panel is either fully clipped or off the machine: never leave one hanging on half its clips.
 
 ---
@@ -1687,6 +1735,8 @@ Pause: ~25 min since the last pause — DC lids on, the filter cartridge on its 
 ### Step 11.56 — Foam-tape the side panels
 
 ![Voron manual p.241](assets/manual-pages/manual-p241.png){ crop="0.12 0.18 0.32 0.86" }
+
+**Lesson 13 — Keeping clear of what moves.** Clearance is the gap that keeps a fixed part off a moving one. The side panels' 3 mm foam is a spacer that holds them out far enough for the gantry to pass, and the thicker clip needs a longer screw to reach its nut with thread to spare. You prove the clearance by moving the gantry slowly through its full travel by hand.
 
 **What you're looking at:** The side panels are clear polycarbonate (PC), tougher than acrylic, and they are the panels the gantry gets closest to. Their 3 mm foam is a working spacer that holds the panel far enough out for the gantry to clear it. In the manual's words, *"The 3mm foam tape is used on the side panels to prevent the gantry from rubbing on the panels."*
 
@@ -1758,6 +1808,8 @@ Source: [Voron manual p.241](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.242](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=242)
 
+**You can now:** say why the side panels need thicker foam and longer screws, and prove a clearance by moving the gantry slowly through its travel.
+
 Pause: ~25 min since the last pause — both side panels foam-taped, clipped and screwed, all twenty-four M3×12 in. Both sides are fully on.
 
 ---
@@ -1766,6 +1818,8 @@ Pause: ~25 min since the last pause — both side panels foam-taped, clipped and
 
 ![Voron manual p.243](assets/manual-pages/manual-p243.png){ crop="0.14 0.17 0.78 0.88" }
 ![Voron manual p.244](assets/manual-pages/manual-p244.png)
+
+**Lesson 14 — Where the load goes.** Follow the load. When you lift the machine by a handlebar, the force runs through the handle into whatever it is screwed to, so a printed spacer under each foot makes up the panel's thickness and sends the load into the frame extrusion, not the polycarbonate. The top panel also closes the machine on five faces, which is what lets the chamber hold heat.
 
 **What you're looking at:** The top panel is clear polycarbonate again, but back on 1 mm foam and 4 mm clips like the back panel, because the gantry never comes near it. Fitting it closes the machine on five faces, which is what lets the chamber hold heat.
 
@@ -1842,6 +1896,8 @@ Fitting the Clicky-Clack also means losing LDO's kit-number nameplate, which is 
 
 Source: [Voron manual p.245–249](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=245) · [Clicky-Clack mod README](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door)
 
+**You can now:** trace where a load goes from a handle into the frame, and say why the spacers carry it.
+
 Pause: ~15 min since the last pause — top panel on its eight clips, handlebars screwed down through their spacers, and the stock front doors confirmed as not fitted. The machine is closed on five faces; the front is still open.
 
 ---
@@ -1850,6 +1906,8 @@ Pause: ~15 min since the last pause — top panel on its eight clips, handlebars
 
 ![The left side, front to the right: the printer's front left vertical and, with a foam strip between them, the door frame's left vertical in front of it, blue tape across both; two hinges, each with the printer half below, pin up, and the door half on top, a small gap from the top and bottom corner clips, two screws per half, all eight tightened once the door hangs parallel](assets/diagrams/1101-door-hinges-pins-up.svg)
 ![Clicky-Clack hinge, cut away: the pin rides in the printed barrel (tanaes, GPL-3.0)](assets/remote/11-skirts-panels-door/clicky-clack-hinge-cutaway.png)
+
+**Lesson 15 — Hanging a door.** When you hang a door, the hinges decide where the free edge lands, so you set them first, tighten them only once the door hangs parallel with an even gap, and fix a latch that will not catch at the hinges rather than at the latch. Each part stays loose until the part it depends on is set.
 
 **What you're looking at:** These are lift-off hinges: pins up, so the door drops on and lifts straight off. The corner panel clips at each end of that vertical are square to the frame, so they set where the hinges go.
 
@@ -1929,6 +1987,8 @@ If the latch will not catch cleanly, the problem is usually hinge alignment, not
 
 Source: [KB3D Clicky-Clack install guide § Frame Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod#frame-assembly) · [Clicky-Clack `STLs/`](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door/STLs): each handle hinge has two Ø3.6 bores about 14 mm long, so M3×20 · [Video: Part 9 @4:36:44](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=16604s) (differs: stock hinged doors; this kit gets the Clicky-Clack door (batch B10))
 
+**You can now:** hang a lift-off door so it hangs parallel, and say why a door that will not catch is fixed at its hinges.
+
 Pause: ~25 min since the last pause — door hinges hung, latch fitted, handle on, and the door swings and closes on its magnets. Do not stop with the door hanging on one hinge; it will twist the frame and the acrylic.
 
 ---
@@ -1936,6 +1996,8 @@ Pause: ~25 min since the last pause — door hinges hung, latch fitted, handle o
 ### Step 11.65 — Thread-lock the hammerhead nuts
 
 ![Voron manual p.239](assets/manual-pages/manual-p239.png){ crop="0.59 0.19 0.87 0.83" }
+
+**Lesson 16 — Threadlocker as a quick release.** Threadlocker glues a screw to its nut, and here that gets an unusual use. On a panel clip, a quarter turn back on the screw then turns the nut too and frees the clip, and the nut comes away on its screw instead of vanishing inside the extrusion. The final check looks at the whole enclosure as one object, sealed and clear of everything that moves.
 
 **What you're looking at:** Threadlocker glues each clip screw to its hammerhead nut, so a quarter turn back turns the nut too and frees the clip. That makes every panel clip a quick release, and the nut comes away on its screw instead of vanishing inside the extrusion.
 
@@ -1979,6 +2041,8 @@ Optional 6 mm slot covers hide empty slots. For Part C, leave these open: the to
 
 Source: [Voron manual p.241](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=241) · [Voron manual p.243](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=243) · [KB3D Clicky-Clack install guide § Frame Assembly](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod#frame-assembly) · [survey §5.2 W11](../voron-build-instructions-survey.md)
 
+**You can now:** explain how threadlocker turns a panel clip into a quick release, and check an enclosure for gaps and rubbing.
+
 Pause: ~15 min since the last pause — hammerhead nuts thread-locked, every seal and clearance checked, machine closed. Ready for Part C, then Checkpoint 11.
 
 ---
@@ -1992,6 +2056,8 @@ Both add-ons are part of this build; they come after Part B, from batch B12. The
 ### Step 11.68 — Confirm the panel stack and the camera board
 
 (no image — see text)
+
+**Lesson 17 — Measure the machine, not the drawing.** A part made for someone else's machine has to be checked against your own. The side spool frame and the camera mount assume certain sizes, so you caliper the real panel stack and the real camera board and compare each reading with its limit. A reading outside the limit changes the plan, a reprint or a stop, before anything is screwed on.
 
 **What you're looking at:** The B12 side spool frame stands on two feet, one on the top right extrusion and one on the front right vertical, printed 6.5 mm tall for a 3 mm panel on 3 mm foam. The camera board sits on three pegs in HappyCam's pocket. Measure both before you fit anything.
 
@@ -2074,6 +2140,8 @@ From `slicer/addons/side-spool-608769/`: `openscad -q --export-format binstl -o 
 
 Source: [B12 — Side spool holder and camera](print/B12-side-spool-and-camera.md) · `slicer/addons/side-spool-608769/README.md` · `slicer/addons/side-spool-608769/remix.scad` · [Printables 608769 — side mounted spool, 350](https://www.printables.com/model/608769)
 
+**You can now:** measure a real assembly, compare the reading with a design's limit, and decide from the numbers whether a part fits.
+
 Pause: ~20 min since the last pause — stack and board measured; a frame reprint started only if the stack was thick. Leave a reprint on the sheet until it has cooled.
 
 ---
@@ -2081,6 +2149,8 @@ Pause: ~20 min since the last pause — stack and board measured; a frame reprin
 ### Step 11.70 — Screw the puck to the frame
 
 (no image — see text)
+
+**Lesson 18 — Plastic threads and moving tubes.** Add-ons need two habits. A screw that cuts its own thread in a printed pilot hole is driven snug and then stopped, because a stripped hole means a reprint. A tube that follows a moving toolhead is cut only with the toolhead and gantry parked where the step says, so it never pulls tight.
 
 **What you're looking at:** The puck is Prusa's round socket that a USS Drybox hangs on and the spindle locks into. Four screws from the panel side hold it, so it goes on before the frame meets the machine.
 
@@ -2194,6 +2264,8 @@ The Drybox suits Prusament and Buddy3D spools best; check Prusa's compatible-spo
 
 Source: [Prusa USS Drybox](https://help.prusa3d.com/article/prusa-uss-drybox_1014382) · [Printables 1605113 — Universal spoolholder](https://www.printables.com/model/1605113)
 
+**You can now:** drive a screw into a printed pilot hole without stripping it, and cut a tube that follows a moving part so it never pulls tight.
+
 Pause: ~40 min since the last pause — puck screwed to the frame, frame on the right side, tube holder on, one new PTFE from the spool to the CW2.5, and a spool loaded. Nothing is half-fastened.
 
 ---
@@ -2201,6 +2273,8 @@ Pause: ~40 min since the last pause — puck screwed to the frame, frame on the 
 ### Step 11.74 — Fit the camera into HappyCam and bolt it in
 
 (no image — see text)
+
+**Lesson 19 — The first slow pass.** This session is the first slow pass. Anything new inside the reach of a moving part is walked past slowly once, with an emergency stop ready, before a print can meet it at speed. If anything touches, you move the new part, never the machine's travel limits.
 
 **What you're looking at:** HappyCam is a printed housing that holds the camera board on three pegs, aimed at the bed centre. It screws to the inner face of the top front extrusion, above the door, where the Step 10.81 cable end waits.
 
@@ -2284,6 +2358,8 @@ max_fps: 15
 Plain MJPEG-Streamer does not play on iOS, hence Adaptive. If autofocus keeps hunting, `v4l2-ctl -d <device> --list-ctrls` names the board's focus controls; lock them with a `v4l2ctl:` line in the section `(verify on bench)`.
 
 Source: [crowsnest § cam section](https://docs.mainsail.xyz/crowsnest/configuration/cam-section/) · [Mainsail § Webcams](https://docs.mainsail.xyz/settings/webcams/) · [MainsailOS § included software](https://docs.mainsail.xyz/mainsailos/)
+
+**You can now:** test a new part against the machine's full reach at low speed, and say why you move the part rather than the limits.
 
 Pause: ~40 min since the last pause — camera screwed in, the toolhead proven clear of it at Z max, and the stream live in Mainsail. Ready for Checkpoint 11.
 

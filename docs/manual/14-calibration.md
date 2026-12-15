@@ -108,6 +108,8 @@ The fan uses the Leviathan's FAN0 port and a third 24 V jumper. Ch 10's "exactly
 ![CAD render — the back panel's notch shown empty, with the two M5 T-nut positions in the top rear extrusion behind it](assets/cad/14-25-notch-b.png)
 ![Diagram — the fan lead's route: in through the grill, down the back panel's inside to the Z-chain notch, through the bay to Leviathan FAN0](assets/diagrams/exhaust-a-lead-route.svg)
 
+**Lesson 1 — Check the fit before you buy.** Inspect the machine against what a design needs before any money or work goes into it: free space behind the panel, a mounting slot, and a route for the fan's lead. A string laid along the route measures a cable run better than a guess, and a failing row ends the job with nothing bought and nothing wasted.
+
 **What you're looking at:** Before anything is bought, check that the stock exhaust housing fits this machine. It hangs outside the back panel over the exhaust notch, grill in the notch and two mounts on the top rear extrusion. It sticks out about 62 mm, and its fan lead must reach the electronics bay.
 
 **Parts:**
@@ -193,6 +195,8 @@ Source: [Voron manual p.250–256](https://github.com/VoronDesign/Voron-2/blob/d
 
 Source: [B13 — Exhaust housing](print/B13-exhaust-housing.md) · `slicer/addons/exhaust-voron2/README.md` · [Voron-2 `STLs/Exhaust_Filter/`](https://github.com/VoronDesign/Voron-2/tree/a192410/STLs/Exhaust_Filter)
 
+**You can now:** check whether an add-on fits a machine by measuring space, mounting and cable run before anything is bought.
+
 Pause: ~30 min since the last pause — the back of the machine inspected and the calculator passed, the Step 00.8 row ordered, and the five B13 parts checked and back in bin 14-exhaust. Nothing on the Voron has changed. Carry on with Part A while the delivery comes; Part H picks up again at Step 14.27, after Part G.
 
 ---
@@ -202,6 +206,8 @@ Pause: ~30 min since the last pause — the back of the machine inspected and th
 ### Step 14.1 — Pre-flight the config before you tune anything
 
 (no image — see text)
+
+**Lesson 2 — Check the inputs before the numbers.** Read the settings a calibration is built on before you run it: a wrong sensor type makes every tuning number built on it wrong too. You also learn that a tuned value belongs to the temperature it was measured at, so you confirm the earlier tunes rather than repeat them.
 
 **What you're looking at:** Before the machine generates any tuning numbers, read the four config sections they come from. The thermistor type (the hotend's temperature sensor), the pull-up resistor and the temperature limit all live in `[extruder]`, and a wrong value in any of them makes every PID number wrong too. On this kit the values come from the **-sbv2** file, `leviathan-printer-rev-d-sbv2.cfg`, not `leviathan-printer-rev-d.cfg`. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
@@ -252,6 +258,8 @@ For comparison, the generic values are `58.437 / 2.347 / 363.769` for the bed an
 
 Source: [Voron startup wizard § PID tune bed & hotend](https://docs.vorondesign.com/build/startup/startup.html#pid-tune-bed--hotend) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L236-307) · [E3D Revo 60 W heatercore / 104NT thermistor](https://e3d-online.com/pages/revo-support-60w-104nt-heatercore)
 
+**You can now:** check a configuration against a known-good list before generating numbers from it, and say why a heater tune holds for the temperature it was taken at.
+
 Pause: ~15 min since the last pause — config checked against the `-sbv2` file and both PID sections confirmed. Nothing has heated and nothing mechanical has been touched: the heaters are read during the one closed soak, at Step 14.3, after the belts.
 
 ---
@@ -266,6 +274,8 @@ Ch 14 owns the final belt tension: 14.4 sets A/B and 14.5 sets Z, both cold. 14.
 
 ![The gantry from above: X extrusion pushed forward to a 150 mm span on each side, the A and B runs to pluck, the extrusion moved back and returned before a second pluck, the two front tensioner screws, and the lowest spectrum peak read at 110 Hz](assets/diagrams/1401-ab-belts-110hz.svg)
 ![Sound Spectrum Analysis reading a belt](assets/remote/14-calibration/voron-tuning-belt-sound-spectrum.jpg)
+
+**Lesson 3 — Belt tension by pitch and span.** Belt tension is measured the way a string is tuned: pluck it and read its lowest note on a phone. A frequency means nothing without the span it was read over, so the span is measured first, and the two belts are set against each other, because each one pulls on the other.
 
 **What you're looking at:** A tight belt is like a guitar string: its lowest note, read on a phone spectrum analyser, measures its tension, but only over a known span.
 
@@ -311,11 +321,15 @@ The two tensions affect each other. If one belt reads 110 and the other 95, the 
 
 Source: [Voron docs image `sound-spectrum-belt.jpg`](https://raw.githubusercontent.com/VoronDesign/Voron-Documentation/36b876b/tuning/images/sound-spectrum-belt.jpg) · [Voron docs — Secondary printer tuning § Belt tension](https://docs.vorondesign.com/tuning/secondary_printer_tuning.html) · [Voron manual p.125](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=125) · [Klipper docs § SET_IDLE_TIMEOUT](https://www.klipper3d.org/G-Codes.html#set_idle_timeout) · [Ch 06b Steps 06b.1, 06b.5](06-z-axis-and-gantry-squaring.md#step-06b1-raise-the-stepper-idle-timeout)
 
+**You can now:** set a belt to a target tension over a measured span, and explain why a pair that will not come out equal points at squareness, not tension.
+
 Pause: ~20 min since the last pause — **A and B are both at final tension and equal.** The belts are one calibration item: never stop with one of the pair adjusted and the other not. Leave the gantry parked mid-travel with the Z motors holding and the idle timeout still raised; Step 14.6 sets it back to 1800 at the end, once the last hot check has passed.
 
 ### Step 14.5 — Set the four Z belts to 140 Hz over 150 mm
 
 ![One Z corner from the side: the gantry jogged up until its top clip is 150 mm below the Z idler pulley centre, the pluck point on that fixed run at about 140 Hz, and the tensioner screw head down in the blue sliding idler body above the pulley, clockwise looking up for tighter](assets/diagrams/1406-z-belt-span-140hz.svg)
+
+**Lesson 4 — Lock it in at working temperature.** Why are the gantry's last screws tightened hot? Aluminium grows as it warms, so a shape set cold is not the shape the machine prints with. You even out the four Z belts, soak the closed chamber until the frame stops changing, and only then lock the joints, because tightening freezes whatever shape the belts are holding. Everything you reach past is hot, so your arm stays off the bed and your hands stay out while the gantry moves.
 
 **What you're looking at:** The four Z belts lift the gantry and are set like A and B. One odd belt shows up as scatter in `PROBE_ACCURACY`, the probe's repeat test, not as anything you can see. The adjuster is the **Z idler tensioner screw**, an M3×16 at the top of each vertical.
 
@@ -473,6 +487,8 @@ If the QGL runs need all 5 retries where Ch 13 settled in 2, or throw new tolera
 
 Source: [Voron docs § V2 Gantry Squaring, steps 14–17](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html) · [Voron startup wizard § Quad gantry level](https://docs.vorondesign.com/build/startup/startup.html#quad-gantry-level) · [Klipper docs § QUAD_GANTRY_LEVEL](https://www.klipper3d.org/G-Codes.html#quad_gantry_level) · [Klipper docs § SET_IDLE_TIMEOUT](https://www.klipper3d.org/G-Codes.html#set_idle_timeout) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L471-524) · [Ch 06b Part B](06-z-axis-and-gantry-squaring.md#part-b-chapter-06b-gantry-squaring) · [Video: Part 9 @2:49:16](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=10156s)
 
+**You can now:** explain why the joints that set a machine's shape are tightened only after a full soak, and why the belts are set before them, not after.
+
 Pause: ~25 min since the last pause (plus the 1½–2 h soak) — all six belts at final tension and even, the heaters held steady on the way up, the machine soaked closed with its settled `chamber_temp` logged, QGL settled over 3–5 runs, the four Z joint screws locked hot, `PROBE_ACCURACY` checked hot again afterwards, the hot mesh Range logged and the idle timeout set back to 1800, then the heaters off, the machine shut down and proved dead for the SSR bracket reading, which is in the tuning log, and stood up again, unplugged. The whole belt-and-shape item is closed. Shutting down lets go of every motor, and the gantry may sink onto the bed: clear the plate before you shut down, and `G28` after the next power-on. Steps 14.8 and 14.22 read this soak instead of heating again. The next item is the extruder.
 
 ---
@@ -482,6 +498,8 @@ Pause: ~25 min since the last pause (plus the 1½–2 h soak) — all six belts 
 ### Step 14.7 — Rotation-distance check (100 mm extrusion)
 
 ![Before and after: the PTFE tube pulled out of the collet, tape on the bare filament 120 mm above the collet with the hotend at 260 °C, then, after 100 mm, the tape about 20 mm above it; pushed through equals 120 minus R](assets/diagrams/1403-extruder-tape-r.svg)
+
+**Lesson 5 — A measurement you can repeat.** Trust a calibration only when it gives the same answer twice: you measure the extruder again now that it has run a print, run the test a second time, and change a number only if the two readings agree. If they disagree, the extruder or the nozzle has a problem, and no number fixes that.
 
 **What you're looking at:** `rotation_distance` is millimetres of filament per turn of the extruder's drive gear, because the config sets a `gear_ratio`. You read the **remainder**, not the amount pushed through. This refines [13.40](13-initial-startup.md#step-1340-set-the-extruder-rotation-distance-ch-14-procedure)'s measurement, now that the extruder has run a print.
 
@@ -508,6 +526,8 @@ Measure from the collet to the tape with the caliper: that reading is the **rema
 
 Source: [Voron startup wizard § Extruder calibration (e-steps)](https://docs.vorondesign.com/build/startup/startup.html#extruder-calibration-e-steps) · [Ellis' Print Tuning Guide — extruder calibration](https://ellis3dp.com/Print-Tuning-Guide/articles/extruder_calibration.html) · [Klipper docs § Rotation distance](https://www.klipper3d.org/Rotation_Distance.html) · [Klipper docs § SET_EXTRUDER_ROTATION_DISTANCE](https://www.klipper3d.org/G-Codes.html#set_extruder_rotation_distance) · [Video: Part 9 @5:24:09](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=19449s)
 
+**You can now:** repeat a measurement before acting on it, and tell a calibration problem from a hardware one.
+
 Pause: ~20 min since the last pause — rotation distance measured, adjusted and written into `[extruder]`, and Klipper restarted on the new value. Unload or park the filament, and do not leave the hotend hot.
 
 ---
@@ -517,6 +537,8 @@ Pause: ~20 min since the last pause — rotation distance measured, adjusted and
 ### Step 14.8 — Set the chamber target and understand the soak
 
 (no image — see text)
+
+**Lesson 6 — Ask only for what the machine can reach.** This session teaches you to set a target from a measured number: the chamber has no heater of its own, so its temperature is whatever the bed and the closed panels give it. A print told to wait for a chamber temperature it never reaches waits forever, so the target sits a few degrees below what you measured. You also add the purge line, which primes the nozzle the same way before every print.
 
 **What you're looking at:** This machine has no chamber heater: the bed warms the chamber, and the panels and door hold the heat in. The chamber sensor reads how hot the closed enclosure gets, settled by 45 minutes from cold, and Step 14.6's soak already logged it.
 
@@ -570,11 +592,15 @@ The slicer side already exists: the `Voron 2.4 350` printer preset from Ch 13 ca
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L621-628) · [Klipper docs § TEMPERATURE_WAIT](https://www.klipper3d.org/G-Codes.html#temperature_wait)
 
+**You can now:** set a wait target a margin below a measured value, and say why a wait with no timeout must never ask for more than the machine reaches.
+
 Pause: ~10 min since the last pause — the chamber's behaviour taken from the soak and written down, and `PRINT_START`'s Ch 12 TODO closed with the real purge line. `CHAMBER` is still set from a measured number, not a guess. The config restarts clean.
 
 ### Step 14.10 — Fetch the cube you already printed in Ch 13
 
 (no image — see text)
+
+**Lesson 7 — Measure, compare, and leave it alone.** Measure a test part where it means something, and read the result honestly: at mid-height, against a reference printed from the same file in the same filament. A small size error is the plastic shrinking and bulging, not a wrong axis, so the numbers go in the log and no setting changes because of them.
 
 **What you're looking at:** Two cubes from the same file in the same filament: one printed on the Prusa in batch B00, one on the Voron in Ch 13. Nothing is printed here; the pair goes on the bench so the next step can measure them.
 
@@ -628,6 +654,8 @@ Two honest expectations before you start chasing numbers:
 
 Source: [Ellis' Print Tuning Guide — extrusion multiplier](https://ellis3dp.com/Print-Tuning-Guide/articles/extrusion_multiplier.html) · [Voron-2 `STLs/Test_Prints/`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Test_Prints)
 
+**You can now:** caliper a test cube at mid-height against a reference, and explain why a small size error is not fixed by changing an axis or the flow.
+
 Pause: ~15 min since the last pause — the Ch 13 cube is measured against the Prusa-printed reference and the numbers are in the tuning log. No config has changed; the multiplier is set later by eye, at 14.19–14.20, not from these numbers.
 
 ---
@@ -639,6 +667,8 @@ Now, and not before: the machine has printed successfully, the belts are at fina
 ### Step 14.12 — Bring up the on-board accelerometer
 
 (no image — see text)
+
+**Lesson 8 — Check the sensor before the measurement.** Prove an instrument before you use it: at rest, the toolboard's accelerometer should feel gravity on one axis and only a little noise. A sensor that is noisy at rest cannot measure the machine, so a high noise figure is a sensor, power or wiring problem to fix first.
 
 **What you're looking at:** The ADXL345 is an accelerometer, a chip that measures how hard it is being shaken in three directions. On this kit it is part of the Nitehawk-SB V2 toolboard itself, so there is no separate sensor board and no printed mount to fit: the V1 documentation's ADXL mount does not apply (survey §4.1).
 
@@ -679,11 +709,15 @@ probe_points:
 
 Source: [Klipper docs § Installation instructions](https://www.klipper3d.org/Measuring_Resonances.html#installation-instructions) · [MainsailOS `modules/generic/50-klipper`](https://github.com/mainsail-crew/MainsailOS/blob/develop/modules/generic/50-klipper) · [Klipper docs § Checking the setup](https://www.klipper3d.org/Measuring_Resonances.html#checking-the-setup) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L411-440) · [Klipper docs § ACCELEROMETER_QUERY](https://www.klipper3d.org/G-Codes.html#accelerometer_query) · [Video: Extras! @0:42:02](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2522s)
 
+**You can now:** check an accelerometer at rest for gravity and noise before trusting it to measure the machine.
+
 Pause: ~15 min since the last pause — the accelerometer answers, the noise is in the 1–100 band, and the 350 mm `[resonance_tester]` probe point is confirmed live. Nothing has been shaped yet.
 
 ### Step 14.13 — Run `SHAPER_CALIBRATE`
 
 (no image — see text)
+
+**Lesson 9 — Every machine rings at its own note.** Resonance works like this: shake the toolhead through a sweep of frequencies and the machine answers loudest at the one it rings at, and a filter fitted to that frequency cancels the ringing. The graphs also show the trade between ringing left over and fine detail blurred, which is why the acceleration limit is brought down by hand afterwards.
 
 **What you're looking at:** `SHAPER_CALIBRATE` shakes the toolhead through a sweep of frequencies while the accelerometer records, then fits a filter to what it measured. Both axes run in one pass, because the sensor rides on the toolhead rather than on a moving bed.
 
@@ -799,11 +833,15 @@ square_corner_velocity: 5.0
 
 Source: [Klipper docs § Input shaper auto-calibration](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration) · [Klipper docs § input_shaper](https://www.klipper3d.org/Config_Reference.html#input_shaper) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L32-46) · [Video: Extras! @2:00:00](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7200s)
 
+**You can now:** read a resonance graph for its main peak, and say why the acceleration limit has to come down once the shaper is saved.
+
 Pause: ~25 min since the last pause — `SHAPER_CALIBRATE` run, the graphs read, `[input_shaper]` saved and `max_accel` brought down from the 10000 placeholder. **Never stop between running the calibration and saving it**: the CSVs live in `/tmp`, and a reboot loses them.
 
 ### Step 14.16 — Z-axis shaping and Z limits (optional)
 
 ![Klipper docs: a Z-axis shaper calibration chart](assets/remote/14-calibration/klipper-calibrate-z.png)
+
+**Lesson 10 — Undo every temporary change.** A test that needs looser limits is a loan: the limits go up only for the test, and putting them back is part of the job, not an afterthought. A Z limit left raised is how the next print skips steps. The test itself is optional, and skipping it breaks nothing.
 
 **What you're looking at:** On a 2.4 the gantry itself moves in Z, so the toolhead's accelerometer can measure Z too; the chart is Klipper's example of the result. The Z speed and acceleration limits are raised for the test only, and they exist because Z is belt-driven.
 
@@ -828,6 +866,8 @@ Those are belt-and-driver limits for a four-motor belted Z, not resonance limits
 
 Source: [Klipper docs § Measuring the resonances of Z axis](https://www.klipper3d.org/Measuring_Resonances.html#measuring-the-resonances-of-z-axis) · [Klipper `docs/img/calibrate-z.png`](https://raw.githubusercontent.com/Klipper3d/klipper/f0892d8/docs/img/calibrate-z.png) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L32-46)
 
+**You can now:** run a test that needs temporary settings and leave every one of them back where it started.
+
 Pause: ~10 min since the last pause — optional Z shaping either done or skipped, and `max_z_velocity` / `max_z_accel` back at **15 and 350**. Confirm those two numbers before you walk away; leaving them raised is how you skip Z steps on the next print.
 
 ---
@@ -837,6 +877,8 @@ Pause: ~10 min since the last pause — optional Z shaping either done or skippe
 ### Step 14.17 — Generate and print the Ellis PA pattern
 
 (no image — the pattern and an annotated example are on [Ellis' Pattern Method page](https://ellis3dp.com/Print-Tuning-Guide/articles/pressure_linear_advance/pattern_method.html))
+
+**Lesson 11 — Plastic acts like a spring.** Pressure advance exists because molten plastic in the nozzle behaves like a spring, running thin as the nozzle speeds up and blobbing at corners as it slows. You print one pattern that tries many values at once, pick the sharpest corner by eye, and save the value with the filament, because it belongs to the filament, not the machine.
 
 **What you're looking at:** Pressure advance makes up for molten plastic behaving like a spring in the nozzle: plastic runs thin as the nozzle speeds up and blobs at corners as it slows. Ellis' pattern prints corners across a sweep of values, to pick by eye.
 
@@ -956,11 +998,15 @@ There is rarely a perfect value. Ellis leans **higher**: if the sharpest corner 
 
 Source: [Ellis' Print Tuning Guide — saving the pressure-advance value](https://ellis3dp.com/Print-Tuning-Guide/articles/pressure_linear_advance/saving.html) · [Klipper docs § Pressure advance](https://www.klipper3d.org/Pressure_Advance.html) · [Klipper docs § SET_PRESSURE_ADVANCE](https://www.klipper3d.org/G-Codes.html#set_pressure_advance)
 
+**You can now:** print a sweep of values, pick the best one by eye, and say why pressure advance is stored with the filament.
+
 Pause: ~20 min since the last pause — the PA pattern printed and read, and the chosen value saved in the ASA **filament** profile. One calibration item closed; the extrusion multiplier is next.
 
 ### Step 14.19 — Extrusion multiplier / flow: the 2 % pass
 
 (no image — see text)
+
+**Lesson 12 — Coarse pass, then fine pass.** Here is a way to home in on any setting: try a few widely spaced values, then a closer set around the best one. Here the setting is how much plastic comes out, judged by eye on the centre of a top surface, never with a caliper, because the edges always look over-extruded.
 
 **What you're looking at:** The extrusion multiplier is a straight percentage that scales how much plastic comes out. Judge it on the centre of a top surface: too little leaves gaps and valleys between the lines when held toward a light, too much leaves pellets, ridges and a rough raised surface. The edges always look over-extruded and prove nothing.
 
@@ -1044,11 +1090,15 @@ Source: [Ellis' Print Tuning Guide — extrusion multiplier](https://ellis3dp.co
 
 Source: [Ellis' Print Tuning Guide — extrusion multiplier](https://ellis3dp.com/Print-Tuning-Guide/articles/extrusion_multiplier.html)
 
+**You can now:** find a setting with a coarse sweep and then a fine one, and judge flow on a top surface instead of with a caliper.
+
 Pause: ~30 min since the last pause — both extrusion-multiplier passes done, eight single-cube prints, and the final number left in `Voron ASA`. It was chosen by the top surface, not by a caliper.
 
 ### Step 14.21 — Re-check first-layer squish, because the multiplier moved
 
 (no image — see text)
+
+**Lesson 13 — Settings that move each other.** Tuning is a loop, not a list: changing how much plastic comes out changes the first layer, so the first layer set in Ch 13 is now slightly off. Going back to it is expected, and the new height is saved only once the print has ended.
 
 **What you're looking at:** Changing the extrusion multiplier changes how much plastic the first layer puts down, so the squish set in Ch 13 is now slightly off. The procedure and the save command are the same as before. This loop back is expected, not a sign that something went wrong.
 
@@ -1088,6 +1138,8 @@ This closes the essentials loop. Ellis' order is extruder, surface prep, first l
 
 Source: [Ellis' Print Tuning Guide — first layer squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html) · [Klipper docs § Z_OFFSET_APPLY_ENDSTOP](https://www.klipper3d.org/G-Codes.html#z_offset_apply_endstop)
 
+**You can now:** spot when one setting has moved another, and go back and re-check the one that depends on it.
+
 Pause: ~10 min since the last pause — first-layer squish set again after the extrusion-multiplier change, and saved with `Z_OFFSET_APPLY_ENDSTOP` + `SAVE_CONFIG`. The essentials loop is closed.
 
 ---
@@ -1097,6 +1149,8 @@ Pause: ~10 min since the last pause — first-layer squish set again after the e
 ### Step 14.22 — Bed mesh variance, and a backup
 
 ![Voron docs' heightmap example: the circled figure, labelled Variance there, is the one current Mainsail labels Range](assets/remote/14-calibration/voron-tuning-heightmap-variance.png)
+
+**Lesson 14 — Read the number, not the picture.** Read a heightmap by its figure, not its colours, because the colours stretch to fill the scale and make a sound bed look alarming. Then you back up everything this chapter measured and hand over to a tuning guide whose sections each assume the ones before.
 
 **What you're looking at:** The heightmap is the bed mesh drawn as a surface. Mainsail's **Range** figure, highest point minus lowest, is the real reading; Voron's docs and their picture call it Variance. The colours are stretched to fill the scale and make a 0.03 mm bed look alarming. `zero_reference_position` pins the mesh to 0 at the bed centre.
 
@@ -1173,11 +1227,15 @@ Beyond that, his **Advanced Tuning** section covers [Maximum Volumetric Flow Rat
 
 Source: [Ellis' Print Tuning Guide](https://ellis3dp.com/Print-Tuning-Guide/) — link only, nothing from it is copied or mirrored
 
+**You can now:** judge a bed mesh by its Range, keep a copy of the machine's settings off the Pi, and take up print tuning in its proper order.
+
 Pause: ~10 min since the last pause — the soak's mesh Range recorded, `printer.cfg` backed up off the Pi, and the tuning log filled in. Ready for Checkpoint 14; everything after this is Ellis, at your own pace.
 
 ### Step 14.24 — Claim the serial number and print the nameplate
 
 ![Nameplate render, V2.1234 sample](assets/nameplate/nameplate.png)
+
+**Lesson 15 — A serial number from the community.** A community, not a company, recognises a finished machine: you show it printing on video, with the details the moderators ask for, and they reply with a serial number. The nameplate that carries it is the first part made for the machine itself.
 
 **What you're looking at:** Voron serial numbers are issued by the community, not a company: moderators on the r/voroncorexy subreddit review a video of a finished machine and reply with yours. The nameplate carrying it is the first print made for the machine itself.
 
@@ -1204,6 +1262,8 @@ The request goes on the subreddit, and the machine has to be finished: cables ti
 
 When your serial lands, the subreddit's nameplate bot posts a generic serial plate. This one is ours: front top rail, two M3 T-nuts, blue accent. [src](https://github.com/rdmullett/voron_serial_plate)
 
+**You can now:** request a Voron serial number and say what the machine and the video must show before one is issued.
+
 Pause: ~20 min since the last pause — the serial request is posted; the nameplate is generated, printed and fitted once the serial arrives, since the plate carries it. The plate mounts on the front top rail because the skirt ring covers the front bottom rail and the front verticals are only 20 mm wide; do not screw anything to the left vertical, which carries the door hinges.
 
 Source: [Voron docs — About § Serial Numbers](https://docs.vorondesign.com/about.html#serial-numbers) · [TeamFDM FAQ — serial requirements](https://www.teamfdm.com/forums/topic/14-what-are-the-requirements-to-get-a-serial-for-my-printer/) · [Ch 11 Steps 11.12–11.13, 11.62](11-skirts-panels-door.md#step-1113-mount-the-front-skirt-segments) for what the skirt ring and the door hinges already occupy · `scripts/nameplate.py`
@@ -1220,6 +1280,8 @@ Steps 14.25 and 14.26 opened the chapter, so the five B13 parts are waiting in b
 
 ![Voron manual p.250](assets/manual-pages/manual-p250.png){ crop="0.14 0.22 0.91 0.76" }
 ![CAD render — the housing from behind and below with its insert bosses marked: four round the fan opening, two for the access cover](assets/cad/14-27-a.png)
+
+**Lesson 16 — Building around the airflow.** This session teaches you to build a part around the way air moves through it: the fan's arrow shows which way it blows, and it must point out of the housing so chamber air is pulled through the filter. The mat is cut to two layers on purpose, because PLA and PETG need the airflow more than the filtering, and a later print decides whether even those stay.
 
 **What you're looking at:** The housing takes eight M3 heat-set inserts, brass threads you melt into the plastic: two on the panel face for the grill screws, two on the outer face for the access cover, and four round the fan opening for the fan and its grill.
 
@@ -1268,6 +1330,8 @@ Two layers, because PLA and PETG need the airflow more than the filtering. The P
 
 Source: [Voron manual p.252](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=252) · [Voron manual p.253](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=253)
 
+**You can now:** set inserts and assemble a fan housing so the air flows the way the design intends.
+
 Pause: ~40 min since the last pause — eight inserts set, and the fan, its grill, the mat and the access cover on the housing. The Voron is untouched and still has its exhaust cover.
 
 ---
@@ -1281,6 +1345,8 @@ Pause: ~40 min since the last pause — eight inserts set, and the fan, its gril
 ![Voron manual p.251](assets/manual-pages/manual-p251.png){ crop="0.55 0.21 0.86 0.78" }
 ![CAD render — the panel joint opened up: grill in the notch on two mounts and T-nuts, the taped housing pulled back, two M3x12 from inside](assets/cad/14-29-b.png)
 ![CAD render — the finished swap from behind: housing, fan and fan grill, access cover, grill and mounts](assets/cad/14-25-close-b.png)
+
+**Lesson 17 — Fit it so it can come off.** Fit an add-on with a way back: the housing reuses the screws and T-nuts already on the machine, the mounts carry its weight while the tape only seals it, and the cover you take off is kept. Keeping the original part means the machine can always return to the way it was.
 
 **What you're looking at:** The grill hangs in the notch on two mounts; the housing is taped on outside, and two grill screws pull it tight from inside.
 
@@ -1308,6 +1374,8 @@ Keep the exhaust cover: refitting it returns the machine to its Ch 11 state if t
 
 Source: [Voron manual p.254](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=254) · [Voron manual p.255](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=255) · [Voron manual p.256](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=256)
 
+**You can now:** swap a stock part for an add-on while keeping the way back, and check the result for light round the seal and clearance through full travel.
+
 Pause: ~30 min since the last pause — the housing on the back panel, the exhaust cover kept as a spare, and the fan lead inside the chamber and unplugged. Leave the tape for an hour before anything leans on the housing.
 
 ---
@@ -1315,6 +1383,8 @@ Pause: ~30 min since the last pause — the housing on the back panel, the exhau
 ### Step 14.30 — Shut down, unplug and prove it dead
 
 ![Only after the Pi is shut down and the cord is out of the wall, the inlet and the room: the PSU's terminals with L, N and FG in red as mains, never probed, and the meter on minus V and plus V holding 0 V for ten seconds](assets/diagrams/1405-psu-prove-dead.svg)
+
+**Lesson 18 — Dead before the bay opens.** This session teaches the routine for any work inside the electronics bay: shut down, unplug, take the cord away and prove the machine dead with a meter before a hand goes in. A jumper sets each fan port's voltage and a wrong one destroys the fan or the board, so you count the jumpers against the list before power returns. One adult does the shut-down and the proving; the helper stays out of the room until the meter holds 0 V and the cord is gone.
 
 **What you're looking at:** The fan lead lands on the Leviathan board, under the deck and beside the power supply's mains terminals. The bay opens only on a dead machine, exactly as at [11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead).
 
@@ -1382,6 +1452,8 @@ Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-
 
 Source: [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Ch 13 Step 13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch)
 
+**You can now:** prove a machine dead before working in its bay, and check every voltage jumper before the power goes back on.
+
 Pause: ~45 min since the last pause — FAN0 wired and jumpered for 24 V, the bay closed, and the machine on and Ready with the exhaust fan still. Klipper does not know about the fan yet.
 
 ---
@@ -1389,6 +1461,8 @@ Pause: ~45 min since the last pause — FAN0 wired and jumpered for 24 V, the ba
 ### Step 14.33 — Add the exhaust fan to `printer.cfg`
 
 ![Diagram — exhaust control: chamber thermistor, combined sensor, temperature_fan on a watermark, FAN0, the fan; the ceiling from the filament preset through PRINT_START; PLA 35, PETG 40, ASA unvented](assets/diagrams/exhaust-c-control.svg)
+
+**Lesson 19 — A fan with a ceiling.** On-off control with a band works like this: the fan starts a little above a set temperature and stops a little below it, so the chamber holds a band rather than one exact number. You test the switching by hand first, then on a hot chamber, and check that the closed housing has not cost ASA its warm chamber.
 
 **What you're looking at:** A `[temperature_fan]` is a fan Klipper switches against a temperature target, used here as a ceiling. It reads the existing chamber sensor through a combined sensor, so nothing Ch 12 wrote changes. Two small macros set and clear the ceiling for each print.
 
@@ -1526,6 +1600,8 @@ pass: The fan follows its ceiling, and the ASA soak is unchanged. Log both numbe
 
 Source: [Klipper docs § SET_TEMPERATURE_FAN_TARGET](https://www.klipper3d.org/G-Codes.html#set_temperature_fan_target) · [Klipper `temperature_fan.py` § watermark](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/temperature_fan.py#L117-L137) · [Ch 14 Step 14.8](#step-148-set-the-chamber-target-and-understand-the-soak)
 
+**You can now:** explain how an on-off control with a band holds a temperature, and test one by where it switches on and off.
+
 Pause: ~35 min since the last pause — the exhaust in `printer.cfg`, the fan proved by target and on a hot chamber, heaters off, ceiling 0, and the idle timeout back at 1800.
 
 ---
@@ -1533,6 +1609,8 @@ Pause: ~35 min since the last pause — the exhaust in `printer.cfg`, the fan pr
 ### Step 14.35 — Give PrusaSlicer the exhaust ceiling
 
 (no image — see text)
+
+**Lesson 20 — Each material carries its own settings.** Put a setting where it belongs: the chamber ceiling lives in each filament's preset, so the same printer profile vents PLA and PETG and keeps ASA closed. A real print, logged every 15 minutes, is the proof, and if it fails you change one thing and print again.
 
 **What you're looking at:** Each filament preset already has two chamber fields, Nominal and Minimal, which Prusa's Core One uses the same way: a ceiling its fans hold, and a warmth it waits for. The new start line passes both, so each filament sets its own.
 
@@ -1585,6 +1663,8 @@ If the chamber passes 37 °C with the fan flat out, take one mat layer out and p
 The sensor rides on the toolhead and reads warm, so the chamber itself runs a little under the ceiling. A thermometer hung in the middle of the chamber shows by how much.
 
 Source: [Voron docs — filament tuning, PLA in an enclosure](https://github.com/VoronDesign/Voron-Documentation/blob/b8c014f/tuning/filament_tuning.md) · [Voron docs — Chamber Temperature & Exhaust Fan](https://github.com/VoronDesign/Voron-Documentation/blob/b8c014f/community/howto/alchemyEngine/chamber_temperature_exhaust_fan.md)
+
+**You can now:** store a material's chamber limits in its own preset, and prove them with a logged print.
 
 Pause: ~30 min since the last pause — PLA printed under the ceiling with the chamber logged, the purge run and stopped, the config committed and copied off the Pi, and the machine shut down properly.
 

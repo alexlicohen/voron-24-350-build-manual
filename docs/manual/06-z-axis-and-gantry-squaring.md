@@ -108,6 +108,8 @@ This part follows Voron manual pages 108 to 123. Nothing in it needs power.
 
 ![Voron manual p.108](assets/manual-pages/manual-p108.png){ crop="0.24 0.14 0.76 0.90" }
 
+**Lesson 1 — Name the parts of a corner.** You learn to read one Z corner as a stack of named parts, from the Z drive at the bottom to the Z idler at the top, before any of them go together. A part you can name is a part you can find in a drawing and check on the machine. You also cut the belts longer than the minimum, because a belt that is too short cannot be made longer, and a spare length lets you re-clamp.
+
 **What you're looking at:** Check what the gantry will hang from: a **Z drive** at each bottom corner, a **Z idler** at the top of each vertical, and a **Z rail** with a carriage on each vertical. Those four carriages carry the whole gantry.
 
 **Parts:** none.
@@ -188,6 +190,8 @@ Source: [Voron manual p.110](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.111](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=111)
 
+**You can now:** name the four parts of a Z corner and point to each on the machine, and say why the belts are cut longer than the minimum.
+
 Pause: ~30 min since the last pause — M5 nuts are seated in all four Z bearing blocks, and four Z belts are cut to length and labelled by corner. Do not start clipping in a belt end: each corner is one continuous clip-and-clamp job.
 
 ---
@@ -195,6 +199,8 @@ Pause: ~30 min since the last pause — M5 nuts are seated in all four Z bearing
 ### Step 06.5 — Lay the first belt end under the gantry corner
 
 ![Voron manual p.111](assets/manual-pages/manual-p111.png){ crop="0.08 0.10 0.36 0.84" }
+
+**Lesson 2 — How a clamp holds a belt.** A belt end is held with nothing but its own teeth and a clip. Laid teeth down, the belt locks into the serrated pad so it cannot creep, and the clip and its two screws keep it pressed there. You do one corner carefully, then the other three exactly the same way, so all four come out alike.
 
 **What you're looking at:** The first belt end goes onto the serrated pad (a patch of small ridges) under a gantry corner, which is a front idler or an A/B drive. The pad faces up while the gantry is upside down. Teeth down, the belt locks into the ridges and cannot creep under load.
 
@@ -284,6 +290,8 @@ Source: [Voron manual p.111](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.113](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=113)
 
+**You can now:** clamp a toothed belt end so it cannot creep, and say what the teeth and the clip each do.
+
 Pause: ~40 min since the last pause — all four first belt ends are clamped under their gantry corners, with the Z bearing blocks on. The gantry is still on the bench with its belts hanging free: coil and tape each tail so nothing gets stepped on.
 
 ---
@@ -291,6 +299,8 @@ Pause: ~40 min since the last pause — all four first belt ends are clamped und
 ### Step 06.9 — Fit the four lower Z joints to the Z carriages
 
 ![Voron manual p.115](assets/manual-pages/manual-p115.png){ crop="0.12 0.16 0.46 0.82" }
+
+**Lesson 3 — Four corners at one height.** To set four separate parts to the same height, use the same reference at every corner, here the same rail hole counted from the same end, then check them against each other with a rule. Matching the four lower joints now is what lets the gantry come down on them level. The rubber stoppers are scaffolding: they hold things for a while and come out once the belts take the weight.
 
 **What you're looking at:** The `z_joint_lower` is the other half of each Z joint. It screws sideways onto the MGN9 carriage on the vertical's Z rail, and its domed top is where the gantry's bearing block lands. LDO does this page and p.116 **before** the gantry goes in at p.114, not after. [src](https://docs.ldomotors.com/en/voron/voron2/build-faq)
 
@@ -337,6 +347,8 @@ Source: [Voron manual p.115](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.115](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=115) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq)
 
+**You can now:** set four parts to the same height from one shared reference and check them against each other.
+
 Pause: ~25 min since the last pause — four lower Z joints are on the Z carriages and parked at a matched height. Do not try the gantry lift until your second person is there: the next segment is one unbroken two-person move.
 
 ---
@@ -344,6 +356,8 @@ Pause: ~25 min since the last pause — four lower Z joints are on the Z carriag
 ### Step 06.11 — Turn the gantry over and stage the lift
 
 ![The gantry seen from the side: upside down with the motors up, turned over to motors down, then FRONT and BACK tape on its ends](assets/diagrams/605-turn-over-and-mark.svg)
+
+**Lesson 4 — A planned two-person lift.** Two people can move something large and awkward without damaging it if they plan the lift: mark which end is which, agree out loud who holds what, and hold it only by the Y extrusions. Both of you lift together from start to finish, without a break, and when it is down you let go one at a time while the other still holds. Then you learn why a screw is sometimes left light on purpose: these joints must still swivel while the gantry is squared.
 
 **What you're looking at:** The gantry turns back the way it runs: A/B motors hanging **down** below the rear extrusion, Y rails underneath, X rail facing the front, and the four Z bearing blocks at the corners with their tails hanging. The gantry is not the same front and back.
 
@@ -453,6 +467,8 @@ Source: [Voron manual p.115](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.116](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=116) · [Video: Part 4 @1:20:06](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4806s)
 
+**You can now:** plan and share a two-person lift, and say why the Z joint screws stay light until they are tightened hot in Ch 14.
+
 Pause: ~45 min since the last pause — the gantry is lifted into the frame and screwed to all four Z joints, which still move freely. This segment could not be broken up (two-person lift). The Z belts are not routed yet; leave the idlers alone.
 
 ---
@@ -460,6 +476,8 @@ Pause: ~45 min since the last pause — the gantry is lifted into the frame and 
 ### Step 06.16 — Extend all four Z idlers
 
 ![Voron manual p.117](assets/manual-pages/manual-p117.png){ crop="0.56 0.18 0.86 0.86" }
+
+**Lesson 5 — Routing a belt loop.** Here is how a toothed belt runs round a loop: teeth on the inside, gripping every toothed pulley, with no twist anywhere along it. Before you start, every tensioner gets the same four turns, so all four corners begin from the same point. Slack comes out by pulling the tail hard at the clamp; the tensioner only fine-tunes what is left.
 
 **What you're looking at:** The Z idler is the toothed pulley on a sliding bracket at the top of each vertical. Its screw is the tensioner: it moves the pulley, which changes how much belt the loop needs. Turning every one back the same four turns parks all four the same.
 
@@ -586,6 +604,8 @@ Source: [Voron manual p.120](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.120](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=120)
 
+**You can now:** route a toothed belt round a drive and an idler with its teeth on the inside and no twist, and take out its slack by hand.
+
 Pause: ~40 min since the last pause — all four Z idlers are extended, the top clamps loosened, and the **first** Z belt is routed, clamped at both ends, trimmed and tied. Never stop with a belt half routed: finish the corner you are on.
 
 ---
@@ -593,6 +613,8 @@ Pause: ~40 min since the last pause — all four Z idlers are extended, the top 
 ### Step 06.22 — Do the other three Z belts
 
 ![Voron manual p.121](assets/manual-pages/manual-p121.png){ crop="0.16 0.18 0.86 0.82" }
+
+**Lesson 6 — Same order, every corner.** This session is a habit more than a new job: doing a repeated task in exactly the same order every time, drive, then idler, then clamp. When all the corners are done the same way, the one that comes out different shows up right away, not later as a QGL (the automatic gantry levelling) that never settles.
 
 **What you're looking at:** The other three corners get the same four jobs each. Doing them in the same order every time shows you a corner that came out different, instead of finding it later as a QGL (the printer's automatic gantry levelling) that never settles.
 
@@ -610,6 +632,8 @@ Pause: ~40 min since the last pause — all four Z idlers are extended, the top 
 
 Source: [Voron manual p.121](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=121)
 
+**You can now:** repeat a job the same way at several places and use that sameness to spot the one that is off.
+
 Pause: ~30 min since the last pause — all four Z belts are routed, clamped, trimmed and tied. The belts are about even by hand but not tensioned; do not touch the A/B front-idler tension screws, which are Ch 07's.
 
 ---
@@ -618,6 +642,8 @@ Pause: ~30 min since the last pause — all four Z belts are routed, clamped, tr
 
 ![CAD render — the bolt that tensions one Z belt](assets/cad/06-23-a.png)
 ![CAD render — the four Z belts you are evening up](assets/cad/06-23-b.png)
+
+**Lesson 7 — Rough now, measured later.** A rough setting and a measured one are different things. You even the four Z belts by ear and square the gantry by pushing it against the two rear drive units; both are close enough to go on with, and both are measured properly once the printer can run. Knowing which settings are provisional keeps you from chasing a precision that a later step replaces.
 
 **What you're looking at:** The Z idler tensioner is the small screw sticking out below each idler. Plucking a belt gives a rough reading of its tension, and the four Z belts must be close to equal or QGL will not repeat. The measured 140 Hz target waits for Part B.
 
@@ -682,6 +708,8 @@ Source: [Voron manual p.122](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.122](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=122)
 
+**You can now:** even four belts by ear, square the gantry against the rear drives, and say which of those settings are only provisional.
+
 Pause: ~35 min since the last pause — the gantry is squared against the A/B drives, the X axis is locked, the gantry is released, and everything moves freely by hand. Leave the machine powered off.
 
 ---
@@ -691,6 +719,8 @@ Pause: ~35 min since the last pause — the gantry is squared against the A/B dr
 ![z_chain_bottom_anchor — the deck-level mount for the Z chain's lower end](assets/parts/z_chain_bottom_anchor.png)
 ![z_chain_guide — the clip on the gantry's rear beam](assets/parts/z_chain_guide.png)
 ![The two blue z_chain_retainer_bracket parts](assets/parts/%5Ba%5D_z_chain_retainer_bracket_x2.png)
+
+**Lesson 8 — Bag it for later.** This short session is about staging: parts printed now but fitted chapters later go into one bag, labelled with the chapter and the pages where they are used. A labelled bag is found in seconds when that chapter comes, while loose parts get mixed in with others.
 
 **What you're looking at:** This step closes Part A. The Z [drag chain](16-glossary.md#d) is the plastic link chain that carries cables from the fixed frame up to the moving gantry. Its two black frame mounts and two blue retainer brackets are printed with this chapter and fitted in Ch 10.
 
@@ -709,6 +739,8 @@ Pause: ~35 min since the last pause — the gantry is squared against the A/B dr
 **Check:** One labelled bag holds the chain, the anchor, the guide and both retainer brackets.
 
 Source: [Voron manual p.200–204](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=200)
+
+**You can now:** stage parts for a later chapter in one labelled bag that says where they go.
 
 Pause: ~15 min since the last pause — the Z axis is mechanically complete and logged. Stop here and go to Ch 07: Part B below cannot start until Ch 13 sends you to it at Step 13.34.
 
@@ -765,6 +797,8 @@ Source: [Voron docs § V2 Gantry Squaring](https://docs.vorondesign.com/build/me
 ### Step 06b.1 — Raise the stepper idle timeout
 
 (no image — see text)
+
+**Lesson 9 — Level is not square.** A level gantry is not necessarily a square one. QGL makes the gantry parallel to the bed but cannot see racking; squaring it means releasing what holds it out of shape, letting it settle, and tightening it back in a set order while it is held against the drives. The Z motors hold the gantry for the whole session, so the command order at the start and the hand under the gantry at the end are part of the skill, not extras.
 
 **What you're looking at:** This step is one console command, with nothing to look at. Klipper, the printer's firmware, switches off idle stepper motors after a timeout, 30 minutes in the LDO config, and once the Z motors let go, the gantry falls. This command sets the timeout to effectively never for the session. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L455-456)
 
@@ -1123,6 +1157,8 @@ Source: [Voron docs § V2 Gantry Squaring, step 13](https://docs.vorondesign.com
 This is Voron step 17, done now instead of in Ch 14 because the M5×40 stay light for days, not minutes. Ch 13 picks up at 13.35 with `G28`, a new QGL, Z=0, the bed mesh and the first cube. Then fit the back, side and top panels and the Clicky-Clack door ([Ch 11 Part B](11-skirts-panels-door.md#part-b-after-ch-13)). Final A/B and Z belt tension, cold with the door open at 14.4–14.5, then the heat soak, the 3–5 hot QGL runs and the hot tightening of the four M5×40 Z joint screws at 14.6, are [Ch 14 Part B](14-calibration.md#part-b-belts-final-tension).
 
 Source: [Voron docs § V2 Gantry Squaring, steps 14–17](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html) · [Ch 14 Part B — Belts, final tension](14-calibration.md#part-b-belts-final-tension) · [Ch 11 Part B](11-skirts-panels-door.md#part-b-after-ch-13)
+
+**You can now:** explain why a gantry that passes QGL can still be out of square, and square one by releasing it, letting it settle and tightening it back against a reference.
 
 Pause: ~60 min since the last pause — the gantry is squared and de-racked cold, the A/B belts are at a provisional 110 Hz, the four Z joint M5×40 are still light, and `RESTART` has been run. Part B is one session by design: it starts by releasing all A/B tension, so stopping part-way leaves the machine unusable. Do not tighten the Z joints and do not chase the belt numbers; both are Ch 14's (belts cold at 14.4–14.5, joints hot at 14.6).
 

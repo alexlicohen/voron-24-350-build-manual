@@ -135,6 +135,10 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 ---
 
+## Lesson 1 — Which picture to trust
+
+Build from the right picture. The manual's bay pages show a different machine, so you match your parts against LDO's placement photo and name left and right as the printer's own, standing at its rear while it is on its head. Then two people turn the printer over, and the rails go on.
+
 ### Step 09.1 — Read the end state
 
 ![Voron manual p.148](assets/manual-pages/manual-p148.png){ crop="0.24 0.24 0.90 0.72" }
@@ -252,9 +256,15 @@ Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=29) · [LDO wiring guide § Installing the DIN rails and wire ducts](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#installing-the-din-rails-and-wire-ducts) · [Video: Part 2 @0:56:00](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3360s)
 
+**You can now:** pick the drawing that matches your kit when two disagree, and name left and right in the bay from the printer's point of view.
+
 Pause: ~30 min since the last pause — the printer is on its top, the rear T-nuts are in, the deck panel is checked, and both DIN rails are screwed through the deck holes with their end caps on. Nothing is laid on the deck or clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access.
 
 ---
+
+## Lesson 2 — Dry-fit, mark, then commit
+
+Lay parts out loose before anything makes them permanent. The DC conduit goes down dry, with each joint marked on tape, because the VHB tape that fixes it later does not let go. You also learn the one motion every DIN clip uses: hook, rotate, snap.
 
 ### Step 09.6 — Lay the printed DC conduit
 
@@ -319,9 +329,15 @@ Source: `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` · [B11 — Bay duct
 
 Source: [Voron manual p.168](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=168) · [LDO wiring guide § Installing the DIN rails and wire ducts](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#installing-the-din-rails-and-wire-ducts) · [Video: Part 7 @0:28:22](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1702s)
 
+**You can now:** dry-fit and mark a layout before fixing it, and put a part on a DIN rail without breaking its latch.
+
 Pause: ~25 min since the last pause — both DIN rails are on and the DC loop is laid out on its tape marks, not stuck; the VHB, lids and AC parts wait for 09.36. A piece knocked out of place goes back to its marks. Slide the middle run aside if a board needs room to clip on, since 09.36 centres it again. Nothing is clipped to a rail yet. Leave the printer where it is if you can: standing it back up costs you the T-nut access.
 
 ---
+
+## Lesson 3 — How mains gets into the machine
+
+You learn where mains enters the printer and how it is shared out, without connecting any of it. The inlet module is socket, switch and fuse in one: live goes through the fuse and then the switch, neutral through the switch only, and earth comes straight out, never switched or fused. Three WAGO blocks, one each for live, neutral and earth, wait for Ch 10, and nothing touches a mains terminal before then.
 
 ### Step 09.8 — Do not build the Pi bracket
 
@@ -472,9 +488,15 @@ p.165 puts the mount on the rear extrusion's inner face, hard against the Z-moto
 
 Source: [Voron manual p.165](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=165) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
+**You can now:** name the three mains conductors, say what the inlet does to each, and explain why the inlet stays unconnected and the cord stays in its bag.
+
 Pause: ~30 min since the last pause — the Pi bracket and 5 V PSU are correctly skipped, the inlet panel has its inserts and the IEC module, the panel is screwed to the rear extrusion, and the mains WAGO block is built and mounted. **Nothing is terminated and the C13 cord stays in its bag**: do not connect anything to the inlet.
 
 ---
+
+## Lesson 4 — Keeping mains on one side
+
+The bay keeps mains and low voltage apart, and this session shows how. The PSU turns mains into 24 V, and its selector is set to 115 V now, while it is easy to reach, because the wrong setting can destroy it. The SSR lets the low-voltage board switch the mains bed heater, and it is turned so its load terminals face the rear and no mains wire crosses the bay.
 
 ### Step 09.14 — Set the PSU voltage selector to 115 V
 
@@ -600,9 +622,15 @@ LDO flags the SSR wiring as *"critical — an incorrect connection can cause cat
 
 Source: [Voron manual p.171](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=171) · [LDO wiring guide § Frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe) · [Ch 00a Step 00a.7](00a-mains-safety.md#step-00a7-the-ssr-is-marked-earth-the-mounting-rail-so-this-build-adds-a-lead)
 
+**You can now:** say which SSR terminals are load and which are input, and why the PSU selector is set before the PSU goes on the rail.
+
 Pause: ~30 min since the last pause — the PSU voltage selector is confirmed at 115 V, and the PSU and SSR are both on their DIN brackets and clipped to the rear rail. The mains terminals are still bare; leave the PSU cover on and the cord bagged.
 
 ---
+
+## Lesson 5 — Start from a safe default
+
+Remove what could do harm before a part is installed. Each voltage-selection jumper on the Leviathan picks 5 V or 24 V for one output, and mixing voltages permanently destroys the board and whatever is plugged into it. So every jumper comes out now, and in Ch 10 they go back one at a time, each after its part's voltage is confirmed.
 
 ### Step 09.19 — Strip every voltage-selection jumper off the Leviathan
 
@@ -760,9 +788,15 @@ LDO: *"Refer to the wiring guide for Leviathan and electronics general placement
 
 Source: [Voron manual p.170](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=170) · [LDO wiring guide § General Placement](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#general-placement) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq)
 
+**You can now:** explain why the Leviathan goes in with no voltage-selection jumpers fitted, and how they come back.
+
 Pause: ~30 min since the last pause — every voltage-selection jumper is off the Leviathan and bagged, and the board is on its brackets with the Pi and its HAT adapter, the whole stack clipped to the front rail. Do not put a jumper back: they go in one at a time in Ch 10.
 
 ---
+
+## Lesson 6 — A switch that sets zero
+
+A simple switch gives the printer a repeatable reference. The nozzle is driven down onto a 5 mm shaft, the shaft presses a microswitch, and Klipper reads that click as Z zero, so the shaft must slide freely: one that sticks drifts Z zero. You also give the USB adapter its ground wire, one link in the path that carries static to the frame.
 
 ### Step 09.25 — Confirm the USB adapter stack and clip it
 
@@ -933,9 +967,15 @@ The probe lead stays in the chamber until Ch 10. **Layout v3** drops it through 
 
 Source: [Voron manual p.161](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=161) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe) · image [`z_stop_final.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/main/Images/WiringGuide/z_stop_final.jpg) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/v2_wire_guide/build_plate_mapping.png) · [Voron startup guide § Bed locating](https://docs.vorondesign.com/build/startup/startup.html#bed-locating)
 
+**You can now:** explain how the nozzle probe finds Z zero, and check that its shaft drops freely and clicks the switch.
+
 Pause: ~30 min since the last pause — the USB adapter stack is confirmed and clipped, and the nozzle probe is assembled (collar, PCB, 5 mm shaft) and mounted above the deck on the right bed extrusion's inner slot, pin just behind the plate's rear edge. The printer is still on its head. No mains is wired and nothing is powered.
 
 ---
+
+## Lesson 7 — Checking old work in its new place
+
+Earlier work gets checked again once the machine around it has changed. The XY endstop has been on the gantry since Ch 05; now that the gantry is in the frame, you press both switches, read the cable labels and watch the pod through full X and Y travel. Then the bed WAGO breakout goes above the deck, so the plate's leads end where the plate can still lift off from above.
 
 ### Step 09.31 — Do not build the soldered X/Y microswitches
 
@@ -1037,9 +1077,15 @@ Two 2-way WAGOs break out bed L and N, and the splicer PCB the thermistor. LDO's
 
 Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/v2_wire_guide/build_plate_mapping.png) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · image [`bed_wago_mount.jpg`](https://docs.ldomotors.com/v2_wire_guide/bed_wago_mount.jpg)
 
+**You can now:** recheck a fitted part through its full movement, and read a cable's labels before it is plugged in.
+
 Pause: ~20 min since the last pause — the XY endstop pod is checked and its cable labels read, and the bed WAGO breakout is built and mounted above the deck on the left bed extrusion. The plate's three leads reach it with slack; none of them is terminated.
 
 ---
+
+## Lesson 8 — Check before it is permanent, then stop
+
+Two things close the chapter: the last check before something becomes permanent, and the discipline to stop. The conduits go down on VHB only after the middle run's clearance is measured with the boards on, because VHB does not let go. Then you lay out the mains-safety hardware and stop: nothing is wired in this chapter, no plug goes in a socket, and Ch 10 switches nothing on until Checkpoint #1 passes.
 
 ### Step 09.36 — Stick down both conduits, then check the bay
 
@@ -1114,6 +1160,10 @@ Source: [LDO wiring guide § Checkpoint #1](https://docs.ldomotors.com/en/voron/
 
 ---
 
+**You can now:** measure a clearance before you commit to something that cannot be undone, and say why the bay stays unwired and unplugged until Checkpoint #1.
+
+Pause: ~45 min since the last pause — both conduits stuck down with their lids off, bay fully populated, tagged and checked against the v3 overlay and LDO's layout, printer still on its head, mains-safety hardware staged in one labelled bag, meter beside it. Ch 10 starts above the deck: two people stand the printer upright before 10.30. Its mains work comes after the chains, in a fresh session of its own.
+
 ## Checkpoint 09
 
 **Built:** a fully fitted electronics bay with nothing wired yet
@@ -1143,5 +1193,3 @@ Source: [LDO wiring guide § Checkpoint #1](https://docs.ldomotors.com/en/voron/
 ## Next
 
 Ch 10 — Wiring: above-deck and the drag chains with the printer upright, then mains and **Checkpoint #1**, then the rest below the deck (LDO wiring guide, in its own order, plus manual p.194–195 for drag-chain slack). Nothing in this bay gets energised until that checkpoint passes.
-
-Pause: ~45 min since the last pause — both conduits stuck down with their lids off, bay fully populated, tagged and checked against the v3 overlay and LDO's layout, printer still on its head, mains-safety hardware staged in one labelled bag, meter beside it. Ch 10 starts above the deck: two people stand the printer upright before 10.30. Its mains work comes after the chains, in a fresh session of its own.

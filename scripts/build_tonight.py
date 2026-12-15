@@ -153,6 +153,9 @@ _PARTS_TIME_RE = re.compile(
 _ROW_RE = re.compile(r"^- \*\*(\d+) · (Print|Build|Both)\*\* — (.*)$", re.MULTILINE)
 _LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)#\s]+)(?:#([^)\s]+))?\)")
 _GATE_LINE_RE = re.compile(r"^\s*- \*Gate:\*(.*)$", re.MULTILINE)
+# A row finished before the build carries a `*Done:*` sub-bullet (row 14, 2026-12-15). The
+# planner treats it like any other row; the plate board's catch-up button ticks its steps.
+_DONE_LINE_RE = re.compile(r"^\s*- \*Done:\*(.*)$", re.MULTILINE)
 _EXCLUDE = {"00-index.md", "00-tonight.md", "CONVENTIONS.md", "README.md"}
 
 
@@ -187,6 +190,7 @@ def _timeline_rows():
         rows.append({
             "n": n, "kind": kind, "title": title, "file": file, "anchor": anchor,
             "kit": "**KIT" in rest, "rest": rest, "segments": [],
+            "done": bool(_DONE_LINE_RE.search(block)),
             "gate_file": glm.group(2) if glm and glm.group(3) else None,
             "gate_anchor": glm.group(3) if glm else None,
         })
@@ -1050,8 +1054,10 @@ def _row_ticks(rows, keep):
 
 
 # Kit-day states for the declared needs (review round 3): which rows are done, by index row
-# number. Rows 34 and 35 are B12 and B13; rows 14-23 are Ch 00, Ch 12 Part 1 and Ch 01-08.
-_KIT_DAY_BUILT = tuple(range(14, 24))
+# number. Rows 34 and 35 are B12 and B13; rows 14-23 are Ch 00, Ch 12 Part 1 and Ch 01-08;
+# rows 36-39 are Ch 00's kit check and six lessons, two to a row (2026-12-15).
+_CH00_LESSONS = (36, 37, 38, 39)
+_KIT_DAY_BUILT = tuple(range(14, 24)) + _CH00_LESSONS
 
 
 def _kit_day_cases(chapters, rows):
@@ -1075,7 +1081,8 @@ def _kit_day_cases(chapters, rows):
          _merge(_row_ticks(rows, built), measured, step("B11", "B11.12"),
                 _case_ticks(chapters, (by["09"], "09.1", "09.5"))), []),
         ("Ch 00-05 built, B11 part 2 binned, Checkpoint 06 not: B11.9 waits for 06.26", True,
-         _merge(_row_ticks(rows, lambda r: pre(r) or 14 <= (r["n"] or 0) <= 20), measured,
+         _merge(_row_ticks(rows, lambda r: pre(r) or 14 <= (r["n"] or 0) <= 20
+                           or r["n"] in _CH00_LESSONS), measured,
                 step("B11", "B11.12"), step("B11", "B11.13"), step("B11", "B11.16"),
                 step("B11", "B11.14")), []),
     ]

@@ -95,6 +95,8 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 ![Voron manual p.124](assets/manual-pages/manual-p124.png){ crop="0.32 0.14 0.76 0.84" }
 
+**Lesson 1 — How CoreXY moves.** Before you touch a belt, learn how CoreXY works: two motors and two belt loops, with neither motor owning an axis. The print head moves in X when both motors turn the same way and in Y when they turn opposite ways, and since both loops are the same length, equal belts give equal tension. Checking first that the gantry slides freely with no belts on is cheaper than finding a bind once they are on.
+
 **What you're looking at:** Before any belt goes on, prove that the gantry slides freely in X and Y with nothing driving it. The belts are the last mechanical link, and they thread through bearing stacks (small piles of bearings that turn the belt) at six places. Binding is far cheaper to find now.
 
 **Parts:** none.
@@ -189,6 +191,8 @@ Source: [Voron manual p.127](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.128](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=128) · [Voron docs § V2 Gantry Squaring, step 5](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html)
 
+**You can now:** explain how two motors move the print head in X and Y, and say where each belt leaves the carriage and where it comes back.
+
 Pause: ~25 min since the last pause — both belt paths traced against p.126–127, and both front-idler tensioners backed out and wound back in 4 turns each. Nothing is cut. Do not start cutting belt unless you can also thread it.
 
 ### Step 07.6 — Fit the heat-set inserts and M3 nuts
@@ -196,6 +200,8 @@ Pause: ~25 min since the last pause — both belt paths traced against p.126–1
 ![Voron manual p.129](assets/manual-pages/manual-p129.png){ crop="0.16 0.22 0.76 0.78" }
 ![Stealthburner manual p.68 — two heat-set inserts in each carriage half, two in the retainer bracket, two M3 nuts](assets/sb-pages/sb-p068.png){ crop="0.12 0.24 0.86 0.84" }
 ![X carriage halves — the handed left/right pair](assets/parts/pair-x_frame_V2TR_MGN12.png)
+
+**Lesson 2 — Match one part against the other.** When two parts must match, you make them against each other, not each against a number. The two stop screws are set to the same 3 mm on both carriage halves, and the two belts are cut folded together, because a few millimetres between them is an imbalance no tensioner can remove. The heat-set inserts come first, and the warning on them applies every time: the press tip and a freshly set insert both burn.
 
 **What you're looking at:** Six heat-set inserts (brass sleeves melted into the plastic) go in: **two** in each X carriage half and two in the probe retainer bracket. p.129 draws one per half; SB p.68 adds the second, for the Clockwork's mounting screws.
 
@@ -268,12 +274,16 @@ Voron's own method, from p.125, works too: route the first belt off the reel as 
 
 Source: [Voron manual p.125](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=125) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [onetwo3D Voron 2.4 350 BOM](https://www.onetwo3d.co.uk/voron-bill-of-material/voron-2-4-350mm-bill-of-material/)
 
+**You can now:** make two parts match by setting or cutting one against the other, and say why that beats measuring each to a number.
+
 Pause: ~30 min since the last pause — heat-set inserts and M3 nuts in the carriage halves, stop screws set to 3 mm, both belts cut to matched length and marked A and B. Coil the two belts and bag them: the next segment is the one that cannot be broken.
 
 ### Step 07.9 — Clamp the first end of both belts in the left carriage half
 
 ![Voron manual p.131](assets/manual-pages/manual-p131.png){ crop="0.05 0.20 0.46 0.82" }
 ![Section through the X carriage: A belt in the upper slot, B in the lower, teeth facing away from the extrusion](assets/diagrams/703-belt-clamp-section.svg)
+
+**Lesson 3 — Teeth, backs and planes.** You thread a belt by rule, not by copying a picture: teeth go on toothed wheels, the smooth back goes on plain bearing stacks, and each belt stays in its own plane from start to finish. It is the long session, about 80 minutes in one sitting, so start it only when you have the time. At the end you learn where tension really comes from: pulling both tails equal at the carriage, with the tensioners only trimming it.
 
 **What you're looking at:** The X carriage holds a belt by squeezing it between its two printed halves. Both belts' first ends go into the left half: A, whose pulley and idler sit 10 mm higher, in the upper slot and B in the lower.
 
@@ -677,11 +687,15 @@ Source: [Voron manual p.141](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.141](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=141)
 
+**You can now:** thread a CoreXY belt by the teeth-and-back rule, check it for twists, and set its tension by pulling the tails equal.
+
 Pause: ~80 min since the last pause — the long one, with no safe stop inside it. Both belts are routed, both ends captured in the carriage, the tails equalised and the carriage screws tightened. Only stop here once the carriage is closed and both belts are held at both ends.
 
 ### Step 07.29 — Belt-rub inspection at every idler stack
 
 ![Voron manual p.142](assets/manual-pages/manual-p142.png){ crop="0.12 0.18 0.92 0.82" }
+
+**Lesson 4 — Measuring tension by sound.** A belt's tension can be turned into a number: pluck a measured length of belt and read its pitch on a phone. The number means something only with its span, so you set 150 mm before you pluck, and you read the lowest peak, because a belt also rings at two and three times its true note. You start by looking for rubbing, since a belt that rubs frays and can keep the two belts from matching.
 
 **What you're looking at:** A belt touches something at fourteen places, in six locations: two at each XY joint, one at each front idler, and four at each drive (two S-wrap stacks, the motor pulley and the other belt's stack). A belt riding a printed flange ticks once per revolution.
 
@@ -785,6 +799,8 @@ If the two will not come together, the usual causes, in order, are unequal belt 
 
 Source: [Voron docs § Secondary printer tuning — A/B Belts](https://docs.vorondesign.com/tuning/secondary_printer_tuning.html) · [survey §7.2 Ch 07](../voron-build-instructions-survey.md) · [Video: Part 6 @0:15:01](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=901s)
 
+**You can now:** measure a belt's tension over a set span with a phone, pick the true note out of its harmonics, and bring two belts to match.
+
 Pause: ~30 min since the last pause — belt-rub check clean at all fourteen contacts, both belts reading ~110 Hz over a 150 mm span and equal to each other after moving the gantry. This tension is provisional, so do not chase the number further: Ch 06b releases it entirely and Ch 14 sets it for the last time.
 
 ---
@@ -795,6 +811,8 @@ Pause: ~30 min since the last pause — belt-rub check clean at all fourteen con
 
 ![Voron manual p.143](assets/manual-pages/manual-p143.png){ crop="0.37 0.24 0.61 0.80" }
 ![LDO: the Omron probe taped front and sides, sensing face bare (© LDO Motors)](assets/remote/10-wiring/ldo-probe-insulation.jpg)
+
+**Lesson 5 — Fitting a sensor.** A sensor goes on in a set order: protect it, mount it so it can still slide, set a starting position, then lock it and keep its cable clear of everything that moves. The 6 mm you set is a starting point, not a calibration; the real offset is measured once the printer runs. It also teaches reading the kit's notes against the manual, because here the kit says not to cut the probe lead and to skip a page.
 
 **What you're looking at:** The inductive probe is a small rectangular block with two mounting holes at the top and a lead coming out of it. It senses the steel bed without touching it, for QGL (levelling the gantry) and the bed mesh. Tape insulates it before it is fitted.
 
@@ -913,6 +931,8 @@ Source: [Voron manual p.145](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 **Check:** both holes lined up with the inserts, neither belt touching the arch, and the cover bagged and labelled for Ch 10.
 
 Source: [Voron manual p.204](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=204) · [`STLs/Gantry/AB_Drive_Units/`](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/STLs/Gantry/AB_Drive_Units) · CAD: Voron 2.4r2 STEP @ de7e89d
+
+**You can now:** fit a sensor and set its starting position, route its cable clear of moving parts, and say where this kit's notes override the manual.
 
 Pause: ~30 min since the last pause — inductive probe taped, fitted, set to height and its cable routed; endstop magnet correctly skipped; cable cover dry-fitted and bagged for Ch 10. The gantry is a working XY system. Do not tension further and do not square the gantry.
 

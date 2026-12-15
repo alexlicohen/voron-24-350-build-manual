@@ -18,9 +18,11 @@ Rows are in execution order. Do a row only when its **needs** are satisfied; do 
 
 Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people · **2P lift** = the gantry lift, genuinely two people. Batches are B00–B13; plates are `B00-P1` too (two-digit batch, plate number unpadded).
 
-**The run prints in numeric order and overlaps the build.** Rows 1–13 and rows 34–35 cover the pre-B00 checks and every batch in numeric order, B00 → B10, then B12 and B13 (row 3 is Ch 00a): 177.4 h ≈ 19 printer-days ≈ 2½–3 weeks at two plate swaps a day. The hardware trays (PLA, 15.1 h, [print/README § Bench prints](print/README.md#bench-prints-outside-the-plates)) print before B00. The bench work under them is Ch 00a and Ch 00's own pre-kit steps (00.8–00.11: tools, flat reference and bins; 00.14–00.16: Gate B's insert row; 00.23–00.32: the manual's front matter, the measurement log, the gating question; and Ch 12 Steps 12.2–12.3, writing MainsailOS to the bought microSD — marked `(pre-kit)` so [Tonight](00-tonight.md) offers them), plus reading a chapter and sorting a batch into its bins as each plate comes off. Rows 14–31 are the build: start each once the bins in its "needs" list are full. From kit day on, the build rows are what runs while the remaining batches print; the reading in rows 4–13's *While it prints* is for the plates before the kit. Numeric order fills them in the order the chapters use them (B01 + B02 for Ch 02, B03 Ch 04, B04 Ch 05, B05 Ch 06, B06 + B07 Ch 08, B07 Ch 09, B08–B10 and B12 Ch 11, B13 Ch 14), so the later batches print under the early chapters. B11, which Ch 09 also needs, cuts in after B07 (rows 32–33).
+**The run prints in numeric order and overlaps the build.** Rows 1–13 and rows 34–35 cover the pre-B00 checks and every batch in numeric order, B00 → B10, then B12 and B13 (row 3, Ch 00a, is listed later, right before Ch 09): 177.4 h ≈ 19 printer-days ≈ 2½–3 weeks at two plate swaps a day. The hardware trays (PLA, 15.1 h, [print/README § Bench prints](print/README.md#bench-prints-outside-the-plates)) print before B00. The bench work under them is Ch 00a and Ch 00's own pre-kit steps (00.8–00.11: tools, flat reference and bins; 00.14–00.16: Gate B's insert row; 00.23–00.32: the manual's front matter, the measurement log, the gating question; and Ch 12 Steps 12.2–12.3, writing MainsailOS to the bought microSD — marked `(pre-kit)` so [Tonight](00-tonight.md) offers them), plus reading a chapter and sorting a batch into its bins as each plate comes off. Rows 14–31 are the build: start each once the bins in its "needs" list are full. From kit day on, the build rows are what runs while the remaining batches print; the reading in rows 4–13's *While it prints* is for the plates before the kit. Numeric order fills them in the order the chapters use them (B01 + B02 for Ch 02, B03 Ch 04, B04 Ch 05, B05 Ch 06, B06 + B07 Ch 08, B07 Ch 09, B08–B10 and B12 Ch 11, B13 Ch 14), so the later batches print under the early chapters. B11, which Ch 09 also needs, cuts in after B07 (rows 32–33).
 
 **Rows 32–33 are B11, the bay ducting**, appended rather than renumbered: 7 plates of PETG V0, 24.4 h, outside the run and its 177.4 h. Their row numbers are not their place in the order; their needs are. Row 32 is listed, and prints, right after B07 (row 10), before B08; row 33 is listed right after it, ahead of B08–B10, B12 and B13, because Ch 09 needs its parts before theirs: it waits for the kit inventory and the bay measurements (Steps B11.10–B11.11, kit day) while those batches print, then prints at the next free slot, ahead of any of their plates still waiting, and must be off the bed before Ch 09 (row 24) fits the ducts. B08–B10 wait at no cost: Ch 10.35 (the TFT `mount`'s inserts) and Ch 11 Part A are the first steps that need them. **Row 34 is B12**, Ch 11 Part C's side spool holder and camera, appended the same way (Alex 2026-11-12): inside the run, it prints right after B10 (row 13), and nothing needs it before Ch 11 Part C. Its frame, B12-P1, prints in PETG and sits outside the run's totals (Alex 2026-11-21). **Row 35 is B13**, Ch 14 Part H's stock exhaust housing set, appended the same way (Alex 2026-11-12): inside the run, it prints right after B12 (row 34), and nothing needs it before Ch 14 Part H, which fits it only if Step 14.25 passes. The A/B lead check after Checkpoint 06 only decides whether a longer replacement lead is made before Ch 10.
+
+**Rows 36–39 are Ch 00's kit check and its six lessons, two to a row**, appended rather than renumbered (2026-12-15). Ch 00 is no longer one block before the build: each lesson is listed right before the work that needs it (Lessons 1 to 4 before Ch 01, Lessons 5 and 6 before Ch 02), and row 14 keeps the steps finished before the first session. Row 3 (Ch 00a, mains safety) and row 15 (Ch 12 Part 1) are listed right before Ch 09, where their content is first used. Step numbers are unchanged.
 
 - **1 · Both** — **Pre-B00 checks on Gen 1 belts: belt pluck, hot first layer, brim-gap ladder** · ~2 h · needs: Step B00.0 (PrusaSlicer set up)
     - *While it prints:* Nothing prints yet. Open the first black spool into the USS drybox, read [00-slicer-setup](print/00-slicer-setup.md), confirm the satin sheet (no glue)
@@ -30,12 +32,8 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
     - *While it prints:* Print the [bin labels](../print/bin-labels.md) (36 bins, [scheme](print/README.md#bins)) and bag them: 31 of 48 A5 and 6 of 12 B5 mesh bags, plus 2 boxes
     - *Gate:* **Gate A** (Step B00.5, cube only): X/Y ±0.15 mm, Z ±0.10 mm, first-layer-vs-mid delta ≤ 0.15 mm, corner snap. **Gate B** (Step B00.7) runs the same day, before the next plate swap, on a caliper across the printed bore (its insert row is iron practice and holds no plate); its bearing press and MGN12 rail check wait for the kit
     - *Sessions:* Step B00.8's plate review (4 sessions, with a helper), then 1 plate start
-- **3 · Build** — [Ch 00a — Mains safety](00a-mains-safety.md) · 0.75–1.0 · needs: Ch 00 Steps 00.8 and 00.30 as reading (the tool table and the log) — no kit part is touched
-    - *While it prints:* B00, then B01
-    - *Gate:* Checkpoint 00a: mains-work owner and room rule written down, meter tested live and dead, "what to do when it smokes/trips/bites" decided
-    - *Sessions:* 2 × ~30 min
 - **4 · Print** — [B01 — Z drive assemblies](print/B01-z-drive-assemblies.md) · 22.9 h print · needs: Gate A and Gate B's bore row
-    - *While it prints:* Ch 00a (row 3); read Ch 00
+    - *While it prints:* Read Ch 00
     - *Gate:* Batch gate on the bearing seats, calipered. Both deck-support sets, `deck_support_3mm` ×8 and `deck_support_4mm` ×8, are printed on B01-P2; the kit-day deck caliper picks one
     - *Sessions:* 2 plate starts
 - **5 · Print** — [B02 — Accent parts, the accent day](print/B02-accent-parts-orange.md) · 24.9 h print · needs: Gate A
@@ -90,17 +88,26 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
     - *While it prints:* Sort B12 into 11-side-spool and 11-camera; whatever build row is current. Every ASA bin is full once B13 is sorted
     - *Gate:* Housing and access cover flat on the reference, brims off clean. Step 14.25 decides on the machine whether they are fitted
     - *Sessions:* 2 plate starts
-- **14 · Build** — [Ch 00 — Before you start](00-before-you-start.md) **KIT** · 3.0–4.5 · needs: the kit; bins for Ch 00 full (B00 both rail guides; `Heatset_Practice` is already spent at Gate B)
-    - *While it prints:* Whatever batches are still on the Prusa — sort each plate into its bins as it comes off. Finish **Gate B's kit-day rows** (Step B00.7: the 625-2RS press and `MGN12_rail_guide` on the real MGN12) out of carton 1, then start the inventory. Start the rail IPA soak (Steps 00.17–00.18) as soon as the inventory (00.2–00.6) is done; while the rails dry, do Steps 00.7 and 00.12–00.13, then B11.10–B11.11, Ch 12 Part 1 (row 15) or Ch 01 Steps 01.1–01.5 (no rail needed), and finish 00.19–00.22 before Ch 02
-    - *Gate:* Checkpoint 00: deck panel calipered, all seven rails cleaned and greased, the gating question posted
-    - *Sessions:* 9 × ~30 min
-- **15 · Build** — [Ch 12 Part 1 — image the Pi, install Klipper/Moonraker/Mainsail, edit `printer.cfg` on the bench](12-software.md) **KIT** · ~1.5 of Ch 12's 2.0–3.0 · needs: the Pi from carton 1 (*Electronics 1*), the bought microSD card and a USB-C supply — no hardware gate
-    - *Gate:* Pi on the network, web UI up, bench-powered from USB-C
-    - *Sessions:* 6 × ~30 min (the first, Steps 12.2–12.3, before the kit)
-- **16 · Build** — [Ch 01 — Frame](01-frame.md) **KIT 2P** · 2.5–4.0 · needs: Ch 00
+- **14 · Build** — [Ch 00 — already done: inventory, tools, bins, print rules](00-before-you-start.md#already-done-before-the-build) **KIT** · ~1.4 of Ch 00's 3.0–4.5 · needs: the kit
+    - *Done:* 2026-12-15 (Alex: the kit is complete and every tool is owned). Steps 00.1–00.6, 00.8–00.11, 00.23–00.24 and 00.31–00.32 stay as reference; the plate board's catch-up button ticks them
+    - *Gate:* none: row 36 repeats the five details later chapters depend on
+    - *Sessions:* 3 × ~30 min, all done
+- **36 · Build** — [Ch 00 — Kit check](00-before-you-start.md#kit-check) **KIT** · ~0.2 of Ch 00's 3.0–4.5 · needs: the kit; adult only
+    - *Gate:* deck panel thickness written down, toolboard a V2, ten LDO parts binned, four corner brackets found, XY endstop labels read (Step 00.33)
+    - *Sessions:* 1 × ~10 min
+- **37 · Build** — [Ch 00 Lessons 1–2 — name the fasteners, sort the kit into the trays](00-before-you-start.md#lesson-1-name-the-fasteners) **KIT** · ~0.75 of Ch 00's 3.0–4.5 · needs: row 36; the three printed hardware trays
+    - *Gate:* every fastener bag in its labelled tray compartment (Steps 00.25–00.26, 00.7, 00.12)
+    - *Sessions:* 2 × ~25 min
+- **38 · Build** — [Ch 00 Lessons 3–4 — read the drawings, soak the rails](00-before-you-start.md#lesson-3-read-the-drawings) **KIT** · ~0.85 of Ch 00's 3.0–4.5 · needs: Lesson 2; IPA and masking tape on the bench
+    - *Gate:* all seven rails soaked and drying, end stops on (Steps 00.27–00.30, 00.17–00.18). They dry while Ch 01 is built
+    - *Sessions:* 2 × ~25 min
+- **16 · Build** — [Ch 01 — Frame](01-frame.md) **KIT 2P** · 2.5–4.0 · needs: Ch 00 Lessons 1 to 4 (rows 37, 38)
     - *Gate:* Checkpoint 01: diagonals equal, frame square on the verified-flat counter
     - *Sessions:* 4 × ~40 min
-- **17 · Build** — [Ch 02 — Z drives, Z idlers, Z rails, deck](02-z-drives.md) **KIT** · 4.25–6.25 · needs: Ch 01; bins for Ch 02 full (B00, B01, **B02**; the `z_rail_stop` parts are optional at Step 02.10 and may come later — the tape covers until they arrive)
+- **39 · Build** — [Ch 00 Lessons 5–6 — grease the rails, heat-set inserts](00-before-you-start.md#lesson-5-grease-the-rails) **KIT** · ~1.25 of Ch 00's 3.0–4.5 · needs: Lesson 4's rails dry (an hour at least, overnight is better); bins for Ch 00 full (B00 both rail guides, `Heatset_Practice`)
+    - *Gate:* Checkpoint 00: all seven rails greased, wiped, labelled and bagged; the press's height stop and temperature set on the practice coupon (Steps 00.19–00.22, 00.13–00.16)
+    - *Sessions:* 2 × ~40 min
+- **17 · Build** — [Ch 02 — Z drives, Z idlers, Z rails, deck](02-z-drives.md) **KIT** · 4.25–6.25 · needs: Ch 01, Ch 00 Lessons 5 and 6 (row 39); bins for Ch 02 full (B00, B01, **B02**; the `z_rail_stop` parts are optional at Step 02.10 and may come later — the tape covers until they arrive)
     - *Gate:* Checkpoint 02: four Z carriages move freely, deck in, every set screw threadlocked on the flat
     - *Sessions:* 11 × ~30 min
 - **18 · Build** — [Ch 03 — Build plate](03-build-plate.md) **KIT** · 1.5–2.5 · needs: Ch 01, Ch 02
@@ -121,6 +128,12 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
 - **23 · Build** — [Ch 08 — Toolhead](08-toolhead.md) **KIT** · 3.0–4.5 · needs: Ch 05, Ch 07; bins for Ch 08 full (B02, B04, B06, B07 `usb_adapter_mount_partial_cover`)
     - *Gate:* Checkpoint 08: inductive probe built and Klicky bagged, every toolhead connector seated, ESD ground lead on
     - *Sessions:* 10 × ~30 min
+- **15 · Build** — [Ch 12 Part 1 — image the Pi, install Klipper/Moonraker/Mainsail, edit `printer.cfg` on the bench](12-software.md) **KIT** · ~1.5 of Ch 12's 2.0–3.0 · needs: the Pi from carton 1 (*Electronics 1*), the bought microSD card and a USB-C supply — no hardware gate
+    - *Gate:* Pi on the network, web UI up, bench-powered from USB-C
+    - *Sessions:* 6 × ~30 min (the first, Steps 12.2–12.3, before the kit)
+- **3 · Build** — [Ch 00a — Mains safety](00a-mains-safety.md) · 0.75–1.0 · needs: Ch 00 Steps 00.8 and 00.30 as reading (the tool table and the log) — no kit part is touched
+    - *Gate:* Checkpoint 00a: mains-work owner and room rule written down, meter tested live and dead, "what to do when it smokes/trips/bites" decided
+    - *Sessions:* 2 × ~30 min
 - **24 · Build** — [Ch 09 — Electronics bay](09-electronics-bay.md) **KIT** · 3.0–4.5 · needs: Ch 01–03, Ch 06, Ch 08 (the USB-adapter stack), Ch 00a; bins for Ch 09 full (B07, all seven B11 plates)
     - *Gate:* Checkpoint 09: DIN rails **left-to-right**, everything mounted, nothing wired yet
     - *Sessions:* 8 × ~30 min

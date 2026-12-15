@@ -256,62 +256,6 @@
    ]
   },
   {
-   "n": 3,
-   "label": "Ch 00a — Mains safety",
-   "kind": "Build",
-   "kit": false,
-   "segments": [
-    {
-     "id": "00a-mains-safety#0",
-     "chapter": "00a-mains-safety",
-     "kind": "build",
-     "steps": [
-      "00a.1",
-      "00a.2",
-      "00a.3",
-      "00a.4",
-      "00a.5"
-     ],
-     "first_step": "00a.1",
-     "last_step": "00a.5",
-     "href": "../manual/steps/00a-mains-safety/00a-1/",
-     "minutes": 30,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume.",
-     "helpers": [],
-     "text": "Step 00a.1 → Step 00a.5 · ~30 min · leave-state: this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume."
-    },
-    {
-     "id": "00a-mains-safety#1",
-     "chapter": "00a-mains-safety",
-     "kind": "build",
-     "steps": [
-      "00a.6",
-      "00a.7",
-      "00a.8",
-      "00a.9",
-      "00a.10",
-      "00a.11",
-      "00a.12"
-     ],
-     "first_step": "00a.6",
-     "last_step": "00a.12",
-     "href": "../manual/steps/00a-mains-safety/00a-6/",
-     "minutes": 25,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open.",
-     "helpers": [],
-     "text": "Step 00a.6 → Step 00a.12 · ~25 min · leave-state: the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open."
-    }
-   ]
-  },
-  {
    "n": 4,
    "label": "B01 — Z drive assemblies",
    "kind": "Print",
@@ -2020,12 +1964,12 @@
   },
   {
    "n": 14,
-   "label": "Ch 00 — Before you start",
+   "label": "Ch 00 — already done: inventory, tools, bins, print rules",
    "kind": "Build",
    "kit": true,
    "segments": [
     {
-     "id": "00-before-you-start#0",
+     "id": "00-before-you-start#7",
      "chapter": "00-before-you-start",
      "kind": "build",
      "steps": [
@@ -2044,7 +1988,7 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust. Next on kit day: the rail soak at 00.17–00.18. Do not start unbagging rails before you have the grease and IPA on the bench.",
+     "leave_state": "both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust.",
      "helpers": [
       [
        "00.2",
@@ -2067,34 +2011,10 @@
        "Counts the ten LDO parts into their bin and writes the DO NOT PRINT label."
       ]
      ],
-     "text": "Step 00.1 → Step 00.6 · ~40 min · leave-state: both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust. Next on kit day: the rail soak at 00.17–00.18. Do not start unbagging rails before you have the grease and IPA on the bench."
+     "text": "Step 00.1 → Step 00.6 · ~40 min · leave-state: both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust."
     },
     {
-     "id": "00-before-you-start#1",
-     "chapter": "00-before-you-start",
-     "kind": "build",
-     "steps": [
-      "00.7"
-     ],
-     "first_step": "00.7",
-     "last_step": "00.7",
-     "href": "../manual/steps/00-before-you-start/00-7/",
-     "minutes": 10,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "kit day: the kit tools are laid out on the bench and the handles are bagged for Ch 11. Steps 00.8–00.11 were done before the kit shipped; the next kit-day step is 00.12, still inside the IPA dry.",
-     "helpers": [
-      [
-       "00.7",
-       "Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit."
-      ]
-     ],
-     "text": "Step 00.7 · ~10 min · leave-state: kit day: the kit tools are laid out on the bench and the handles are bagged for Ch 11. Steps 00.8–00.11 were done before the kit shipped; the next kit-day step is 00.12, still inside the IPA dry."
-    },
-    {
-     "id": "00-before-you-start#2",
+     "id": "00-before-you-start#8",
      "chapter": "00-before-you-start",
      "kind": "build",
      "steps": [
@@ -2111,7 +2031,7 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled. Steps 00.7 and 00.12 wait for the kit.",
+     "leave_state": "the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled.",
      "helpers": [
       [
        "00.10",
@@ -2122,10 +2042,97 @@
        "Trims each label to its frame and slides it into the bag it names."
       ]
      ],
-     "text": "Step 00.8 → Step 00.11 · ~25 min · leave-state: the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled. Steps 00.7 and 00.12 wait for the kit."
+     "text": "Step 00.8 → Step 00.11 · ~25 min · leave-state: the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled."
     },
     {
-     "id": "00-before-you-start#3",
+     "id": "00-before-you-start#9",
+     "chapter": "00-before-you-start",
+     "kind": "build",
+     "steps": [
+      "00.23",
+      "00.24",
+      "00.31",
+      "00.32"
+     ],
+     "first_step": "00.23",
+     "last_step": "00.32",
+     "href": "../manual/steps/00-before-you-start/00-23/",
+     "minutes": 20,
+     "pre_kit": true,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "the print rules and file names are read, all three Discord channels joined and the gating question posted. Nothing physical is in progress.",
+     "helpers": [],
+     "text": "Step 00.23 → Step 00.32 · ~20 min · leave-state: the print rules and file names are read, all three Discord channels joined and the gating question posted. Nothing physical is in progress."
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "label": "Ch 00 — Kit check",
+   "kind": "Build",
+   "kit": true,
+   "segments": [
+    {
+     "id": "00-before-you-start#0",
+     "chapter": "00-before-you-start",
+     "kind": "build",
+     "steps": [
+      "00.33"
+     ],
+     "first_step": "00.33",
+     "last_step": "00.33",
+     "href": "../manual/steps/00-before-you-start/00-33/",
+     "minutes": 10,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "adult only: the five kit details later chapters depend on are checked and written down. Nothing is open. Lesson 1 is next and needs only the fastener box and the manual.",
+     "helpers": [],
+     "text": "Step 00.33 · ~10 min · leave-state: adult only: the five kit details later chapters depend on are checked and written down. Nothing is open. Lesson 1 is next and needs only the fastener box and the manual."
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "label": "Ch 00 Lessons 1–2 — name the fasteners, sort the kit into the trays",
+   "kind": "Build",
+   "kit": true,
+   "segments": [
+    {
+     "id": "00-before-you-start#1",
+     "chapter": "00-before-you-start",
+     "kind": "build",
+     "steps": [
+      "00.25",
+      "00.26",
+      "00.7"
+     ],
+     "first_step": "00.25",
+     "last_step": "00.7",
+     "href": "../manual/steps/00-before-you-start/00-25/",
+     "minutes": 20,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "the kit tools are laid out and the handles are bagged for Ch 11. Nothing is open to dust. Lesson 2 empties the fastener bags into the trays.",
+     "helpers": [
+      [
+       "00.25",
+       "Points to each drawing on the page as you read its name aloud."
+      ],
+      [
+       "00.7",
+       "Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit."
+      ]
+     ],
+     "text": "Step 00.25 → Step 00.7 · ~20 min · leave-state: the kit tools are laid out and the handles are bagged for Ch 11. Nothing is open to dust. Lesson 2 empties the fastener bags into the trays."
+    },
+    {
+     "id": "00-before-you-start#2",
      "chapter": "00-before-you-start",
      "kind": "build",
      "steps": [
@@ -2139,39 +2146,52 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "kit day: the fastener bags are emptied into trays A–C and the trays are stacked. Steps 00.13–00.16 ran before the kit, at Gate B, so the next kit-day work is the grease at Step 00.19 once the rails are dry, or the soak at 00.17 if it has not started.",
+     "leave_state": "the fastener bags are emptied into trays A–C and the trays are stacked. Lesson 3 is reading: it needs the manual, the drivers and a notebook.",
      "helpers": [
       [
        "00.12",
        "Reads each bag's label aloud and points to the compartment with the same label."
       ]
      ],
-     "text": "Step 00.12 · ~25 min · leave-state: kit day: the fastener bags are emptied into trays A–C and the trays are stacked. Steps 00.13–00.16 ran before the kit, at Gate B, so the next kit-day work is the grease at Step 00.19 once the rails are dry, or the soak at 00.17 if it has not started."
-    },
+     "text": "Step 00.12 · ~25 min · leave-state: the fastener bags are emptied into trays A–C and the trays are stacked. Lesson 3 is reading: it needs the manual, the drivers and a notebook."
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "label": "Ch 00 Lessons 3–4 — read the drawings, soak the rails",
+   "kind": "Build",
+   "kit": true,
+   "segments": [
     {
-     "id": "00-before-you-start#4",
+     "id": "00-before-you-start#3",
      "chapter": "00-before-you-start",
      "kind": "build",
      "steps": [
-      "00.13",
-      "00.14",
-      "00.15",
-      "00.16"
+      "00.27",
+      "00.28",
+      "00.29",
+      "00.30"
      ],
-     "first_step": "00.13",
-     "last_step": "00.16",
-     "href": "../manual/steps/00-before-you-start/00-13/",
-     "minutes": 35,
+     "first_step": "00.27",
+     "last_step": "00.30",
+     "href": "../manual/steps/00-before-you-start/00-27/",
+     "minutes": 20,
      "pre_kit": true,
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build.",
-     "helpers": [],
-     "text": "Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build."
+     "leave_state": "the drivers are out and the measurement log is started. Nothing physical is in progress. Lesson 4 soaks the rails; have the IPA, gloves and masking tape on the bench before a rail leaves its bag.",
+     "helpers": [
+      [
+       "00.30",
+       "Rules the log columns and writes in each number you call out."
+      ]
+     ],
+     "text": "Step 00.27 → Step 00.30 · ~20 min · leave-state: the drivers are out and the measurement log is started. Nothing physical is in progress. Lesson 4 soaks the rails; have the IPA, gloves and masking tape on the bench before a rail leaves its bag."
     },
     {
-     "id": "00-before-you-start#5",
+     "id": "00-before-you-start#4",
      "chapter": "00-before-you-start",
      "kind": "build",
      "steps": [
@@ -2186,247 +2206,14 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp.",
+     "leave_state": "all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a real wait: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in. Build the frame, Ch 01, while they dry; the grease is Lesson 5.",
      "helpers": [
       [
        "00.17",
        "Holds the rail flat on the bench while you tape the carriage and the end stops."
       ]
      ],
-     "text": "Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp."
-    },
-    {
-     "id": "00-before-you-start#6",
-     "chapter": "00-before-you-start",
-     "kind": "build",
-     "steps": [
-      "00.19",
-      "00.20",
-      "00.21",
-      "00.22"
-     ],
-     "first_step": "00.19",
-     "last_step": "00.22",
-     "href": "../manual/steps/00-before-you-start/00-19/",
-     "minutes": 40,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both jig sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged — never with a carriage half-packed.",
-     "helpers": [
-      [
-       "00.20",
-       "Clips each rail guide over the rail and says whether it seats with light finger pressure."
-      ],
-      [
-       "00.21",
-       "Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag."
-      ]
-     ],
-     "text": "Step 00.19 → Step 00.22 · ~40 min · leave-state: all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both jig sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged — never with a carriage half-packed."
-    },
-    {
-     "id": "00-before-you-start#7",
-     "chapter": "00-before-you-start",
-     "kind": "build",
-     "steps": [
-      "00.23",
-      "00.24",
-      "00.25",
-      "00.26",
-      "00.27",
-      "00.28",
-      "00.29"
-     ],
-     "first_step": "00.23",
-     "last_step": "00.29",
-     "href": "../manual/steps/00-before-you-start/00-23/",
-     "minutes": 25,
-     "pre_kit": true,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "you have read the manual's front matter (p.4–11) and can read a filename, a fastener name and an exploded view. Nothing physical is in progress.",
-     "helpers": [
-      [
-       "00.25",
-       "Points to each drawing on the page as you read its name aloud."
-      ]
-     ],
-     "text": "Step 00.23 → Step 00.29 · ~25 min · leave-state: you have read the manual's front matter (p.4–11) and can read a filename, a fastener name and an exploded view. Nothing physical is in progress."
-    },
-    {
-     "id": "00-before-you-start#8",
-     "chapter": "00-before-you-start",
-     "kind": "build",
-     "steps": [
-      "00.30",
-      "00.31",
-      "00.32"
-     ],
-     "first_step": "00.30",
-     "last_step": "00.32",
-     "href": "../manual/steps/00-before-you-start/00-30/",
-     "minutes": 20,
-     "pre_kit": true,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "measurement log started, all three Discord channels joined and the gating question posted. Ch 01 needs only the inventory and the flat reference; finish Checkpoint 00, rail lines included, before Ch 02.",
-     "helpers": [
-      [
-       "00.30",
-       "Rules the log columns and writes in each number you call out."
-      ]
-     ],
-     "text": "Step 00.30 → Step 00.32 · ~20 min · leave-state: measurement log started, all three Discord channels joined and the gating question posted. Ch 01 needs only the inventory and the flat reference; finish Checkpoint 00, rail lines included, before Ch 02."
-    }
-   ]
-  },
-  {
-   "n": 15,
-   "label": "Ch 12 Part 1 — image the Pi, install Klipper/Moonraker/Mainsail, edit `printer.cfg` on the bench",
-   "kind": "Build",
-   "kit": true,
-   "segments": [
-    {
-     "id": "12-software#0",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.2",
-      "12.3"
-     ],
-     "first_step": "12.2",
-     "last_step": "12.3",
-     "href": "../manual/steps/12-software/12-2/",
-     "minutes": 15,
-     "pre_kit": true,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit.",
-     "helpers": [],
-     "text": "Step 12.2 → Step 12.3 · ~15 min · leave-state: the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit."
-    },
-    {
-     "id": "12-software#1",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.1",
-      "12.4",
-      "12.5",
-      "12.6"
-     ],
-     "first_step": "12.1",
-     "last_step": "12.6",
-     "href": "../manual/steps/12-software/12-1/",
-     "minutes": 15,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed.",
-     "helpers": [],
-     "text": "Step 12.1 → Step 12.6 · ~15 min · leave-state: MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed."
-    },
-    {
-     "id": "12-software#2",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.7",
-      "12.8",
-      "12.9",
-      "12.10"
-     ],
-     "first_step": "12.7",
-     "last_step": "12.10",
-     "href": "../manual/steps/12-software/12-7/",
-     "minutes": 20,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet.",
-     "helpers": [
-      [
-       "12.7",
-       "Copies the version string into the build notes and reads it back, character by character."
-      ]
-     ],
-     "text": "Step 12.7 → Step 12.10 · ~20 min · leave-state: KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet."
-    },
-    {
-     "id": "12-software#3",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.21",
-      "12.22",
-      "12.24",
-      "12.25",
-      "12.26",
-      "12.27",
-      "12.28"
-     ],
-     "first_step": "12.21",
-     "last_step": "12.28",
-     "href": "../manual/steps/12-software/12-21/",
-     "minutes": 25,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected.",
-     "helpers": [],
-     "text": "Step 12.21 → Step 12.28 · ~25 min · leave-state: still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected."
-    },
-    {
-     "id": "12-software#4",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.29",
-      "12.30",
-      "12.31",
-      "12.32"
-     ],
-     "first_step": "12.29",
-     "last_step": "12.32",
-     "href": "../manual/steps/12-software/12-29/",
-     "minutes": 15,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered.",
-     "helpers": [],
-     "text": "Step 12.29 → Step 12.32 · ~15 min · leave-state: probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered."
-    },
-    {
-     "id": "12-software#5",
-     "chapter": "12-software",
-     "kind": "build",
-     "steps": [
-      "12.33",
-      "12.34",
-      "12.35",
-      "12.36"
-     ],
-     "first_step": "12.33",
-     "last_step": "12.36",
-     "href": "../manual/steps/12-software/12-33/",
-     "minutes": 15,
-     "pre_kit": false,
-     "plate": null,
-     "print_hours": null,
-     "run": null,
-     "leave_state": "Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2.",
-     "helpers": [],
-     "text": "Step 12.33 → Step 12.36 · ~15 min · leave-state: Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2."
+     "text": "Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a real wait: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in. Build the frame, Ch 01, while they dry; the grease is Lesson 5."
     }
    ]
   },
@@ -2590,6 +2377,67 @@
       ]
      ],
      "text": "Step 01.20 → Step 01.23 · ~35 min · leave-state: final checks done, log filled in, every joint sealed. Go through Checkpoint 01, then the frame can come off the counter."
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "label": "Ch 00 Lessons 5–6 — grease the rails, heat-set inserts",
+   "kind": "Build",
+   "kit": true,
+   "segments": [
+    {
+     "id": "00-before-you-start#5",
+     "chapter": "00-before-you-start",
+     "kind": "build",
+     "steps": [
+      "00.19",
+      "00.20",
+      "00.21",
+      "00.22"
+     ],
+     "first_step": "00.19",
+     "last_step": "00.22",
+     "href": "../manual/steps/00-before-you-start/00-19/",
+     "minutes": 40,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both guide sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged, never with a carriage half-packed.",
+     "helpers": [
+      [
+       "00.20",
+       "Clips each rail guide over the rail and says whether it seats with light finger pressure."
+      ],
+      [
+       "00.21",
+       "Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag."
+      ]
+     ],
+     "text": "Step 00.19 → Step 00.22 · ~40 min · leave-state: all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both guide sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged, never with a carriage half-packed."
+    },
+    {
+     "id": "00-before-you-start#6",
+     "chapter": "00-before-you-start",
+     "kind": "build",
+     "steps": [
+      "00.13",
+      "00.14",
+      "00.15",
+      "00.16"
+     ],
+     "first_step": "00.13",
+     "last_step": "00.16",
+     "href": "../manual/steps/00-before-you-start/00-13/",
+     "minutes": 35,
+     "pre_kit": true,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next.",
+     "helpers": [],
+     "text": "Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next."
     }
    ]
   },
@@ -4326,6 +4174,208 @@
       ]
      ],
      "text": "Step 08.57 → Step 08.65 · ~35 min · leave-state: the toolhead is on the carriage, the body is on with the board-to-board header mated, and the umbilical is parked on the chain anchor with one loose tie, its free end coiled and labelled. This is the end of the hands-on work in this chapter. Do not apply power: Checkpoint 08 below is a test on the cold bench, and it is the last cheap chance to find a toolhead fault."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "label": "Ch 12 Part 1 — image the Pi, install Klipper/Moonraker/Mainsail, edit `printer.cfg` on the bench",
+   "kind": "Build",
+   "kit": true,
+   "segments": [
+    {
+     "id": "12-software#0",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.2",
+      "12.3"
+     ],
+     "first_step": "12.2",
+     "last_step": "12.3",
+     "href": "../manual/steps/12-software/12-2/",
+     "minutes": 15,
+     "pre_kit": true,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit.",
+     "helpers": [],
+     "text": "Step 12.2 → Step 12.3 · ~15 min · leave-state: the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit."
+    },
+    {
+     "id": "12-software#1",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.1",
+      "12.4",
+      "12.5",
+      "12.6"
+     ],
+     "first_step": "12.1",
+     "last_step": "12.6",
+     "href": "../manual/steps/12-software/12-1/",
+     "minutes": 15,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed.",
+     "helpers": [],
+     "text": "Step 12.1 → Step 12.6 · ~15 min · leave-state: MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed."
+    },
+    {
+     "id": "12-software#2",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.7",
+      "12.8",
+      "12.9",
+      "12.10"
+     ],
+     "first_step": "12.7",
+     "last_step": "12.10",
+     "href": "../manual/steps/12-software/12-7/",
+     "minutes": 20,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet.",
+     "helpers": [
+      [
+       "12.7",
+       "Copies the version string into the build notes and reads it back, character by character."
+      ]
+     ],
+     "text": "Step 12.7 → Step 12.10 · ~20 min · leave-state: KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet."
+    },
+    {
+     "id": "12-software#3",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.21",
+      "12.22",
+      "12.24",
+      "12.25",
+      "12.26",
+      "12.27",
+      "12.28"
+     ],
+     "first_step": "12.21",
+     "last_step": "12.28",
+     "href": "../manual/steps/12-software/12-21/",
+     "minutes": 25,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected.",
+     "helpers": [],
+     "text": "Step 12.21 → Step 12.28 · ~25 min · leave-state: still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected."
+    },
+    {
+     "id": "12-software#4",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.29",
+      "12.30",
+      "12.31",
+      "12.32"
+     ],
+     "first_step": "12.29",
+     "last_step": "12.32",
+     "href": "../manual/steps/12-software/12-29/",
+     "minutes": 15,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered.",
+     "helpers": [],
+     "text": "Step 12.29 → Step 12.32 · ~15 min · leave-state: probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered."
+    },
+    {
+     "id": "12-software#5",
+     "chapter": "12-software",
+     "kind": "build",
+     "steps": [
+      "12.33",
+      "12.34",
+      "12.35",
+      "12.36"
+     ],
+     "first_step": "12.33",
+     "last_step": "12.36",
+     "href": "../manual/steps/12-software/12-33/",
+     "minutes": 15,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2.",
+     "helpers": [],
+     "text": "Step 12.33 → Step 12.36 · ~15 min · leave-state: Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "label": "Ch 00a — Mains safety",
+   "kind": "Build",
+   "kit": false,
+   "segments": [
+    {
+     "id": "00a-mains-safety#0",
+     "chapter": "00a-mains-safety",
+     "kind": "build",
+     "steps": [
+      "00a.1",
+      "00a.2",
+      "00a.3",
+      "00a.4",
+      "00a.5"
+     ],
+     "first_step": "00a.1",
+     "last_step": "00a.5",
+     "href": "../manual/steps/00a-mains-safety/00a-1/",
+     "minutes": 30,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume.",
+     "helpers": [],
+     "text": "Step 00a.1 → Step 00a.5 · ~30 min · leave-state: this is the chapter's first segment. Decisions made and written down, meter ordered or found and self-tested, outlet chosen and labelled. Nothing is open, nothing is wired, and no kit box has been touched. Do not start Ch 09 before finishing the rest of this chapter; the earth chain below is what Ch 09's placement decisions assume."
+    },
+    {
+     "id": "00a-mains-safety#1",
+     "chapter": "00a-mains-safety",
+     "kind": "build",
+     "steps": [
+      "00a.6",
+      "00a.7",
+      "00a.8",
+      "00a.9",
+      "00a.10",
+      "00a.11",
+      "00a.12"
+     ],
+     "first_step": "00a.6",
+     "last_step": "00a.12",
+     "href": "../manual/steps/00a-mains-safety/00a-6/",
+     "minutes": 25,
+     "pre_kit": false,
+     "plate": null,
+     "print_hours": null,
+     "run": null,
+     "leave_state": "the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open.",
+     "helpers": [],
+     "text": "Step 00a.6 → Step 00a.12 · ~25 min · leave-state: the chapter is read and nothing is half-done, because nothing was started. The only durable outputs are the posted room rule, the labelled breaker, a tested meter and five agreed responses. Do not carry on into Ch 09 in the same session if you are tired; Ch 09 ends with the machine upside down and the bay open."
     }
    ]
   },
@@ -6649,7 +6699,7 @@
    "expect": {
     "done": 0,
     "gate_closed": false,
-    "start": "00a.1",
+    "start": "00.8",
     "sections": [
      {
       "id": "before-kit",
@@ -6658,18 +6708,19 @@
       "buckets": [
        {
         "budget": 30,
-        "total": 30,
+        "total": 25,
         "items": [
-         "00a-mains-safety#0"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 55,
+        "total": 60,
         "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "12-software#0"
         ],
         "next": null
        },
@@ -6677,9 +6728,10 @@
         "budget": 90,
         "total": 90,
         "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "00-before-you-start#2",
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3",
+         "12-software#0",
          "b00-calibration-and-jigs#0"
         ],
         "next": null
@@ -6739,9 +6791,8 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
+     "00-before-you-start#8",
+     "00-before-you-start#3"
     ]
    }
   },
@@ -6779,7 +6830,7 @@
         "budget": 30,
         "total": 25,
         "items": [
-         "00-before-you-start#2"
+         "00-before-you-start#8"
         ],
         "next": null
        },
@@ -6787,445 +6838,9 @@
         "budget": 60,
         "total": 60,
         "items": [
-         "00-before-you-start#2",
-         "00-before-you-start#4"
-        ],
-        "next": null
-       },
-       {
-        "budget": 90,
-        "total": 85,
-        "items": [
-         "00-before-you-start#2",
-         "00-before-you-start#4",
-         "00-before-you-start#7"
-        ],
-        "next": null
-       }
-      ]
-     }
-    ],
-    "helpers": [
-     "b00-calibration-and-jigs#1",
-     "b00-calibration-and-jigs#2",
-     "b00-calibration-and-jigs#3",
-     "b00-calibration-and-jigs#4",
-     "b00-calibration-and-jigs#7",
-     "b01-z-drive-assemblies#0",
-     "b01-z-drive-assemblies#1",
-     "b01-z-drive-assemblies#2",
-     "b01-z-drive-assemblies#3",
-     "b02-accent-parts-orange#0",
-     "b02-accent-parts-orange#1",
-     "b02-accent-parts-orange#2",
-     "b02-accent-parts-orange#3",
-     "b02-accent-parts-orange#5",
-     "b02-accent-parts-orange#6",
-     "b03-ab-drive-units-and-front-idlers#0",
-     "b03-ab-drive-units-and-front-idlers#1",
-     "b03-ab-drive-units-and-front-idlers#3",
-     "b04-xy-joints-and-x-carriage#0",
-     "b04-xy-joints-and-x-carriage#2",
-     "b05-z-joints-and-z-chain#0",
-     "b05-z-joints-and-z-chain#2",
-     "b06-toolhead-sb-cw2-klicky#0",
-     "b06-toolhead-sb-cw2-klicky#1",
-     "b06-toolhead-sb-cw2-klicky#3",
-     "b07-electronics-bay-and-lighting#0",
-     "b07-electronics-bay-and-lighting#1",
-     "b07-electronics-bay-and-lighting#2",
-     "b07-electronics-bay-and-lighting#4",
-     "b11-bay-ducting#6",
-     "b08-skirts-and-front-modules#0",
-     "b08-skirts-and-front-modules#1",
-     "b08-skirts-and-front-modules#2",
-     "b08-skirts-and-front-modules#3",
-     "b08-skirts-and-front-modules#4",
-     "b08-skirts-and-front-modules#6",
-     "b09-panels-filtration-spool#0",
-     "b09-panels-filtration-spool#1",
-     "b09-panels-filtration-spool#2",
-     "b09-panels-filtration-spool#3",
-     "b09-panels-filtration-spool#4",
-     "b09-panels-filtration-spool#6",
-     "b10-clicky-clack-door#0",
-     "b10-clicky-clack-door#2",
-     "b12-side-spool-and-camera#0",
-     "b12-side-spool-and-camera#1",
-     "b12-side-spool-and-camera#2",
-     "b12-side-spool-and-camera#4",
-     "b13-exhaust-housing#0",
-     "b13-exhaust-housing#1",
-     "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
-    ]
-   }
-  },
-  {
-   "name": "B00 done, plates 1-2 printed on the plate board (B00-P1, B01-P1)",
-   "kit_arrived": false,
-   "ticks": {
-    "b00-calibration-and-jigs": [
-     "B00.0",
-     "B00.8",
-     "B00.1",
-     "B00.2",
-     "B00.3",
-     "B00.4",
-     "B00.5",
-     "B00.6",
-     "B00.7"
-    ]
-   },
-   "printed": [
-    "B00-P1",
-    "B01-P1"
-   ],
-   "expect": {
-    "done": 11,
-    "gate_closed": true,
-    "start": "00a.1",
-    "sections": [
-     {
-      "id": "before-kit",
-      "gate": false,
-      "bench_first": false,
-      "buckets": [
-       {
-        "budget": 30,
-        "total": 30,
-        "items": [
-         "00a-mains-safety#0"
-        ],
-        "next": null
-       },
-       {
-        "budget": 60,
-        "total": 60,
-        "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "b01-z-drive-assemblies#1"
-        ],
-        "next": null
-       },
-       {
-        "budget": 90,
-        "total": 85,
-        "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "b01-z-drive-assemblies#1",
-         "00-before-you-start#2"
-        ],
-        "next": null
-       }
-      ]
-     }
-    ],
-    "helpers": [
-     "b01-z-drive-assemblies#1",
-     "b01-z-drive-assemblies#2",
-     "b01-z-drive-assemblies#3",
-     "b02-accent-parts-orange#0",
-     "b02-accent-parts-orange#1",
-     "b02-accent-parts-orange#2",
-     "b02-accent-parts-orange#3",
-     "b02-accent-parts-orange#5",
-     "b02-accent-parts-orange#6",
-     "b03-ab-drive-units-and-front-idlers#0",
-     "b03-ab-drive-units-and-front-idlers#1",
-     "b03-ab-drive-units-and-front-idlers#3",
-     "b04-xy-joints-and-x-carriage#0",
-     "b04-xy-joints-and-x-carriage#2",
-     "b05-z-joints-and-z-chain#0",
-     "b05-z-joints-and-z-chain#2",
-     "b06-toolhead-sb-cw2-klicky#0",
-     "b06-toolhead-sb-cw2-klicky#1",
-     "b06-toolhead-sb-cw2-klicky#3",
-     "b07-electronics-bay-and-lighting#0",
-     "b07-electronics-bay-and-lighting#1",
-     "b07-electronics-bay-and-lighting#2",
-     "b07-electronics-bay-and-lighting#4",
-     "b11-bay-ducting#6",
-     "b08-skirts-and-front-modules#0",
-     "b08-skirts-and-front-modules#1",
-     "b08-skirts-and-front-modules#2",
-     "b08-skirts-and-front-modules#3",
-     "b08-skirts-and-front-modules#4",
-     "b08-skirts-and-front-modules#6",
-     "b09-panels-filtration-spool#0",
-     "b09-panels-filtration-spool#1",
-     "b09-panels-filtration-spool#2",
-     "b09-panels-filtration-spool#3",
-     "b09-panels-filtration-spool#4",
-     "b09-panels-filtration-spool#6",
-     "b10-clicky-clack-door#0",
-     "b10-clicky-clack-door#2",
-     "b12-side-spool-and-camera#0",
-     "b12-side-spool-and-camera#1",
-     "b12-side-spool-and-camera#2",
-     "b12-side-spool-and-camera#4",
-     "b13-exhaust-housing#0",
-     "b13-exhaust-housing#1",
-     "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
-    ]
-   }
-  },
-  {
-   "name": "B00.0 only: the gate is still open",
-   "kit_arrived": false,
-   "ticks": {
-    "b00-calibration-and-jigs": [
-     "B00.0"
-    ]
-   },
-   "printed": [],
-   "expect": {
-    "done": 1,
-    "gate_closed": false,
-    "start": "00a.1",
-    "sections": [
-     {
-      "id": "before-kit",
-      "gate": true,
-      "bench_first": true,
-      "buckets": [
-       {
-        "budget": 30,
-        "total": 30,
-        "items": [
-         "00a-mains-safety#0"
-        ],
-        "next": null
-       },
-       {
-        "budget": 60,
-        "total": 55,
-        "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1"
-        ],
-        "next": null
-       },
-       {
-        "budget": 90,
-        "total": 80,
-        "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "00-before-you-start#2"
-        ],
-        "next": null
-       }
-      ]
-     }
-    ],
-    "helpers": [
-     "b00-calibration-and-jigs#1",
-     "b00-calibration-and-jigs#2",
-     "b00-calibration-and-jigs#3",
-     "b00-calibration-and-jigs#4",
-     "b00-calibration-and-jigs#7",
-     "b01-z-drive-assemblies#0",
-     "b01-z-drive-assemblies#1",
-     "b01-z-drive-assemblies#2",
-     "b01-z-drive-assemblies#3",
-     "b02-accent-parts-orange#0",
-     "b02-accent-parts-orange#1",
-     "b02-accent-parts-orange#2",
-     "b02-accent-parts-orange#3",
-     "b02-accent-parts-orange#5",
-     "b02-accent-parts-orange#6",
-     "b03-ab-drive-units-and-front-idlers#0",
-     "b03-ab-drive-units-and-front-idlers#1",
-     "b03-ab-drive-units-and-front-idlers#3",
-     "b04-xy-joints-and-x-carriage#0",
-     "b04-xy-joints-and-x-carriage#2",
-     "b05-z-joints-and-z-chain#0",
-     "b05-z-joints-and-z-chain#2",
-     "b06-toolhead-sb-cw2-klicky#0",
-     "b06-toolhead-sb-cw2-klicky#1",
-     "b06-toolhead-sb-cw2-klicky#3",
-     "b07-electronics-bay-and-lighting#0",
-     "b07-electronics-bay-and-lighting#1",
-     "b07-electronics-bay-and-lighting#2",
-     "b07-electronics-bay-and-lighting#4",
-     "b11-bay-ducting#6",
-     "b08-skirts-and-front-modules#0",
-     "b08-skirts-and-front-modules#1",
-     "b08-skirts-and-front-modules#2",
-     "b08-skirts-and-front-modules#3",
-     "b08-skirts-and-front-modules#4",
-     "b08-skirts-and-front-modules#6",
-     "b09-panels-filtration-spool#0",
-     "b09-panels-filtration-spool#1",
-     "b09-panels-filtration-spool#2",
-     "b09-panels-filtration-spool#3",
-     "b09-panels-filtration-spool#4",
-     "b09-panels-filtration-spool#6",
-     "b10-clicky-clack-door#0",
-     "b10-clicky-clack-door#2",
-     "b12-side-spool-and-camera#0",
-     "b12-side-spool-and-camera#1",
-     "b12-side-spool-and-camera#2",
-     "b12-side-spool-and-camera#4",
-     "b13-exhaust-housing#0",
-     "b13-exhaust-housing#1",
-     "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
-    ]
-   }
-  },
-  {
-   "name": "B00.0 and B00.8 ticked: the gate is passed",
-   "kit_arrived": false,
-   "ticks": {
-    "b00-calibration-and-jigs": [
-     "B00.0",
-     "B00.8"
-    ]
-   },
-   "printed": [],
-   "expect": {
-    "done": 5,
-    "gate_closed": true,
-    "start": "B00.1",
-    "sections": [
-     {
-      "id": "before-kit",
-      "gate": false,
-      "bench_first": false,
-      "buckets": [
-       {
-        "budget": 30,
-        "total": 15,
-        "items": [
-         "b00-calibration-and-jigs#5",
-         "b00-calibration-and-jigs#6"
-        ],
-        "next": null
-       },
-       {
-        "budget": 60,
-        "total": 45,
-        "items": [
-         "b00-calibration-and-jigs#5",
-         "b00-calibration-and-jigs#6",
-         "00a-mains-safety#0"
-        ],
-        "next": null
-       },
-       {
-        "budget": 90,
-        "total": 70,
-        "items": [
-         "b00-calibration-and-jigs#5",
-         "b00-calibration-and-jigs#6",
-         "00a-mains-safety#0",
-         "00a-mains-safety#1"
-        ],
-        "next": null
-       }
-      ]
-     }
-    ],
-    "helpers": [
-     "b00-calibration-and-jigs#7",
-     "b01-z-drive-assemblies#0",
-     "b01-z-drive-assemblies#1",
-     "b01-z-drive-assemblies#2",
-     "b01-z-drive-assemblies#3",
-     "b02-accent-parts-orange#0",
-     "b02-accent-parts-orange#1",
-     "b02-accent-parts-orange#2",
-     "b02-accent-parts-orange#3",
-     "b02-accent-parts-orange#5",
-     "b02-accent-parts-orange#6",
-     "b03-ab-drive-units-and-front-idlers#0",
-     "b03-ab-drive-units-and-front-idlers#1",
-     "b03-ab-drive-units-and-front-idlers#3",
-     "b04-xy-joints-and-x-carriage#0",
-     "b04-xy-joints-and-x-carriage#2",
-     "b05-z-joints-and-z-chain#0",
-     "b05-z-joints-and-z-chain#2",
-     "b06-toolhead-sb-cw2-klicky#0",
-     "b06-toolhead-sb-cw2-klicky#1",
-     "b06-toolhead-sb-cw2-klicky#3",
-     "b07-electronics-bay-and-lighting#0",
-     "b07-electronics-bay-and-lighting#1",
-     "b07-electronics-bay-and-lighting#2",
-     "b07-electronics-bay-and-lighting#4",
-     "b11-bay-ducting#6",
-     "b08-skirts-and-front-modules#0",
-     "b08-skirts-and-front-modules#1",
-     "b08-skirts-and-front-modules#2",
-     "b08-skirts-and-front-modules#3",
-     "b08-skirts-and-front-modules#4",
-     "b08-skirts-and-front-modules#6",
-     "b09-panels-filtration-spool#0",
-     "b09-panels-filtration-spool#1",
-     "b09-panels-filtration-spool#2",
-     "b09-panels-filtration-spool#3",
-     "b09-panels-filtration-spool#4",
-     "b09-panels-filtration-spool#6",
-     "b10-clicky-clack-door#0",
-     "b10-clicky-clack-door#2",
-     "b12-side-spool-and-camera#0",
-     "b12-side-spool-and-camera#1",
-     "b12-side-spool-and-camera#2",
-     "b12-side-spool-and-camera#4",
-     "b13-exhaust-housing#0",
-     "b13-exhaust-housing#1",
-     "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
-    ]
-   }
-  },
-  {
-   "name": "half a segment: 00a.1-00a.3 ticked",
-   "kit_arrived": false,
-   "ticks": {
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3"
-    ]
-   },
-   "printed": [],
-   "expect": {
-    "done": 0,
-    "gate_closed": false,
-    "start": "00a.1",
-    "sections": [
-     {
-      "id": "before-kit",
-      "gate": true,
-      "bench_first": true,
-      "buckets": [
-       {
-        "budget": 30,
-        "total": 30,
-        "items": [
-         "00a-mains-safety#0"
-        ],
-        "next": null
-       },
-       {
-        "budget": 60,
-        "total": 55,
-        "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "12-software#0"
         ],
         "next": null
        },
@@ -7233,9 +6848,10 @@
         "budget": 90,
         "total": 90,
         "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "00-before-you-start#2",
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3",
+         "12-software#0",
          "b00-calibration-and-jigs#0"
         ],
         "next": null
@@ -7295,9 +6911,449 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
+     "00-before-you-start#8",
+     "00-before-you-start#3"
+    ]
+   }
+  },
+  {
+   "name": "B00 done, plates 1-2 printed on the plate board (B00-P1, B01-P1)",
+   "kit_arrived": false,
+   "ticks": {
+    "b00-calibration-and-jigs": [
+     "B00.0",
+     "B00.8",
+     "B00.1",
+     "B00.2",
+     "B00.3",
+     "B00.4",
+     "B00.5",
+     "B00.6",
+     "B00.7"
+    ]
+   },
+   "printed": [
+    "B00-P1",
+    "B01-P1"
+   ],
+   "expect": {
+    "done": 11,
+    "gate_closed": true,
+    "start": "B01.5",
+    "sections": [
+     {
+      "id": "before-kit",
+      "gate": false,
+      "bench_first": false,
+      "buckets": [
+       {
+        "budget": 30,
+        "total": 30,
+        "items": [
+         "b01-z-drive-assemblies#1",
+         "00-before-you-start#8"
+        ],
+        "next": null
+       },
+       {
+        "budget": 60,
+        "total": 50,
+        "items": [
+         "b01-z-drive-assemblies#1",
+         "00-before-you-start#8",
+         "00-before-you-start#9"
+        ],
+        "next": null
+       },
+       {
+        "budget": 90,
+        "total": 70,
+        "items": [
+         "b01-z-drive-assemblies#1",
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
+        ],
+        "next": null
+       }
+      ]
+     }
+    ],
+    "helpers": [
+     "b01-z-drive-assemblies#1",
+     "b01-z-drive-assemblies#2",
+     "b01-z-drive-assemblies#3",
+     "b02-accent-parts-orange#0",
+     "b02-accent-parts-orange#1",
+     "b02-accent-parts-orange#2",
+     "b02-accent-parts-orange#3",
+     "b02-accent-parts-orange#5",
+     "b02-accent-parts-orange#6",
+     "b03-ab-drive-units-and-front-idlers#0",
+     "b03-ab-drive-units-and-front-idlers#1",
+     "b03-ab-drive-units-and-front-idlers#3",
+     "b04-xy-joints-and-x-carriage#0",
+     "b04-xy-joints-and-x-carriage#2",
+     "b05-z-joints-and-z-chain#0",
+     "b05-z-joints-and-z-chain#2",
+     "b06-toolhead-sb-cw2-klicky#0",
+     "b06-toolhead-sb-cw2-klicky#1",
+     "b06-toolhead-sb-cw2-klicky#3",
+     "b07-electronics-bay-and-lighting#0",
+     "b07-electronics-bay-and-lighting#1",
+     "b07-electronics-bay-and-lighting#2",
+     "b07-electronics-bay-and-lighting#4",
+     "b11-bay-ducting#6",
+     "b08-skirts-and-front-modules#0",
+     "b08-skirts-and-front-modules#1",
+     "b08-skirts-and-front-modules#2",
+     "b08-skirts-and-front-modules#3",
+     "b08-skirts-and-front-modules#4",
+     "b08-skirts-and-front-modules#6",
+     "b09-panels-filtration-spool#0",
+     "b09-panels-filtration-spool#1",
+     "b09-panels-filtration-spool#2",
+     "b09-panels-filtration-spool#3",
+     "b09-panels-filtration-spool#4",
+     "b09-panels-filtration-spool#6",
+     "b10-clicky-clack-door#0",
+     "b10-clicky-clack-door#2",
+     "b12-side-spool-and-camera#0",
+     "b12-side-spool-and-camera#1",
+     "b12-side-spool-and-camera#2",
+     "b12-side-spool-and-camera#4",
+     "b13-exhaust-housing#0",
+     "b13-exhaust-housing#1",
+     "b13-exhaust-housing#3",
+     "00-before-you-start#8",
+     "00-before-you-start#3"
+    ]
+   }
+  },
+  {
+   "name": "B00.0 only: the gate is still open",
+   "kit_arrived": false,
+   "ticks": {
+    "b00-calibration-and-jigs": [
+     "B00.0"
+    ]
+   },
+   "printed": [],
+   "expect": {
+    "done": 1,
+    "gate_closed": false,
+    "start": "00.8",
+    "sections": [
+     {
+      "id": "before-kit",
+      "gate": true,
+      "bench_first": true,
+      "buckets": [
+       {
+        "budget": 30,
+        "total": 25,
+        "items": [
+         "00-before-you-start#8"
+        ],
+        "next": null
+       },
+       {
+        "budget": 60,
+        "total": 60,
+        "items": [
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "12-software#0"
+        ],
+        "next": null
+       },
+       {
+        "budget": 90,
+        "total": 80,
+        "items": [
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3",
+         "12-software#0"
+        ],
+        "next": null
+       }
+      ]
+     }
+    ],
+    "helpers": [
+     "b00-calibration-and-jigs#1",
+     "b00-calibration-and-jigs#2",
+     "b00-calibration-and-jigs#3",
+     "b00-calibration-and-jigs#4",
+     "b00-calibration-and-jigs#7",
+     "b01-z-drive-assemblies#0",
+     "b01-z-drive-assemblies#1",
+     "b01-z-drive-assemblies#2",
+     "b01-z-drive-assemblies#3",
+     "b02-accent-parts-orange#0",
+     "b02-accent-parts-orange#1",
+     "b02-accent-parts-orange#2",
+     "b02-accent-parts-orange#3",
+     "b02-accent-parts-orange#5",
+     "b02-accent-parts-orange#6",
+     "b03-ab-drive-units-and-front-idlers#0",
+     "b03-ab-drive-units-and-front-idlers#1",
+     "b03-ab-drive-units-and-front-idlers#3",
+     "b04-xy-joints-and-x-carriage#0",
+     "b04-xy-joints-and-x-carriage#2",
+     "b05-z-joints-and-z-chain#0",
+     "b05-z-joints-and-z-chain#2",
+     "b06-toolhead-sb-cw2-klicky#0",
+     "b06-toolhead-sb-cw2-klicky#1",
+     "b06-toolhead-sb-cw2-klicky#3",
+     "b07-electronics-bay-and-lighting#0",
+     "b07-electronics-bay-and-lighting#1",
+     "b07-electronics-bay-and-lighting#2",
+     "b07-electronics-bay-and-lighting#4",
+     "b11-bay-ducting#6",
+     "b08-skirts-and-front-modules#0",
+     "b08-skirts-and-front-modules#1",
+     "b08-skirts-and-front-modules#2",
+     "b08-skirts-and-front-modules#3",
+     "b08-skirts-and-front-modules#4",
+     "b08-skirts-and-front-modules#6",
+     "b09-panels-filtration-spool#0",
+     "b09-panels-filtration-spool#1",
+     "b09-panels-filtration-spool#2",
+     "b09-panels-filtration-spool#3",
+     "b09-panels-filtration-spool#4",
+     "b09-panels-filtration-spool#6",
+     "b10-clicky-clack-door#0",
+     "b10-clicky-clack-door#2",
+     "b12-side-spool-and-camera#0",
+     "b12-side-spool-and-camera#1",
+     "b12-side-spool-and-camera#2",
+     "b12-side-spool-and-camera#4",
+     "b13-exhaust-housing#0",
+     "b13-exhaust-housing#1",
+     "b13-exhaust-housing#3",
+     "00-before-you-start#8",
+     "00-before-you-start#3"
+    ]
+   }
+  },
+  {
+   "name": "B00.0 and B00.8 ticked: the gate is passed",
+   "kit_arrived": false,
+   "ticks": {
+    "b00-calibration-and-jigs": [
+     "B00.0",
+     "B00.8"
+    ]
+   },
+   "printed": [],
+   "expect": {
+    "done": 5,
+    "gate_closed": true,
+    "start": "B00.1",
+    "sections": [
+     {
+      "id": "before-kit",
+      "gate": false,
+      "bench_first": false,
+      "buckets": [
+       {
+        "budget": 30,
+        "total": 15,
+        "items": [
+         "b00-calibration-and-jigs#5",
+         "b00-calibration-and-jigs#6"
+        ],
+        "next": null
+       },
+       {
+        "budget": 60,
+        "total": 60,
+        "items": [
+         "b00-calibration-and-jigs#5",
+         "b00-calibration-and-jigs#6",
+         "00-before-you-start#8",
+         "00-before-you-start#9"
+        ],
+        "next": null
+       },
+       {
+        "budget": 90,
+        "total": 80,
+        "items": [
+         "b00-calibration-and-jigs#5",
+         "b00-calibration-and-jigs#6",
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
+        ],
+        "next": null
+       }
+      ]
+     }
+    ],
+    "helpers": [
+     "b00-calibration-and-jigs#7",
+     "b01-z-drive-assemblies#0",
+     "b01-z-drive-assemblies#1",
+     "b01-z-drive-assemblies#2",
+     "b01-z-drive-assemblies#3",
+     "b02-accent-parts-orange#0",
+     "b02-accent-parts-orange#1",
+     "b02-accent-parts-orange#2",
+     "b02-accent-parts-orange#3",
+     "b02-accent-parts-orange#5",
+     "b02-accent-parts-orange#6",
+     "b03-ab-drive-units-and-front-idlers#0",
+     "b03-ab-drive-units-and-front-idlers#1",
+     "b03-ab-drive-units-and-front-idlers#3",
+     "b04-xy-joints-and-x-carriage#0",
+     "b04-xy-joints-and-x-carriage#2",
+     "b05-z-joints-and-z-chain#0",
+     "b05-z-joints-and-z-chain#2",
+     "b06-toolhead-sb-cw2-klicky#0",
+     "b06-toolhead-sb-cw2-klicky#1",
+     "b06-toolhead-sb-cw2-klicky#3",
+     "b07-electronics-bay-and-lighting#0",
+     "b07-electronics-bay-and-lighting#1",
+     "b07-electronics-bay-and-lighting#2",
+     "b07-electronics-bay-and-lighting#4",
+     "b11-bay-ducting#6",
+     "b08-skirts-and-front-modules#0",
+     "b08-skirts-and-front-modules#1",
+     "b08-skirts-and-front-modules#2",
+     "b08-skirts-and-front-modules#3",
+     "b08-skirts-and-front-modules#4",
+     "b08-skirts-and-front-modules#6",
+     "b09-panels-filtration-spool#0",
+     "b09-panels-filtration-spool#1",
+     "b09-panels-filtration-spool#2",
+     "b09-panels-filtration-spool#3",
+     "b09-panels-filtration-spool#4",
+     "b09-panels-filtration-spool#6",
+     "b10-clicky-clack-door#0",
+     "b10-clicky-clack-door#2",
+     "b12-side-spool-and-camera#0",
+     "b12-side-spool-and-camera#1",
+     "b12-side-spool-and-camera#2",
+     "b12-side-spool-and-camera#4",
+     "b13-exhaust-housing#0",
+     "b13-exhaust-housing#1",
+     "b13-exhaust-housing#3",
+     "00-before-you-start#8",
+     "00-before-you-start#3"
+    ]
+   }
+  },
+  {
+   "name": "half a segment: 00a.1-00a.3 ticked",
+   "kit_arrived": false,
+   "ticks": {
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3"
+    ]
+   },
+   "printed": [],
+   "expect": {
+    "done": 0,
+    "gate_closed": false,
+    "start": "00.8",
+    "sections": [
+     {
+      "id": "before-kit",
+      "gate": true,
+      "bench_first": true,
+      "buckets": [
+       {
+        "budget": 30,
+        "total": 25,
+        "items": [
+         "00-before-you-start#8"
+        ],
+        "next": null
+       },
+       {
+        "budget": 60,
+        "total": 60,
+        "items": [
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "12-software#0"
+        ],
+        "next": null
+       },
+       {
+        "budget": 90,
+        "total": 90,
+        "items": [
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3",
+         "12-software#0",
+         "b00-calibration-and-jigs#0"
+        ],
+        "next": null
+       }
+      ]
+     }
+    ],
+    "helpers": [
+     "b00-calibration-and-jigs#1",
+     "b00-calibration-and-jigs#2",
+     "b00-calibration-and-jigs#3",
+     "b00-calibration-and-jigs#4",
+     "b00-calibration-and-jigs#7",
+     "b01-z-drive-assemblies#0",
+     "b01-z-drive-assemblies#1",
+     "b01-z-drive-assemblies#2",
+     "b01-z-drive-assemblies#3",
+     "b02-accent-parts-orange#0",
+     "b02-accent-parts-orange#1",
+     "b02-accent-parts-orange#2",
+     "b02-accent-parts-orange#3",
+     "b02-accent-parts-orange#5",
+     "b02-accent-parts-orange#6",
+     "b03-ab-drive-units-and-front-idlers#0",
+     "b03-ab-drive-units-and-front-idlers#1",
+     "b03-ab-drive-units-and-front-idlers#3",
+     "b04-xy-joints-and-x-carriage#0",
+     "b04-xy-joints-and-x-carriage#2",
+     "b05-z-joints-and-z-chain#0",
+     "b05-z-joints-and-z-chain#2",
+     "b06-toolhead-sb-cw2-klicky#0",
+     "b06-toolhead-sb-cw2-klicky#1",
+     "b06-toolhead-sb-cw2-klicky#3",
+     "b07-electronics-bay-and-lighting#0",
+     "b07-electronics-bay-and-lighting#1",
+     "b07-electronics-bay-and-lighting#2",
+     "b07-electronics-bay-and-lighting#4",
+     "b11-bay-ducting#6",
+     "b08-skirts-and-front-modules#0",
+     "b08-skirts-and-front-modules#1",
+     "b08-skirts-and-front-modules#2",
+     "b08-skirts-and-front-modules#3",
+     "b08-skirts-and-front-modules#4",
+     "b08-skirts-and-front-modules#6",
+     "b09-panels-filtration-spool#0",
+     "b09-panels-filtration-spool#1",
+     "b09-panels-filtration-spool#2",
+     "b09-panels-filtration-spool#3",
+     "b09-panels-filtration-spool#4",
+     "b09-panels-filtration-spool#6",
+     "b10-clicky-clack-door#0",
+     "b10-clicky-clack-door#2",
+     "b12-side-spool-and-camera#0",
+     "b12-side-spool-and-camera#1",
+     "b12-side-spool-and-camera#2",
+     "b12-side-spool-and-camera#4",
+     "b13-exhaust-housing#0",
+     "b13-exhaust-housing#1",
+     "b13-exhaust-housing#3",
+     "00-before-you-start#8",
+     "00-before-you-start#3"
     ]
    }
   },
@@ -7320,22 +7376,20 @@
      "00a.12"
     ],
     "00-before-you-start": [
-     "00.8",
-     "00.9",
-     "00.10",
-     "00.11",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
-     "00.23",
-     "00.24",
-     "00.25",
-     "00.26",
      "00.27",
      "00.28",
      "00.29",
      "00.30",
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16",
+     "00.8",
+     "00.9",
+     "00.10",
+     "00.11",
+     "00.23",
+     "00.24",
      "00.31",
      "00.32"
     ],
@@ -7541,9 +7595,8 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
+     "00-before-you-start#8",
+     "00-before-you-start#3"
     ]
    }
   },
@@ -7643,27 +7696,28 @@
         "total": 30,
         "items": [
          "b06-toolhead-sb-cw2-klicky#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 30,
+        "total": 50,
         "items": [
          "b06-toolhead-sb-cw2-klicky#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 90,
+        "total": 70,
         "items": [
          "b06-toolhead-sb-cw2-klicky#0",
-         "00-before-you-start#2",
-         "00-before-you-start#4",
-         "00-before-you-start#7"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
         ],
         "next": null
        }
@@ -7700,9 +7754,8 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#2",
-     "00-before-you-start#7",
-     "00-before-you-start#8"
+     "00-before-you-start#8",
+     "00-before-you-start#3"
     ]
    }
   },
@@ -7864,22 +7917,20 @@
      "B13.7"
     ],
     "00-before-you-start": [
-     "00.8",
-     "00.9",
-     "00.10",
-     "00.11",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
-     "00.23",
-     "00.24",
-     "00.25",
-     "00.26",
      "00.27",
      "00.28",
      "00.29",
      "00.30",
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16",
+     "00.8",
+     "00.9",
+     "00.10",
+     "00.11",
+     "00.23",
+     "00.24",
      "00.31",
      "00.32"
     ],
@@ -7996,18 +8047,19 @@
       "buckets": [
        {
         "budget": 30,
-        "total": 30,
+        "total": 25,
         "items": [
-         "00a-mains-safety#0"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 55,
+        "total": 60,
         "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "12-software#0"
         ],
         "next": null
        },
@@ -8015,9 +8067,10 @@
         "budget": 90,
         "total": 90,
         "items": [
-         "00a-mains-safety#0",
-         "00a-mains-safety#1",
-         "00-before-you-start#2",
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3",
+         "12-software#0",
          "b00-calibration-and-jigs#0"
         ],
         "next": null
@@ -8079,19 +8132,17 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#0",
+     "00-before-you-start#7",
+     "00-before-you-start#8",
      "00-before-you-start#1",
      "00-before-you-start#2",
      "00-before-you-start#3",
-     "00-before-you-start#5",
-     "00-before-you-start#6",
-     "00-before-you-start#7",
-     "00-before-you-start#8",
-     "12-software#2",
+     "00-before-you-start#4",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
      "01-frame#3",
+     "00-before-you-start#5",
      "02-z-drives#0",
      "02-z-drives#1",
      "02-z-drives#2",
@@ -8137,6 +8188,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -8237,13 +8289,13 @@
        },
        {
         "budget": 90,
-        "total": 75,
+        "total": 85,
         "items": [
          "b00-calibration-and-jigs#7",
          "b00-calibration-and-jigs#8",
          "b00-calibration-and-jigs#9",
-         "00a-mains-safety#0",
-         "b01-z-drive-assemblies#0"
+         "b01-z-drive-assemblies#0",
+         "00-before-you-start#7"
         ],
         "next": null
        }
@@ -8276,13 +8328,14 @@
        },
        {
         "budget": 90,
-        "total": 75,
+        "total": 90,
         "items": [
          "b00-calibration-and-jigs#7",
          "b00-calibration-and-jigs#8",
          "b00-calibration-and-jigs#9",
-         "00a-mains-safety#0",
-         "b01-z-drive-assemblies#0"
+         "b01-z-drive-assemblies#0",
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        }
@@ -8339,19 +8392,17 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#0",
+     "00-before-you-start#7",
+     "00-before-you-start#8",
      "00-before-you-start#1",
      "00-before-you-start#2",
      "00-before-you-start#3",
-     "00-before-you-start#5",
-     "00-before-you-start#6",
-     "00-before-you-start#7",
-     "00-before-you-start#8",
-     "12-software#2",
+     "00-before-you-start#4",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
      "01-frame#3",
+     "00-before-you-start#5",
      "02-z-drives#0",
      "02-z-drives#1",
      "02-z-drives#2",
@@ -8397,6 +8448,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -8470,36 +8522,37 @@
      "00a.12"
     ],
     "00-before-you-start": [
-     "00.1",
-     "00.2",
-     "00.3",
-     "00.4",
-     "00.5",
-     "00.6",
+     "00.33",
+     "00.25",
+     "00.26",
      "00.7",
-     "00.8",
-     "00.9",
-     "00.10",
-     "00.11",
      "00.12",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
+     "00.27",
+     "00.28",
+     "00.29",
+     "00.30",
      "00.17",
      "00.18",
      "00.19",
      "00.20",
      "00.21",
      "00.22",
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16",
+     "00.1",
+     "00.2",
+     "00.3",
+     "00.4",
+     "00.5",
+     "00.6",
+     "00.8",
+     "00.9",
+     "00.10",
+     "00.11",
      "00.23",
      "00.24",
-     "00.25",
-     "00.26",
-     "00.27",
-     "00.28",
-     "00.29",
-     "00.30",
      "00.31",
      "00.32"
     ],
@@ -8645,7 +8698,7 @@
    },
    "printed": [],
    "expect": {
-    "done": 77,
+    "done": 78,
     "gate_closed": true,
     "start": "B11.3",
     "sections": [
@@ -8656,33 +8709,27 @@
       "buckets": [
        {
         "budget": 30,
-        "total": 20,
+        "total": 5,
         "items": [
-         "b11-bay-ducting#0",
-         "12-software#0"
+         "b11-bay-ducting#0"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 55,
+        "total": 45,
         "items": [
          "b11-bay-ducting#0",
-         "12-software#0",
-         "12-software#1",
-         "12-software#2"
+         "01-frame#0"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 80,
+        "total": 45,
         "items": [
          "b11-bay-ducting#0",
-         "12-software#0",
-         "12-software#1",
-         "12-software#2",
-         "12-software#3"
+         "01-frame#0"
         ],
         "next": null
        }
@@ -8727,7 +8774,6 @@
      "b11-bay-ducting#6",
      "b11-bay-ducting#7",
      "b11-bay-ducting#12",
-     "12-software#2",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
@@ -8777,6 +8823,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -8836,36 +8883,37 @@
    "kit_arrived": true,
    "ticks": {
     "00-before-you-start": [
-     "00.1",
-     "00.2",
-     "00.3",
-     "00.4",
-     "00.5",
-     "00.6",
+     "00.33",
+     "00.25",
+     "00.26",
      "00.7",
-     "00.8",
-     "00.9",
-     "00.10",
-     "00.11",
      "00.12",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
+     "00.27",
+     "00.28",
+     "00.29",
+     "00.30",
      "00.17",
      "00.18",
      "00.19",
      "00.20",
      "00.21",
      "00.22",
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16",
+     "00.1",
+     "00.2",
+     "00.3",
+     "00.4",
+     "00.5",
+     "00.6",
+     "00.8",
+     "00.9",
+     "00.10",
+     "00.11",
      "00.23",
      "00.24",
-     "00.25",
-     "00.26",
-     "00.27",
-     "00.28",
-     "00.29",
-     "00.30",
      "00.31",
      "00.32"
     ],
@@ -9714,7 +9762,7 @@
    },
    "printed": [],
    "expect": {
-    "done": 237,
+    "done": 238,
     "gate_closed": true,
     "start": null,
     "sections": [
@@ -9784,20 +9832,6 @@
      "B00.5",
      "B00.6",
      "B00.7"
-    ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
     ],
     "b01-z-drive-assemblies": [
      "B01.2",
@@ -9874,6 +9908,20 @@
      "B10.2",
      "B10.5",
      "B10.6"
+    ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
     ]
    },
    "printed": [],
@@ -9897,22 +9945,21 @@
        },
        {
         "budget": 60,
-        "total": 55,
+        "total": 45,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#0",
-         "00-before-you-start#1"
+         "00-before-you-start#7"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 80,
+        "total": 90,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#0",
-         "00-before-you-start#1",
-         "00-before-you-start#2"
+         "00-before-you-start#7",
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        }
@@ -9928,27 +9975,28 @@
         "total": 30,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 30,
+        "total": 50,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 90,
+        "total": 70,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2",
-         "00-before-you-start#4",
-         "00-before-you-start#7"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
         ],
         "next": null
        }
@@ -9965,19 +10013,17 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
-     "00-before-you-start#0",
+     "00-before-you-start#7",
+     "00-before-you-start#8",
      "00-before-you-start#1",
      "00-before-you-start#2",
      "00-before-you-start#3",
-     "00-before-you-start#5",
-     "00-before-you-start#6",
-     "00-before-you-start#7",
-     "00-before-you-start#8",
-     "12-software#2",
+     "00-before-you-start#4",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
      "01-frame#3",
+     "00-before-you-start#5",
      "02-z-drives#0",
      "02-z-drives#1",
      "02-z-drives#2",
@@ -10023,6 +10069,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -10089,20 +10136,6 @@
      "B00.5",
      "B00.6",
      "B00.7"
-    ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
     ],
     "b01-z-drive-assemblies": [
      "B01.2",
@@ -10192,6 +10225,20 @@
      "B13.4",
      "B13.6",
      "B13.7"
+    ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
     ]
    },
    "printed": [],
@@ -10209,24 +10256,23 @@
         "budget": 30,
         "total": 0,
         "items": [],
-        "next": "00-before-you-start#0"
+        "next": "00-before-you-start#7"
        },
        {
         "budget": 60,
-        "total": 50,
+        "total": 40,
         "items": [
-         "00-before-you-start#0",
-         "00-before-you-start#1"
+         "00-before-you-start#7"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 75,
+        "total": 85,
         "items": [
-         "00-before-you-start#0",
-         "00-before-you-start#1",
-         "00-before-you-start#2"
+         "00-before-you-start#7",
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        }
@@ -10241,26 +10287,26 @@
         "budget": 30,
         "total": 25,
         "items": [
-         "00-before-you-start#2"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 60,
+        "total": 45,
         "items": [
-         "00-before-you-start#2",
-         "00-before-you-start#4"
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 85,
+        "total": 65,
         "items": [
-         "00-before-you-start#2",
-         "00-before-you-start#4",
-         "00-before-you-start#7"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
         ],
         "next": null
        }
@@ -10270,19 +10316,17 @@
     "helpers": [
      "b11-bay-ducting#7",
      "b11-bay-ducting#12",
-     "00-before-you-start#0",
+     "00-before-you-start#7",
+     "00-before-you-start#8",
      "00-before-you-start#1",
      "00-before-you-start#2",
      "00-before-you-start#3",
-     "00-before-you-start#5",
-     "00-before-you-start#6",
-     "00-before-you-start#7",
-     "00-before-you-start#8",
-     "12-software#2",
+     "00-before-you-start#4",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
      "01-frame#3",
+     "00-before-you-start#5",
      "02-z-drives#0",
      "02-z-drives#1",
      "02-z-drives#2",
@@ -10328,6 +10372,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -10394,20 +10439,6 @@
      "B00.5",
      "B00.6",
      "B00.7"
-    ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
     ],
     "b01-z-drive-assemblies": [
      "B01.2",
@@ -10487,6 +10518,20 @@
      "B10.5",
      "B10.6"
     ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
+    ],
     "00-before-you-start": [
      "00.1",
      "00.2",
@@ -10509,31 +10554,33 @@
       "buckets": [
        {
         "budget": 30,
-        "total": 15,
+        "total": 30,
         "items": [
          "b11-bay-ducting#9",
-         "00-before-you-start#1"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 40,
+        "total": 60,
         "items": [
          "b11-bay-ducting#9",
-         "00-before-you-start#1",
-         "00-before-you-start#2"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#0"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 65,
+        "total": 80,
         "items": [
          "b11-bay-ducting#9",
-         "00-before-you-start#1",
-         "00-before-you-start#2",
-         "00-before-you-start#3"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#0",
+         "00-before-you-start#1"
         ],
         "next": null
        }
@@ -10549,27 +10596,28 @@
         "total": 30,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8"
         ],
         "next": null
        },
        {
         "budget": 60,
-        "total": 30,
+        "total": 50,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2"
+         "00-before-you-start#8",
+         "00-before-you-start#9"
         ],
         "next": null
        },
        {
         "budget": 90,
-        "total": 90,
+        "total": 70,
         "items": [
          "b12-side-spool-and-camera#0",
-         "00-before-you-start#2",
-         "00-before-you-start#4",
-         "00-before-you-start#7"
+         "00-before-you-start#8",
+         "00-before-you-start#9",
+         "00-before-you-start#3"
         ],
         "next": null
        }
@@ -10585,18 +10633,16 @@
      "b13-exhaust-housing#0",
      "b13-exhaust-housing#1",
      "b13-exhaust-housing#3",
+     "00-before-you-start#8",
      "00-before-you-start#1",
      "00-before-you-start#2",
      "00-before-you-start#3",
-     "00-before-you-start#5",
-     "00-before-you-start#6",
-     "00-before-you-start#7",
-     "00-before-you-start#8",
-     "12-software#2",
+     "00-before-you-start#4",
      "01-frame#0",
      "01-frame#1",
      "01-frame#2",
      "01-frame#3",
+     "00-before-you-start#5",
      "02-z-drives#0",
      "02-z-drives#1",
      "02-z-drives#2",
@@ -10642,6 +10688,7 @@
      "08-toolhead#7",
      "08-toolhead#8",
      "08-toolhead#9",
+     "12-software#2",
      "09-electronics-bay#0",
      "09-electronics-bay#1",
      "09-electronics-bay#4",
@@ -10708,20 +10755,6 @@
      "B00.5",
      "B00.6",
      "B00.7"
-    ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
     ],
     "b01-z-drive-assemblies": [
      "B01.2",
@@ -10819,59 +10852,33 @@
      "00.4",
      "00.5",
      "00.6",
-     "00.7",
      "00.8",
      "00.9",
      "00.10",
      "00.11",
+     "00.23",
+     "00.24",
+     "00.31",
+     "00.32",
+     "00.33",
+     "00.25",
+     "00.26",
+     "00.7",
      "00.12",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
+     "00.27",
+     "00.28",
+     "00.29",
+     "00.30",
      "00.17",
      "00.18",
      "00.19",
      "00.20",
      "00.21",
      "00.22",
-     "00.23",
-     "00.24",
-     "00.25",
-     "00.26",
-     "00.27",
-     "00.28",
-     "00.29",
-     "00.30",
-     "00.31",
-     "00.32"
-    ],
-    "12-software": [
-     "12.2",
-     "12.3",
-     "12.1",
-     "12.4",
-     "12.5",
-     "12.6",
-     "12.7",
-     "12.8",
-     "12.9",
-     "12.10",
-     "12.21",
-     "12.22",
-     "12.24",
-     "12.25",
-     "12.26",
-     "12.27",
-     "12.28",
-     "12.29",
-     "12.30",
-     "12.31",
-     "12.32",
-     "12.33",
-     "12.34",
-     "12.35",
-     "12.36"
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16"
     ],
     "01-frame": [
      "01.1",
@@ -11192,11 +11199,52 @@
      "08.63",
      "08.64",
      "08.65"
+    ],
+    "12-software": [
+     "12.2",
+     "12.3",
+     "12.1",
+     "12.4",
+     "12.5",
+     "12.6",
+     "12.7",
+     "12.8",
+     "12.9",
+     "12.10",
+     "12.21",
+     "12.22",
+     "12.24",
+     "12.25",
+     "12.26",
+     "12.27",
+     "12.28",
+     "12.29",
+     "12.30",
+     "12.31",
+     "12.32",
+     "12.33",
+     "12.34",
+     "12.35",
+     "12.36"
+    ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
     ]
    },
    "printed": [],
    "expect": {
-    "done": 151,
+    "done": 152,
     "gate_closed": true,
     "start": "B11.10",
     "sections": [
@@ -11332,20 +11380,6 @@
      "B00.6",
      "B00.7"
     ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
-    ],
     "b01-z-drive-assemblies": [
      "B01.2",
      "B01.5",
@@ -11445,59 +11479,33 @@
      "00.4",
      "00.5",
      "00.6",
-     "00.7",
      "00.8",
      "00.9",
      "00.10",
      "00.11",
+     "00.23",
+     "00.24",
+     "00.31",
+     "00.32",
+     "00.33",
+     "00.25",
+     "00.26",
+     "00.7",
      "00.12",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
+     "00.27",
+     "00.28",
+     "00.29",
+     "00.30",
      "00.17",
      "00.18",
      "00.19",
      "00.20",
      "00.21",
      "00.22",
-     "00.23",
-     "00.24",
-     "00.25",
-     "00.26",
-     "00.27",
-     "00.28",
-     "00.29",
-     "00.30",
-     "00.31",
-     "00.32"
-    ],
-    "12-software": [
-     "12.2",
-     "12.3",
-     "12.1",
-     "12.4",
-     "12.5",
-     "12.6",
-     "12.7",
-     "12.8",
-     "12.9",
-     "12.10",
-     "12.21",
-     "12.22",
-     "12.24",
-     "12.25",
-     "12.26",
-     "12.27",
-     "12.28",
-     "12.29",
-     "12.30",
-     "12.31",
-     "12.32",
-     "12.33",
-     "12.34",
-     "12.35",
-     "12.36"
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16"
     ],
     "01-frame": [
      "01.1",
@@ -11819,6 +11827,47 @@
      "08.64",
      "08.65"
     ],
+    "12-software": [
+     "12.2",
+     "12.3",
+     "12.1",
+     "12.4",
+     "12.5",
+     "12.6",
+     "12.7",
+     "12.8",
+     "12.9",
+     "12.10",
+     "12.21",
+     "12.22",
+     "12.24",
+     "12.25",
+     "12.26",
+     "12.27",
+     "12.28",
+     "12.29",
+     "12.30",
+     "12.31",
+     "12.32",
+     "12.33",
+     "12.34",
+     "12.35",
+     "12.36"
+    ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
+    ],
     "09-electronics-bay": [
      "09.1",
      "09.2",
@@ -11829,7 +11878,7 @@
    },
    "printed": [],
    "expect": {
-    "done": 155,
+    "done": 156,
     "gate_closed": true,
     "start": "B11.13",
     "sections": [
@@ -11958,20 +12007,6 @@
      "B00.6",
      "B00.7"
     ],
-    "00a-mains-safety": [
-     "00a.1",
-     "00a.2",
-     "00a.3",
-     "00a.4",
-     "00a.5",
-     "00a.6",
-     "00a.7",
-     "00a.8",
-     "00a.9",
-     "00a.10",
-     "00a.11",
-     "00a.12"
-    ],
     "b01-z-drive-assemblies": [
      "B01.2",
      "B01.5",
@@ -12074,59 +12109,33 @@
      "00.4",
      "00.5",
      "00.6",
-     "00.7",
      "00.8",
      "00.9",
      "00.10",
      "00.11",
+     "00.23",
+     "00.24",
+     "00.31",
+     "00.32",
+     "00.33",
+     "00.25",
+     "00.26",
+     "00.7",
      "00.12",
-     "00.13",
-     "00.14",
-     "00.15",
-     "00.16",
+     "00.27",
+     "00.28",
+     "00.29",
+     "00.30",
      "00.17",
      "00.18",
      "00.19",
      "00.20",
      "00.21",
      "00.22",
-     "00.23",
-     "00.24",
-     "00.25",
-     "00.26",
-     "00.27",
-     "00.28",
-     "00.29",
-     "00.30",
-     "00.31",
-     "00.32"
-    ],
-    "12-software": [
-     "12.2",
-     "12.3",
-     "12.1",
-     "12.4",
-     "12.5",
-     "12.6",
-     "12.7",
-     "12.8",
-     "12.9",
-     "12.10",
-     "12.21",
-     "12.22",
-     "12.24",
-     "12.25",
-     "12.26",
-     "12.27",
-     "12.28",
-     "12.29",
-     "12.30",
-     "12.31",
-     "12.32",
-     "12.33",
-     "12.34",
-     "12.35",
-     "12.36"
+     "00.13",
+     "00.14",
+     "00.15",
+     "00.16"
     ],
     "01-frame": [
      "01.1",
@@ -12311,11 +12320,52 @@
      "05.46",
      "05.47",
      "05.48"
+    ],
+    "12-software": [
+     "12.2",
+     "12.3",
+     "12.1",
+     "12.4",
+     "12.5",
+     "12.6",
+     "12.7",
+     "12.8",
+     "12.9",
+     "12.10",
+     "12.21",
+     "12.22",
+     "12.24",
+     "12.25",
+     "12.26",
+     "12.27",
+     "12.28",
+     "12.29",
+     "12.30",
+     "12.31",
+     "12.32",
+     "12.33",
+     "12.34",
+     "12.35",
+     "12.36"
+    ],
+    "00a-mains-safety": [
+     "00a.1",
+     "00a.2",
+     "00a.3",
+     "00a.4",
+     "00a.5",
+     "00a.6",
+     "00a.7",
+     "00a.8",
+     "00a.9",
+     "00a.10",
+     "00a.11",
+     "00a.12"
     ]
    },
    "printed": [],
    "expect": {
-    "done": 134,
+    "done": 135,
     "gate_closed": true,
     "start": "06.1",
     "sections": [

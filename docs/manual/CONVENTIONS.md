@@ -102,7 +102,7 @@ Lint: `python3 scripts/lint_manual.py --budgets` (adds it to the default run) or
 Alex, 2026-11-19, after reading Ch 01: correct, but fragmented into boxes and too terse to follow.
 The reader is an intelligent non-expert and a teenager. A chapter opts in with
 `<!-- style: plain -->` in its header. Ch 01 was the pilot; Alex approved it and Ch 02–14 followed
-the same day. The front matter (00, 00a), troubleshooting and the glossary keep the rules above.
+the same day. Ch 00 opted in on 2026-12-15. Ch 00a, troubleshooting and the glossary keep the rules above.
 In a plain chapter these rules replace the ones they contradict.
 
 **One voice per step.** Three text fields, all in sight, in this order on the step page:
@@ -454,3 +454,27 @@ Captions are dry and kind, and the bird never makes the mistake: it watches, che
 
 
 **Gate calculators and tap-through trees (added 2026-09-14).** `hooks/gatecalc.py` runs on `on_page_markdown` for every page, so both fences work in a chapter *and* in the step page `build_steps.py` copies it into. A ` ```gate-calc ` fence is YAML: `id:` (the `gate-calc:<id>` storage key, shared by every page that carries the same fence), `title:`, `pass:`, and an `inputs:` list. Each input needs `key:` and `label:`, plus exactly one shape — `nominal:` + `tol:` for a band, `min:` / `max:` for a one-sided limit, or `kind: yesno` for a toggle. A number row carries `low:` and/or `high:` advice; a yes/no row carries `no:` (or `yes:`) — whichever is present is the *failing* side. `optional: true` lets a row stay blank without holding up the verdict, but it still fails the gate if answered and failing (that is how B00.7's two kit-day rows work). `hint:` overrides the generated "30 ±0.15" / "≤ 0.15" line. `why:` is one sentence on what that row protects ("Every bearing bore in the build inherits this number"), rendered as a collapsed `why?` toggle under the row and never part of the verdict. A fence-level `derive:` (`expr:` over the fence's own number keys, with `label:` and `digits:`) shows one computed number beside the badge — Step 14.18's pressure advance is `start + stepv * line` — and the hook whitelists the expression to those keys, digits and `+ - * / ( ) .` so the JS can evaluate it. The hook emits the normalised spec as JSON in a `data-gate-calc` attribute, so `gatecalc.js` knows nothing about any particular gate; bad YAML, a missing key or a shapeless row fails the build with the page name. Put the fence after the step's **Check:** field, blank-line separated; lint check 5 skips fenced content, so it costs no word budget. A ` ```tap-tree ` fence holds a plain nested markdown list, 4 spaces per level — level 1 the phase, level 2 the symptom, level 3 what you see, and a blank-line-separated indented paragraph under an item as its leaf (one sentence plus the same step links the index already gives). The hook only wraps it in `<div class="tap-tree" markdown="1">`, so Python-Markdown renders an ordinary list and mkdocs rewrites and validates every relative link; `taptree.js` then turns it into cards and hides the list, and with JS off the list is the fallback. Never put `⚠` / `Tip:` / `Check:` / `Source:` / `Pause:` text in a leaf — it renders outside an admonition and lint check 1 flags it.
+
+## Lessons (added 2026-12-15, Alex: "each session is a lesson disguised as a practical build session")
+
+Ch 00–14 (Ch 01 pilot approved by Alex 2026-12-15, Ch 02–14 the same day). One lesson per `Pause:` segment, numbered within the chapter in file order.
+
+- **Prep is taught where it is used.** Ch 00 (plain style since 2026-12-15) has six lessons, two to a
+  timeline row in `00-index.md`, each row listed right before the chapter that needs it (rows 36–39;
+  a row anchors its first lesson's heading). Step ids
+  never change; file order follows the lesson order, and a `**Next:**` line on a lesson's last step
+  leaves the chapter (00.18 → 01.1, 00.16 → 02.01, Checkpoint 01 → 00.19). Its 14 steps finished
+  before the build keep the older field wording.
+- **A lesson is one `Pause:` segment.** Its `## Lesson N — title` heading names the skill.
+  Two or three sentences under it say what the session teaches and why it matters at the bench; in a
+  plain chapter they render above the first step's lead.
+- **A chapter that already has `## Part` / `## Section` headings gets no lesson headings** (06, 07, 08,
+  10–14): the opening is a paragraph `**Lesson N — title.** …` inside the segment's first step, after
+  its image line(s) and before `**What you're looking at:**`. It renders above the lead and costs no
+  word budget.
+- **No new facts** in a lesson: every part function, count, value or warning it mentions is already in
+  the chapter. Mains, hot and lifting sessions keep who does the work exactly as the chapter says.
+- **It closes with `**You can now:**`**, one sentence before the segment's `Pause:` line, stating the
+  skill as something the reader can do or explain. No new facts go there.
+- **Done before the build.** A timeline row with a `*Done:*` sub-bullet (row 14) keeps finished steps
+  as reference; the plate board's catch-up button ticks them (`plate-board.json` `print_chapters`).

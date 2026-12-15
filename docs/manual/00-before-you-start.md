@@ -1,23 +1,25 @@
 # Chapter 00 — Before you start
 
-Inventories the kit against its own batch BOM, settles the tools and consumables, verifies the flat reference, teaches heat-set inserts, and cleans and greases all seven rails — so that Ch 01 can start the moment the frame extrusions come out of the box and no later chapter stops for a missing tool.
+<!-- style: plain -->
 
-**What you're building in this chapter:** nothing yet — this chapter builds the conditions for everything else. Four things come out of it. **A counted kit**: every box checked against your own batch's bill of materials, so a shortage is a Fabreeko email today rather than a stalled evening in six weeks. **A working bench**: the tools bought, the consumables ordered, and a flat reference surface verified with a straightedge and feeler gauges, because the frame's squareness in Ch 01 can be no better than the surface it is built on. **A heat-set technique**: the insert press's M3 tip fitted, its height stop set and its temperature found on a scrap coupon, ready for the 133 brass inserts (of the kit's 153) that give printed parts their metal threads. **Seven prepared linear rails** — the hardened steel bars and ball-bearing carriages that carry the toolhead, the gantry and the gantry's four corners — degreased of their shipping oil, packed with grease, wiped and labelled. Rails can only be greased before they are bolted down, which is why they are done here and not in the chapters that use them. Roughly half of this chapter happens before the cartons arrive — the two headings *Before the kit ships* and *Kit day* below say which steps belong to which day; the step numbers stay in bench order.
+Six short lessons that get the kit, the bench and your hands ready, each taught right before the work that needs it. When they are done, Ch 01 can start the moment the frame extrusions come out of the box, and no later chapter stops for a missing skill.
+
+**What you're building in this chapter:** Nothing is built yet. You come out of this chapter with four things. **Sorted fasteners**: every screw in a labelled tray, and the names to ask for them by. **The manual's language**: how its drawings show what is new, which way the machine faces and how a frame joint works. **Seven prepared linear rails**, the hardened steel bars and ball-bearing carriages that carry the toolhead, the gantry and the gantry's four corners: washed clean of their shipping oil, packed with grease, wiped and labelled. A rail can only be greased before it is screwed down, which is why it is done here. **A heat-set technique**: the insert press set up and its temperature found on a practice piece, ready for the 133 brass inserts (of the kit's 153) that give printed parts their metal threads. The lessons sit right before the work that needs them; *How this chapter is used* below gives the order, and the step numbers do not run in page order.
 
 ```mascot
 pose: kitday
 caption: Kit day is a counting day. The printer inside the box is currently a rumour.
 ```
 
-**Time:** 3.0–4.5 h hands-on, first build (survey §5.1 P00; the `Pause:` lines sum to ~4.2 h). Rail prep is about 70 min of it, plus the IPA dry.
+**Time:** 3.0–4.5 h hands-on, first build (survey §5.1 P00; the `Pause:` lines sum to ~4.4 h, of which ~1.4 h was done before the first build session). Rail prep is about 70 min of it, plus the IPA dry.
 
-**Sessions:** 9 × ~30 min — the `Pause:` lines below break the chapter into 9 segments; every minute figure is a first-build estimate.
+**Sessions:** 10 × ~30 min. Six are the lessons, one is the adult kit check, and three were finished before the build. Every minute figure is a first-build estimate.
 
 **Prerequisites:**
 
-- **Print batch B00 — Calibration & jigs** ([print/B00-calibration-and-jigs.md](print/B00-calibration-and-jigs.md)). B00 is the first batch printed, ahead of the kit, and its gate is in two parts. **Gate A** (the cube, Step B00.5) and Gate B's caliper and insert rows (Step B00.7 — the `z_drive_retainer_a` 625-2RS pocket calipered against its 16.30 mm nominal, and seven KADRICK inserts from the kit already on the bench in the `Heatset_Practice` coupon; nothing bought) are passed by kit day. Later batches may still be printing then; this chapter needs none of them. Steps 00.13–00.16 *are* Gate B's insert row. **Two rows of Gate B are left for kit day**: a real 625-2RS thumbed into `z_drive_retainer_a` and the `MGN12_rail_guide` on a real MGN12 rail, both out of carton 1 before the inventory starts. This chapter needs the `Heatset_Practice` coupon and both rail-guide sizes off that plate; nothing else from B00.
-- The kit itself, unopened — for the *Kit day* steps only. Fabreeko pre-order, ETA **early November 2026** (Alex, 2026-10-23).
-- Nothing else. This chapter has no assembly prerequisites — it is the first thing you do.
+- **Print batch B00 — Calibration & jigs** ([print/B00-calibration-and-jigs.md](print/B00-calibration-and-jigs.md)) is printed, with **Gate A** (the cube, Step B00.5) and Gate B's caliper row (Step B00.7) passed. Lesson 6 here, Steps 00.13–00.16, *is* Gate B's insert row. Two more Gate B rows need kit parts: a real 625-2RS pressed by thumb into `z_drive_retainer_a`, and the `MGN12_rail_guide` on a real MGN12 rail. This chapter uses the `Heatset_Practice` coupon and both rail-guide sizes from that plate, and nothing else from B00.
+- The kit, counted. The inventory is in *Already done before the build*; the adult kit check, Step 00.33, repeats the five details later chapters depend on.
+- The three printed hardware trays, for Lesson 2.
 
 **Tools**
 
@@ -28,13 +30,23 @@ caption: Kit day is a counting day. The printer inside the box is currently a ru
 - Feeler gauge set
 - **Mintion Nutopress Pro** insert press with its **M3** tip (owned): sets every insert whose part fits under it, from Gate B on. Its throat is 54 mm (2⅛ in, tip axis to column, measured 2026-11-05), which reaches every insert on every printed part
 - Fallback only, for an insert the press cannot reach: the X-Tronic soldering iron (**900M-T** tip fitting, Hakko FX888D-style sleeve with a thumb ring) with the LDO brass M3 heat-set tip from the kit, which fits nothing else. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
-- Hex drivers 1.5 / 2 / 2.5 / 3 / 4 mm — kit wrenches or the Fabreeko precision set
+- Hex drivers 1.5 / 2 / 2.5 / 3 / 4 mm: the kit wrenches or the Fabreeko precision set
 - Flush cutters
 - 10 ml syringe with a blunt tip (grease delivery), or use the grease tube nozzle
 - 2 mm drill bit (supplied), 2.5 mm slot screwdriver (supplied)
 - Clean towel, for drying the rails after the IPA soak
 
-**Consumables:** IPA ≥ 90% (enough to cover a 400 mm rail inside its own shipping bag, seven times over); Super Lube 21030 synthetic grease; nitrile gloves; lint-free cloth; masking tape (labels, and the rail end stops); permanent marker.
+**Consumables:** IPA ≥ 90% (isopropyl alcohol; enough to cover a 400 mm rail inside its own shipping bag, seven times over); Super Lube 21030 synthetic grease; nitrile gloves; lint-free cloth; masking tape (labels, and the rail end stops); permanent marker.
+
+**Read first**
+
+- **Grease a rail before it is screwed down.** The method needs the back of the rail, and once a rail is on an extrusion you cannot reach it.
+- **A carriage that slides off its rail spills its balls, and a dropped one is ruined.** Tape every carriage the moment a rail leaves its bag (Step 00.17).
+- **No iron, heater or flame in the room while the rails soak in IPA** (Step 00.18).
+- **The adult works the insert press.** Its tip burns at a touch (Step 00.14).
+- **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in an XY joint means taking the gantry apart.
+
+<!-- reference -->
 
 **Printed parts** — batch **B00**, all Galaxy Black ASA on the Core One+
 
@@ -58,7 +70,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 | Heat-set insert, brass, M3×H5 from the KADRICK kit already on the bench, not the Voron kit — the STL pockets are 5.0 mm deep with a ~4 mm bore; shank ~4 mm `(verify on bench)` | 7 | the practice coupon's seven pockets, set at Gate B (Step B00.7) before the kit — Steps 00.13–00.15 are that session, on the insert press. All 153 kit inserts stay for the build |
 | — no other kit hardware is consumed in this chapter — | 0 | every rail and PCB goes back in its bag; the fasteners go into the printed trays (Step 00.12) |
 
-**Read first**
+**Notes behind "Read first"**
 
 - **The rails ship dry and must be cleaned and packed before they go on an extrusion.** The flip-and-pack method needs access to the *back* of the rail. Once a rail is bolted to a 2020 you cannot do this (survey §5.2 W9). [src](https://docs.ldomotors.com/guides/rail_grease_guide)
 - **A rail carriage will slide off its rail and spill its bearing balls, and dropping one ruins it.** Tape every carriage in place the moment you unbag a rail — the MGN12 comes out first, at Gate B (Step B00.7), so tape it there — and fit the two end-stop bands before the soak (Step 00.17; manual p.24, p.26).
@@ -87,20 +99,630 @@ This manual also links timestamps from **Steve Builds'** eleven-part *LDO Voron 
 
 ---
 
-## Before the kit ships
+## How this chapter is used
 
-Do these the week batch B00 prints and passes Gate A, before the cartons arrive — none of them needs a kit part: **Steps 00.8–00.11** (tools, consumables, flat reference, bins), **00.13–00.16** (the press's M3 tip and height stop, then heat-set practice: this *is* Gate B's insert row, Step B00.7 — seven KADRICK M3×H5 inserts from the kit already on the bench, set by the adult on the Nutopress Pro insert press, one per pocket of the one `Heatset_Practice` coupon; the helper never handles the press), **00.23–00.29** (reading the manual's front matter), **00.30** (start the log — Step 00.10's gap and Step 00.32's post dates are its first lines) and **00.31–00.32** (the three lifelines and the gating question, which gates batches B06/B07). The kit's LDO brass tip is only the fallback for an insert the press cannot reach. The three hardware trays for Step 00.12 are a bench print: print them any time before kit day ([print plan § Bench prints](print/README.md#bench-prints-outside-the-plates)). The steps below stay in bench order, so on the first pass skip past the kit-day steps and come back to them.
+This chapter is not read front to back. Each lesson sits right before the work that needs it, and [Tonight](00-tonight.md) and each step's **Next** button follow this order:
 
-## Kit day
+1. The **kit check**: one adult, ten minutes.
+2. **Lessons 1 and 2**: name the fasteners, then sort them into the trays.
+3. **Lessons 3 and 4**: read the manual's drawings, then put the rails in to soak.
+4. **Ch 01**, the frame, while the rails dry.
+5. **Lessons 5 and 6**: grease the rails and learn heat-set inserts. Then Ch 02.
 
-The day the cartons land, in this order: **Step 00.1** (open the cartons), then the **two kit-day rows of Gate B** ([Step B00.7](print/B00-calibration-and-jigs.md#step-b007-gate-b-bore-and-inserts-now-rail-on-kit-day), ~10 min — a 625-2RS and an MGN12 rail out of carton 1 ahead of the count: the bearing thumbed into `z_drive_retainer_a`, `MGN12_rail_guide` slid onto the rail; the caliper and insert rows passed before the kit), then **00.2–00.6** (batch BOM, inventory, deck caliper, board check, LDO-supplied parts), then **00.17–00.18** to start the rail soak (the grease and IPA from Step 00.9 must already be on the bench). The IPA dry takes an hour or more, and it is the one kit-day wait: fill it with **00.7** (kit tools; the LDO tip goes into the cold X-Tronic as the fallback, see Step 00.13) and **00.12** (fastener bags into the printed trays), then, time allowing, Ch 12 Part 1 or Ch 01 Steps 01.1–01.5, none of which needs a rail. Finish with **00.19–00.22** (grease, wipe, label) before Ch 02. Nothing new goes on the Prusa for this chapter; any later batches still printing are not needed yet. The log from Step 00.30 gets the deck thickness and the inventory result today. Both deck-support sets were printed on B01-P2, so the caliper only picks which set Ch 02 fits.
+The last section, *Already done before the build*, holds the inventory, tool, bin and print-rule steps finished before the first session; they stay as reference. Step numbers are unchanged, so they do not run in page order.
 
 ```mascot
 pose: carry
 caption: One bin per chapter now. The alternative is meeting every screw again at midnight, individually.
 ```
 
-## Unboxing and inventory
+## Kit check
+
+### Step 00.33 — Kit check: the five things later chapters depend on
+
+(no image — see text)
+
+**What you're looking at:** The kit is counted, so this is one short adult pass over five details that are cheap to check now and costly to discover mid-build. Each has its own step in *Already done before the build*, if you want the reasoning.
+
+**Parts:**
+
+- tool: digital caliper
+- staged: the deck panel, in its film
+- staged: the Nitehawk-SB toolboard, in its bag
+- staged: the XY endstop cable
+
+**Do:**
+
+1. Caliper the deck panel and write the thickness on its film.
+2. Confirm the toolboard is a V2.
+3. Put the ten LDO printed parts in their bin.
+4. Find the four cast corner brackets.
+5. Read the XY endstop cable labels: `XES / YES`.
+
+**Check:** The deck thickness is written down, the toolboard is a V2, ten LDO parts are binned, four brackets are found and the cable labels are read.
+
+The reasoning lives at 00.4 (deck), 00.5 (toolboard), 00.6 (LDO parts) and 00.3 (brackets, cable labels).
+
+Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+
+Pause: ~10 min since the last pause — adult only: the five kit details later chapters depend on are checked and written down. Nothing is open. Lesson 1 is next and needs only the fastener box and the manual.
+
+## Lesson 1 — Name the fasteners
+
+A screw called "M3×8 SHCS" is three facts: thread, length and head. This session teaches you to read them, along with the names of the nuts, bearings and spacers that go with the screws. After it, every parts list in this manual is one you can fill yourself.
+
+### Step 00.25 — Fastener names, part 1 (p.7)
+
+![Voron manual p.7](assets/manual-pages/manual-p007.png){ crop="0.10 0.18 0.88 0.86" }
+
+**What you're looking at:** Manual p.7 draws each fastener beside its name, and every parts list in this manual uses those names exactly. A **BHCS** has a domed button head, an **SHCS** a plain cylinder, and an **FHCS** a cone with a flat top (countersunk).
+
+**Parts:** none.
+
+**Do:**
+
+1. Read each name in the table and find its drawing on the page.
+2. Pick up a few fastener bags and name the head in each. The bags go into the trays in Lesson 2.
+
+| Name | What it is |
+|---|---|
+| **BHCS** | domed head, mostly M5 |
+| **SHCS** | cylindrical head, the most common fastener in the machine |
+| **FHCS** | countersunk cone head, flat top |
+| **Self-tapping** | screwed straight into plastic |
+| **Hex nut** | M3 and M5 |
+| **Heat-set insert** | brass, melted in |
+| **T-nut, roll-in** | drops into an extrusion slot after assembly, used everywhere |
+| **Hammerhead nut** | used **exclusively for panel mounting**; everything else takes a T-nut |
+
+**Check:** You can tell a BHCS by its dome and an SHCS by its straight cylinder without reading a label.
+
+**Helper:** Points to each drawing on the page as you read its name aloud.
+
+Source: [Voron manual p.7](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=7)
+
+---
+
+### Step 00.26 — Fastener names, part 2, and the spacer substitution (p.8)
+
+![Voron manual p.8](assets/manual-pages/manual-p008.png){ crop="0.13 0.18 0.90 0.88" }
+
+**What you're looking at:** Manual p.8 is the second half: bearings, spacers, pulleys and set screws. **F695** and **625-2RS** are both ball bearings with a 5 mm hole (the bore). The F695 has a rim (a flange) and goes in the A/B drives; the plain 625-2RS goes in the Z drives.
+
+**Parts:** none.
+
+**Do:**
+
+1. Read each row of the table and find its drawing on the page.
+2. Note the word **shim**. The manual asks for one at every M5 location, and this kit gives you something else, named below.
+
+| Part | Spec |
+|---|---|
+| **F695** flanged bearing | 5×13×4 mm — A/B drives, front idlers, XY joints; 20 in the kit |
+| **625-2RS** bearing | 5×16×5 mm — Z drives only; 12 in the kit |
+| **shim** | DIN 988 |
+| **washer** | DIN 125, M3 only |
+| **pulley**, **idler** | GT2 |
+| **set screw** | grub screw |
+| **thumb nut** | bed spacer |
+
+**Check:** You can tell the flanged 13 mm F695 from the plain 16 mm 625-2RS on sight, and you can say what this kit uses where the manual says "M5 shim".
+
+**In this kit, "M5 shim" means the brass M5 1 mm precision spacer.** There are 46, and they replace the shim everywhere unless a step says otherwise. The one exception is manual p.104, which takes the black M5 washer; that one is cosmetic. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
+
+The 16-tooth (16T) and 20-tooth (20T) GT2 pulleys look nearly identical: 16T goes on the Z motors, 20T everywhere else. Bag them separately during Ch 02 prep.
+
+Source: [Voron manual p.8](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=8) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq)
+
+---
+
+### Step 00.7 — Lay out what the kit already gives you
+
+![LDO brass M3 heat-set tip — dimensioned drawing](assets/remote/00-before-you-start/heatset_dim.png)
+
+**What you're looking at:** The kit brings its own tools: four L-shaped hex wrenches and a 1.5 mm hex screwdriver, a 2.5 mm slot screwdriver, a 2 mm drill bit, a brass brush, and a brass **heat-set insert tip** for a soldering iron. The drawing shows the tip's tongue: 2.4 mm across, 5.0 mm long.
+
+**Parts:**
+
+- tool: hex wrench 1.5 mm (the kit sheet calls it a hex screwdriver)
+- tool: hex wrench 2 mm
+- tool: hex wrench 2.5 mm
+- tool: hex wrench 3 mm
+- tool: hex wrench 4 mm
+- tool: slot head screwdriver 2.5 mm
+- tool: brass heat-set insert tool, M3
+- tool: drill bit 2 mm
+- tool: brass brush
+- Aluminium handle ×2
+
+**Do:**
+
+1. Lay the kit tools on the bench, not back in the box.
+2. Use the table to say which hex size drives each screw. Nothing needs a 5 mm hex.
+3. Bag the two aluminium handles for Ch 11.
+
+| Fastener | Drive |
+|---|---|
+| M3 BHCS/FHCS | 2 mm |
+| M3 SHCS | 2.5 mm |
+| M4 BHCS | 2.5 mm |
+| M5 BHCS | 3 mm |
+| M5 SHCS | 4 mm |
+| Set screw | 1.5–2 mm |
+
+**Check:** You count four L-wrenches, the 1.5 mm hex screwdriver, one slot screwdriver, one brass tip with its two knurled adjuster nuts, and one drill bit.
+
+**Helper:** Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit.
+
+The frame's M5 BHCS takes the 3 mm hex.
+
+Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+
+---
+
+**You can now:** read a fastener's name off its bag, thread, length and head, and pick the hex size that drives it.
+
+Pause: ~20 min since the last pause — the kit tools are laid out and the handles are bagged for Ch 11. Nothing is open to dust. Lesson 2 empties the fastener bags into the trays.
+
+## Lesson 2 — Sort the kit into the trays
+
+This session puts the names to work. Every bag of screws goes into the compartment whose label matches it, so for the rest of the build you find a screw by reading a label. Sizes that differ by a few millimetres cannot be told apart once they are mixed, so you match before you tip.
+
+### Step 00.12 — Empty the fastener bags into the hardware trays
+
+(no image — see text)
+
+**What you're looking at:** The *Fasteners, Tools & Misc* box goes into the three printed hardware trays. Each compartment's label gives size, head and kit count. M3×8, M3×12 and M3×16 differ only by a few millimetres of length, so mixing them is easy and un-mixing them is not.
+
+**Parts:**
+
+- staged: *Fasteners, Tools & Misc* box
+- tool: printed hardware trays A, B and C
+
+**Do:**
+
+1. Read a bag against a compartment label: thread, length and head must all match.
+2. Tip the whole bag in, corners included.
+3. Flatten the empty bag and keep it in the kit box as a spare.
+
+**Check:** Every compartment holds one size that matches its label, and every bag is empty, flat and in the kit box.
+
+**Helper:** Reads each bag's label aloud and points to the compartment with the same label.
+
+Between sessions, stack the trays; each one closes the one below. The motion bags (bearings, pulleys, idlers and shafts) have no compartment and stay sealed in their box.
+
+Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [print plan § Bench prints](print/README.md#bench-prints-outside-the-plates) · [Video: Part 1 @2:05:08](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7508s)
+
+---
+
+**You can now:** find any screw the manual names by reading a tray label.
+
+Pause: ~25 min since the last pause — the fastener bags are emptied into trays A–C and the trays are stacked. Lesson 3 is reading: it needs the manual, the drivers and a notebook.
+
+## Lesson 3 — Read the drawings
+
+The official Voron manual explains almost everything with pictures. This session teaches how those pictures talk: which driver a screw wants, how a blind joint holds two extrusions together with one hidden screw, and what the colours in a drawing mean. The frame in Ch 01 is built from exactly these pages. You also start the log that the whole build writes its measurements in.
+
+### Step 00.27 — Drivers (p.9)
+
+![Voron manual p.9](assets/manual-pages/manual-p009.png){ crop="0.09 0.22 0.72 0.82" }
+
+**What you're looking at:** Manual p.9 shows the drivers. A **ball-end** driver has a rounded tip that still turns a screw when it is held at an angle, the only way to reach several screws in this printer. A plain hex tip grips more of the socket, so it is the one for force.
+
+**Parts:**
+
+- tool: ball-end hex driver 2 mm
+- tool: ball-end hex driver 2.5 mm
+- tool: ball-end hex driver 3 mm
+- tool: straight 2.5 mm hex tip
+
+**Do:**
+
+1. Put **ball-end** drivers in 2.0, 2.5 and 3.0 mm on the bench.
+2. Add a straight 2.5 mm tip. The **2.5 mm** size does the most work in the build.
+3. Keep the kit's L-wrenches as backup where a handle will not fit.
+
+**Check:** Ball-end 2, 2.5 and 3 mm drivers are on the bench, with a straight 2.5 mm tip: the kit wrench's short arm (verify on bench).
+
+Source: [Voron manual p.9](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=9)
+
+---
+
+### Step 00.28 — Blind joints (p.10)
+
+![Voron manual p.10](assets/manual-pages/manual-p010.png){ crop="0.12 0.20 0.90 0.73" }
+
+**What you're looking at:** Manual p.10 shows the **blind joint**, the joint the whole frame is built from. A button-head screw threads into the end of one extrusion. Its head slides into the slot of the other extrusion, and you tighten it through a small access hole in that extrusion's side.
+
+**Parts:** none.
+
+**Do:**
+
+1. Watch the [blind-joint video](https://voron.link/onjwmcd) once.
+2. On the drawing, find the screw, the slot its head slides into, and the access hole. The screw goes in *before* the two extrusions are brought together, and is tightened through the hole afterwards.
+
+**Check:** You can point at the access hole on the p.10 drawing and say which way the BHCS goes in.
+
+Source: [Voron manual p.10](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=10) · [blind-joint video](https://voron.link/onjwmcd) · [Video: Part 1 @0:54:58](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3298s)
+
+---
+
+### Step 00.29 — How to read an exploded view, and the page-number contract (p.11)
+
+![Voron manual p.25](assets/manual-pages/manual-p025.png){ crop="0.06 0.17 0.92 0.90" }
+
+**What you're looking at:** Manual p.25 shows every drawing rule at once; p.11 itself is only a divider page. Blue is what you add, grey is what you already built, green is a printed jig, and the small cube says which way round the machine is drawn.
+
+**Parts:** none.
+
+**Do:**
+
+1. Go through the table with p.25 open and find each item on the page.
+
+| In the drawing | Meaning |
+|---|---|
+| **blue** part | what you are adding at this page |
+| **grey/white** | structure you have already built |
+| **blue rounded pill** | names a part or fastener, with a leader line to it |
+| wireframe cube, top-left, labelled *Top / Back / Front* | which way round the machine you are looking |
+| **green** | a printed jig or tool, not a machine part |
+| plain dimension arrow with a bare number | a millimetre gap you must leave |
+| red heading | section title or warning |
+
+Page numbers are safe to rely on. The official PDF has not changed since **2023-07-18**, and LDO's Build Notes are indexed to its pages, so every `p.XX` in these chapters points at a page that will not move. Divider pages like p.11 have no assembly content: an empty-looking page is not a missing step.
+
+**Check:** You can open any manual page for Ch 02 and say, without reading the text, which part is new and which way the machine is facing.
+
+Source: [Voron manual p.11](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=11) · [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=25)
+
+---
+
+### Step 00.30 — Start the measurement log
+
+(no image — see text)
+
+**What you're looking at:** A handful of numbers in this build cannot be worked out again later: the deck panel thickness, the frame diagonals, the belt frequency and the probe's accuracy figure. Each one decides something several chapters on, so they go in a log.
+
+**Parts:**
+
+- tool: notebook, or a shared note on the iPad
+
+**Do:**
+
+1. Start a log with one line per measurement: what was measured, the number, the date, and the step it came from. The helper keeps it.
+2. Give the four measurements below a line each, so every one has a place waiting.
+
+| Measurement | Where it comes from |
+|---|---|
+| deck panel thickness | Step 00.4, on kit day; B01 printed both clip sets, so it only picks one |
+| frame diagonals | Ch 01 |
+| belt frequency | Ch 07, and again in Ch 14 |
+| `PROBE_ACCURACY` sigma | Ch 13 |
+
+**Check:** The log exists and holds the flat-reference gap and the deck panel thickness.
+
+**Helper:** Rules the log columns and writes in each number you call out.
+
+Source: [survey](../voron-build-instructions-survey.md)
+
+---
+
+**You can now:** look at a page of the Voron manual and say which part is new, which way the machine faces, and how a blind joint is tightened.
+
+Pause: ~20 min since the last pause (pre-kit) — the drivers are out and the measurement log is started. Nothing physical is in progress. Lesson 4 soaks the rails; have the IPA, gloves and masking tape on the bench before a rail leaves its bag.
+
+## Lesson 4 — Soak the rails
+
+A linear rail carries a moving part of the printer on a block full of small steel balls, and if the block runs off the end, the balls spill out. This session teaches how to handle a rail, and why it gets a bath: the rails ship coated in an oil that protects them but does not lubricate, so it is washed out with alcohol before any grease goes in. Then they need hours to dry, and building the frame gives them that.
+
+### Step 00.17 — Unbag the rails and immobilise every carriage
+
+![Voron manual p.26](assets/manual-pages/manual-p026.png){ crop="0.20 0.25 0.80 0.82" }
+
+**What you're looking at:** A **linear rail** is a hardened steel bar with a groove down each side, and the **carriage** is the block that rides along it on steel balls. If the carriage runs off the end, the balls fall out.
+
+**Parts:**
+
+- 1× `LDO-SLR12H-400Z1` stainless MGN12H (X axis)
+- 6× `LDO-SLR9H-400Z0` stainless MGN9H (2× Y, 4× Z)
+
+**Do:**
+
+1. Work on one rail at a time, flat on the bench.
+2. Slide it part-way out of its bag and tape the carriage to the rail.
+3. Wrap a band of tape **15 mm from each end** as an end stop, take the carriage tape off again, and put the rail back in its bag.
+
+**Check:** Seven rails are back in their own bags, each with two end stops on, none was dropped, and the bags lie flat, not stacked.
+
+**Helper:** Holds the rail flat on the bench while you tape the carriage and the end stops.
+
+⚠ The carriage is designed to slide freely, which includes sliding off the end and spilling its ball bearings. Never work over the floor, never let a rail hang vertically with an untaped, unstopped carriage, and never let one fall: a dent or nick anywhere on the raceway makes that rail misbehave for the life of the machine.
+
+Manual p.26 asks for every carriage to be taped in place, or the rail's plastic stoppers refitted; the 15 mm tape bands are our own working figure. A small zip tie round the rail does the same job and is not softened by IPA; plastic end stoppers work too, if your rails shipped with them.
+
+Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=26) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:54:03](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6843s)
+
+---
+
+### Step 00.18 — Degrease: IPA soak, then dry completely
+
+![LDO — rails soaking in IPA](assets/remote/00-before-you-start/soaking_rails3.jpg)
+
+**What you're looking at:** The rails ship coated in a shipping oil, which protects them but is not a lubricant. LDO's method washes it out with IPA (isopropyl alcohol), using the rail's own bag as the soak tray.
+
+**Parts:**
+
+- staged: the seven rails, one at a time, end stops on
+- consumable: IPA ≥ 90%
+- consumable: nitrile gloves
+- tool: clean towel
+
+**Do:**
+
+1. Cut a corner off the rail's bag and pour in **IPA ≥ 90%** until the rail is covered.
+2. Slide the carriage back and forth between the end stops for about **10 minutes**.
+3. Drain the bag and lay the rail on the towel to dry. Then do the next rail.
+
+**Check:** There is no oil film on the rail's grooves and no wet IPA showing, both end-stop bands are still tight, and the carriage runs dry and slightly notchy. [src](https://docs.ldomotors.com/guides/rail_grease_guide)
+
+⚠ Gloves on and window open for the soak, with no iron, heater or flame running in the room. IPA softens masking-tape adhesive, so re-wrap any end-stop band that has slipped before the grease goes in.
+
+The Nero 3D video linked from manual p.24 demonstrates this whole procedure: [voron.link/agu0nes](https://voron.link/agu0nes).
+
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [Nero 3D rail prep video](https://voron.link/agu0nes) · [Video: Part 1 @2:20:52](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8452s)
+
+---
+
+**You can now:** handle a linear rail without losing its carriage, and say why the shipping oil comes out before any grease goes in.
+
+Pause: ~30 min since the last pause — all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a real wait: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in. Build the frame, Ch 01, while they dry; the grease is Lesson 5.
+
+**Next:** [Ch 01 Step 01.1](01-frame.md#step-011-verify-the-flat-reference-surface)
+
+## Lesson 5 — Grease the rails
+
+The balls inside a carriage need grease, and the way in is through the back of the rail, which is why this is done before a rail is screwed to anything. This session teaches LDO's flip-and-pack method and the rule that goes with it: grease belongs inside the carriage, never on the outside of the rail. You finish with seven labelled rails, each with a place in the machine.
+
+### Step 00.19 — Flip and pack
+
+![LDO — grease loaded into a syringe](assets/remote/00-before-you-start/grease_prep.jpg)
+![LDO — packing the carriage through a rail mounting hole](assets/remote/00-before-you-start/grease_pack.jpg)
+
+**What you're looking at:** This is LDO's **flip-and-pack** method. With the rail upside down, one of its mounting holes lines up with the carriage's ball tracks, so grease pushed through the hole reaches the balls without taking the carriage apart.
+
+**Parts:**
+
+- staged: one dried rail
+- consumable: Super Lube 21030
+- tool: 10 ml syringe with a blunt tip, or the tube nozzle
+
+**Do:**
+
+1. Check the rail is completely dry, then flip it so the carriage faces **downwards**.
+2. Slide the carriage over one of the rail's mounting holes and push grease through the hole.
+3. Keep going until grease **oozes out of the carriage**: LDO's sign that it is full.
+
+**Check:** Grease shows where it oozed out of the carriage, and the carriage now runs smooth and silent along the rail, with no notchy feel.
+
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide)
+
+---
+
+### Step 00.20 — Clean the rail surface back to bare steel
+
+(no image — see text)
+
+**What you're looking at:** Grease belongs inside the carriage. The polished outside of the rail is a running surface, and any film left there collects dust and hair and feeds it into the balls. This step also tries both rail guides, the printed jigs that centre a rail on its extrusion.
+
+**Parts:**
+
+- staged: one greased rail
+- consumable: lint-free cloth
+- `MGN12_rail_guide_x2` ×2
+- `MGN9_rail_guide_x2` ×2
+- staged: C extrusion ×1, for the guide test
+
+**Do:**
+
+1. Slide the carriage from stop to stop to spread the grease inside.
+2. Wipe every trace of grease off the **outside** of the rail.
+3. Clip each guide over its rail on a C extrusion, with **light finger pressure** only, then wipe the C.
+
+**Check:** The rail looks clean and dry, the carriage slides smoothly and silently, and both guide sizes seat with light finger pressure, which you write in the log.
+
+**Helper:** Clips each rail guide over the rail and says whether it seats with light finger pressure.
+
+A guide that will not seat, with Gate A and Gate B both passed, is more likely caught on a rough edge (a burr) on the extrusion or a string of plastic in the guide than wrong in shape. Clean both and try again before you blame the print.
+
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:58:46](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7126s)
+
+---
+
+### Step 00.21 — Label and bag the seven rails by destination
+
+(no image — see text)
+
+**What you're looking at:** One rail is the MGN12H, which carries the toolhead on X. The six MGN9H rails split into two Y rails for the gantry and four vertical Z rails. Labelling them now stops a mix-up in Ch 02 and Ch 05.
+
+**Parts:**
+
+- staged: the seven greased rails
+- consumable: masking tape
+- tool: marker
+- consumable: storage bin ×1
+
+**Do:**
+
+1. Write a tape label for each rail: **X** for the MGN12H, **Y1/Y2** and **Z0/Z1/Z2/Z3** for the six MGN9H.
+2. Tape each carriage in place and leave both end stops on. They stay until Ch 02 and Ch 05.
+3. Bag each rail and store all seven in one bin.
+
+**Check:** Seven rails are labelled and bagged, the end stops and carriage tape are intact on all seven, and the bin is stored flat and away from foot traffic.
+
+**Helper:** Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag.
+
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 1 @1:54:30](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6870s)
+
+---
+
+### Step 00.22 — Understand the rail jigs before you need them
+
+![Voron manual p.25](assets/manual-pages/manual-p025.png){ crop="0.70 0.16 0.93 0.90" }
+
+**What you're looking at:** Manual p.25 draws the rail guide in green, its colour for a jig. A **rail guide** clips over the extrusion and the rail and holds the rail centred while you start its screws. The `pulley_jig` sets how far along a motor shaft a pulley sits.
+
+**Parts:**
+
+- `MGN9_rail_guide_x2` ×2
+- `MGN12_rail_guide_x2` ×2
+- `pulley_jig` ×1
+
+**Do:**
+
+1. Put both rail-guide sizes back with the jigs. The rails stay bagged.
+2. Keep the `pulley_jig` in bin 00-jigs. It sets the A and B motor pulley heights in Ch 04.
+
+**Check:** Both guide sizes have been fitted: the MGN12 on the bare rail at Gate B, and both on the extrusion at Step 00.20.
+
+Three rules for fitting rails, kept here for later. On the Ch 05 Y rails, LDO's note on manual p.88 says to skip the end holes and start at the **second hole from each end**. Tighten from the **centre outward** so the rail pulls flush (p.24). Leave **~3 mm** between a Z rail's lower end and the bottom frame extrusion (p.25). [src](https://docs.ldomotors.com/voron/voron2/build-faq)
+
+Source: [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=25) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [Voron-2 `STLs/Tools`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Tools)
+
+---
+
+**You can now:** pack a rail carriage with grease from the back, and say why the outside of the rail is wiped back to bare steel.
+
+Pause: ~40 min since the last pause — all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both guide sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged, never with a carriage half-packed.
+
+## Lesson 6 — Heat-set inserts
+
+A **heat-set insert** is a small brass sleeve, threaded inside, that is pressed in hot so the plastic melts around it and a printed part gets a metal thread. This session finds the right temperature on a practice piece and teaches what a good insert looks like. The adult works the press, whose tip burns at a touch; the helper judges each finished insert.
+
+### Step 00.13 — Fit the M3 tip in the press and set the height stop
+
+(no image — see text)
+
+**What you're looking at:** The Nutopress Pro is an insert press: a 90 W soldering iron on a slide, lowered by a lever over a clamp. Its height stop fixes how far the tip travels, so every insert ends at the same depth. This build uses its M3 tip.
+
+**Parts:**
+
+- staged: `Heatset_Practice` coupon
+- staged: M3×H5 heat-set insert ×1 — from KADRICK kit
+- tool: Nutopress Pro insert press, its M3 tip
+
+**Do:**
+
+1. With the press cold, fit the M3 tip and clamp the coupon flat.
+2. Line a pocket up under the tip, using an insert as the guide.
+3. Take the insert out, lower the tip onto the top of the coupon, and set the stop there.
+
+**Check:** At the stop, the face of the tip sits level with the top of the coupon, so a seated insert ends flush.
+
+The press's throat is 54 mm (2⅛ in), so it reaches any insert within 54 mm of one edge of its part. An insert it cannot reach, in a part too tall or wide or one already assembled, goes in with the X-Tronic iron and the kit's LDO brass tip: fit the tip to the cold iron and set its tongue to one insert's height. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+
+Source: [Mintion Nutopress Pro product listing](https://www.3djake.com/mintion/nutopress-pro-heat-insert-press) (90 W, six tips M2–M8, 210 mm working height) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) (fallback tip) · [Video: Part 3 @1:16:49](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4609s)
+
+---
+
+### Step 00.14 — Find the iron temperature on the practice coupon
+
+![Voron manual p.31](assets/manual-pages/manual-p031.png){ crop="0.11 0.18 0.69 0.85" }
+
+**What you're looking at:** Manual p.31 shows inserts, the blue pills, going into real Z-drive parts. The `Heatset_Practice` coupon is seven practice pockets, and this step uses them to find the press temperature for this plastic. It is also Gate B's insert row, Step B00.7.
+
+**Parts:**
+
+- `Heatset_Practice` coupon ×1
+- M3×H5 heat-set insert ×7 — from KADRICK kit
+- tool: Nutopress Pro insert press, its M3 tip
+
+**Do:**
+
+1. Start at the bottom of the press's temperature range and go up 10 °C at a time.
+2. Stand each insert in its pocket by hand, narrow end down, then lower the tip straight down to the stop.
+
+**Check:** The plastic goes very soft but not runny, the tip never stays down longer than seating takes, and the working temperature is written on tape on the press.
+
+⚠ The tip burns at a touch. The adult works the press; the helper never does. Between inserts raise the head and leave it parked at the top, never reach under it, and keep a window open for the ASA fumes.
+
+The 10 °C steps are our own method. LDO publishes no temperature, only a target: plastic "very soft but not runny". The [technique guide](https://voron.link/m5ybt4d) linked from manual p.31 shows the method. ASA behaves differently from the PLA in most insert tutorials, so find the temperature on this ASA coupon, not on a PLA scrap, or the number will be wrong for every kit insert.
+
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+
+---
+
+### Step 00.15 — Learn what a good insert looks like
+
+(no image — see text)
+
+**What you're looking at:** A good insert sits flush with the surface, stands square to it, and has not made the plastic around it (the boss) swell. A swollen boss will not fit the part next to it.
+
+**Parts:**
+
+- reused: the `Heatset_Practice` coupon and its seven inserts
+- tool: Nutopress Pro insert press, its M3 tip
+
+**Do:**
+
+1. With the insert on its pocket, lower slowly and let the heat carry it down to the stop.
+2. Hold for 2–3 s, then raise the tip straight up.
+3. Look at each insert from two sides for squareness. One that stands above the surface gets one more pass.
+
+**Check:** All seven inserts are flush, or stand no more than 0.2 mm above the surface, they are square, and no boss has bulged more than 0.2 mm.
+
+LDO asks for flush; the 2–3 s hold and both 0.2 mm limits are our own working figures. A bulged boss is a technique fault, too hot or lowered too fast, never a slicer fault. On a real part with a free-standing boss, caliper the boss before and after; on the coupon the raised ring shows it. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · print plan §1.4
+
+Source: [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:12:19](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11539s)
+
+---
+
+### Step 00.16 — Plan the 153 inserts
+
+(no image — see text)
+
+**What you're looking at:** The manual marks every insert with the same blue *Heat Set Insert* pill and never gives a count, so the table below copies each chapter's own **Hardware** total. LDO ships **153** M3×5×4 inserts and the chapters fit **133**.
+
+**Parts:** none.
+
+**Do:**
+
+1. Read down the table to see which chapters take the most inserts.
+2. Count the inserts off each printed part as you set them.
+3. Do each pass **per batch**, as the parts come off the plate, or at the step that closes the part, like 02.04.
+
+| Insert pass belongs to | Where the count comes from | Count |
+|---|---|---|
+| Ch 02 — Z drive mains and retainers | p.31, STLs | **36** (7 × 4 retainers + 2 × 4 mains) |
+| Ch 04 — `a_drive_frame_upper`, both tension arms | p.64 | **4** |
+| Ch 05 — cable bridge | p.84, STL | **2** |
+| Ch 07 — X carriage, probe bracket | p.129, Stealthburner manual p.68, STLs | **6** (2 per carriage half + 2 in the bracket) |
+| Ch 08 — Clockwork 2.5, latch shuttle, guidler, chain anchor, printhead | Stealthburner manual pp.11–15, p.46; STLs | **17** |
+| Ch 09 — inlet panel, bed WAGO mount | p.156, inlet STL; LDO printed-parts guide | **5** (3 + 2) |
+| Ch 10 — COB light mounts, Z chain retainer brackets, TFT mount | LDO COB STLs, p.201 | **20** (16 + 2 + 2) |
+| Ch 11 — skirts, bay fans and grills, Nevermore, exhaust cover | p.212, p.213, LDO Nevermore guide, STL | **35** (11 + 16 + 6 + 2) |
+| Ch 14 — exhaust housing, Part H only | p.250 | **8** |
+| **Fitted by the chapters** | sum of the rows above | **133** |
+| **Supplied in the kit** | LDO Rev D+ 350 BOM | **153** |
+
+Ch 01, 03, 06 and 12–13 fit none. The Clicky-Clack latch insert in Ch 11 comes with the door kit, not from these 153.
+
+**Check:** The insert pass is written into your batch checklist as a gate, not a reminder.
+
+LDO does not say whether 153 includes spares. The chapters leave 20 over, 28 if you skip Ch 14 Part H, and the practice seven are KADRICK inserts, so the spares stay for re-dos.
+
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+
+---
+
+**You can now:** set a heat-set insert flush and square, and say why inserts go in before a part is assembled.
+
+Pause: ~35 min since the last pause (pre-kit) — Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next.
+
+**Next:** [Ch 02 Step 02.01](02-z-drives.md#step-0201-lay-out-and-label-the-chapters-printed-parts)
+
+## Already done before the build
+
+Finished before the first build session (Alex, 2026-12-15: the kit is complete and every tool is owned). These steps stay as reference for the reasoning behind a count, a tool or a bin; the catch-up button on the [plate board](../print/plate-board.md) ticks them. The Kit check at the top of the chapter repeats the five details later chapters depend on.
 
 ### Step 00.1 — Open the cartons without cutting into them
 
@@ -307,56 +929,9 @@ Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/n
 
 Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [Nitehawk-SB-V2 `STLs/`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/master/STLs)
 
-Pause: ~40 min since the last pause — both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust. Next on kit day: the rail soak at 00.17–00.18. Do not start unbagging rails before you have the grease and IPA on the bench.
-
 ---
 
-## Tools
-
-### Step 00.7 — Lay out what the kit already gives you
-
-![LDO brass M3 heat-set tip — dimensioned drawing](assets/remote/00-before-you-start/heatset_dim.png)
-
-**What you're looking at:** The kit's own tools: five hex wrenches, a 2.5 mm slot driver, a 2 mm drill bit, a brass brush, and the brass **heat-set insert tip** that screws into a soldering iron. The drawing dimensions its tongue: 2.4 mm across, 5.0 mm long.
-
-**Parts:**
-
-- tool: hex wrench 1.5 mm (the kit sheet calls it a hex screwdriver)
-- tool: hex wrench 2 mm
-- tool: hex wrench 2.5 mm
-- tool: hex wrench 3 mm
-- tool: hex wrench 4 mm
-- tool: slot head screwdriver 2.5 mm
-- tool: brass heat-set insert tool, M3
-- tool: drill bit 2 mm
-- tool: brass brush
-- Aluminium handle ×2
-
-**Do:**
-
-1. Put these on the bench, not back in the box.
-2. The five hex sizes span every fastener drive in the BOM; nothing needs a 5 mm hex.
-
-| Fastener | Drive |
-|---|---|
-| M3 BHCS/FHCS | 2 mm |
-| M3 SHCS | 2.5 mm |
-| M4 BHCS | 2.5 mm |
-| M5 BHCS | 3 mm |
-| M5 SHCS | 4 mm |
-| Set screw | 1.5–2 mm |
-
-**Check:** Four L-wrenches and the 1.5 mm hex screwdriver, one slot driver, one brass tip with its two knurled tongue-adjuster nuts, and one drill bit.
-
-**Helper:** Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit.
-
-Tip: no 5 mm hex driver is needed. The M5 BHCS the frame uses is a 3 mm drive.
-
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
-
-Pause: ~10 min since the last pause — kit day: the kit tools are laid out on the bench and the handles are bagged for Ch 11. Steps 00.8–00.11 were done before the kit shipped; the next kit-day step is 00.12, still inside the IPA dry.
-
----
+Pause: ~40 min since the last pause — both cartons inventoried and repacked, every fastener bag closed, the deck thickness written on its film and the ten LDO-supplied parts in their own bin. Nothing is open to dust.
 
 ### Step 00.8 — Settle the tool list: owned vs. buy
 
@@ -440,8 +1015,6 @@ Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_gu
 
 ---
 
-## Workspace
-
 ### Step 00.10 — Verify the flat reference
 
 (no image — see text)
@@ -524,342 +1097,11 @@ Source: [Voron manual p.15](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [print plan](../voron-print-plan.md) · [survey](../voron-build-instructions-survey.md)
 
-Pause: ~25 min since the last pause (pre-kit) — the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled. Steps 00.7 and 00.12 wait for the kit.
-
 ---
 
 <a id="step-0012-leave-the-fasteners-in-their-bags"></a>
 
-### Step 00.12 — Empty the fastener bags into the hardware trays
-
-(no image — see text)
-
-**What you're looking at:** The *Fasteners, Tools & Misc* box and the three printed hardware trays. Each compartment's label gives size, head and kit count. Mixing sizes is easy and un-mixing them is not: M3×8, M3×12 and M3×16 differ only by a few millimetres of shank.
-
-**Parts:**
-
-- staged: *Fasteners, Tools & Misc* box
-- tool: printed hardware trays A, B and C
-
-**Do:**
-
-1. Read each bag against a compartment label: thread, length and head must all match.
-2. Tip the whole bag in, corners included.
-3. Flatten the empty bag and keep it in the kit box as a spare.
-
-**Check:** Every compartment holds one size, matching its label. Every bag is empty, flat and in the kit box.
-
-**Helper:** Reads each bag's label aloud and points to the compartment with the same label.
-
-Tip: between sessions, stack the trays; each closes the one below. Motion bags stay sealed in their box: bearings, pulleys, idlers and shafts have no compartment.
-
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [print plan § Bench prints](print/README.md#bench-prints-outside-the-plates) · [Video: Part 1 @2:05:08](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7508s)
-
-Pause: ~25 min since the last pause — kit day: the fastener bags are emptied into trays A–C and the trays are stacked. Steps 00.13–00.16 ran before the kit, at Gate B, so the next kit-day work is the grease at Step 00.19 once the rails are dry, or the soak at 00.17 if it has not started.
-
----
-
-## Heat-set inserts
-
-### Step 00.13 — Fit the M3 tip in the press and set the height stop
-
-(no image — see text)
-
-**What you're looking at:** The Nutopress Pro insert press: a 90 W iron on a linear rail, lowered by lever over a height-adjustable clamp. Its height stop fixes how far the tip travels, so every insert ends at one depth. This build uses its M3 tip.
-
-**Parts:**
-
-- staged: `Heatset_Practice` coupon
-- staged: M3×H5 heat-set insert ×1 — from KADRICK kit
-- tool: Nutopress Pro insert press, its M3 tip
-
-**Do:**
-
-1. Press cold: fit the M3 tip, clamp the coupon flat.
-2. Line a pocket up under the tip, using an insert as the guide.
-3. Remove the insert, lower the tip onto the coupon top, set the stop there.
-
-**Check:** At the stop the tip face sits level with the coupon top, so a seated insert ends flush.
-
-⚠ Fallback only: an insert the press cannot reach, in a part too tall or wide for its throat or one already assembled, goes in with the X-Tronic and the kit's LDO brass tip. On kit day fit the tip to the cold iron and set its tongue to one insert's height. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
-
-Tip: the throat is 54 mm (2⅛ in), so an insert reaches the tip if it sits within 54 mm of one edge of its part.
-
-Source: [Mintion Nutopress Pro product listing](https://www.3djake.com/mintion/nutopress-pro-heat-insert-press) (90 W, six tips M2–M8, 210 mm working height) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) (fallback tip) · [Video: Part 3 @1:16:49](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4609s)
-
----
-
-### Step 00.14 — Find the iron temperature on the practice coupon
-
-![Voron manual p.31](assets/manual-pages/manual-p031.png){ crop="0.11 0.18 0.69 0.85" }
-
-**What you're looking at:** Manual p.31 shows the general insert operation: the blue pills are inserts going into real Z-drive bosses. The `Heatset_Practice` coupon is seven insert pockets. This step is Gate B's insert row, Step B00.7, run before the kit.
-
-**Parts:**
-
-- `Heatset_Practice` coupon ×1
-- M3×H5 heat-set insert ×7 — from KADRICK kit
-- tool: Nutopress Pro insert press, its M3 tip
-
-**Do:**
-
-1. Start at the bottom of the press's temperature range and step up 10 °C at a time.
-2. Sit each insert narrow end down by hand, then lower the tip straight down to the stop.
-
-The 10 °C steps are our own method; LDO's target is plastic "very soft but not runny".
-
-**Check:** Plastic very soft but not runny, the tip never lingering longer than seating takes, and the working temperature on tape on the press.
-
-⚠ **Rev D+ / LDO:** LDO publishes no temperature, and the [technique guide](https://voron.link/m5ybt4d) on manual p.31 shows the method. ASA behaves differently from the PLA in most insert tutorials: calibrate on this ASA coupon, not on a PLA scrap, or the number you find will be wrong for every kit insert. The adult works the press; the helper never does.
-
-⚠ The tip burns at a touch. Between inserts raise the head and leave it parked at the top, never reach under it, and keep a window open for the ASA fumes.
-
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
-
----
-
-### Step 00.15 — Learn what a good insert looks like
-
-(no image — see text)
-
-**What you're looking at:** The seven inserts you just set, one per pocket of the practice coupon. A good one is flush with the surface, square to it, and has not made the plastic boss around it swell. A swollen boss will not fit its neighbour.
-
-**Parts:**
-
-- reused: the `Heatset_Practice` coupon and its seven inserts
-- tool: Nutopress Pro insert press, its M3 tip
-
-**Do:**
-
-1. Insert on the pocket: lower slowly, letting the heat carry it to the stop.
-2. Hold 2–3 s, then raise straight up.
-3. Check squareness from two sides; a proud insert gets one more pass.
-
-LDO asks for flush; the 2–3 s hold and both 0.2 mm limits are our own working figures.
-
-**Check:** Seven inserts flush to ≤ 0.2 mm proud, square, with no boss bulged more than 0.2 mm.
-
-⚠ A bulged boss is a technique fault, too hot or lowered too fast, never a slicer fault. On a real part with a free-standing boss, caliper the boss OD before and after; on the coupon the raised ring is the tell. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · print plan §1.4
-
-Source: [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:12:19](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11539s)
-
----
-
-### Step 00.16 — Plan the 153 inserts
-
-(no image — see text)
-
-**What you're looking at:** No parts, the insert budget. The manual draws every insert with the same blue *Heat Set Insert* pill and no count, so the table below copies each chapter's own **Hardware** total, counted there from the pages and the STLs.
-
-**Parts:** none.
-
-**Do:**
-
-1. LDO ships **153** M3×5×4 inserts; the chapters fit **133**.
-2. Count them off each printed part.
-3. Run each pass **per batch, off the plate**, or by the step that closes the part, like 02.04.
-
-| Insert pass belongs to | Where the count comes from | Count |
-|---|---|---|
-| Ch 02 — Z drive mains and retainers | p.31, STLs | **36** (7 × 4 retainers + 2 × 4 mains) |
-| Ch 04 — `a_drive_frame_upper`, both tension arms | p.64 | **4** |
-| Ch 05 — cable bridge | p.84, STL | **2** |
-| Ch 07 — X carriage, probe bracket | p.129, Stealthburner manual p.68, STLs | **6** (2 per carriage half + 2 in the bracket) |
-| Ch 08 — Clockwork 2.5, latch shuttle, guidler, chain anchor, printhead | Stealthburner manual pp.11–15, p.46; STLs | **17** |
-| Ch 09 — inlet panel, bed WAGO mount | p.156, inlet STL; LDO printed-parts guide | **5** (3 + 2) |
-| Ch 10 — COB light mounts, Z chain retainer brackets, TFT mount | LDO COB STLs, p.201 | **20** (16 + 2 + 2) |
-| Ch 11 — skirts, bay fans and grills, Nevermore, exhaust cover | p.212, p.213, LDO Nevermore guide, STL | **35** (11 + 16 + 6 + 2) |
-| Ch 14 — exhaust housing, Part H only | p.250 | **8** |
-| **Fitted by the chapters** | sum of the rows above | **133** |
-| **Supplied in the kit** | LDO Rev D+ 350 BOM | **153** |
-
-Ch 01, 03, 06 and 12–13 fit none. The Clicky-Clack latch insert in Ch 11 comes with the door kit, not from these 153.
-
-**Check:** The insert pass is written into your batch checklist as a gate, not a reminder.
-
-⚠ **Rev D+ / LDO:** LDO does not say whether 153 includes spares; the chapters leave 20 over, 28 if you skip Ch 14 Part H. The practice seven are KADRICK inserts, so the spares stay for re-dos.
-
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
-
-Pause: ~35 min since the last pause (pre-kit) — Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build.
-
----
-
-## Rail preparation
-
-### Step 00.17 — Unbag the rails and immobilise every carriage
-
-![Voron manual p.26](assets/manual-pages/manual-p026.png){ crop="0.20 0.25 0.80 0.82" }
-
-**What you're looking at:** Manual p.26: the linear rails and their carriages. A **linear rail** is a hardened steel bar with ball-bearing grooves down each side; the **carriage** is the block that rides on it. Its balls fall out if it runs off the end.
-
-**Parts:**
-
-- 1× `LDO-SLR12H-400Z1` stainless MGN12H (X axis)
-- 6× `LDO-SLR9H-400Z0` stainless MGN9H (2× Y, 4× Z)
-
-**Do:**
-
-1. Work one rail at a time, over the bench.
-2. Slide it out to reach the carriage and tape it to the rail.
-3. Band tape **15 mm from each end**, remove the carriage tape, re-bag the rail.
-
-p.26 asks for the carriage taped, or the rail's plastic stoppers refitted; the 15 mm tape bands are our own working figure.
-
-**Check:** Seven rails, each back in its own bag with two end stops on and none dropped. Bags laid flat, not stacked on each other.
-
-**Helper:** Holds the rail flat on the bench while you tape the carriage and the end stops.
-
-⚠ The carriage is designed to slide freely, which includes sliding off the end and spilling its ball bearings. Never work over the floor, never let a rail hang vertically with an untaped, unstopped carriage, and never let one fall: a dent or nick anywhere on the raceway makes that rail misbehave for the life of the machine.
-
-Tip: a small zip tie round the rail does the same job and shrugs off the IPA; plastic end stoppers work if your rails shipped with them.
-
-Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=26) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:54:03](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6843s)
-
----
-
-### Step 00.18 — Degrease: IPA soak, then dry completely
-
-![LDO — rails soaking in IPA](assets/remote/00-before-you-start/soaking_rails3.jpg)
-
-**What you're looking at:** A rail in its own shipping bag with one corner cut off and IPA poured in: LDO's method makes the bag the soak tray. The rails ship coated in a shipping oil, not a lubricant; the soak dissolves it out of the ball tracks.
-
-**Parts:**
-
-- staged: the seven rails, one at a time, end stops on
-- consumable: IPA ≥ 90%
-- consumable: nitrile gloves
-- tool: clean towel
-
-**Do:**
-
-1. Cut a corner off the rail's bag and pour in **IPA ≥ 90%** to cover it.
-2. Work the carriage between the end stops for about **10 minutes**.
-3. Drain, dry the rail on a towel, and repeat.
-
-**Check:** No oil film on the raceway, no visible wet IPA, both end-stop bands still tight, and the carriage running dry and slightly notchy. [src](https://docs.ldomotors.com/guides/rail_grease_guide)
-
-⚠ Gloves on and window open for the soak, with no iron, heater or flame running in the room. IPA softens masking-tape adhesive, so re-wrap any end-stop band that has slipped before the grease goes in.
-
-Tip: the linked Nero 3D video is the reference demonstration of this whole procedure — manual p.24 QR, [voron.link/agu0nes](https://voron.link/agu0nes).
-
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [Nero 3D rail prep video](https://voron.link/agu0nes) · [Video: Part 1 @2:20:52](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8452s)
-
-Pause: ~30 min since the last pause — all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp.
-
----
-
-### Step 00.19 — Flip and pack
-
-![LDO — grease loaded into a syringe](assets/remote/00-before-you-start/grease_prep.jpg)
-![LDO — packing the carriage through a rail mounting hole](assets/remote/00-before-you-start/grease_pack.jpg)
-
-**What you're looking at:** Grease prepared in a syringe, and grease forced into a carriage through one of the rail's mounting holes. This is LDO's **flip-and-pack** method: upside down, the mounting hole lines up with the ball tracks, so grease reaches the bearings without taking the carriage apart.
-
-**Parts:**
-
-- staged: one dried rail
-- consumable: Super Lube 21030
-- tool: 10 ml syringe with a blunt tip, or the tube nozzle
-
-**Do:**
-
-1. Flip the rail so the carriage faces **downwards**.
-2. Slide the carriage over one of the rail's mounting holes and force grease through it.
-3. Keep going until grease **oozes out of the carriage**: LDO's sign it is full.
-
-**Check:** Grease visible where it oozed out of the carriage. The carriage now runs smooth and silent along the rail with no notchiness.
-
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide)
-
----
-
-### Step 00.20 — Clean the rail surface back to bare steel
-
-(no image — see text)
-
-**What you're looking at:** The greased rail and a cloth. Grease belongs inside the carriage; the polished outer faces of the rail are a running surface, and any film left there collects dust and hair and feeds it into the bearings.
-
-**Parts:**
-
-- staged: one greased rail
-- consumable: lint-free cloth
-- `MGN12_rail_guide_x2` ×2
-- `MGN9_rail_guide_x2` ×2
-- staged: C extrusion ×1, for the guide test
-
-**Do:**
-
-1. Stroke the carriage stop to stop to spread grease inside.
-2. Wipe every trace of grease off the rail's **outside**.
-3. Clip each guide over its rail on a C extrusion with **light finger pressure**, then wipe the C.
-
-**Check:** The rail is visibly clean and dry, the carriage slides smoothly and silently, and both guide sizes locate with light finger pressure, logged.
-
-**Helper:** Clips each rail guide over the rail and says whether it seats with light finger pressure.
-
-⚠ A guide that will not seat now, with Gate A and Gate B both passed, is more likely a burr on the extrusion or a string in the guide than the profile. Clean it and retry before you blame the slicer.
-
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:58:46](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7126s)
-
----
-
-### Step 00.21 — Label and bag the seven rails by destination
-
-(no image — see text)
-
-**What you're looking at:** Seven finished rails, tape and a marker. One is the MGN12H that carries the toolhead on X; the six MGN9H split into two gantry Y rails and four vertical Z rails. Labelling them now stops a mix-up in Ch 02 and Ch 05.
-
-**Parts:**
-
-- staged: the seven greased rails
-- consumable: masking tape
-- tool: marker
-- consumable: storage bin ×1
-
-**Do:**
-
-1. Label the tape **X** for the MGN12H, **Y1/Y2** and **Z0/Z1/Z2/Z3** for the six MGN9H.
-2. Leave both end stops on until Ch 02 and Ch 05.
-3. Tape each carriage, bag each rail, and store them in one bin.
-
-**Check:** Seven labelled, bagged rails; end stops and carriage tape intact on all seven; bin stored flat and away from foot traffic.
-
-**Helper:** Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag.
-
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 1 @1:54:30](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6870s)
-
----
-
-### Step 00.22 — Understand the rail jigs before you need them
-
-![Voron manual p.25](assets/manual-pages/manual-p025.png){ crop="0.70 0.16 0.93 0.90" }
-
-**What you're looking at:** Manual p.25 draws the rail guides in green, its jig colour. A **rail guide** clips over the 2020 extrusion and the rail and holds the rail centred while you start the screws; the `pulley_jig` sets how far a pulley sits along a motor shaft.
-
-**Parts:**
-
-- `MGN9_rail_guide_x2` ×2
-- `MGN12_rail_guide_x2` ×2
-- `pulley_jig` ×1
-
-**Do:**
-
-1. Keep both rail-guide sizes with the jigs; the rails stay bagged now.
-2. Keep the `pulley_jig` in 00-jigs. It sets the A and B motor pulley heights in Ch 04.
-
-**Check:** Both guide sizes fitted, the MGN12 on the bare rail at Gate B and both on the extrusion at Step 00.20.
-
-
-⚠ **Rev D+ / LDO:** LDO's note on manual p.88, the Ch 05 Y rails: skip the end holes and start at the **second hole from each end**. Two manual rules join it: tighten **centre outward** so the rail pulls flush (p.24), and leave **~3 mm** between a Z rail's lower end and the bottom frame rail (p.25). [src](https://docs.ldomotors.com/voron/voron2/build-faq)
-
-Source: [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=25) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [Voron-2 `STLs/Tools`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Tools)
-
-Pause: ~40 min since the last pause — all seven rails greased, wiped back to bare steel, labelled X / Y1 / Y2 / Z0–Z3 and bagged, and both jig sizes test-fitted. Rail prep is per-rail work, so if you have to stop earlier, stop after a rail is packed, wiped and bagged — never with a carriage half-packed.
-
----
-
-## How to read the manual pages
+Pause: ~25 min since the last pause (pre-kit) — the tool and consumable decisions are made, the flat reference is verified and masked off, and the bins are labelled.
 
 ### Step 00.23 — Print guidelines (p.4)
 
@@ -902,171 +1144,6 @@ Source: [Voron manual p.4](https://github.com/VoronDesign/Voron-2/blob/de7e89d/M
 **Check:** You can read `[a]_z_belt_clip_lower_x4.stl` as "accent colour, four required".
 
 Source: [Voron manual p.5](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=5) · [Voron manual p.6](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=6) · [print plan](../voron-print-plan.md)
-
----
-
-### Step 00.25 — Fastener names, part 1 (p.7)
-
-![Voron manual p.7](assets/manual-pages/manual-p007.png){ crop="0.10 0.18 0.88 0.86" }
-
-**What you're looking at:** Manual p.7, the first half of the fastener vocabulary, each drawn beside its name. **BHCS** is a domed button head, **SHCS** a plain cylinder, **FHCS** a countersunk cone. Every *Parts:* line in this manual uses these names exactly.
-
-**Parts:** none.
-
-**Do:** Match each name to its drawing on the page; these names are the contract for every *Parts* line in this manual. On kit day, name each bag's head as it goes into the trays.
-
-| Name | What it is |
-|---|---|
-| **BHCS** | domed head, mostly M5 |
-| **SHCS** | cylindrical head, the most common fastener in the machine |
-| **FHCS** | countersunk cone head, flat top |
-| **Self-tapping** | screwed straight into plastic |
-| **Hex nut** | M3 and M5 |
-| **Heat-set insert** | brass, melted in |
-| **T-nut, roll-in** | drops into an extrusion slot after assembly, used everywhere |
-| **Hammerhead nut** | used **exclusively for panel mounting**; everything else takes a T-nut |
-
-**Check:** On the page, you can tell a BHCS by its dome and an SHCS by its straight cylinder without reading a label.
-
-**Helper:** Points to each drawing on the page as you read its name aloud.
-
-Source: [Voron manual p.7](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=7)
-
----
-
-### Step 00.26 — Fastener names, part 2, and the spacer substitution (p.8)
-
-![Voron manual p.8](assets/manual-pages/manual-p008.png){ crop="0.13 0.18 0.90 0.88" }
-
-**What you're looking at:** Manual p.8, the second half: bearings, spacers, pulleys and set screws. **F695** and **625-2RS** are both 5 mm-bore ball bearings with different jobs: F695 is flanged and lives in the A/B drives, 625-2RS is plain and lives in the Z drives.
-
-**Parts:** none.
-
-**Do:** Learn these, and note that the manual calls out a *shim* at every M5 location.
-
-| Part | Spec |
-|---|---|
-| **F695** flanged bearing | 5×13×4 mm — A/B drives, front idlers, XY joints; 20 in the kit |
-| **625-2RS** bearing | 5×16×5 mm — Z drives only; 12 in the kit |
-| **shim** | DIN 988 |
-| **washer** | DIN 125, M3 only |
-| **pulley**, **idler** | GT2 |
-| **set screw** | grub screw |
-| **thumb nut** | bed spacer |
-
-**Check:** You can tell the flanged 13 mm F695 from the plain 16 mm 625-2RS on sight; both are **5 mm bore**.
-
-⚠ **Rev D+ / LDO:** wherever this manual or the official one says **M5 shim**, your kit gives you a **brass M5 1 mm precision spacer** instead — 46 of them, and they replace the shim everywhere unless a step says otherwise. p.104 is the exception: use the black M5 washer there, which is cosmetic. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
-
-Tip: the 16T and 20T GT2 pulleys look nearly identical: 16T goes on the Z motors, 20T everywhere else. Bag them separately during Ch 02 prep.
-
-Source: [Voron manual p.8](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=8) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq)
-
----
-
-### Step 00.27 — Drivers (p.9)
-
-![Voron manual p.9](assets/manual-pages/manual-p009.png){ crop="0.09 0.22 0.72 0.82" }
-
-**What you're looking at:** Manual p.9, the drivers. A **ball-end** driver has a spherical tip that turns a screw at an angle, the only way to reach several screws in this printer. A plain hex tip grips more of the socket, for when you need force.
-
-**Parts:**
-
-- tool: ball-end hex driver 2 mm
-- tool: ball-end hex driver 2.5 mm
-- tool: ball-end hex driver 3 mm
-- tool: straight 2.5 mm hex tip
-
-**Do:**
-
-1. Put **ball-end** drivers in 2.0, 2.5 and 3.0 mm on the bench.
-2. The **2.5 mm** driver does the most work in the build.
-3. Keep the kit's L-wrenches as backup where a handle will not fit.
-
-**Check:** Ball-end 2, 2.5 and 3 mm drivers on the bench, plus a straight 2.5 mm tip: the kit wrench's short arm (verify on bench).
-
-Source: [Voron manual p.9](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=9)
-
----
-
-### Step 00.28 — Blind joints (p.10)
-
-![Voron manual p.10](assets/manual-pages/manual-p010.png){ crop="0.12 0.20 0.90 0.73" }
-
-**What you're looking at:** Manual p.10, the **blind joint**, the joint the frame is built from. A button-head screw threads into the tapped bore in the end of one extrusion, its head captured inside the slot of the mating extrusion, tightened through a small access hole in the side.
-
-**Parts:** none.
-
-**Do:**
-
-1. Watch the [blind-joint video](https://voron.link/onjwmcd) once before Ch 01.
-2. The screw goes in *before* the two extrusions are brought together; you tighten it through the access hole afterwards.
-
-**Check:** You can point at the access hole on the p.10 drawing and describe which way the BHCS goes in.
-
-Source: [Voron manual p.10](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=10) · [blind-joint video](https://voron.link/onjwmcd) · [Video: Part 1 @0:54:58](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3298s)
-
----
-
-### Step 00.29 — How to read an exploded view, and the page-number contract (p.11)
-
-![Voron manual p.25](assets/manual-pages/manual-p025.png){ crop="0.06 0.17 0.92 0.90" }
-
-**What you're looking at:** Manual p.25, where every drawing convention shows at once. p.11 itself is a divider page. Blue is what you add, grey what you already built, green a printed jig; the cube says which way round the machine is drawn.
-
-**Parts:** none.
-
-**Do:** Learn the manual's visual conventions, all visible on p.25.
-
-| In the drawing | Meaning |
-|---|---|
-| **blue** part | what you are adding at this page |
-| **grey/white** | structure you have already built |
-| **blue rounded pill** | names a part or fastener, with a leader line to it |
-| wireframe cube, top-left, labelled *Top / Back / Front* | which way round the machine you are looking |
-| **green** | a printed jig or tool, not a machine part |
-| plain dimension arrow with a bare number | a millimetre gap you must leave |
-| red heading | section title or warning |
-
-Then note the contract that makes this manual possible: the official PDF has not changed since **2023-07-18**, and LDO's Build Notes are a page-indexed diff pinned to that exact commit. Every `p.XX` reference in these chapters points at a page number that will not move. Pages like p.11 are dividers with no assembly content — they still get a page number, so do not assume a missing step when a page looks empty.
-
-**Check:** Open any page in Ch 02 and identify, without reading the text, which part is new and which way the machine is facing.
-
-Source: [Voron manual p.11](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=11) · [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=25)
-
-Pause: ~25 min since the last pause (pre-kit) — you have read the manual's front matter (p.4–11) and can read a filename, a fastener name and an exploded view. Nothing physical is in progress.
-
----
-
-## Measurement log and lifelines
-
-### Step 00.30 — Start the measurement log
-
-(no image — see text)
-
-**What you're looking at:** A notebook. A handful of numbers in this build cannot be re-derived later: the deck panel thickness, the frame diagonals, the belt frequency, the probe accuracy sigma. Each one gates a decision several chapters downstream.
-
-**Parts:**
-
-- tool: notebook, or a shared note on the iPad
-
-**Do:**
-
-1. Start a log with one line per measurement: what you measured, the number, the date, and the step it came from. Your daughter owns it.
-2. Four matter most, plus the date of the gating question.
-
-| Measurement | Where it comes from |
-|---|---|
-| deck panel thickness | Step 00.4, on kit day; B01 printed both clip sets, so it only picks one |
-| frame diagonals | Ch 01 |
-| belt frequency | Ch 07, and again in Ch 14 |
-| `PROBE_ACCURACY` sigma | Ch 13 |
-
-**Check:** The log exists the week B00 prints, holding the flat-reference gap; the deck thickness and inventory result join on kit day.
-
-**Helper:** Rules the log columns and writes in each number you call out.
-
-Source: [survey](../voron-build-instructions-survey.md)
 
 ---
 
@@ -1117,9 +1194,9 @@ Source: [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-
 
 Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [survey](../voron-build-instructions-survey.md)
 
-Pause: ~20 min since the last pause (pre-kit) — measurement log started, all three Discord channels joined and the gating question posted. Ch 01 needs only the inventory and the flat reference; finish Checkpoint 00, rail lines included, before Ch 02.
-
 ---
+
+Pause: ~20 min since the last pause (pre-kit) — the print rules and file names are read, all three Discord channels joined and the gating question posted. Nothing physical is in progress.
 
 ## Checkpoint 00
 

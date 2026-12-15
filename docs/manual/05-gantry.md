@@ -122,6 +122,10 @@ The West3D/Fabreeko titanium set ships **22× M3×8 FHCS and 10× M3×6 FHCS**, 
 
 ---
 
+## Lesson 1 — Know every part by name
+
+Name every part before you pick up a tool. You lay out the four Ch 04 assemblies, learn what each corner of the gantry is called, and roll T-nuts through every face to find the tight ones before they matter. A T-nut that will not roll is a reason to try another face, never to push harder.
+
 ### Step 05.1 — Clear the bench and confirm the sub-assemblies
 
 ![Voron manual p.82](assets/manual-pages/manual-p082.png)
@@ -222,9 +226,15 @@ The CAD shows the 250-size extrusions (E 240, C 350, D 330 mm); yours are the 35
 
 Source: [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [Voron manual p.85](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=85) · [Video: Part 4 @0:36:43](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2203s) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** point to each part of the gantry by name, and test a T-nut in a slot without forcing it.
+
 Pause: ~25 min since the last pause — bench cleared, sub-assemblies laid out left and right, T-nuts test-rolled and counted into trays. Nothing is assembled yet. Cover the trays so nothing gets swept off.
 
 ---
+
+## Lesson 2 — Partners, not copies
+
+The two drives are partners, not copies. Each motor's pulley sits at a different height, so the A and B belts run on two levels, called belt planes, and cross without touching. You also learn what a screw that spins without pulling is telling you.
 
 ### Step 05.5 — Load the E extrusion (rear beam)
 
@@ -333,9 +343,15 @@ The lower drawing is seen from behind, so A is on the left: A's pulley sits high
 
 Source: [Voron manual p.87](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=87)
 
+**You can now:** explain why the A and B pulleys sit one belt plane apart, and tell from a spinning screw that its T-nut has not locked.
+
 Pause: ~30 min since the last pause — E extrusion screwed to both drive units, all eight M5×10 snug, none torqued. Lay the assembly flat, motors down. Do not start a Y rail: a rail must be centred and screwed down in one sitting.
 
 ---
+
+## Lesson 3 — Fixing a rail flat and centred
+
+A linear rail has to be fitted so its carriage runs smoothly. You centre the rail with the printed guides, then tighten from the middle outwards, so any bow is pushed to the free ends instead of being trapped in the middle. A rail screwed down bowed has a tight spot the carriage hits on every pass.
 
 ### Step 05.10 — Load M3 T-nuts for the first Y rail
 
@@ -408,9 +424,15 @@ Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=88) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) (centre outward)
 
+**You can now:** centre a rail on an extrusion, check that it overhangs equally at both ends, and tighten it from the centre outwards.
+
 Pause: ~30 min since the last pause — first Y rail centred, all its M3×8 screwed down, carriage still on. Tape or stop the carriage before you walk away.
 
 ---
+
+## Lesson 4 — Load it before you close it
+
+This session is about thinking ahead. Some T-nuts go in now only because Ch 06 needs them, and once the idler and drive blocks cap the extrusion ends, no more can go in. You also trap both carriages, because a carriage that runs off its rail loses its balls.
 
 ### Step 05.13 — Second Y axis, then load the end M5 T-nuts
 
@@ -486,9 +508,15 @@ The CAD Y rails are 300 mm MGN9; yours are 400 mm (Step 05.10). The stoppers go 
 
 Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=88) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** count what each slot must hold before its end is closed, and keep a carriage from running off its rail.
+
 Pause: ~30 min since the last pause — both Y rails down and tightened, end M5 and M3 T-nuts loaded, both carriages trapped. Do not start a backer now: begin one only when you can finish it.
 
 ---
+
+## Lesson 5 — Why two metals bend a beam
+
+A beam made of two metals bends when it warms. The two metals expand at different rates, so a steel rail on one face bows its aluminium extrusion as the chamber heats, and a titanium strip on the opposite face cancels most of that bow. Which face the strip goes on is the whole point.
 
 ### Step 05.16 — Unpack and identify the titanium backers
 
@@ -574,9 +602,15 @@ The CAD C extrusion is 350 mm with a 300 mm rail (the 250 machine); yours is the
 
 Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** explain why a backer goes on the face opposite the rail, and drive a countersunk screw without chewing its head.
+
 Pause: ~35 min since the last pause — both titanium Y backers screwed down flat on the face opposite the rail. Before you stop, check that no screw head has been chewed by a slipping driver.
 
 ---
+
+## Lesson 6 — Snug now, square later
+
+Two judgements here are made by eye and hand: whether a part is the right hand, and how tight is tight enough for now. A front idler of the wrong hand will not sit flush, so flush is your proof. The four corners are left snug, not torqued, because the gantry is squared later, in the frame.
 
 ### Step 05.19 — Fit the front idler to the first Y axis
 
@@ -709,9 +743,15 @@ Source: [Voron manual p.95](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.95](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=95)
 
+**You can now:** use a flush joint to prove a handed part is the right one, and check that two beams are parallel by measuring between them at both ends.
+
 Pause: ~40 min since the last pause — front idlers fitted and both Y axes screwed to the drives, gantry frame checked and deliberately left slightly loose. Do not tighten anything further, and do not start an XY joint: each joint is a bearing stack you must finish in one go.
 
 ---
+
+## Lesson 7 — Building a bearing stack
+
+A stack of small parts on one screw becomes a belt corner. Two flanged bearings sit between two brass spacers, flanges out, and one part missing or turned the wrong way makes the belt rub. You also learn the difference between a screw into a steel nut, which you tighten firm, and a screw into plastic, which you stop the moment its head seats.
 
 ### Step 05.25 — Seat the M5 nuts in both XY joints
 
@@ -829,9 +869,15 @@ Source: [Voron manual p.98](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.98](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=98) · [Video: Part 3 @1:25:58](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5158s) (differs: pre-release kit had no titanium rail backers)
 
+**You can now:** read a bearing stack from the side and say whether it is in the right order, and tell when a screw should be firm and when it should only seat.
+
 Pause: ~25 min since the last pause — right XY joint fully built and screwed together, its 20T idler fitted and spinning. Leave the left joint's parts bagged; do not part-build it.
 
 ---
+
+## Lesson 8 — One feature apart
+
+A left part and a right one can differ by a single feature. The left XY joint is built exactly like the right, and only the wire channel tells their parts apart. When you finish, the two joints hold the same contents and sit as mirror images.
 
 ### Step 05.30 — Build the left XY joint
 
@@ -881,9 +927,15 @@ Source: [Voron manual p.99](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Source: [Voron manual p.100](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=100) · [Video: Part 3 @1:31:05](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5465s) (differs: pre-release kit had no titanium rail backers)
 
+**You can now:** sort handed parts by the one feature that differs, and check that a pair is mirrored, not two of the same hand.
+
 Pause: ~20 min since the last pause — both XY joints built, screwed together and fitted with their idlers, sitting loose on the bench. Do not slide them onto the X extrusion yet.
 
 ---
+
+## Lesson 9 — When a rule stops applying
+
+Every rule ends somewhere, and the skill is noticing where. The X rail goes on with the same centre-out method as the Y rails, but here both end holes take screws, and the X backer takes shorter screws than the Y backers. A rule learned on one part gets checked again before you use it on the next.
 
 ### Step 05.32 — Load M3 T-nuts for the X rail
 
@@ -984,9 +1036,15 @@ Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whoppin
 
 Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · both bridge STLs (foot) · CAD: Voron 2.4r2 STEP @ de7e89d
 
+**You can now:** reuse a method on a new part and spot the details that change, such as which rail holes take screws.
+
 Pause: ~35 min since the last pause — MGN12 rail centred and screwed down on the X extrusion, titanium X backer on the rear face, cable-chain clearance checked. Carriage taped so it cannot run off.
 
 ---
+
+## Lesson 10 — Lining up belt corners
+
+A belt must run level from one corner to the next. The two XY joints go onto the X beam, clamped from above and below so they cannot rock, yet left lightly tightened for squaring later. Then you sight along the beam, because a corner a millimetre out feeds the belt into the pulley at an angle and chews its edge.
 
 ### Step 05.36 — Load the D extrusion's M5 T-nuts
 
@@ -1103,9 +1161,15 @@ Source: [Voron manual p.104](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.105](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=105)
 
+**You can now:** sight along a beam to check that each belt's two corners sit at the same height.
+
 Pause: ~35 min since the last pause — both XY joints screwed to the X extrusion top and bottom, cable bridge on, assembly checked against p.105. Still motors down, the way it runs. The flip is the next step: do not try it alone.
 
 ---
+
+## Lesson 11 — Testing a mechanism by feel
+
+Your hands can judge a mechanism. With your helper you turn the gantry upside down and land the X axis on the Y carriages, then push it slowly from end to end. Even, light resistance means the rails are right; a tight spot means a rail is off centre, and resistance that grows towards one end is racking, which Ch 06 deals with.
 
 ### Step 05.41 — Turn the gantry upside down
 
@@ -1224,9 +1288,15 @@ Source: [Voron manual p.163](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.106](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=106)
 
+**You can now:** push an axis slowly from end to end and tell a tight spot from racking.
+
 Pause: ~40 min since the last pause — gantry upside down (motors up), X axis in and screwed to both Y carriages, endstop pod on the right joint, running end to end without binding. It stays upside down into Ch 06. The belts are still bagged and the XY joint screws only lightly tightened: leave both alone.
 
 ---
+
+## Lesson 12 — Knowing where to stop
+
+This session is about stopping on purpose. The gantry is complete as a mechanism but deliberately unfinished as a machine: belts and squaring wait for Ch 06 and Ch 07, because the squaring procedure begins by releasing belt tension. You bag what later chapters need and write down the measurements you will compare against.
 
 ### Step 05.45 — Stage the X-carriage frame halves
 
@@ -1329,6 +1399,8 @@ Source: [Voron manual p.106](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 **Helper:** Writes each gantry measurement into the log as you call it out.
 
 Source: [survey §7.5](../voron-build-instructions-survey.md) (our own log; the official manual has no measurement page here)
+
+**You can now:** explain why the belts and squaring wait, and keep a written baseline to check later work against.
 
 Pause: ~25 min since the last pause — gantry complete and still upside down (motors up), measurements written down, Ch 06 and Ch 07 parts bagged and labelled. Do not tension belts and do not square the gantry: both belong to Ch 06 and Ch 07, and both would be undone.
 

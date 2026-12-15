@@ -90,6 +90,8 @@ caption: First power on. Prove one subsystem at a time, so there is only ever on
 
 ![Voron 2.4 reference render](assets/remote/13-initial-startup/voron-v2-reference-render.png)
 
+**Lesson 1 — Prove it dead before you trust it.** This session teaches the habit that guards every power-on: the settings that do lasting damage are read again, against a table, on a machine the meter has proven dead. A switch that looks off is not proof; a meter holding 0 V for ten seconds is.
+
 **What you're looking at:** Before the first power-on the chamber must be empty: anything left in it can be crushed or set alight. The render is a stock Voron 2.4, with the gantry across the top, four Z drives in the corners, the bed on its own frame and the electronics bay under the deck.
 
 **Parts:** none.
@@ -139,6 +141,8 @@ Rev D+ / LDO: this kit has **no 5 V PSU**: the Leviathan supplies the Pi's 5 V t
 
 Source: [LDO wiring photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring guide § Preparing the power supply unit](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-power-supply-unit)
 
+**You can now:** re-check the settings that can destroy the electronics on a machine you have proven dead with a meter, not one you assume is dead.
+
 Pause: ~15 min since the last pause — bench cleared, tools and meter staged, Checkpoint #1 re-read and the PSU voltage selector confirmed for the third time. **The cord is out of the room**, the machine on its side with the bottom door swung down, proven dead. The next segment is the power-on and runs straight through to the fan and light checks: do not start it with less than 45 minutes free.
 
 ---
@@ -146,6 +150,8 @@ Pause: ~15 min since the last pause — bench cleared, tools and meter staged, C
 ### Step 13.3 — Power on again, hand on the switch
 
 ![The machine on its right side with the live bay toward you, rear end on your left and the inlet at the top of it: one adult stands beside the rear end, hand on the inlet rocker, looking into the bay without reaching in](assets/diagrams/1306-power-on-hand-on-rocker.svg)
+
+**Lesson 2 — One suspect at a time.** This session teaches how to bring a new machine to life: switch on with a hand ready to switch off, then wake each part alone, from the safest test to the most dangerous, so that when something is wrong there is only one suspect. Each test asks a part to do one thing and then stop, and the stop matters as much as the start. The live-bay part, up to the end of the bed test, is one adult's alone; the helper comes back once the cord is out of the room.
 
 **What you're looking at:** This first power-on has a live `printer.cfg` that can drive heaters and motors. Your hand rests on the rocker in the C14 inlet module beside the mains lead: the machine's only mains switch; the inlet pins stay live until unplugged.
 
@@ -401,6 +407,8 @@ The strips are `[output_pin caselight]` on `PE6`. Colours that come out wrong, r
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L384-410) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [Klipper docs § neopixel](https://www.klipper3d.org/Config_Reference.html#neopixel)
 
+**You can now:** wake a heater, a fan or a light on its own, and tell from what it does, and from when it stops, whether it is wired to the right place.
+
 Pause: ~40 min since the last pause — the machine has been powered, Klipper reports `Ready` with both MCUs, all three temperatures read room temperature, both heaters proved they climb and stop, every fan has been switched on and off, and every light has been switched on. Nothing has moved yet. Heaters off, machine idle.
 
 ---
@@ -411,6 +419,8 @@ Pause: ~40 min since the last pause — the machine has been powered, Klipper re
 
 ![Voron V2 stepper locations and configuration guide](assets/remote/13-initial-startup/voron-v2-motor-configuration-guide.png)
 ![STEPPER_BUZZ motor-direction cheat sheet](assets/diagrams/10-stepper-buzz-directions.svg)
+
+**Lesson 3 — Right socket, right way round.** Check a motor's wiring by watching the machine, not the screen: a tiny back-and-forth move shows which motor answers and which way it goes first. Four faults look almost the same from the console and each has its own cause, so you name the symptom before you reach for a fix.
 
 **What you're looking at:** `STEPPER_BUZZ` moves the named motor 1 mm forward and back ten times, proving each cable is in its socket. On a 2.4 the bed is bolted to the frame, so what rises 1 mm is that corner of the **gantry**. Voron's map and the diagram name each corner, command and port.
 
@@ -513,6 +523,8 @@ Source: [Voron startup wizard § Stepper motor check](https://docs.vorondesign.c
 
 Source: [Voron startup wizard § Motor configuration guide for the Voron V2](https://docs.vorondesign.com/build/startup/startup.html#motor-configuration-guide-for-the-voron-v2) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 9 @2:23:56](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8636s)
 
+**You can now:** say from what a motor did whether the fault is power or pins, coil wiring, the wrong port or the wrong direction, and which of those needs the machine unplugged to fix.
+
 Pause: ~20 min since the last pause — every motor buzzed, identified and turning the right way, and any swap has been fixed **at the connector, not in the config**. The machine still has not homed.
 
 ---
@@ -526,6 +538,8 @@ Pause: ~20 min since the last pause — every motor buzzed, identified and turni
 ![Simulated printer: Mainsail's Endstops panel, all three steppers and the probe OPEN](assets/screens/mainsail-machine-endstops.png)
 
 (no image of your own printer yet — simulated printer: your numbers differ)
+
+**Lesson 4 — What a switch is telling you.** Here you learn to read a limit switch: you press each one by hand and ask the machine what it sees, so the switch, its cable and its port are tested as one chain with no motor involved. These switches are wired normally closed, so a switch that reads pressed when nobody touches it has a broken circuit, not a setting to flip. The inductive probe gets the same test, with a piece of metal instead of a finger.
 
 **What you're looking at:** `QUERY_ENDSTOPS` reports each limit switch's present state without moving anything; `open` means not pressed. Stock Voron endstops are wired normally-closed to ground (the circuit is complete until the switch is pressed), so `TRIGGERED` on an untouched switch means a broken circuit, not a reversed one.
 
@@ -662,6 +676,8 @@ Stuck one way means wiring: check ground, signal and 24 V, and that `[probe] pin
 
 Source: [LDO wiring photo Probe_Insulation.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/Probe_Insulation.jpg) · [Voron startup wizard § Probe check](https://docs.vorondesign.com/build/startup/startup.html#probe-check) · [Klipper docs § QUERY_PROBE](https://www.klipper3d.org/G-Codes.html#query_probe) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L308-326)
 
+**You can now:** test any endstop or probe by hand, and explain why a normally closed switch that reads triggered untouched points to the wiring.
+
 Pause: ~20 min since the last pause — all three endstops and the inductive probe answer correctly to `QUERY_ENDSTOPS` / `QUERY_PROBE`, tested by hand with nothing homed. Do not stop halfway through the endstop set: the value of this pass is seeing all four in one sitting.
 
 ---
@@ -671,6 +687,8 @@ Pause: ~20 min since the last pause — all three endstops and the inductive pro
 ### Step 13.22 — Home X, with an abort ready
 
 ![Mainsail control panel](assets/remote/13-initial-startup/voron-startup-mainsail-controls.png)
+
+**Lesson 5 — Homing, with the stop in your hand.** How does a machine find itself? Each axis drives toward its switch until it touches, and only then does the machine know where it is. The Z homing move ends only when its switch trips, so you test the emergency stop before the first move and keep it ready for every one after. You also learn that the origin is set indirectly, by telling each axis how far its switch sits from it.
 
 **What you're looking at:** The machine's first homing move, so the stop is tested first. `M112` typed alone on the line goes round the command queue while a move runs, because Mainsail sends it as its emergency-stop call; `RESTART` waits behind the move. The screenshot is the jog and homing panel.
 
@@ -819,6 +837,8 @@ The stock `[stepper_z] position_endstop: -0.5` is a placeholder that Step 13.36 
 
 Source: [Voron startup wizard § Z endstop pin location](https://docs.vorondesign.com/build/startup/startup.html#z-endstop-pin-location) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L458-470) · [Klipper docs § SET_KINEMATIC_POSITION](https://www.klipper3d.org/G-Codes.html#set_kinematic_position)
 
+**You can now:** home the machine with a tested stop ready, and explain how the distance from each switch to the origin decides where 0,0 lands.
+
 Pause: ~30 min since the last pause — **homing works.** X, Y and Z home, the bed is located, 0,0 is defined, the `[safe_z_home]` position is written into `printer.cfg`, and a full `G28` completes without a crash. Klipper came back clean after the edits (commit them: `cd ~/printer_data/config && git add -A && git commit -m "13.26 safe_z_home"`). This is the biggest milestone in the chapter, and a good place to stop.
 
 ---
@@ -828,6 +848,8 @@ Pause: ~30 min since the last pause — **homing works.** X, Y and Z home, the b
 ### Step 13.28 — `PROBE_ACCURACY` at the bed centre, cold
 
 (no image — see text)
+
+**Lesson 6 — Scatter, drift and steady heat.** Repeatability means this: do the same thing ten times and read the spread, because random scatter and a steady drift one way have different causes. It also teaches why heat comes before levelling: a tuned control loop holds each heater steady, and the frame only stops changing size once it has warmed through.
 
 **What you're looking at:** `PROBE_ACCURACY` probes the same spot ten times and reports how far the readings scattered. It measures the machine's repeatability, not the bed: a small standard deviation (σ, the typical scatter) means the gantry comes back to the same height every time.
 
@@ -946,6 +968,8 @@ Source: [Voron startup wizard § PID tune hotend](https://docs.vorondesign.com/b
 
 Source: [Voron startup wizard § QGL with heated bed and chamber](https://docs.vorondesign.com/build/startup/startup.html#qgl-with-heated-bed-and-chamber) · [Klipper docs § SET_IDLE_TIMEOUT](https://www.klipper3d.org/G-Codes.html#set_idle_timeout) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L455-456)
 
+**You can now:** read a repeatability test for spread and for drift, and explain why the heaters are tuned and the frame soaked before anything is levelled.
+
 Pause: ~20 min since the last pause — cold `PROBE_ACCURACY` is in range, both PID tunes are saved, and the machine is holding its heat soak at bed 100 °C / hotend 150 °C. The soak is a real wait: leave it soaking, but do not leave the room with the heaters on.
 
 ---
@@ -953,6 +977,8 @@ Pause: ~20 min since the last pause — cold `PROBE_ACCURACY` is in range, both 
 ### Step 13.32 — `PROBE_ACCURACY` hot — the gate on everything downstream
 
 (no image — see text)
+
+**Lesson 7 — Gates and shrinking numbers.** This session teaches you to treat one measurement as a gate: nothing after it is trusted until it passes, because a drifting probe lets levelling report success on a gantry that is still tilted. Then you watch a loop correct itself and judge it by one number that should get smaller on every pass.
 
 **What you're looking at:** The same ten-probe repeatability test as 13.28, now hot, and the gate on everything after it. A probe still drifting makes gantry levelling report success while leaving the gantry tilted, and every later measurement inherits that error.
 
@@ -1005,6 +1031,8 @@ If it grows, Klipper aborts with `Retries aborting: Probed points range is incre
 
 Source: [Voron startup wizard § Quad gantry level](https://docs.vorondesign.com/build/startup/startup.html#quad-gantry-level) · [Voron startup wizard § Common QGL problems](https://docs.vorondesign.com/build/startup/startup.html#common-qgl-problems) · [Klipper docs § QUAD_GANTRY_LEVEL](https://www.klipper3d.org/G-Codes.html#quad_gantry_level) · [Video: Part 9 @2:49:11](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=10151s)
 
+**You can now:** hold back the next step until its gate passes, and tell a correction that is converging from one that stalls or grows.
+
 Pause: ~15 min since the last pause — hot `PROBE_ACCURACY` passed and **QGL converges**. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first.
 
 ---
@@ -1012,6 +1040,8 @@ Pause: ~15 min since the last pause — hot `PROBE_ACCURACY` passed and **QGL co
 ### Step 13.34 — Hand off to Ch 06b: square the gantry, then re-tension A/B
 
 ![Fully release A/B tension before squaring](assets/remote/13-initial-startup/voron-gantry-squaring-ab-tension-release.png)
+
+**Lesson 8 — What levelling cannot fix.** Level and square are different things: software can tilt the gantry parallel to the bed, but it cannot straighten a gantry that is pushed out of square. A racked gantry that levels is still a levelled parallelogram, so you leave this chapter to square it by hand, then come back.
 
 **What you're looking at:** Squaring the gantry needs exactly what you now have, a printer that homes and runs QGL, so you leave here for Ch 06b. Squaring undoes belt tension: Ch 07's tension was provisional, Ch 06b puts back only a working tension, and final tension belongs to Ch 14. The diagram shows the A/B tensioners fully released, where squaring begins.
 
@@ -1030,6 +1060,8 @@ Ch 06b fully releases A/B belt tension and drops the lower Z joints, then leaves
 
 Source: [Voron docs image Gantry-ABTension.png](https://raw.githubusercontent.com/VoronDesign/Voron-Documentation/36b876b/build/mechanical/images/v2_gantry_squaring/Gantry-ABTension.png) · [Voron docs — V2 gantry squaring](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html)
 
+**You can now:** explain why a gantry that levels can still be out of square, and why squaring it undoes the belt tension set before.
+
 Pause: ~10 min since the last pause — you are handed off to **Ch 06b**: A/B tension fully released, Z joints dropped, gantry squared cold to the manual's procedure and the A/B belts back at a provisional tension. Come back to 13.35 with Checkpoint 06b ticked. Do not re-run QGL until A/B tension is restored.
 
 **Next:** [Ch 06b Step 06b.1](06-z-axis-and-gantry-squaring.md#step-06b1-raise-the-stepper-idle-timeout)
@@ -1039,6 +1071,8 @@ Pause: ~10 min since the last pause — you are handed off to **Ch 06b**: A/B te
 ### Step 13.35 — Re-heat and re-QGL after squaring
 
 (no image — see text)
+
+**Lesson 9 — Measure the machine as it will print.** A measurement belongs to the state it was taken in: everything measured before squaring is out of date, and Z=0 and the mesh are taken hot and after levelling because the plate and the gantry change shape with temperature. You set the nozzle height by feel with a sheet of paper, then check it by going back to the same spot and feeling again. The nozzle and the plate are hot for most of it, so the paper is held by its far edge and fingers stay off the plate and the toolhead.
 
 **What you're looking at:** Everything measured before squaring is now out of date, so the soak, the probe check and the levelling are all repeated on the squared machine. QGL runs twice, as Voron's squaring guide runs it several times to settle the gantry.
 
@@ -1191,6 +1225,8 @@ If it is wrong, re-heat and re-QGL as at 13.35, run Step 13.36 again, then park 
 
 Source: [Voron startup wizard § Z offset adjustment](https://docs.vorondesign.com/build/startup/startup.html#z-offset-adjustment) · [Klipper docs § Manual Level](https://www.klipper3d.org/Manual_Level.html)
 
+**You can now:** set a nozzle height with a sheet of paper, check it a second time, and say why it is done hot and after levelling.
+
 Pause: ~30 min since the last pause — re-heated and re-QGL'd after squaring, Z=0 set by the paper test and a hot mesh taken, both saved in one `SAVE_CONFIG` and committed, and Z=0 checked at the bed centre. Heaters off; the machine now knows where the bed is.
 
 ---
@@ -1202,6 +1238,8 @@ The first print is the last check in this chapter, not the start of tuning. You 
 ### Step 13.40 — Set the extruder rotation distance (Ch 14 procedure)
 
 ![The top of the Clockwork 2.5 with the PTFE lifted off: tape on the bare filament 120 mm above the collet, and after G1 E100 F60 the tape at R, about 20 mm](assets/diagrams/1302-rotation-distance-tape.svg)
+
+**Lesson 10 — Every flow number rests on one measurement.** Measure what the extruder really pushes before trusting any print, because extrusion error looks like a first-layer problem. Then the first print, where you set the first layer while it prints and save it only once the print has finished, and a shutdown in the right order, so the file holding every calibration is never cut off mid-write.
 
 **What you're looking at:** `rotation_distance` is how far the filament moves per drive-gear turn; every flow number rests on it. [src](https://www.klipper3d.org/Rotation_Distance.html#using-a-gear_ratio)
 
@@ -1373,6 +1411,8 @@ The hotend fan cools the heatsink only while Klipper runs and the nozzle is abov
 
 Source: [Voron startup wizard § Finish](https://docs.vorondesign.com/build/startup/startup.html#finish) · [Voron startup wizard § Next: slicer setup](https://docs.vorondesign.com/build/startup/startup.html#next-slicer-setup)
 
+**You can now:** check an extruder against a measured length, set a first layer while it prints, and shut the machine down without putting its saved settings at risk.
+
 Pause: ~30 min since the last pause — extruder rotation distance set, the Voron cube sliced, printed and its first-layer squish dialled in, and the machine shut down properly. Ready for Checkpoint 13, then Ch 11 Part B.
 
 ---
@@ -1384,6 +1424,8 @@ This part is optional. It fits jinetix's silicone nozzle scrubber on the rear of
 ### Step 13.44 — Inspect the plate edge and the room behind it
 
 (no image — see text)
+
+**Lesson 11 — Decide from your own numbers.** Let measurements decide whether an add-on fits before anything is printed: a published design is drawn around its author's machine, and yours sets the heights that matter. You take five measurements, and a calculator turns them into a decision, which can be no.
 
 **What you're looking at:** Behind the plate, each bed extrusion needs a bare top for a 38 mm bracket that butts against the plate's rear edge. The brush sits on that edge outboard of (outside) the left extrusion, so the edge must be straight there.
 
@@ -1548,6 +1590,8 @@ NO-GO means the add-on stays off and every step below is skipped. The files comm
 
 Source: `slicer/addons/scrubber-796563/README.md` and `remix.py` · [Printables 796563 — STEP files and height notes](https://www.printables.com/model/796563)
 
+**You can now:** turn a set of measurements into a fit-or-no-fit decision, and accept a no when the numbers give one.
+
 Pause: ~35 min since the last pause — H, w, d, G and O measured and written down, the decision made, the chosen files in `measured/` or NO-GO recorded, and the Voron shut down as at Step 13.43. Nothing printed yet.
 
 ---
@@ -1555,6 +1599,8 @@ Pause: ~35 min since the last pause — H, w, d, G and O measured and written do
 ### Step 13.48 — Print the chosen parts on the Core One+
 
 (no image — see text)
+
+**Lesson 12 — Print to the decision.** This session teaches you to keep the link between a measurement and a part: the file names carry the values chosen for your machine, so you check what is on the bed against the printout before the print starts. Checking names now costs less than finding the wrong part at the caliper afterwards.
 
 **What you're looking at:** The parts print as one job on the Core One+, outside the plate run. The bracket and bucket file names carry the L and T the generator chose, so what lands on the bed matches your machine.
 
@@ -1577,6 +1623,8 @@ Pause: ~35 min since the last pause — H, w, d, G and O measured and written do
 
 Source: [`print/README.md` § Add-on prints](print/README.md#add-on-prints-outside-the-plates) · [Printables 796563 — print settings](https://www.printables.com/model/796563)
 
+**You can now:** match every part on a print bed to the measurement that chose it.
+
 Pause: ~15 min since the last pause — the add-on print is running on the Core One+, about 2.5 h. Leave the parts on the sheet until it has cooled.
 
 ---
@@ -1584,6 +1632,8 @@ Pause: ~15 min since the last pause — the add-on print is running on the Core 
 ### Step 13.49 — Inspect the prints, then fit the magnets and the wiper
 
 (no image — see text)
+
+**Lesson 13 — Inspect, then fit.** Check a printed part against its expected numbers before it goes on the machine, then fit it without disturbing what is around it. The stop bracket sits beside the nozzle probe, and a probe pin that cannot move freely makes Z zero drift.
 
 **What you're looking at:** Two caliper readings prove the parts match the decision before anything goes on the machine. The bucket hangs under the bracket on four magnets, so it lifts off for emptying.
 
@@ -1642,6 +1692,8 @@ The Parts list is the full fit; without the stop bracket, two fewer T-nuts and t
 
 Source: [Printables 796563 — BOM](https://www.printables.com/model/796563) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe)
 
+**You can now:** check a printed part with a caliper before fitting it, and fit a bracket clear of the parts that set the machine's zero.
+
 Pause: ~25 min since the last pause — the add-on is fastened on, the bucket hangs on its magnets, and Klipper does not know about it yet. Do not run any scrub command before Step 13.52.
 
 ---
@@ -1649,6 +1701,8 @@ Pause: ~25 min since the last pause — the add-on is fastened on, the bucket ha
 ### Step 13.51 — Read the brush coordinates off the machine
 
 (no image — see text)
+
+**Lesson 14 — Numbers read off the machine.** Give a macro positions measured on this machine, never presets, and prove its path cold before it ever runs hot. The macros refuse to run until your numbers are in, and the dry run passes only if nothing touches except the nozzle on silicone.
 
 **What you're looking at:** The macros work from numbers read off this machine, never presets: the X of both bristle edges, the plate-edge Y from the reach measurement, and the height of the bristle tops.
 
@@ -1839,6 +1893,8 @@ Source: [Printables 796563 — macro behaviour](https://www.printables.com/model
 ⚠ The nozzle is at 150 °C during the scrub. Keep hands off the toolhead, and empty the bucket only cold, lifting it off its magnets.
 
 Source: [Printables 796563 — macro placement](https://www.printables.com/model/796563) · [Ch 12 Step 12.36](12-software.md#step-1236-replace-print_start-with-a-skeleton-that-waits-on-the-chamber)
+
+**You can now:** measure the positions a macro needs on the machine itself, and prove a new motion path with a cold dry run before it runs in a print.
 
 Pause: ~30 min since the last pause — the scrubber runs inside `PRINT_START`, the config is committed and copied off the Pi, and the machine is shut down. Ready for Checkpoint 13, then Ch 11 Part B.
 

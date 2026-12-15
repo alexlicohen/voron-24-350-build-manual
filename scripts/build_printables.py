@@ -1219,6 +1219,16 @@ def build_plate_board_json():
         for path in _print_files()
         for ids in [_step_ids(path.read_text(encoding="utf-8"))] if ids
     ]
+    # ...and the steps of every timeline row marked `*Done:*` in 00-index.md (row 14: the
+    # Ch 00 steps finished before the build), so the same tap catches a new device up.
+    import build_tonight
+    for row in build_tonight._model()[1]:
+        if row.get("done"):
+            by_slug = {}
+            for seg in row["segments"]:
+                by_slug.setdefault(seg["chapter"], []).extend(seg["steps"])
+            print_chapters += [{"slug": s, "steps": ids, "done_row": row["n"]}
+                               for s, ids in by_slug.items()]
 
     return {
         "plates": plates,

@@ -292,7 +292,8 @@
         var chapters = data.print_chapters || [];
         var nSteps = chapters.reduce(function (n, c) { return n + c.steps.length; }, 0);
         if (!window.confirm('Mark all ' + plates.length + ' plates printed and sorted, and tick the ' +
-                            nSteps + ' steps of the print chapters, on this device?')) return;
+                            nSteps + ' steps finished before the build (the print chapters and ' +
+                            'the done part of Ch 00), on this device?')) return;
         plates.forEach(function (plate) { savePlate(plate.id, { printed: true, sorted: true }); });
         chapters.forEach(function (c) {
           var key = PROGRESS_PREFIX + c.slug;

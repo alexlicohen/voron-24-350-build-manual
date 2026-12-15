@@ -125,6 +125,8 @@ The chapter starts here, as LDO's guide does: the work above the deck and the ch
 
 ![LDO inductive-probe insulation](assets/remote/10-wiring/ldo-probe-insulation.jpg)
 
+**Lesson 1 — Read a cable before you trust it.** Check a cable against its map before it goes anywhere. A plug is a row of numbered pins, and its labels and LDO's pin map are how you tell a good cable from a bad one: on a wrongly pinned one, X and Y homing simply would not work, and you would not find out until Ch 13. You also meet the machine's two probes and learn which one sets Z=0.
+
 **What you're looking at:** The [inductive probe](16-glossary.md#i) is the small Omron sensor on the X carriage that senses the metal bed for gantry levelling; it never sets Z=0. Its fibreglass tape, fitted earlier, shields it from hotend heat. This step only confirms it.
 
 **Parts:** none.
@@ -244,6 +246,8 @@ Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.
 
 Source: [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe) · [LDO wiring photo z_stop_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_final.jpg) · [Video: Part 8 @1:49:54](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6594s) (differs: Euclid probe (Klicky fitted later, Part 11); this kit uses the Omron inductive probe + LDO nozzle probe, Klicky bagged · BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
 
+**You can now:** read a connector's labels and pin positions against a map, and say which probe levels the gantry and which one sets Z=0.
+
 Pause: ~25 min since the last pause — probe tape confirmed, XY endstop cable read (and repinned if needed) and plugged into the gantry PCB, nozzle-probe lead run to the Z-chain notch. Both cables are loose on the gantry, not yet in a chain.
 
 ---
@@ -251,6 +255,8 @@ Pause: ~25 min since the last pause — probe tape confirmed, XY endstop cable r
 ### Step 10.35 — Assemble the eight COB light-strip mounts
 
 ![COB mount, front view with the lid lifted: two inserts in the base half's ends, the lid closed onto them with two M3×6 FHCS; the base half's two holes are for Step 10.36](assets/diagrams/1002-cob-mount-inserts.svg)
+
+**Lesson 2 — A route you close behind you.** Some cable paths will soon be sealed, and this session routes cables along them. The LED lead, and the camera cable if you fit one, run in extrusion slots that Ch 11's top panel and Z-belt covers close for good, so each goes in and is covered now, while you can still reach it. On the way you see why a bare circuit board always sits on its spacer: screwed flat against the extrusion, its underside shorts.
 
 **What you're looking at:** [COB light strips](16-glossary.md#c) are the chamber lighting: a continuous line of LEDs under one phosphor coating rather than separate dots. Each printed mount is a two-piece clamshell that grips the strip and screws to a frame extrusion.
 
@@ -402,6 +408,8 @@ LDO's guide hangs it from a holder on LDO's Clockwork 2 cable door. The Clockwor
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [Nitehawk-SB V2 doc § Port and pin definitions](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#port-and-pin-definitions) · [Video: Part 9 @1:36:20](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5780s)
 
+**You can now:** route a cable through a slot that will be closed later, cover it before you stop, and say why a bare board never touches the frame.
+
 Pause: ~35 min since the last pause, ~45 with the camera cable — eight COB mounts built, both strips mounted and plugged into the junction PCB on its spacer, LED lead routed, the camera cable too if fitted, and **every occupied extrusion slot covered**. Do not leave a slot open: Ch 11's top panel and Z-belt covers close this route for good.
 
 ---
@@ -411,6 +419,8 @@ Pause: ~35 min since the last pause, ~45 with the camera cable — eight COB mou
 ### Step 10.59 — Fit the X drag chain
 
 ![Voron manual p.197](assets/manual-pages/manual-p197.png)
+
+**Lesson 3 — How a cable follows motion.** A cable has to ride along with a moving part. A drag chain is a hinged channel that carries cables with whatever moves, and its length and slack are set by moving the gantry through its full travel by hand, never by guessing. Each chain goes on empty, with its latches on the side you can reach, so the cables can be laid in later without taking it off.
 
 **What you're looking at:** A [drag chain](16-glossary.md#d) is a hinged plastic channel that lets a cable follow a moving part. The X chain runs along the top of the X extrusion, from a fixed end to the toolhead.
 
@@ -557,6 +567,8 @@ Source: [Voron manual p.203](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Voron manual p.204](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=204)
 
+**You can now:** fit a drag chain to a moving axis, check it over full travel, and say why its latches face where you can reach them.
+
 Pause: ~35 min since the last pause — X, Y and Z chains all mounted at both ends, A/B motor cables bundled, retainer bracket on the A drive. **Chains are empty and latched.** Do not part-fill a chain and walk away: the next segment fills all three in one go.
 
 ---
@@ -565,6 +577,8 @@ Pause: ~35 min since the last pause — X, Y and Z chains all mounted at both en
 
 ![Voron manual p.195](assets/manual-pages/manual-p195.png){ crop="0.30 0.19 0.84 0.72" }
 ![Voron manual p.194](assets/manual-pages/manual-p194.png)
+
+**Lesson 4 — Loose in the middle, tied at the ends.** LDO repeats one warning more than any other: wires lie loose inside a drag chain. A wire pulled tight survives assembly and breaks months later, usually the umbilical at a connector, and a zip tie at each end link means a pull stops at the tie, not at the plug. You test both by hand: a cable you can slide inside a link, and a tie that holds when you pull.
 
 **What you're looking at:** Every drag-chain link has a hinged latch, marked with a small screwdriver icon on the side you may pry, so cables are laid in rather than threaded through.
 
@@ -616,6 +630,8 @@ Source: [Voron manual p.195](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Source: [Nitehawk-SB V2 doc § Working with cable chains](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#working-with-cable-chains) · [Voron manual p.204](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=204) · [Nitehawk-SB-V2 repo `cable_chain_ties.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/42ae497/Images/cable_chain_ties.jpg) · [Video: More Extras! @2:35:55](https://www.youtube.com/watch?v=D_44fDp9xt8&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=9355s) (differs: no toolboard — loom to the mainboard; this kit runs a Nitehawk-SB V2 on one USB+24 V umbilical)
 
+**You can now:** lay cables into a drag chain so they slide freely, and tie each end so a pull stops at the tie instead of the plug.
+
 Pause: ~20 min since the last pause — all three chains filled and every end zip-tied, every latch clicked shut, the cable cover over the Z bundle; the gantry moves through full X, Y and Z travel by hand. The umbilical, A/B, XY endstop, LED, nozzle-probe and camera leads hang through the deck into the bay, every one unplugged. Before you stop, with two people, lay the printer on its right side on a blanket, the underside of the deck facing you: it stays there for the rest of the chapter. Then the helper leaves the room; Sections 1, 2 and 2b are one adult alone. **Do not start Section 1 in a leftover ten minutes**: mains work is a fresh session with a clear head, through LDO's Checkpoint #1 to the SSR and bed leads after it.
 
 ---
@@ -627,6 +643,8 @@ Pause: ~20 min since the last pause — all three chains filled and every end zi
 ### Step 10.1 — Empty the bay and set the end state
 
 ![LDO Rev D finished bay](assets/remote/10-wiring/ldo-revd-vs9-finished-bay.jpg)
+
+**Lesson 5 — Set the safe state first.** This session is for the adult alone; the helper is out of the room. It teaches that mains work starts with nothing connected: the cord metered and put in another room, the DC leads parked clear, and the settings that can destroy a part at the first switch-on read before any wire goes near them. The PSU's 115/230 V switch must match your wall socket, and the five voltage-selection headers on the Leviathan must be bare.
 
 **What you're looking at:** This photo is the target: LDO's finished Rev D bay, seen from below. Ch 09 placed it all: two [DIN rails](16-glossary.md#d), the [wire ducts](16-glossary.md#w) that hide cable runs, the Leviathan with the Raspberry Pi on top, the PSU, the SSR, the USB-adapter PCB and the 3×5 WAGO mount.
 
@@ -719,6 +737,8 @@ Which way the earth pin points is the module's own layout, not something you set
 
 Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=156) · [LDO Build Notes p.156](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet) · [Video: Part 7 @0:15:11](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=911s)
 
+**You can now:** put the machine into a known dead state before mains work, and check the settings that must be right before it is ever switched on.
+
 Pause: ~15 min since the last pause — printer on its right side, PSU switch set, Leviathan jumpers off, the Ch 09 inlet panel confirmed. **No mains wiring started.** Do not start the inlet-to-WAGO run until you can finish it: the next segment ends with the whole inlet→WAGO→PSU chain connected at both ends.
 
 ---
@@ -726,6 +746,8 @@ Pause: ~15 min since the last pause — printer on its right side, PSU switch se
 ### Step 10.5 — Verify the pre-wired inlet before you trust it
 
 ![LDO inlet layout diagram](assets/remote/10-wiring/ldo-inlet-layout.png)
+
+**Lesson 6 — Prove it, then build on it.** This session, for the adult alone, teaches the first mains run and the habit behind it: a part that arrives pre-wired is proved with the meter, against a table, before anything is built on it. A WAGO lever clamp grips a core pushed in to the stop, and a hard tug is how you know it did. The three blocks look identical, which is why each carries a label and every wire goes by its colour to its label.
 
 **What you're looking at:** LDO's map of the inlet module's spade tabs. The green/yellow wire is [protective earth](16-glossary.md#p) (PE), which bonds the metalwork so the machine stays safe to touch.
 
@@ -843,6 +865,8 @@ Source: [LDO Rev D photo S2 inlet wired](https://raw.githubusercontent.com/Motor
 
 Source: [LDO Rev D photo S3 WAGO/PSU mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S3_mapping.jpg) · [LDO wiring guide § Connecting WAGO and PSU](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-wago-and-psu) · [Mean Well LRS-200 datasheet — terminal pin assignment](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, SSR run
 
+**You can now:** verify a pre-wired part with a meter before you trust it, and land a mains core in a lever clamp so it passes a hard tug.
+
 Pause: ~30 min since the last pause — inlet checked, plug panel confirmed on the frame, WAGO bus labelled N/L/PE, and the inlet→WAGO→PSU run connected at both ends. Nothing plugged in, cord out of the room. Do not walk away with a stripped mains core outside a WAGO lever. The next segment fits the two earth leads and then runs LDO's Checkpoint #1 to its one power-on: start it only when you have an uninterrupted 40 minutes.
 
 ---
@@ -851,6 +875,8 @@ Pause: ~30 min since the last pause — inlet checked, plug panel confirmed on t
 
 ![Layout v3, Step 10.16: frame PE lug, magenta ring, on the rear extrusion about 20 mm to the printer's left of the Z-chain notch, lead into the wire box to WAGO PE. LDO's lug sits right of the notch](assets/b11/v3-lead-10-16-frame-pe.jpg)
 ![LDO VS8 mapping, LDO layout](assets/remote/10-wiring/ldo-revd-vs8-ffc-ethernet-usb-mapping.jpg)
+
+**Lesson 7 — What a dead test proves.** This session is the adult's alone, from the first earth lead to the one power-on, with the helper out of the room. It teaches what the meter proves on a machine with no cord in it: earth reaches the frame and the SSR's rail through a low-resistance path from the C14 earth pin, each wire colour is one connected node from the inlet to the PSU, and the three colours have no low-resistance path between them. Only after every one of those checks has passed does mains go on, once, for ten seconds, with a hand on the switch.
 
 **What you're looking at:** *FRAME PE* is the single green/yellow lead that connects the whole aluminium frame to earth. [Anodising](16-glossary.md#a), the hard oxide layer on the extrusions, does not conduct, so the ring terminal must bite through to bare metal. The two locking washers do the biting.
 
@@ -1095,6 +1121,8 @@ Everything from here to the end of the chapter is done dead, with the machine un
 
 Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
 
+**You can now:** explain what Checkpoint #1 proves on a dead machine, and why the machine is powered only after every row has passed.
+
 Pause: ~40 min since the last pause — both earth leads fitted, Checkpoint #1 passed end to end, and the machine was powered once and switched off. **Cord unplugged and back out of the room.** Everything from here is done dead. The SSR and bed are still unwired: Section 2b wires them next, with the printer still on its right side.
 
 ---
@@ -1107,6 +1135,8 @@ LDO wires the SSR and the bed after Checkpoint #1, and so does this chapter: eve
 
 ![LDO S4 mapping](assets/remote/10-wiring/ldo-revd-s4-24v-ssr-mapping.jpg)
 ![Mains path and the protective-earth chain](assets/diagrams/05-mains-and-pe-chain.svg)
+
+**Lesson 8 — Add one part, prove it again.** This session, for the adult alone with the cord out of the room, teaches that every part added to a proven circuit is measured on its own first and then again as part of the whole: the heater pad before it is connected, each lead in its own Check, and the full bus once more with the SSR and bed on it. It also teaches what a solid-state relay is: the mainboard switches the mains bed heater through it with a small DC signal. An off SSR is not an isolator, though: only unplugging makes the bed wiring safe to touch.
 
 **What you're looking at:** The [SSR](16-glossary.md#s), the black box on the DIN rail, is a solid-state relay: the mainboard switches the mains bed heater with a small DC signal.
 
@@ -1299,6 +1329,8 @@ This catches a hard short through the relay; LDO's checkpoint has no SSR row, so
 
 Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring photo SSR_Close_Up.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/SSR_Close_Up.jpg)
 
+**You can now:** add a part to a proven mains circuit and prove the whole again, and explain what an SSR does and why only unplugging makes the bed wiring safe to touch.
+
 Pause: ~30 min since the last pause — SSR LOAD 1/2 and bed L, N and PE wired dead and pull-tested, each proved in its own Check, the SSR open and the bus still isolated. Cord out of the room, the DC leads still parked at the notch, nothing on the DC side connected. The printer stays on its right side, bay toward you, for Section 5 and the rest of the chapter; the helper can come back for 10.40.
 
 ---
@@ -1309,6 +1341,8 @@ Pause: ~30 min since the last pause — SSR LOAD 1/2 and bed L, N and PE wired d
 
 ![LDO S1 mapping](assets/remote/10-wiring/ldo-revd-s1-stepper-mapping.jpg)
 ![Harness map — every cable to its port](assets/diagrams/06-harness-map.svg)
+
+**Lesson 9 — Connect from a map, not from memory.** Connect by a written map. Six motor cables look identical, so each is tagged with its corner and port before any is plugged in, and a sensor goes on the header the config reads, whatever an old comment says. The helper is back, writing the tags and reading each one aloud before it goes in.
 
 **What you're looking at:** Six identical 4-pin motor cables arrive at the board, and nothing on them says which corner each came from. LDO's mapping photo names every port on the Leviathan; the diagram shows both HV-STEPPER ports and STEPPER-0..3 by corner, and which ports stay empty.
 
@@ -1471,6 +1505,8 @@ The stock config's comment says *"Connected to Z-PROBE"* above a `nhk:` pin. The
 
 Source: [LDO Rev D photo S6 endstops wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_Endstop.jpg) · [LDO wiring guide § Connecting the gantry cables](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-gantry-cables) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
+**You can now:** connect cables to a board from a written map, and trace any tagged cable back to the part it came from.
+
 Pause: ~30 min since the last pause — six steppers tagged and plugged into their mapped ports, `STEPPER-4` empty, bed thermistor on TH1, XY endstops and the nozzle probe on their headers. The chains are as 10.66 left them; do not open one.
 
 ---
@@ -1478,6 +1514,8 @@ Pause: ~30 min since the last pause — six steppers tagged and plugged into the
 ### Step 10.47 — Electronics-bay fan pair → FAN2
 
 ![LDO S7 mapping](assets/remote/10-wiring/ldo-revd-s7-fan-led-mapping.jpg)
+
+**Lesson 10 — Power ports and data links.** A port that powers something is different from a link that carries information. FAN2, FAN3 and LED-Strip power fans and lights, while the ribbon, Ethernet and USB cables carry signals, including the one between the Raspberry Pi, the host that plans the motion, and the Leviathan that carries it out. The display ribbon has no polarity key, so its metal contacts are the only clue to which way it goes.
 
 **What you're looking at:** The two 6020 fans are 60 × 60 × 20 mm fans that cool the electronics bay. The 3×2 splicer PCB joins them into one lead, so a single Leviathan fan port drives both; its printed spacer keeps the bare board off the extrusion.
 
@@ -1641,6 +1679,8 @@ Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.c
 
 Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
 
+**You can now:** tell a power port from a data link, and seat a ribbon with no key the right way round.
+
 Pause: ~40 min since the last pause — bay-fan splicer, filter fan and LED strip on their Leviathan ports, the touchscreen module built (Ch 11 Steps 11.5–11.6, done from 10.50) with its DSI ribbon latched at both ends and taped to the front extrusion (or, without the mount, the screen end only and the Pi end taped for 11.8), Ethernet and both USB links made. The umbilical lies in its chains, unplugged at the bay.
 
 ---
@@ -1650,6 +1690,8 @@ Pause: ~40 min since the last pause — bay-fan splicer, filter fan and LED stri
 ### Step 10.24 — PSU → Leviathan board supply
 
 ![LDO S4 mapping](assets/remote/10-wiring/ldo-revd-s4-24v-ssr-mapping.jpg)
+
+**Lesson 11 — Polarity, and a rail with no short.** This session teaches low-voltage power wiring: red to +, black to −, polarity read twice at both ends, and each fork lug alone under its own screw. The HEATBED pair to the SSR matters most, because it is the whole control link between the firmware and a mains heater. It ends with a dead test you will use again: a healthy 24 V rail reads a resistance that climbs as the boards' capacitors charge from the meter, while a shorted one reads like a piece of wire.
 
 **What you're looking at:** *24V PSU to MB* is the kit lead that feeds the Leviathan's own electronics, and `Vin 24V / Board` is the screw-terminal pair on the mainboard that takes it. The board has a second, separate supply input for the stepper drivers, wired next.
 
@@ -1773,6 +1815,8 @@ Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-
 
 Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [survey §5.2 W8](../voron-build-instructions-survey.md)
 
+**You can now:** wire a DC supply with the right polarity and prove, with the power off, that the rail is not shorted.
+
 Pause: ~25 min since the last pause — 24 V wiring complete: board supply, HV stepper supply, USB-adapter feed, HEATBED→SSR control pair, Fan2/Fan3 jumpers at 24 V, and every rail metered with no short. The umbilical is still unplugged at the bay.
 
 ---
@@ -1783,6 +1827,8 @@ Pause: ~25 min since the last pause — 24 V wiring complete: board supply, HV s
 
 ![LDO comparison of the umbilical cable variants](assets/remote/10-wiring/nk36_cable_comparison.jpg)
 ![Harness map — every cable to its port](assets/diagrams/06-harness-map.svg)
+
+**Lesson 12 — When the guide is older than the part.** Sometimes a guide has not caught up with the part in your hand. The Rev D wiring guide has not been updated for the V2 toolboard, so you check its connectors, header and cover against the V2 board doc instead, and a plug that needs force is the wrong way round. It ends with a second earth path: static from filament and belts drains from the extruder motor through the toolboard, umbilical and USB adapter to the earthed frame, and you read that path end to end.
 
 **What you're looking at:** The [umbilical](16-glossary.md#u) is the thick cable between the bay and the toolhead, carrying 24 V and USB together. The Amass `XT30(2+2)` at the toolboard end is a four-contact power-plus-signal plug; the Micro-Fit 3.0 at the bay end is the latching rectangular one.
 
@@ -1921,6 +1967,8 @@ LDO: the secondary port lets you *"connect a second USB device to your toolhead 
 
 Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_mapping.jpg) · [Nitehawk-SB V2 README § Features](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/42ae497/README.md#features)
 
+**You can now:** check a part against the document for its own revision, and trace the static-drain path from the extruder motor to the frame.
+
 Pause: ~30 min since the last pause — the three Rev D+ toolhead deviations checked (PH2.0 housings, keyed 2×5 fan-adapter header, V2 partial cover), both ESD grounding cables confirmed and the bay cable fixed to the frame, umbilical Micro-Fit seated in the USB adapter, and the ESD path read end to end.
 
 ---
@@ -1928,6 +1976,8 @@ Pause: ~30 min since the last pause — the three Rev D+ toolhead deviations che
 ### Step 10.68 — Dress the below-deck runs into the ducts
 
 ![LDO VS9 final](assets/remote/10-wiring/ldo-revd-vs9-finished-bay.jpg)
+
+**Lesson 13 — Keep mains and DC apart.** Tidy wiring is part of safety. Mains leads stay in the AC conduit and everything else in the DC loop, the two never meet, and a tie below each deck opening puts the weight of the wires on the frame, not on a connector. Every cable carries a tag that says where its far end goes, and the DC lids stay off so a meter probe can still reach every terminal.
 
 **What you're looking at:** The two printed conduits are slotted [wire ducts](16-glossary.md#w) stuck to the deck: a cable presses in between the tines and a lid clips over later. They never meet: the AC conduit carries mains, the DC loop everything else.
 
@@ -2074,6 +2124,8 @@ Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/Mot
 
 Source: `review/2026-09-23-bay-mods/layout-v2/layout-v2.md` § How each requirement is met, bench checks 13–14 · `layout-v3/layout-v3.md` § AC conduit · `layout-v3/overlay-v3.jpg`, fin at the FG/−V gap · drawing: `layout-v3/work/leads_v3.py` · [MSS AC covers, Printables 505838](https://www.printables.com/model/505838) · [MSS duct remix, Printables 502306](https://www.printables.com/model/502306), after RyanDam's Cable Management Duct, GPL-3.0 · [Mean Well LRS-200 datasheet — terminal pin assignment](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200)
 
+**You can now:** dress a bay so mains and low-voltage runs stay apart, and leave it labelled and open for testing.
+
 Pause: ~30 min since the last pause — below-deck runs dressed, mains in the AC conduit and DC in the loop, both deck openings strain-relieved, every cable tagged, bay walked against LDO's photo and the overlay, strip fin fitted and **every AC lid on; DC lids still off**. Do not fit a DC lid or any skirt.
 
 ---
@@ -2083,6 +2135,8 @@ Pause: ~30 min since the last pause — below-deck runs dressed, mains in the AC
 ### Step 10.73 — Confirm dead
 
 ![24 V probe points, unplugged: on the PSU strip the black probe on −V and the red on +V; the mains screws 1 L, 2 N and 3 FG are not part of this test; then each 24 V input, + to −](assets/diagrams/1004-24v-probe-points.svg)
+
+**Lesson 14 — Read the whole machine dead.** This session is a full dead sweep: confirm the machine is discharged, then read every rail, earth bond and isolation point in a fixed order, against the value it should give. You hold both probes and call each reading out; the helper records it. The sweep ends with your hands, not the meter: a half-seated connector passes every electrical test, so each one is pressed home and named.
 
 **What you're looking at:** A PSU holds charge in its large (bulk) capacitors after the cord comes out. Reading 0 V across its DC output, and watching it stay there for ten seconds, proves the 24 V side is safe to probe.
 
@@ -2289,6 +2343,8 @@ Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron
 **Helper:** Reads the connector list aloud, one port at a time, and ticks each one pressed home.
 
 Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+
+**You can now:** run a dead meter sweep from a table, say what each reading proves, and find the faults a meter cannot.
 
 Pause: ~20 min since the last pause — the dead meter sweep is complete and every reading is in range. The machine is unplugged, open and ready for Checkpoint 10. Do not plug the cord in again until Ch 12 Step 12.11, the next power-on, done with the same hand-on-the-switch routine as 10.23.
 

@@ -88,6 +88,8 @@ caption: Nothing moves this chapter. The machine is reading its own manual, slow
 ![Raspberry Pi Imager: the 3D printing list, Mainsail OS](assets/screens/imager-os-mainsailos.png)
 ![Raspberry Pi Imager: MainsailOS 3.0.0, Raspberry Pi 64-bit, the one entry offered for a Pi 4](assets/screens/imager-os-mainsailos-64bit.png)
 
+**Lesson 1 — Writing a disk image.** A disk image is the whole of a computer's software, written to a card in one pass that erases whatever the card held. The skill is choosing the target with care, and putting your own settings into the image before its first boot, so the computer starts up already knowing its name, its network and who may log in.
+
 **What you're looking at:** You write the Pi's operating system onto the microSD card from your laptop. **MainsailOS** is a ready-made Pi disk image that already carries **Klipper**, which runs the machine, **Moonraker**, the API other programs talk to, and [**Mainsail**](16-glossary.md#m), the web page you drive it from. These screens are from Imager 2.0.12 ([src](https://github.com/raspberrypi/rpi-imager/releases/tag/v2.0.12)); later versions may differ.
 
 **Parts:**
@@ -134,6 +136,8 @@ Set up Wi-Fi *and* plug in Ethernet. Wi-Fi is the everyday link; Ethernet is wha
 
 Source: [MainsailOS install docs](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [Video: Part 8 @2:25:16](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8716s)
 
+**You can now:** write an operating system image to a card without touching the wrong drive, and say why its settings go in before the first boot.
+
 Pause: ~15 min since the last pause (pre-kit) — the bought microSD carries MainsailOS with your hostname, user, Wi-Fi and SSH, verified and ejected. Only the laptop was used; the Pi waits for the kit.
 
 ---
@@ -141,6 +145,8 @@ Pause: ~15 min since the last pause (pre-kit) — the bought microSD carries Mai
 ### Step 12.1 — Decide where you are doing the Pi half
 
 ![Raspberry Pi 4 Model B: Ethernet and USB at one end, the microSD slot underneath at the other](assets/remote/12-software/rpi-4-model-b.jpg)
+
+**Lesson 2 — Settle the foundation first.** Build on a fixed base. The Pi gets an address the router always gives it, so nothing you write down later breaks, and everything is updated before any firmware is built, because the firmware has to match the version the Pi ends up on. You also open the printer's web page and log in to the Pi from your laptop for the first time.
 
 **What you're looking at:** The photo is a Raspberry Pi 4B, the printer's **host**: the small computer that runs the [Klipper](16-glossary.md#k) motion planner, the web interface and the touchscreen. Ethernet and USB sit at one end; the microSD slot is underneath, at the other. Part 1 is done with the Pi on its own.
 
@@ -224,6 +230,8 @@ The Klipper version you end up with here is the version you must build the board
 
 Source: [MainsailOS first boot](https://docs.mainsail.xyz/mainsailos/getting-started/first-boot/) · [Mainsail docs image `first-boot-update-manager.png`](https://github.com/mainsail-crew/docs/blob/e0b03f8/docs/images/mainsailos/first-boot-update-manager.png) (GPL-3.0) · [Video: Extras! @0:18:01](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1081s) (differs: BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
 
+**You can now:** give a small computer an address that never moves, reach it from a laptop, and say why you update before you build.
+
 Pause: ~15 min since the last pause — MainsailOS written, first boot done, the Pi is on the network and Mainsail answers on `voron.local`, and everything is updated. The printer is still unpowered. A good place to stop: nothing is half-flashed.
 
 ---
@@ -231,6 +239,8 @@ Pause: ~15 min since the last pause — MainsailOS written, first boot done, the
 ### Step 12.7 — Record the Klipper version you are building against
 
 (no image — see text)
+
+**Lesson 3 — Two halves that must match.** This session is about matching versions. Klipper runs as two halves, one on the Pi and one on each board, and they only work together if both come from the same version, so you write that version down before you build anything. You also add the touchscreen software, using the installer for that one job only, because a second install of software that is already there fights the first.
 
 **What you're looking at:** Klipper comes in two halves that must match: a host program on the Pi and a small firmware on each microcontroller. `git describe` prints the exact version the host half is at, and both firmware builds must come from this working copy.
 
@@ -343,6 +353,8 @@ LDO's touchscreen guide tells you to edit `/boot/config.txt`, comment out `dtove
 
 Source: [KlipperScreen rotation](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Rotation/) · [KlipperScreen docs image `main_panel.png`](https://github.com/KlipperScreen/KlipperScreen/blob/3f08a9f/docs/img/panels/main_panel.png) (AGPL-3.0) · [KlipperScreen touch issues](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Touch_issues/) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
 
+**You can now:** explain why the host and the board firmware must come from one version, and record that version so you can prove it later.
+
 Pause: ~20 min since the last pause — KIAUH and KlipperScreen installed, the DSI auto-detect line and the three rotation settings in place for the panel 12.11 will show, and the Klipper version you are building against is written down. The Pi boots and answers on the network; there is no screen on the bench yet.
 
 ---
@@ -351,6 +363,8 @@ Pause: ~20 min since the last pause — KIAUH and KlipperScreen installed, the D
 
 ![Simulated printer: Mainsail's Config Files list; yours shows printer-350.cfg here, and printer.cfg only from 12.14](assets/screens/mainsail-machine-config-files.png)
 (no image of your own printer yet — simulated printer: your numbers differ)
+
+**Lesson 4 — How a config file switches things on.** You read and edit a config file here. Klipper reads it as plain text: a name in square brackets starts a section, and a line that begins with a hash is a comment it skips, so setting this machine's size means removing hashes in exactly the right places. Because Klipper quietly accepts a repeated setting and keeps the last one, you check each edit by counting the live lines rather than trusting your eye.
 
 **What you're looking at:** `printer.cfg` is the one text file that describes this machine to Klipper: which pin drives which motor, what shape the bed is, and what every heater, sensor and fan is. LDO publishes one per kit version: the `-sbv2` one is for Rev D+, and the wiring guide links the wrong one.
 
@@ -641,6 +655,8 @@ The Rev D+ A/B motors are `LDO-42STH48-2004MAH(VRN)`, **0.9°**, which is 400 fu
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L47-132) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
+**You can now:** switch a setting on or off in a config file, and prove the edit by counting the live lines.
+
 Pause: ~25 min since the last pause — still on the bench: `printer-350.cfg` is the `-sbv2` file with the Mainsail include, every 350 mm dimension is set (X/Y/Z limits, QGL corners, resonance point, G32 end position) and the 0.9° A/B motor setting verified. Save, do not restart: Klipper does not read this file until 12.23, so Mainsail's missing-`printer.cfg` error is expected.
 
 ---
@@ -648,6 +664,8 @@ Pause: ~25 min since the last pause — still on the bench: `printer-350.cfg` is
 ### Step 12.29 — Probe: Omron active, Klicky written but commented
 
 (no image — see text)
+
+**Lesson 5 — Describe the part you actually have.** The software has to be told about the real parts: which probe is live, which temperature sensor sits in the hotend, which kind of fan each port drives. The skill is matching every description to the part on the machine, because a wrong one rarely fails loudly: a wrong sensor type gives a believable but false temperature.
 
 **What you're looking at:** A `[probe]` section describes what the machine uses to measure bed height. This kit has two: the Omron [inductive probe](16-glossary.md#i), used for gantry levelling only, and the Klicky, a dockable microswitch probe. Klipper allows exactly one live `[probe]`, so the unused one is parked as commented text.
 
@@ -857,6 +875,8 @@ The stock exhaust-filter fan is **not included** in the Rev D kit, so nothing el
 
 Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_fan.jpg) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L327-410) · [Klipper docs § fan](https://www.klipper3d.org/Config_Reference.html#fan) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [Video: Extras! @4:00:25](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=14425s)
 
+**You can now:** explain why the config must name the exact part fitted, and tell a fan the slicer controls from one that runs by itself whenever its heater is on.
+
 Pause: ~15 min since the last pause — probe, hotend, bed, chamber sensor, fans and lighting are all declared in `printer-350.cfg`, saved. Nothing checks it until 12.37; the printer itself is still unpowered.
 
 ---
@@ -864,6 +884,8 @@ Pause: ~15 min since the last pause — probe, hotend, bed, chamber sensor, fans
 ### Step 12.33 — Z endstop: leave `safe_z_home` deliberately unreachable
 
 ![Top view: -10,-10 lies outside the 0 to 350 travel, the nozzle-probe pin near the rear edge, and a bed-centre guess with no pin under it](assets/diagrams/1206-safe-z-home.svg)
+
+**Lesson 6 — A refusal is a safety catch.** The safest value is sometimes one the machine will refuse. The spot the toolhead moves to before it homes Z is left outside the machine's travel on purpose, so Klipper stops with an error instead of driving the nozzle down where there is nothing to touch, and a plausible guess would be worse than no value. The start macro follows a related rule: let the machine warm through before you measure it, because a machine still expanding will not level the same way twice.
 
 **What you're looking at:** `[safe_z_home]` is the XY position the toolhead moves to before homing Z, which here must be right over the nozzle-probe pin. The shipped `-10,-10` sits outside the machine's travel limits on purpose, so Klipper refuses the move instead of guessing.
 
@@ -1083,6 +1105,8 @@ The order is bed heat and soak first, then QGL hot, then the mesh. That matches 
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L621-628) · [Klipper docs § TEMPERATURE_WAIT](https://www.klipper3d.org/G-Codes.html#temperature_wait) · [Voron startup wizard](https://docs.vorondesign.com/build/startup/)
 
+**You can now:** explain why a deliberately unreachable value is safer than a guess, and why the start sequence heats and soaks before it levels and meshes.
+
 Pause: ~15 min since the last pause — Part 1 is done: `printer-350.cfg` is complete except the two serial paths, which need the live boards at 12.23. Leave it named `printer-350.cfg` until then; the Pi waits for Part 2.
 
 ---
@@ -1092,6 +1116,8 @@ Pause: ~15 min since the last pause — Part 1 is done: `printer-350.cfg` is com
 ### Step 12.11 — Gate: power the bay and confirm both MCUs enumerate
 
 ![The machine on its side with the bay toward you: the adult stands to the side with a hand on the rocker; PSU LED, Pi LEDs, screen and printhead LEDs to watch; mains parts in red](assets/diagrams/1201-power-on-stance.svg)
+
+**Lesson 7 — First power, eyes only.** This session teaches how to power something for the first time: decide beforehand what right looks like, keep a hand on the switch, and watch rather than touch. It is adult-only work, with one adult standing to the side and the helper out of the room until the machine has been proved dead again. Once it is on, you identify each board by what it reports about itself, and trust the board over any document.
 
 **What you're looking at:** This is the **first power** for the [Leviathan](16-glossary.md#l) mainboard, [Nitehawk-SB V2](16-glossary.md#n) toolboard, drivers and heater outputs.
 
@@ -1204,6 +1230,8 @@ Do not settle this from paperwork. The Rev D wiring guide and the kit config hea
 
 Source: [LDO Leviathan repo](https://github.com/MotorDynamicsLab/Leviathan) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3)
 
+**You can now:** power a machine for the first time with a plan for what to watch and how to stop it, and tell two boards apart by what they report about themselves.
+
 Pause: ~15 min since the last pause — the bay has been powered once, both MCUs enumerate on `/dev/serial/by-id/`, both IDs are written down, and you have read the Leviathan's processor marking. **Nothing has been flashed yet.** Do not start a firmware build you cannot finish and flash in the same sitting. To stop here, never leave the bay live: Mainsail **Shutdown**, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on.
 
 ---
@@ -1211,6 +1239,8 @@ Pause: ~15 min since the last pause — the bay has been powered once, both MCUs
 ### Step 12.14 — Build Klipper firmware for the Leviathan
 
 ![Leviathan make menuconfig in screen order: the tick and architecture both versions share, then processor, bootloader offset and clock for the F446 and the H743, then the shared communication interface](assets/diagrams/1205-leviathan-menuconfig.svg)
+
+**Lesson 8 — Test before you flash.** Test before you change anything. The mainboard already runs firmware, so you first ask whether it works with this host, and build and flash only if it does not. When a build is needed, its settings must match the chip you read off the board, and the bootloader, the small program that loads new firmware, is what lets you replace the main program without losing the way back.
 
 **What you're looking at:** LDO ships the Leviathan already running Klipper. A six-line test config lets the host connect to it, and a clean connect means no build and no flash. `make menuconfig` is the firmware build's settings screen; its bootloader offset leaves the start of flash memory to the bootloader, the small start-up program that loads new firmware.
 
@@ -1359,6 +1389,8 @@ The chip stays in DFU after the write. LDO starts Katapult with one press of SW1
 
 Source: [LDO Leviathan V1.3 guide § Katapult Bootloader, DFU](https://ldomotion.com/guides/voron-leviathan-v1-3) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [Katapult README § Uploading Klipper: Katapult enters the bootloader when the application area is empty](https://github.com/Arksine/katapult/blob/3b973a4/README.md#uploading-klipper)
 
+**You can now:** decide from a test whether a board needs new firmware at all, and explain what a bootloader is for.
+
 Pause: ~20 min since the last pause — the Leviathan passed the factory-firmware test or is running your own Klipper build, and still shows up by its serial ID. Never stop between `make` and the flash: `out/` is shared between the two boards, so a built binary that never reaches its board is rebuilt from `config.leviathan` before you go on. That is one `make`, but do it before touching the toolboard. To stop here, never leave the bay live: Mainsail **Shutdown**, rocker off, unplug wall then inlet, cord out of the room and 0 V held ten seconds, as at 11.67; resume with 12.11's hand-on-the-switch power-on.
 
 ---
@@ -1366,6 +1398,8 @@ Pause: ~20 min since the last pause — the Leviathan passed the factory-firmwar
 ### Step 12.17 — Build Klipper firmware for the Nitehawk-SB V2
 
 ![Nitehawk-SB V2 `make menuconfig` settings](assets/remote/12-software/nitehawk-sb-v2-make-menuconfig.png)
+
+**Lesson 9 — Read the whole result.** This session finishes the second board and then proves the whole setup in one check. The skill is reading the full result, every line of the startup output and every temperature, rather than stopping at the first line that looks fine. Then you put the finished config under version control, so every later change becomes a version you can read back and compare.
 
 **What you're looking at:** The screenshot is LDO's own `make menuconfig` screen for the toolboard: the same tool as 12.14, but a different chip, offset and clock. The `!PC6` entry drives the ACT LED's pin low as the chip starts. The LED is active-low, meaning it lights when its pin is low, so it comes on.
 
@@ -1587,6 +1621,8 @@ If you get *MCU Protocol error* ending *"mcu 'nhk': Command format mismatch"*, t
 ⚠ **Ending `mcu 'mcu': …` instead, after 12.14 kept the factory firmware:** the full config uses commands the six-line test never asked for, and the factory build lacks one. Build and flash the Leviathan at [12.14](#step-1214-build-klipper-firmware-for-the-leviathan)–12.15, starting at its `systemctl stop`: its test file would overwrite this `printer.cfg`. Then come back here. [src](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/error_mcu.py#L96-L122)
 
 Source: [Klipper docs § Config checks](https://www.klipper3d.org/Config_checks.html) · [Klipper `error_mcu.py`, the `MCU Protocol error` text](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/error_mcu.py#L96-L122) · [Mainsail FAQ — command format mismatch](https://docs.mainsail.xyz/faq/klipper_errors/command-format-mismatch/)
+
+**You can now:** say from the startup output whether both boards are connected and the setup is sound, and keep a history of every version of a config file.
 
 Pause: ~30 min since the last pause — both boards flashed and re-read, your bench `printer-350.cfg` is now `printer.cfg` with both serial paths pasted in, and the config compiles with no error and no warning. Ready for Checkpoint 12, then 11.67 shuts the machine down. To stop before Checkpoint 12, never leave the bay live: shut down as at 11.67 now, Pi first, and resume with 12.11's hand-on-the-switch power-on.
 
