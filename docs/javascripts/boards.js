@@ -277,6 +277,38 @@
       head.appendChild(summary);
       root.appendChild(head);
 
+      /* Catch-up for a device that was not at the printer: every plate printed
+       * and sorted, and every step of the print-batch chapters ticked, in one
+       * tap. Step ticks go into progress.js's stores, merged, never cleared. */
+      var bulk = el('p', 'plate-board__bulk');
+      var allBtn = el('button', 'progress-reset', 'Print run finished: mark everything');
+      allBtn.type = 'button';
+      var noneBtn = el('button', 'progress-reset', 'Clear plate ticks');
+      noneBtn.type = 'button';
+      bulk.appendChild(allBtn);
+      bulk.appendChild(noneBtn);
+      root.appendChild(bulk);
+      allBtn.addEventListener('click', function () {
+        var chapters = data.print_chapters || [];
+        var nSteps = chapters.reduce(function (n, c) { return n + c.steps.length; }, 0);
+        if (!window.confirm('Mark all ' + plates.length + ' plates printed and sorted, and tick the ' +
+                            nSteps + ' steps of the print chapters, on this device?')) return;
+        plates.forEach(function (plate) { savePlate(plate.id, { printed: true, sorted: true }); });
+        chapters.forEach(function (c) {
+          var key = PROGRESS_PREFIX + c.slug;
+          var state = parse(safeGet(key));
+          c.steps.forEach(function (id) { state[id] = true; });
+          safeSet(key, JSON.stringify(state));
+        });
+        refresh();
+      });
+      noneBtn.addEventListener('click', function () {
+        if (!window.confirm('Clear Printed and Sorted on every plate on this device? ' +
+                            'Step ticks are kept.')) return;
+        plates.forEach(function (plate) { savePlate(plate.id, {}); });
+        refresh();
+      });
+
       /* One badge node, moved onto whichever tile is currently next. */
       var nextSrc = root.getAttribute('data-mascot-next');
       var nextBadge = null;

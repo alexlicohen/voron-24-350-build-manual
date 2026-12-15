@@ -4,7 +4,7 @@
 
 # Voron 2.4 350 — Build Manual
 
-**Where things stand (28 Oct 2026):** the Core One+ is running, all the ASA is on the shelf, and the Voron kit is in transit (expected early November 2026). From the Gen 2 kit, the heatbed expansion joints and nozzle wiper are not fitted (Alex 2026-10-28); the GT1.5 belts install later, together with the INDX conversion this winter — the whole print run goes down on the current Gen 1 belts. The 150 h of plates have not started: they print in numeric order, B00 → B10, and overlap the build. Start Ch 01–03 when the kit lands while later batches print, and start each chapter once the bins it needs are full.
+**Where things stand (15 Dec 2026):** the kit is here and every plate is printed: the 33 ASA plates and the seven B11 bay-ducting plates. Left to print, only if needed: the nozzle scrubber (Ch 13 Part L, after measuring) and the B11 fallback plate. Items 1–3 below are done; the build starts at item 4. **On a new device, catch up first:** on the [plate board](print/plate-board.md) tap **Print run finished: mark everything**, then on the [Ch 00a overview](manual/steps/00a-mains-safety/index.md) tap **Mark chapter done** if you have worked through it. [Tonight](manual/00-tonight.md) then starts at Step 00.1.
 
 ## How to begin
 

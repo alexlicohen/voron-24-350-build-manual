@@ -147,7 +147,7 @@ Pause: ~15 min since the last pause — bench cleared, tools and meter staged, C
 
 ![The machine on its right side with the live bay toward you, rear end on your left and the inlet at the top of it: one adult stands beside the rear end, hand on the inlet rocker, looking into the bay without reaching in](assets/diagrams/1306-power-on-hand-on-rocker.svg)
 
-**What you're looking at:** This first power-on has a live `printer.cfg` that can drive heaters and motors. Your hand rests on the rocker in the C14 inlet module beside the mains lead: the machine's only mains isolator, the one switch that cuts all mains.
+**What you're looking at:** This first power-on has a live `printer.cfg` that can drive heaters and motors. Your hand rests on the rocker in the C14 inlet module beside the mains lead: the machine's only mains switch; the inlet pins stay live until unplugged.
 
 **Parts:** none.
 

@@ -171,7 +171,9 @@ A residual-current device compares live and neutral current and cuts the supply 
 
 **Check:** The tester shows earth. Outlet trips on TEST and resets. Breaker identified and labelled. You can reach that breaker without passing the machine.
 
-⚠ **No working GFCI, no plug-in.** The printer runs only on a GFCI receptacle or GFCI breaker. One that does not trip on its own TEST button is dead: replace it before the machine is plugged in. The PSU draws up to about 4 A and the AC bed heater more on top, so nothing else heavy shares the circuit.
+⚠ **No working GFCI, no plug-in.** The printer runs only on a GFCI receptacle or GFCI breaker. One that does not trip on its own TEST button is dead: replace it before the machine is plugged in.
+
+⚠ **Tester shows a fault or an open earth: no plug-in either.** Have an electrician fix the outlet first. The PSU draws up to about 4 A and the AC bed heater more on top, so nothing else heavy shares the circuit.
 
 Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [CPSC GFCI fact sheet (testing)](https://www.cpsc.gov/s3fs-public/099_0.pdf) · [Mean Well LRS-200 spec sheet](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF) · [Ch 09 Step 09.17](09-electronics-bay.md#step-0917-fit-the-ssr-to-its-metal-din-bracket)
 

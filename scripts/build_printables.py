@@ -1212,9 +1212,18 @@ def build_plate_board_json():
                       else " + ".join(ids) + " (PETG)")   # part of a batch (B12-P1, 11-21/22)
         del r["batches"]
 
+    # Every print-batch chapter with its step ids, for the board's "print run finished"
+    # button (boards.js): it ticks these in progress.js's per-chapter stores.
+    print_chapters = [
+        {"slug": path.stem.lower(), "steps": ids}
+        for path in _print_files()
+        for ids in [_step_ids(path.read_text(encoding="utf-8"))] if ids
+    ]
+
     return {
         "plates": plates,
         "runs": runs,
+        "print_chapters": print_chapters,
         "totals": {
             "plates": len(plates),
             "hours": round(sum(p["hours"] for p in plates), 1),

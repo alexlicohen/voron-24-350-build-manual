@@ -2088,7 +2088,7 @@
      "helpers": [
       [
        "00.7",
-       "Lays the kit tools out on the bench and counts five wrenches, one tip and one drill bit."
+       "Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit."
       ]
      ],
      "text": "Step 00.7 · ~10 min · leave-state: kit day: the kit tools are laid out on the bench and the handles are bagged for Ch 11. Steps 00.8–00.11 were done before the kit shipped; the next kit-day step is 00.12, still inside the IPA dry."
@@ -2186,14 +2186,14 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12–00.13. Do not start packing grease into a rail that is still damp.",
+     "leave_state": "all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp.",
      "helpers": [
       [
        "00.17",
        "Holds the rail flat on the bench while you tape the carriage and the end stops."
       ]
      ],
-     "text": "Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12–00.13. Do not start packing grease into a rail that is still damp."
+     "text": "Step 00.17 → Step 00.18 · ~30 min · leave-state: all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp."
     },
     {
      "id": "00-before-you-start#6",

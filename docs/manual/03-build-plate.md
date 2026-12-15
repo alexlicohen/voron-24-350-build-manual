@@ -374,7 +374,7 @@ Source: [Voron manual p.58](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 ![Voron manual p.58, plan view: the front T-nuts 25 mm behind the front rail](assets/manual-pages/manual-p058.png){ crop="0.46 0.68 0.84 0.90" }
 ![LDO build-plate mapping, seen from above, rear at the top: the nozzle probe on the right bed extrusion's inner face and the bed WAGO mount on the left one's, both in the rear half](assets/remote/10-wiring/ldo-build-plate-mapping.png)
 
-**What you're looking at:** A **roll-in T-nut** drops into an extrusion's slot and turns to lock. Four M3 go in the top slots, one per plate screw, and four in the inner side slots for the Ch 09 nozzle probe and bed WAGO mount, while no plate covers them.
+**What you're looking at:** A **roll-in T-nut** drops into an extrusion's slot and turns to lock. Four M3 go in the top slots and two M3 and two M5 in the inner side slots for the Ch 09 nozzle probe and bed WAGO mount, while no plate covers them.
 
 **Parts:**
 

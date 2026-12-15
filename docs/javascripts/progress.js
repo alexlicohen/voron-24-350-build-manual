@@ -265,11 +265,49 @@
       meta.appendChild(span);
     }
 
+    var metaDone = meta && meta.querySelector('.chapter-meta__done');
+    if (metaDone) metaDone.textContent = ' · ' + done + ' / ' + cards.length + ' done';
+
     var resume = document.querySelector('.chapter-resume');
     if (resume) {
       var target = firstOpen || cards[cards.length - 1];
       if (target) resume.setAttribute('href', target.getAttribute('href'));
       resume.textContent = firstOpen ? 'Resume' : 'Chapter complete — review';
+    }
+
+    /* Bulk ticks: the cards are links, so without these a tick means opening
+     * each step page. Checkpoint ticks (`cp:` keys) are left alone. */
+    var actions = document.querySelector('.chapter-actions');
+    if (actions && cards.length && !document.querySelector('.chapter-bulk')) {
+      var bulk = document.createElement('p');
+      bulk.className = 'chapter-bulk';
+      var setAll = function (value, question) {
+        if (!window.confirm(question)) return;
+        var s = loadState(ch);
+        cards.forEach(function (card) {
+          var id = card.getAttribute('data-step');
+          if (value) s[id] = true; else delete s[id];
+        });
+        saveState(ch, s);
+        mountOverview();
+      };
+      var all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'progress-reset';
+      all.textContent = 'Mark chapter done';
+      all.addEventListener('click', function () {
+        setAll(true, 'Tick all ' + cards.length + ' steps of this chapter on this device?');
+      });
+      var none = document.createElement('button');
+      none.type = 'button';
+      none.className = 'progress-reset';
+      none.textContent = 'Reset chapter';
+      none.addEventListener('click', function () {
+        setAll(false, 'Clear step progress for this chapter?');
+      });
+      bulk.appendChild(all);
+      bulk.appendChild(none);
+      actions.parentNode.insertBefore(bulk, actions.nextSibling);
     }
     return true;
   }

@@ -1438,3 +1438,9 @@ body.step-is-done .md-typeset .step-done-label {
   box-shadow: 0 .2rem .6rem rgba(0, 0, 0, .3);
 }
 .term-bubble strong { margin-right: .15rem; }
+
+/* Bulk ticks: chapter overview (progress.js) and plate board (boards.js). */
+.md-typeset .chapter-bulk, .md-typeset .plate-board__bulk {
+  display: flex; flex-wrap: wrap; gap: .5rem; margin: .2rem 0 .9rem; font-size: .8rem;
+}
+@media print { .chapter-bulk, .plate-board__bulk { display: none !important; } }

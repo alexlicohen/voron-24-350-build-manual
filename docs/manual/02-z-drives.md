@@ -539,7 +539,7 @@ Pause: ~30 min since the last pause — the printer is upside down and steady, t
 
 **Do:**
 
-1. Slide the 20T pulley on so that **33 mm of shaft sticks out** on the long side.
+1. Slide the 20T pulley on, flange toward the long end, with **33 mm of shaft sticking out** there.
 2. Turn the pulley until you **see the flat through a set-screw hole**.
 3. Fit both set screws with a straight hex driver, **not** a ball-end.
 
@@ -808,7 +808,7 @@ Source: [Voron manual p.38](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Check:** All four cable exits point the same way on their mounts, the 16T and the foot's two M5 holes are clear, and each cable carries its letter.
 
-To tell the mounts apart, stand one on its print face with the thick foot arm on your right, running toward you: the thin motor plate is the far edge on `_a` and the near edge on `_b`.
+To tell the mounts apart, stand one on its print face with the foot arm on your right, running toward you: the motor plate, the arm with the half-round notch, is the far edge on `_a` and the near edge on `_b`. Go by the notch, not by thickness: the arms differ by only 1.5 mm and the picture is not to scale.
 
 In Ch 10 the four motor cables look the same; each gets its corner name at Step 02.38. The Voron manual's own motor wiring does **not** apply to this kit. Wire the Z motors by LDO's Rev D wiring guide: Z0 front-left to `STEPPER-0`, Z1 rear-left to `STEPPER-1`, Z2 rear-right to `STEPPER-2`, Z3 front-right to `STEPPER-3`. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [wiring guide](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
 
@@ -851,7 +851,7 @@ Source: [Voron manual p.40](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Slide four M5 T-nuts into the two extrusions at this corner, two in each. Skip this if you loaded this corner's T-nuts at Step 02.11.
+1. Slide four M5 T-nuts into the two extrusions' upward-facing slots, two each. Skip this if you loaded this corner's T-nuts at Step 02.11.
 2. Put the two for the drive's M5×40 in the **side** extrusion, the one running front to back. Put the two for the motor foot's M5×10 in the **front** extrusion, 25 mm apart; at Z1 and Z2 they go in the rear extrusion.
 
 **Check:** Four T-nuts are in, two per extrusion, all free to slide, none jammed or dropped inside.

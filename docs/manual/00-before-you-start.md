@@ -63,7 +63,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 - **The rails ship dry and must be cleaned and packed before they go on an extrusion.** The flip-and-pack method needs access to the *back* of the rail. Once a rail is bolted to a 2020 you cannot do this (survey §5.2 W9). [src](https://docs.ldomotors.com/guides/rail_grease_guide)
 - **A rail carriage will slide off its rail and spill its bearing balls, and dropping one ruins it.** Tape every carriage in place the moment you unbag a rail — the MGN12 comes out first, at Gate B (Step B00.7), so tape it there — and fit the two end-stop bands before the soak (Step 00.17; manual p.24, p.26).
 - **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in an XY joint costs a gantry teardown (survey §5.2 W3).
-- **Caliper the deck panel during inventory.** LDO's guides say 4 mm, LDO's own BOM says 3 mm. B01-P2 prints both `deck_support_*` sets; this decides which one you fit, and it is a Ch 02 step, not a Ch 11 one (survey §4.3).
+- **Caliper the deck panel during inventory.** LDO's guides and your kit's paper sheet say 4 mm, LDO's web BOM says 3 mm. B01-P2 prints both `deck_support_*` sets; this decides which one you fit, and it is a Ch 02 step, not a Ch 11 one (survey §4.3).
 - **Post the Discord question on day one** (Step 00.32). It has multi-day answer latency and gates batches B06 and B07.
 
 **Sources for this chapter:**
@@ -144,7 +144,7 @@ Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/
 
 **Helper:** Reads the serial off the carton label and finds the batch tile that holds it.
 
-⚠ **Rev D+ / LDO:** the index lists batches up to **2609** (re-checked 2026-11-21), every tile linking the Rev D page. This kit's BOM is the separate [Rev D+ page](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+): Rev D minus the SD card, plus two ground wires and 20 blind-joint seals. Serial in no tile: use the Rev D+ page and ask Fabreeko for your batch sheet. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME)
+⚠ **Rev D+ / LDO:** the index lists batches up to **2612** (re-checked 2026-12-15), every tile linking the Rev D page. This kit's BOM is the separate [Rev D+ page](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+): Rev D minus the SD card, plus two ground wires and 20 blind-joint seals. Serial in no tile: use the Rev D+ page and ask Fabreeko for your batch sheet. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME)
 
 Source: [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
@@ -193,6 +193,7 @@ Source: [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM
 | Frame kit, 18 extrusions | 340E ×1, 430D ×1, 450C ×2, 470A ×10, 530B ×4 |
 | Motor kit, 7 motors | 1× 36STH20 E, 2× 42STH48-2004MAH A/B 0.9°, 4× 42STH48-2004AC Z 1.8° |
 | Extrusion Blind Joint Seal, *Electronics 2* | 20 |
+| Cast corner bracket for Step 01.16: on no LDO BOM, so count them here | 4 |
 | DC Ground Wire and Extruder Motor Ground Wire, *Electronics 2* | 1 each |
 
 **Check:** Every BOM line ticked, or written down as short, and the frame and motor kits match the table above.
@@ -234,7 +235,7 @@ Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/
 
 **Helper:** Counts the eight panels against the BOM and writes the deck thickness on the tape.
 
-⚠ **Rev D+ / LDO:** LDO's Build Notes p.29–30 and Printed Parts Guide say **4 mm**; LDO's own Rev D+ BOM says **3 mm**. B01-P2 carries both sets, `deck_support_3mm_x8` and `deck_support_4mm_x8` ([B01 deck note](print/B01-z-drive-assemblies.md)). Ch 02 lists the 4 mm set; a 3 mm reading swaps in the 3 mm set, and the other set is a spare. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
+⚠ **Rev D+ / LDO:** LDO's Build Notes p.29–30 and Printed Parts Guide say **4 mm**, as does the kit's paper sheet; LDO's web BOM says **3 mm**. B01-P2 carries both sets, `deck_support_3mm_x8` and `deck_support_4mm_x8` ([B01 deck note](print/B01-z-drive-assemblies.md)). Ch 02 lists the 4 mm set; a 3 mm reading swaps in the 3 mm set, and the other set is a spare. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
 Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
 
@@ -320,7 +321,7 @@ Pause: ~40 min since the last pause — both cartons inventoried and repacked, e
 
 **Parts:**
 
-- tool: hex wrench 1.5 mm
+- tool: hex wrench 1.5 mm (the kit sheet calls it a hex screwdriver)
 - tool: hex wrench 2 mm
 - tool: hex wrench 2.5 mm
 - tool: hex wrench 3 mm
@@ -345,9 +346,9 @@ Pause: ~40 min since the last pause — both cartons inventoried and repacked, e
 | M5 SHCS | 4 mm |
 | Set screw | 1.5–2 mm |
 
-**Check:** Five wrenches, one slot driver, one brass tip with its two knurled tongue-adjuster nuts, and one drill bit.
+**Check:** Four L-wrenches and the 1.5 mm hex screwdriver, one slot driver, one brass tip with its two knurled tongue-adjuster nuts, and one drill bit.
 
-**Helper:** Lays the kit tools out on the bench and counts five wrenches, one tip and one drill bit.
+**Helper:** Lays the kit tools out and counts four wrenches, the hex screwdriver, one tip and one drill bit.
 
 Tip: no 5 mm hex driver is needed. The M5 BHCS the frame uses is a 3 mm drive.
 
@@ -369,7 +370,7 @@ Pause: ~10 min since the last pause — kit day: the kit tools are laid out on t
 
 | Tool | Status | First needed |
 |---|---|---|
-| Precision hex driver set of 5, ball-end | **Bought** — Fabreeko, in the kit order | Ch 02 (Ch 01 uses the kit's straight 3 mm key) |
+| Precision hex driver set of 5, ball-end | **Bought** — Fabreeko, in the kit order | Ch 02 (Ch 01 uses the kit's 3 mm key) |
 | Hex wrenches 1.5–4 mm | **In the kit** | Ch 01 |
 | Flat reference surface | **Resolved** — kitchen stone counter, verified in Step 00.10 | Ch 01 |
 | Digital caliper, 150 mm | **Owned** — iGaging Absolute Origin, bought 2026-09-07 | Ch 00 (deck gate, cube gate) |
@@ -744,7 +745,7 @@ Tip: the linked Nero 3D video is the reference demonstration of this whole proce
 
 Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [Nero 3D rail prep video](https://voron.link/agu0nes) · [Video: Part 1 @2:20:52](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8452s)
 
-Pause: ~30 min since the last pause — all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12–00.13. Do not start packing grease into a rail that is still damp.
+Pause: ~30 min since the last pause — all seven rails are soaked, end stops on, and laid out on a towel to dry. This is a genuine wait state: the IPA must evaporate completely (an hour at least, overnight is better) before grease goes in, so stopping here costs nothing. On kit day, fill it with 00.7 and 00.12. Do not start packing grease into a rail that is still damp.
 
 ---
 
@@ -967,7 +968,7 @@ Source: [Voron manual p.8](https://github.com/VoronDesign/Voron-2/blob/de7e89d/M
 
 ![Voron manual p.9](assets/manual-pages/manual-p009.png){ crop="0.09 0.22 0.72 0.82" }
 
-**What you're looking at:** Manual p.9, the drivers. A **ball-end** driver has a spherical tip that turns a screw at an angle, the only way to reach several joints in this frame. A plain hex tip grips more of the socket, for when you need force.
+**What you're looking at:** Manual p.9, the drivers. A **ball-end** driver has a spherical tip that turns a screw at an angle, the only way to reach several screws in this printer. A plain hex tip grips more of the socket, for when you need force.
 
 **Parts:**
 

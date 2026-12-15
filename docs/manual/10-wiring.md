@@ -636,13 +636,13 @@ Pause: ~20 min since the last pause — all three chains filled and every end zi
 
 **Do:**
 
-1. Unplug the C13 power cord and put it in another room.
+1. Unplug the cord, meter its earth, put it in another room.
 2. With the printer on its right side, bay toward you, press every lead hanging through the notch into the DC loop beside it. Tape their plugs there, clear of the WAGO blocks, PSU and SSR.
 3. Confirm the rest of the bay holds only Ch 09's work, nothing wired.
 
 **Check:** Nothing is connected yet and no duct covers are on.
 
-Before the cord leaves the room: on Ω, its plug's earth pin to the earth contact in its C13 end reads under 1 Ω. Every later earth test starts at the inlet, so this is the only check of the cord itself (our addition).
+The cord's earth: on Ω, plug earth pin to the C13 end's earth contact reads under 1 Ω. Every later earth test starts at the inlet, so this is the only check of the cord itself (our addition).
 
 The parked leads stay there until each is plugged in, from Section 5 on. Tape the USB adapter's DC Ground Wire there too: its free ring, loose since 09.25, is bare metal and lands on the frame only at 10.58. **LDO layout:** the nozzle-probe lead hangs through the round hole instead; tape it to the nearest DC duct, clear of the WAGO blocks, PSU and SSR.
 
@@ -897,7 +897,7 @@ Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDyn
 **Do:**
 
 1. Take out the rail screw between the SSR and the PSU `(verify on bench)`. Refit it as M5×12, ring, then washer on bare rail. Tighten.
-2. Lay the lead along the PSU leads into the wire box. Strip 11 mm and push it into a PE WAGO port, leaving one free for the bed.
+2. Lay the lead along the PSU leads into the wire box. Strip 11 mm, clamp it lever-down in a PE WAGO port, leaving one free for the bed.
 
 **Check:** The ring will not turn by hand. From the C14 earth pin, the screw head reads under 1 Ω and bare rail beside the SSR beeps.
 
@@ -1117,7 +1117,7 @@ LDO wires the SSR and the bed after Checkpoint #1, and so does this chapter: eve
 
 **Do:**
 
-1. Before a hand goes in, meter PSU +V to −V on DC volts, then **1 L** to **2 N** on AC and DC volts: **0 V**, still 0 V ten seconds later.
+1. Before a hand goes in, meter PSU +V to −V on DC volts, then PSU **1 L** to **2 N** on AC and DC volts: **0 V**, still 0 V ten seconds later.
 2. Read the SSR body: **1 LOAD 2** is the AC switching side, **3 + INPUT 4 −** the DC control side.
 3. Note which end the yellow indicator LED sits at, and match LDO's photo.
 
@@ -1173,7 +1173,7 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 **Do:**
 
-1. Push **Bed L** and its extension into the first WAGO, **N** and **Bed N** into the second, and **BED TH** into the 2×2 splicer.
+1. Clamp **Bed L** and its extension in the first WAGO, **N** and **Bed N** in the second, levers down, and push **BED TH** into the 2×2 splicer.
 2. Back the **M4×6 BHCS** out three turns, slide the PE ring under the serrated washer, and retighten.
 
 **Check:** L, N and TH leave the mount, the PE ring under the plate's M4 screw will not turn by hand, and no lead is tight.
@@ -2097,7 +2097,7 @@ Pause: ~30 min since the last pause — below-deck runs dressed, mains in the AC
 
 **Check:** The meter reads 0 V and stays at 0 V for ten seconds: the 24 V output is discharged. This does not measure the PSU's mains-side capacitors, so never open the PSU and probe only the points each step names.
 
-⚠ **Unplugged, AC lids on:** nothing in this section powers anything on. Probe points are outside the AC lids, except PSU 3 FG and the SSR screws (10.77, 10.78), so the sweep re-checks the closed mains side. A row fails: lids off, trace and fix, refit, repeat that step. **LDO layout:** every lid is still off.
+⚠ **Unplugged, AC lids on:** nothing in this section powers anything on. Every probe point is reachable with the AC lids on, PSU 3 FG and the SSR screws included (10.77, 10.78), so the sweep re-checks the closed mains side. A row fails: lids off, trace and fix, refit, repeat that step. **LDO layout:** every lid is still off.
 
 Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
 
@@ -2248,7 +2248,7 @@ Source: [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable
 
 - tool: multimeter
 
-**Do:** Read the SSR terminals with the harness attached: **1** = bed L, **2** = mains L from the brown WAGO, **3** = red from the Leviathan HEATBED, **4** = black. If the cover blocks a probe, take it off for the readings and refit it after `(verify on bench)`.
+**Do:** Read the SSR terminals with the harness attached: **1** = bed L, **2** = mains L from the brown WAGO, **3** = red from the Leviathan HEATBED, **4** = black. Then, rocker **ON**, read C14 **L** pin to **N** pin. If the cover blocks a probe, take it off for the readings and refit it after `(verify on bench)`.
 
 **Check:** All six rows of the table below read as expected, with the harness attached.
 
