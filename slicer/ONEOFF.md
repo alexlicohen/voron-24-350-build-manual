@@ -58,6 +58,8 @@ project, and notes anything under 10 mm from a bed edge.
 |---|---|---|---|---|---|
 | `petg-sunlu-black` | Sunlu PETG @COREONE HF0.4 | textured | +0.05 | 0 % (150 mm gauge, 12-03) | 250 °C / bed 85 (label says 60-70; preset kept, 12-06). Empty spool 183 g. Dry at 55 °C / 6 h |
 | `petg-prusament-orange` | Prusament PETG @COREONE HF0.4 | textured | +0.05 | preset (unmeasured) | The INBXX orange plates kept their designer's 0.38 / 0.42 %: carry such figures as overrides |
+| `petg-v0-prusament` | Prusament PETG V0 @COREONE HF0.4 | satin | +0.06 | preset (unmeasured) | Printed as B11 (7 plates). B11 also ran `extrusion_multiplier` 1 (preset 1.04) and `first_layer_speed` 25: carry both as overrides. Coats the nozzle; brush it hot |
+| `pla-prusament` | Prusament PLA @COREONE HF0.4 | satin | +0.05 | preset | Sheet and Z offset carried from `pla-elegoo`; no Prusament PLA one-off printed with it yet |
 | `pla-elegoo` | Elegoo PLA @COREONE HF0.4 | satin | +0.05 | preset | |
 
 Sheet follows the material: PETG textured, PLA satin, PETG V0 satin at +0.06, ASA satin with brim

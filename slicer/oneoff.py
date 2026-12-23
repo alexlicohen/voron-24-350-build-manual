@@ -83,6 +83,12 @@ MATERIALS = {
                              shrink="0%", flaps=True),          # shrink measured 0 on the 150 mm gauge, 12-03
     "petg-prusament-orange": dict(filament="Prusament PETG @COREONE HF0.4", sheet="textured", z_offset="0.05",
                                   shrink=None, flaps=True),     # shrinkage unmeasured: preset figure kept
+    # PETG V0: satin, not textured (index row 59); +0.06 from the B11 Z ladder at bed centre (11-23), 7 plates printed.
+    # B11 also ran EM 1.00 and a 25 mm/s first layer: carry those as project overrides.
+    "petg-v0-prusament": dict(filament="Prusament PETG V0 @COREONE HF0.4", sheet="satin", z_offset="0.06",
+                              shrink=None, flaps=True),
+    # Prusament PLA: sheet and Z offset carried from pla-elegoo, not tuned on a Prusament PLA print yet.
+    "pla-prusament": dict(filament="Prusament PLA @COREONE HF0.4", sheet="satin", z_offset="0.05", shrink=None, flaps=True),
     "pla-elegoo": dict(filament="Elegoo PLA @COREONE HF0.4", sheet="satin", z_offset="0.05", shrink=None, flaps=True),
     # ASA: the Voron plate profile as it printed (build_config.build: 0.20 STRUCTURAL, 4 perimeters, 40 %, 0.4 widths,
     # first layer at 95 % flow, chamber gate 48), not the PETG/PLA rule set. No flap lines: ASA runs Adv. Filtration.
