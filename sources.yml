@@ -131,19 +131,19 @@ sources:
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-guides-btt-43-rotate-guide
-  url: https://docs.ldomotors.com/en/guides/btt_43_rotate_guide
+  url: https://docs.ldomotors.com/en/guides/btt-43-rotate-guide
   kind: ldo-guide
   title: Touchscreen Setup for Klipper | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-guides-cable-chain-guide
-  url: https://docs.ldomotors.com/en/guides/cable_chain_guide
+  url: https://docs.ldomotors.com/en/guides/cable-chain-guide
   kind: ldo-guide
   title: Cable Chain Guide | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-guides-xy-endstop-cable-rec
-  url: https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide
+  url: https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide
   kind: ldo-guide
   title: XY Endstop Cable Repinning Guide | LDO Documentation
   first_seen: '2026-09-05'
@@ -167,25 +167,25 @@ sources:
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-300-bom-home
-  url: https://docs.ldomotors.com/en/voron/voron2/300_BOM/HOME
+  url: https://docs.ldomotors.com/en/voron/voron2/300-bom/home
   kind: ldo-guide
   title: LDO V2.4 300 BOM Directory | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-350-bom-home
-  url: https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME
+  url: https://docs.ldomotors.com/en/voron/voron2/350-bom/home
   kind: ldo-guide
   title: LDO V2.4 350 BOM Directory | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-350-bom-rev-d
-  url: https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D
+  url: https://docs.ldomotors.com/en/voron/voron2/350-bom/rev-d
   kind: ldo-guide
   title: V2.4 350 BOM (Rev. D) | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-350-bom-rev-d-plus
-  url: https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+
+  url: https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+
   kind: ldo-guide
   title: V2.4 350 BOM (Rev. D+) | LDO Documentation
   first_seen: '2026-10-30'
@@ -1150,49 +1150,49 @@ sources:
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-printed-part-g
-  url: https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_c
+  url: https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-c
   kind: ldo-guide
   title: Rev. C Printed Parts Guide (Voron 2.4 Kit) | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-printed-part-g-2
-  url: https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d
+  url: https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d
   kind: ldo-guide
   title: Rev. D Printed Parts Guide (Voron 2.4 Kit) | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-wiring-guide-r
-  url: https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_c
+  url: https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-c
   kind: ldo-guide
   title: LDO V2.4 Kit Wiring Guide (Rev. C) | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-en-voron-voron2-wiring-guide-r-2
-  url: https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d
+  url: https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d
   kind: ldo-guide
   title: LDO V2.4 Kit Wiring Guide (Rev.D) | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-guides-cable-chain-guide
-  url: https://docs.ldomotors.com/guides/cable_chain_guide
+  url: https://docs.ldomotors.com/guides/cable-chain-guide
   kind: ldo-guide
   title: Cable Chain Guide | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-guides-heatset-insert-tool-gui
-  url: https://docs.ldomotors.com/guides/heatset_insert_tool_guide
+  url: https://docs.ldomotors.com/guides/heatset-insert-tool-guide
   kind: ldo-guide
   title: Heatset Insert Tool Guide | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-guides-klipper-id
-  url: https://docs.ldomotors.com/guides/klipper_id
+  url: https://docs.ldomotors.com/guides/klipper-id
   kind: ldo-guide
   title: Obtaining Klipper USB ID | LDO Documentation
   first_seen: '2026-09-05'
   last_verified: '2026-11-05'
 - id: docs-ldomotors-com-guides-rail-grease-guide
-  url: https://docs.ldomotors.com/guides/rail_grease_guide
+  url: https://docs.ldomotors.com/guides/rail-grease-guide
   kind: ldo-guide
   title: Linear Rail Greasing Guide | LDO Documentation
   first_seen: '2026-09-05'

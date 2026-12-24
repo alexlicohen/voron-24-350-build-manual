@@ -495,7 +495,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Side view of one 5x60 shaft, short end left: a 625 against the 20T's collar, the 20T (collar, teeth, flange), two spacers, a 625, two spacers, the 80T with its hub toward the 20T, and the last 625 on the long end (p.33 side view; CAD Z0 shaft assembly). The 33 mm runs from the long end to the 20T's flange (p.32). Callouts 1 to 3 are the Do numbers of Step 02.19.
+- Side view of one 5x60 shaft, short end left: a 625 level with the shaft end, a 2 mm gap, the 20T (collar, teeth, flange), two spacers, a 625, two spacers, the 80T with its hub toward the 20T, a 2 mm gap, and the last 625 on the long end (p.33 side view; CAD Z0 shaft assembly). The 33 mm runs from the long end to the 20T's flange (p.32). Callouts 1 to 3 are the Do numbers of Step 02.19.
 
 **Insert at**
 
@@ -1088,7 +1088,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- The gantry from the left side, front on the left: upside down on the bench with the A/B motors up (as Ch 05 left it), turned over (1) to motors down, Y rails underneath and the X rail facing front, then FRONT and BACK tape on its ends (2) and the same marks on the frame.
+- The gantry from the left side, front on the left: upside down on the bench with the A/B motors up (as Ch 05 left it), the XY joint taped to the Y extrusion, rolled side over side (1) to motors down, Y rails underneath and the X rail facing front, then FRONT and BACK tape on its ends (2) and the same marks on the frame. The X beam is level with the Y extrusions; only its joint wraps onto the rail side (CAD).
 
 **Insert at**
 
@@ -1096,7 +1096,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **Drawn schematically / left unlabelled (verify)**
 
-- Which axis the gantry rolls about is not drawn; the front stays on the left in both views and the tape marks settle it. Parts are blocks, not outlines.
+- Parts are blocks, not outlines. The tape on the joint is our own precaution, not the manual's; its size and place are schematic.
 
 ---
 
@@ -1163,7 +1163,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Front view of the closed X carriage after p.141: both belts enter the right half from the right at their own heights, turn down in the seam and stick out below; a rule beside them shows both tails ending at the same mark. Callouts are the Do numbers of Step 07.27. A small red case shows unequal tails.
+- The closed X carriage from its right side, FRONT to the left, after p.141: both tails come straight out of the front, A 10 mm above B, each from its own slot; a rule against the carriage's front shows both ending at the same mark. Callouts are the Do numbers of Step 07.27. A small red case shows unequal tails.
 
 **Insert at**
 
@@ -1171,7 +1171,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **Drawn schematically / left unlabelled (verify)**
 
-- Which tail sits nearer the seam, and the tail lengths, are schematic.
+- Belt, rail carriage and extrusion heights are from the CAD; the carriage half's outline follows p.130's side view; the tail lengths are schematic.
 
 ---
 
@@ -1276,7 +1276,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Side view from the toolboard side, front on the left: the tool cartridge pushed up under the extruder, held by the cartridge, not the nozzle (the body screws at 08.62 hold it; what holds it before then is tagged for the bench); the heater pair with ferrules into the HE0 screw terminal; the thermistor pair into TH0, the 2-pin socket to the left of HE0 (board pinout).
+- Side view from the toolboard side, front on the left: the tool cartridge pushed up under the extruder, held by the cartridge, not the nozzle, until the body screws at 08.62; a note says its slots go behind the two M3×12 heads; the heater pair with ferrules into the HE0 screw terminal; the thermistor pair into TH0, the 2-pin socket to the left of HE0 (board pinout).
 - Callouts 1 to 3 are the Do numbers of Step 08.61.
 
 **Insert at**
@@ -1285,7 +1285,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **Drawn schematically / left unlabelled (verify)**
 
-- Schematic: board, terminal and socket sizes are not to scale. No screw heads or keyholes are drawn: the cartridge's four M3×8 sit in Ø5.8 counterbores in its top (STL) and clamp the Revo heatsink (SB p.50). TH0-left-of-HE0 and the board's front edge forward are from LDO's pinout and ground-routing photo.
+- Schematic: board, terminal and socket sizes are not to scale. The slots and the M3×12 heads (rear printhead STL, SB p.49 and p.70) are named, not drawn; whether the cartridge stays up by itself is the step's (verify on bench). The cartridge's four M3×8 sit in Ø5.8 counterbores in its top (STL) and clamp the Revo heatsink (SB p.50). TH0-left-of-HE0 and the board's front edge forward are from LDO's pinout and ground-routing photo.
 
 ---
 
@@ -1295,7 +1295,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Top: the extruder from the front with the latch open (closed again after), the M3×16 straight in through the front access hole (SB p.37-38) and the M3×6 BHCS into the cable cover's side wall, low at the front (SB p.38).
+- Top: the extruder from the front with the latch open at the upper left (closed again after), the M3×16 straight in through the access hole at the upper left, left of the filament collet (SB p.37-38), and the M3×6 BHCS into the cable cover's side wall, low at the right (SB p.38).
 - Bottom: side view from the toolboard side, front on the left: the fan adapter's P1 pins pointing back, the toolboard's socket on its front edge, A1/A2 row on top and the 24V row at the bottom, the body pushed straight back; two M3×25 upper and two M3×50 lower from the front.
 - Callouts 1 to 3 are the Do numbers of Step 08.62.
 
@@ -1686,8 +1686,8 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Top view, FRONT at the bottom: the plenum filling the 130 mm gap between the two bed extrusions, just behind the front corner brackets.
-- One M3×12 SHCS out through each end wall, near its rear edge, into a T-nut in the inside face of each bed extrusion.
+- Top view, FRONT at the bottom: the plenum in the 130 mm gap between the two bed extrusions, lid up, magnets toward the front, with 7 cm left free in front of it and the cartridge's place there as a dashed outline.
+- One M3×12 SHCS out through each end wall, beside the magnets, into a T-nut in the inside face of each bed extrusion.
 - Below: the inside-face slot end-on with the T-nut and screw, and the top slot marked wrong.
 
 **Insert at**
@@ -1696,8 +1696,8 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **Drawn schematically / left unlabelled (verify)**
 
-- The plenum's distance behind the front corner brackets is schematic; LDO's CAD image (guide § Installation for Voron V2.4) shows it just behind them.
-- From V2_Duo_Plenum.stl: 130.0 mm wide, one Ø3.2 bore along X through each end wall, 6.2 mm from one long edge; that edge is drawn as the rear, as LDO's CAD image shows the screws.
+- The 7 cm is ours, not an LDO figure: Regular_Cartridge stands 65.5 mm forward of the joint in its STL. LDO's CAD images (guide § Installation for Voron V2.4, V24Nevermore2 and V24Cart) show the plenum set back, magnets forward, and the cartridge going in from the front.
+- From V2_Duo_Plenum.stl: 130.0 mm wide, one Ø3.2 bore along X through each end wall, 6.2 mm behind the magnet edge.
 
 ---
 
@@ -2113,7 +2113,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- The step's precondition first: the Pi shut down (1); rocker off and the cord out of the wall, the inlet and the room (2); one adult only.
+- The step's precondition first: the Pi shut down and a minute waited (1); rocker off and the cord out of the wall, the inlet and the room (2); one adult only.
 - On its side with the bottom panel open (3): the LRS-200's nine terminals, L, N and FG in red (mains, never probed), three −V and three +V; black probe on −V, red on +V; the LED dark; the meter on DC volts holding 0 V for 10 s.
 
 **Insert at**

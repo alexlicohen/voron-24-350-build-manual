@@ -278,48 +278,63 @@ def d703_clamp_section() -> dd.Doc:
 
 # ============================================================ diagram 704 ===
 def d704_tails() -> dd.Doc:
-    """Front view of the closed X carriage, after p.141: both belts enter the right
-    half from the right at their own heights and turn down in the seam; the two
-    tails stick out below the carriage."""
-    d = dd.Doc(980, "Pull both tails until they stick out the same length")
+    """The closed X carriage from its right side, FRONT to the left, after p.141: both
+    tails come straight out of the front, each at its own slot's height. CAD (mm):
+    carriage half front y 145.5, belts z 80-86 (A) and 70-76 (B) all the way to the
+    end of the tail, MGN12H block y 160-170 / z 64-91, extrusion y 173-193 / z 68-88."""
+    d = dd.Doc(900, "Pull both tails until the same length sticks out of each slot")
     top = dd.step_header(d, "Same length on both tails")
-    BK, BKF = dd.BLACKPART, dd.BLACKPART_F
     d.panel(30, top + 16, 780, d.h - top - 32)
+    d.text(54, top + 64, "From the right, front on the left", size=T_MIN, weight=700,
+           fill=dd.MUTED)
+    k = 8.6
 
-    cx0, cx1, cy0, cy1 = 140, 560, top + 70, top + 520
-    seam = 350
-    for x0, x1 in ((cx0, seam - 6), (seam + 6, cx1)):
-        d.rect(x0, cy0, x1 - x0, cy1 - cy0, fill=BKF, stroke=BK, sw=3, rx=10)
-    d.text((cx0 + seam) / 2, cy0 + 60, "left half", size=T_MIN, anchor="middle",
-           weight=700, fill=dd.MUTED)
-    d.text((seam + cx1) / 2, cy0 + 60, "right half", size=T_MIN, anchor="middle",
-           weight=700, fill=dd.MUTED)
-    t = 16
-    yA, yB = top + 200, top + 290
-    xa, xb = seam + 12, seam + 34                 # tail lanes in the seam (schematic)
-    tail_end = top + 700
-    for y, x, col in ((yA, xa, dd.BELT_A), (yB, xb, dd.BELT_B)):
-        belt_h(d, x, 800, y, col, t, op=None)
-        belt_v(d, x, y - t / 2, tail_end, col, t)
-    d.text(790, yA - 18, "A", size=36, anchor="end", weight=800, fill=dd.BELT_A)
-    d.text(790, yB - 18, "B", size=36, anchor="end", weight=800, fill=dd.BELT_B)
-    # pull arrows
-    for x in (xa, xb):
-        arrow(d, x, tail_end + 8, x, tail_end + 70, dd.ORANGE, 6, "arwo")
-    dd.callout(d, xb + 70, tail_end + 50, 1)
-    # the rule beside the tails and the matching ends
-    rx = 220
-    d.rect(rx - 26, cy1 + 4, 52, tail_end - cy1 + 20, fill=dd.STEEL, stroke=dd.GREY, sw=2.5,
+    def P(y, z):
+        return 90 + k * (y - 115), top + 110 + k * (106 - z)
+
+    # X extrusion section, rail, rail carriage, then the right half in front of them
+    c = P(183, 78)
+    dd.profile2020(d, c[0], c[1], k)
+    a, b = P(170, 84), P(173, 72)
+    d.rect(a[0], a[1], b[0] - a[0], b[1] - a[1], fill=dd.STEEL, stroke=dd.GREY, sw=2.5)
+    a, b = P(160, 91.4), P(170, 64.4)
+    d.rect(a[0], a[1], b[0] - a[0], b[1] - a[1], fill=dd.GREY_F, stroke=dd.GREY, sw=3, rx=4)
+    d.poly([P(*q) for q in ((145.5, 92), (153.5, 92), (153.5, 106), (174.6, 106),
+                            (174.6, 91.8), (160, 91.8), (160, 64), (176, 64), (176, 42),
+                            (170, 37), (143.5, 37), (143.5, 41), (145.5, 41.7))],
+           fill=dd.BLACKPART_F, stroke=dd.BLACKPART, sw=3)
+    q = P(160, 50)
+    d.text(q[0], q[1], "right half", size=T_MIN, anchor="middle", weight=700, fill=dd.MUTED)
+
+    # the two tails, held flat out: same length, so the ends sit one above the other
+    end = 124
+    for z0, col, name in ((80, dd.BELT_A, "A"), (70, dd.BELT_B, "B")):
+        a, b = P(end, z0 + 6), P(145.5, z0)
+        d.rect(a[0], a[1], b[0] - a[0], b[1] - a[1], fill=col, stroke=col, sw=1)
+        s = P(158.5, z0)                       # hidden behind the half, back to the slot
+        d.rect(b[0], a[1], s[0] - b[0], b[1] - a[1], stroke=col, sw=3, dash="8 6")
+        d.text((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 13, name, size=36, anchor="middle",
+               weight=800, fill="#FFFFFF")
+        ym = (a[1] + b[1]) / 2
+        arrow(d, a[0] - 10, ym, a[0] - 66, ym, dd.ORANGE, 6, "arwo")
+    q = P(end, 92)
+    dd.callout(d, q[0] - 40, q[1], 1)
+    # the rule against the carriage's front, below the tails
+    r0, r1 = P(119, 64), P(145.5, 58)
+    d.rect(r0[0], r0[1], r1[0] - r0[0], r1[1] - r0[1], fill=dd.STEEL, stroke=dd.GREY, sw=2.5,
            rx=3)
-    for i in range(0, int(tail_end - cy1 + 14), 14):
-        L = 20 if i % 70 == 0 else 10
-        d.line(rx + 26 - L, cy1 + 8 + i, rx + 26, cy1 + 8 + i, stroke=dd.INK, sw=2)
-    for y in (cy1, tail_end):
-        d.line(rx + 26, y, xb + 30, y, stroke=dd.OK, sw=3, dash="10 7")
-    d.text(rx - 40, (cy1 + tail_end) / 2 + 10, "rule", size=T_LAB, anchor="end",
-           weight=700, fill=dd.MUTED)
-    d.text(xb + 40, tail_end - 40, "same", size=T_LAB, weight=800, fill=dd.OK)
-    d.text(xb + 40, tail_end - 4, "length", size=T_LAB, weight=800, fill=dd.OK)
+    for i in range(1, 26):
+        L = 24 if i % 5 == 0 else 12
+        x = r1[0] - i * k
+        d.line(x, r0[1], x, r0[1] + L, stroke=dd.INK, sw=2)
+    d.text((r0[0] + r1[0]) / 2, r1[1] + 40, "rule", size=T_LAB, anchor="middle", weight=700,
+           fill=dd.MUTED)
+    for y in (end, 145.5):
+        a, b = P(y, 89), P(y, 61)
+        d.line(a[0], a[1], b[0], b[1], stroke=dd.OK, sw=3, dash="10 7")
+    q = P((end + 145.5) / 2, 90)
+    d.text(q[0], q[1] - 38, "same", size=T_LAB, anchor="middle", weight=800, fill=dd.OK)
+    d.text(q[0], q[1] - 2, "length", size=T_LAB, anchor="middle", weight=800, fill=dd.OK)
 
     # right column: what the numbers mean, and a small wrong case
     ox = 830
@@ -327,12 +342,12 @@ def d704_tails() -> dd.Doc:
     y = dd.legend_row(d, ox + 20, top + 90, 1, ["pull both", "tails tight"])
     dd.legend_row(d, ox + 20, y + 36, 2, ["A, then B,", "then A again"])
     d.text(ox + 24, top + 430, "Not yet", size=38, weight=700, fill=dd.RED)
-    bx, by = ox + 120, top + 470
-    belt_v(d, bx, by, by + 220, dd.BELT_A, 14)
-    belt_v(d, bx + 34, by, by + 150, dd.BELT_B, 14)
-    d.line(bx - 20, by + 150, bx + 60, by + 150, stroke=dd.RED, sw=3, dash="8 6")
-    d.line(bx - 20, by + 220, bx + 60, by + 220, stroke=dd.RED, sw=3, dash="8 6")
-    red_x(d, bx + 140, by + 60)
+    bx, by = ox + 220, top + 480
+    for dy, n, col in ((0, 170, dd.BELT_A), (62, 110, dd.BELT_B)):
+        d.rect(bx - n, by + dy, n, 40, fill=col, stroke=col, sw=1)
+        d.line(bx - n, by - 16, bx - n, by + 118, stroke=dd.RED, sw=3, dash="8 6")
+    d.line(bx, by - 16, bx, by + 118, stroke=dd.BLACKPART, sw=4)
+    red_x(d, bx + 60, by + 51)
     return d
 
 
@@ -555,17 +570,18 @@ DIAGRAMS = [
         "title": "Same length on both tails",
         "fn": d704_tails,
         "shows": [
-            "Front view of the closed X carriage after p.141: both belts enter the right "
-            "half from the right at their own heights, turn down in the seam and stick "
-            "out below; a rule beside them shows both tails ending at the same mark. "
-            "Callouts are the Do numbers of Step 07.27. A small red case shows unequal "
-            "tails.",
+            "The closed X carriage from its right side, FRONT to the left, after p.141: "
+            "both tails come straight out of the front, A 10 mm above B, each from its "
+            "own slot; a rule against the carriage's front shows both ending at the same "
+            "mark. Callouts are the Do numbers of Step 07.27. A small red case shows "
+            "unequal tails.",
         ],
         "insert": [
             ("07-ab-belts.md", "Step 07.27", "first, before the p.141 crop"),
         ],
         "verify": [
-            "Which tail sits nearer the seam, and the tail lengths, are schematic.",
+            "Belt, rail carriage and extrusion heights are from the CAD; the carriage "
+            "half's outline follows p.130's side view; the tail lengths are schematic.",
         ],
     },
     {

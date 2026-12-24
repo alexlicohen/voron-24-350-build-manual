@@ -148,7 +148,7 @@ def d201_shaft_stack() -> dd.Doc:
         disc(a, a + 1, 10, AMBER_F, AMBER, 2.5)
         disc(a + 1, b, 10, AMBER_F, AMBER, 2.5)
     mid_b = bearing(26.2)
-    b_long = bearing(0)
+    b_long = bearing(-0.8)                   # CAD: 0.8 mm past the shaft's end, 2 mm off the 80T
     b_short = bearing(55.2)
 
     # 20T: flange 33.2-34.2, teeth 34.2-44, collar 44-53.2 with a set screw
@@ -185,12 +185,12 @@ def d201_shaft_stack() -> dd.Doc:
     # callouts: 1 the first 625, 2 the order after the 20T, 3 push on the inner ring
     callout(d, b_short, ly + 56, 1)
     by = Yc + 27.5 * k + 70
-    _bracket_h(d, X(33.2), X(0), by, col=ORANGE, tick=-16)
+    _bracket_h(d, X(33.2), X(-0.8), by, col=ORANGE, tick=-16)
     callout(d, (X(33.2) + X(0)) / 2, by + 32, 2)
-    _arrow(d, X(0) + 90, Yc, X(0) + 10, Yc, col=ORANGE, sw=6, mk="arwo")
-    callout(d, X(0) + 120, Yc, 3)
+    _arrow(d, X(-0.8) + 90, Yc, X(-0.8) + 10, Yc, col=ORANGE, sw=6, mk="arwo")
+    callout(d, X(-0.8) + 120, Yc, 3)
 
-    legend_row(d, 50, 980, 1, ["625 against the collar"])
+    legend_row(d, 50, 980, 1, ["625 level with the shaft end"])
     legend_row(d, 620, 980, 3, ["push on the inner ring"])
     legend_row(d, 50, 1044, 2, ["then spacers, 625, spacers, 80T, 625"])
     return d
@@ -739,10 +739,10 @@ DIAGRAMS = [
         "title": "The Z drive shaft stack, in order",
         "fn": d201_shaft_stack,
         "shows": [
-            "Side view of one 5x60 shaft, short end left: a 625 against the 20T's collar, "
-            "the 20T (collar, teeth, flange), two spacers, a 625, two spacers, the 80T with "
-            "its hub toward the 20T, and the last 625 on the long end (p.33 side view; CAD "
-            "Z0 shaft assembly). The 33 mm runs from the long end to the 20T's flange "
+            "Side view of one 5x60 shaft, short end left: a 625 level with the shaft end, "
+            "a 2 mm gap, the 20T (collar, teeth, flange), two spacers, a 625, two spacers, the "
+            "80T with its hub toward the 20T, a 2 mm gap, and the last 625 on the "
+            "long end (p.33 side view; CAD Z0 shaft assembly). The 33 mm runs from the long end to the 20T's flange "
             "(p.32). Callouts 1 to 3 are the Do numbers of Step 02.19.",
         ],
         "insert": [("02-z-drives.md", "Step 02.19", "the stack in order, first image")],

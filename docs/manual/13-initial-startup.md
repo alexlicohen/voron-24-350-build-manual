@@ -17,7 +17,7 @@ caption: First power on. Prove one subsystem at a time, so there is only ever on
 
 **Prerequisites:**
 
-- **Ch 10 (Wiring):** **Checkpoint 10 passed**, LDO's Checkpoint #1 and the dead meter sweep, with a multimeter, machine unplugged. This is a hard gate: if you have not done it, stop and do it. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+- **Ch 10 (Wiring):** **Checkpoint 10 passed**, LDO's Checkpoint #1 and the dead meter sweep, with a multimeter, machine unplugged. This is a hard gate: if you have not done it, stop and do it. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 - **Ch 12 (Software):** Klipper, Moonraker and Mainsail installed; `leviathan-printer-rev-d-sbv2.cfg` fetched as `printer.cfg` (`grep -c gpio printer.cfg` → 0); both MCU serial IDs filled in; the 350 mm options uncommented. The boards were first powered at Ch 12 Step 12.11, with the hand-on-switch drill; Step 13.3 repeats it.
 - **[Ch 06 Part A, Z axis](06-z-axis-and-gantry-squaring.md)** (gantry in, Z belts on) and **[Ch 07, A/B belts](07-ab-belts.md)** at provisional tension. The gantry is *not* squared yet: that is Ch 06 Part B (06b), which runs from the middle of this chapter at Step 13.34, with cold squaring and a provisional A/B re-tension only. Final tension, the closed-chamber soak and the hot Z-joint lock are Ch 14 Steps 14.4–14.6.
 - **Ch 11 (Skirts and panels):** bottom panel and skirts on (Ch 11 Part A). The bottom door swings down once, with the machine dead, at Step 13.2 for an eyes-only look at the bay's LEDs, and closes, dead, at 13.8. **Back, side and top panels off**, and they stay off (Ch 11 Part B comes after this chapter, before Ch 14): you need to reach the gantry for Ch 06b, and you want to see and smell everything at power-up. So the heat soaks in this chapter run with the front open, and their gate is probe repeatability, not a chamber temperature.
@@ -76,7 +76,7 @@ caption: First power on. Prove one subsystem at a time, so there is only ever on
 - [Klipper G-Codes](https://www.klipper3d.org/G-Codes.html) and [Config Reference](https://www.klipper3d.org/Config_Reference.html) for every command this chapter sends, plus [Bed Mesh](https://www.klipper3d.org/Bed_Mesh.html), [Manual Level](https://www.klipper3d.org/Manual_Level.html) and [Rotation distance](https://www.klipper3d.org/Rotation_Distance.html)
 - Klipper source at commit `f0892d8` where a number is quoted: [`thermistor.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/thermistor.py#L73) (the 4700 Ω `pullup_resistor` default), [`probe.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/probe.py), [`manual_probe.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/manual_probe.py)
 - [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) at commit `667521d` — line ranges for every section a step reads or edits
-- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) — Checkpoint #1, the nozzle probe, steppers, fans and the LED strip
+- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) — Checkpoint #1, the nozzle probe, steppers, fans and the LED strip
 - [Ellis' Print Tuning Guide — first layer squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html) — **linked only**; no licence, nothing from it is copied or mirrored
 - Step images mirrored into `assets/remote/13-initial-startup/` from [Voron-Documentation](https://github.com/VoronDesign/Voron-Documentation/tree/36b876b) (GPL-3.0) and LDOVoron2 (`8270e8c`, LDO Motors' work, mirrored with attribution) — see that folder's `SOURCES.txt`
 
@@ -139,7 +139,7 @@ The door and the machine stay as they are until 13.8.
 
 Rev D+ / LDO: this kit has **no 5 V PSU**: the Leviathan supplies the Pi's 5 V through the Pi HAT adapter. If you are looking for a second supply, you have the wrong manual pages (manual p.152, p.172 and p.190 are all SKIP). (survey §4.2)
 
-Source: [LDO wiring photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring guide § Preparing the power supply unit](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-power-supply-unit)
+Source: [LDO wiring photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [LDO wiring guide § Preparing the power supply unit](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-power-supply-unit)
 
 **You can now:** re-check the settings that can destroy the electronics on a machine you have proven dead with a meter, not one you assume is dead.
 
@@ -171,7 +171,7 @@ Pause: ~15 min since the last pause — bench cleared, tools and meter staged, C
 
 Klipper switches on no stepper until something moves, so every motor should be at room temperature here. Feel one only after 13.8 has the machine dead.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [Voron startup wizard § Preparation](https://docs.vorondesign.com/build/startup/startup.html#preparation) · [Ch 12 Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Klipper `stepper_enable.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/stepper_enable.py) (motors disabled until the first move)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [Voron startup wizard § Preparation](https://docs.vorondesign.com/build/startup/startup.html#preparation) · [Ch 12 Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Klipper `stepper_enable.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/stepper_enable.py) (motors disabled until the first move)
 
 ---
 
@@ -201,7 +201,7 @@ Recv: // Klipper state: Ready
 
 **Check:** The reply is `Ready`, with no `mcu 'nhk': Unable to open serial port` and no `Option 'serial' in section 'mcu' must be specified`. Any error here is a Ch 12 problem, not a Ch 13 one.
 
-Rev D+ / LDO: over SSH, `ls /dev/serial/by-id/*` must show exactly two Klipper devices: one `usb-Klipper_**stm32f446xx**_…` (the Leviathan; `stm32h743xx` on a V1.3 board; the LDO guide's `stmf446xx` is a typo, Ch 12 Step 12.13) and one `usb-Klipper_**stm32g0b1xx**_…` (the Nitehawk-SB **V2**). The Rev D wiring guide tells you to look for `rp2040`: that is the V1 board, not the one you have. (survey §4.1 ②)
+Rev D+ / LDO: over SSH, `ls /dev/serial/by-id/*` must show exactly two Klipper devices: one `usb-Klipper_stm32f446xx_…` (the Leviathan; `stm32h743xx` on a V1.3 board; the LDO guide's `stmf446xx` is a typo, Ch 12 Step 12.12) and one `usb-Klipper_stm32g0b1xx_…` (the Nitehawk-SB **V2**). The Rev D wiring guide tells you to look for `rp2040`: that is the V1 board, not the one you have. (survey §4.1 ②)
 
 Source: [Voron docs image mainsail_terminal.png](https://raw.githubusercontent.com/VoronDesign/Voron-Documentation/36b876b/build/startup/images/mainsail_terminal.png) · [Voron startup wizard § Mainsail and Fluidd](https://docs.vorondesign.com/build/startup/startup.html#mainsail-and-fluidd) · [Klipper docs § FIRMWARE_RESTART](https://www.klipper3d.org/G-Codes.html#firmware_restart)
 
@@ -315,7 +315,7 @@ Source: [Voron docs image heaters.gif](https://raw.githubusercontent.com/VoronDe
 
 `[heater_bed] max_power: 0.6` in the LDO config is deliberate: it limits warping on a 350 plate. Do not raise it because 100 °C feels slow.
 
-Source: [LDO wiring photo SSR_Close_Up.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/SSR_Close_Up.jpg) · [Voron startup wizard § Verify heaters](https://docs.vorondesign.com/build/startup/startup.html#verify-heaters) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L288-307) · [Video: Part 9 @1:36:02](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5762s) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Ch 11 Step 11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead)
+Source: [LDO wiring photo SSR_Close_Up.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/SSR_Close_Up.jpg) · [Voron startup wizard § Verify heaters](https://docs.vorondesign.com/build/startup/startup.html#verify-heaters) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L288-307) · [Video: Part 9 @1:36:02](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5762s) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Ch 11 Step 11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead)
 
 ---
 
@@ -385,7 +385,7 @@ Rev D+ / LDO: the LDO config names `FAN3/PF9` `[heater_fan exhaust_fan]`, but th
 
 `[controller_fan controller_fan]` on `FAN2/PF7` switches on with the heater's non-zero **target** or any enabled stepper, not with temperature, and runs on for `idle_timeout`, 30 s by default. The Nevermore is `FAN3/PF9`.
 
-Source: [Voron startup wizard § Controller fan](https://docs.vorondesign.com/build/startup/startup.html#controller-fan) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L348-383) · [Klipper `controller_fan.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/controller_fan.py) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+Source: [Voron startup wizard § Controller fan](https://docs.vorondesign.com/build/startup/startup.html#controller-fan) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L348-383) · [Klipper `controller_fan.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/controller_fan.py) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 ---
 
@@ -397,15 +397,15 @@ Source: [Voron startup wizard § Controller fan](https://docs.vorondesign.com/bu
 
 **Parts:** none.
 
-**Do:** Send `SET_PIN PIN=caselight VALUE=1`, then `SET_LED LED=rgb_light RED=1 GREEN=1 BLUE=1 WHITE=1`.
+**Do:** Send `SET_PIN PIN=caselight VALUE=0`, then `SET_PIN PIN=caselight VALUE=1`, then `SET_LED LED=rgb_light RED=1 GREEN=1 BLUE=1 WHITE=1`.
 
-**Check:** The chamber COB strips come on and all three Stealthburner LEDs light.
+**Check:** The chamber COB strips, dim since Klipper started, go dark and then come on full, and all three Stealthburner LEDs light.
 
 **Helper:** Presses the light buttons in Mainsail and says which lamps came on.
 
 The strips are `[output_pin caselight]` on `PE6`. Colours that come out wrong, rather than missing, mean `color_order` only; the LDO config's `chain_count: 3`, `color_order: GRBW` is correct for the supplied LEDs. (survey §4.4 #12)
 
-Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L384-410) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [Klipper docs § neopixel](https://www.klipper3d.org/Config_Reference.html#neopixel)
+Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L384-410) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip) · [Klipper docs § neopixel](https://www.klipper3d.org/Config_Reference.html#neopixel)
 
 **You can now:** wake a heater, a fan or a light on its own, and tell from what it does, and from when it stops, whether it is wired to the right place.
 
@@ -521,7 +521,7 @@ Source: [Voron startup wizard § Stepper motor check](https://docs.vorondesign.c
 
 **Check:** All seven motors answer the right command and move cleanly, and the four Z motors turn the right way. Do not go on with a known-bad axis.
 
-Source: [Voron startup wizard § Motor configuration guide for the Voron V2](https://docs.vorondesign.com/build/startup/startup.html#motor-configuration-guide-for-the-voron-v2) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 9 @2:23:56](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8636s)
+Source: [Voron startup wizard § Motor configuration guide for the Voron V2](https://docs.vorondesign.com/build/startup/startup.html#motor-configuration-guide-for-the-voron-v2) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) · [Video: Part 9 @2:23:56](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8636s)
 
 **You can now:** say from what a motor did whether the fault is power or pins, coil wiring, the wrong port or the wrong direction, and which of those needs the machine unplugged to fix.
 
@@ -561,9 +561,9 @@ Recv: // stepper_x:open stepper_y:open stepper_z:open
 
 ⚠ `M84` releases all seven motors, and the Z motors are the only thing holding the gantry: keep a hand under each end. Lowered by one end, it tilts. This, Step 13.24 and the QGL `max_adjust` What-if row are the only places to send `M84` on purpose; every restart does the same (Read first). Elsewhere disable just `stepper_x`/`stepper_y` with `SET_STEPPER_ENABLE` and leave Z holding.
 
-⚠ Rev D+ / LDO: if your XY endstop cables are labelled **"X Stop / Y Stop"** instead of **"XES / YES"**, you have the mis-pinned batch, and both X and Y will misbehave here. Re-pin them per LDO's guide before going further. [src](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide) (survey §4.4 #14)
+⚠ Rev D+ / LDO: if your XY endstop cables are labelled **"X Stop / Y Stop"** instead of **"XES / YES"**, you have the mis-pinned batch, and both X and Y will misbehave here. Re-pin them per LDO's guide before going further. [src](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide) (survey §4.4 #14)
 
-Source: [Voron startup wizard § Endstop check](https://docs.vorondesign.com/build/startup/startup.html#endstop-check) · [Klipper docs § QUERY_ENDSTOPS](https://www.klipper3d.org/G-Codes.html#query_endstops) · [Klipper `safe_z_home.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/safe_z_home.py) · [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+Source: [Voron startup wizard § Endstop check](https://docs.vorondesign.com/build/startup/startup.html#endstop-check) · [Klipper docs § QUERY_ENDSTOPS](https://www.klipper3d.org/G-Codes.html#query_endstops) · [Klipper `safe_z_home.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/safe_z_home.py) · [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
 ---
 
@@ -636,7 +636,7 @@ Recv: // stepper_x:open stepper_y:open stepper_z:TRIGGERED
 
 If the shaft is sticky, back off the probe body's set screw a quarter turn. That screw only stops the shaft falling out; it must not grip it.
 
-Source: [LDO wiring photo z_stop_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_final.jpg) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe) · [Voron startup wizard § Endstop check](https://docs.vorondesign.com/build/startup/startup.html#endstop-check)
+Source: [LDO wiring photo z_stop_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_final.jpg) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#assembling-the-nozzle-probe) · [Voron startup wizard § Endstop check](https://docs.vorondesign.com/build/startup/startup.html#endstop-check)
 
 ---
 
@@ -755,7 +755,7 @@ Source: [Voron docs image V2-motor-configuration-guide.png](https://raw.githubus
 
 If the bed fouls the shaft, loosen the bed and shift it forward. This is the last chance to do it easily.
 
-Source: [LDO wiring photo z_stop_install_3.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_install_3.jpg) · [Voron startup wizard § Bed locating](https://docs.vorondesign.com/build/startup/startup.html#bed-locating) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe)
+Source: [LDO wiring photo z_stop_install_3.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_install_3.jpg) · [Voron startup wizard § Bed locating](https://docs.vorondesign.com/build/startup/startup.html#bed-locating) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#assembling-the-nozzle-probe)
 
 ---
 
@@ -779,6 +779,7 @@ Source: [LDO wiring photo z_stop_install_3.jpg](https://raw.githubusercontent.co
 |---|---|
 | Nozzle too far **into** the bed | **Increase** `position_endstop` and `position_max` together, on that axis only. +2 mm on `[stepper_x]` moves 0,0 2 mm left |
 | Nozzle **beyond** the bed edge | **Decrease** both together |
+| Skips as it nears X0 or Y0, with nothing in the way and no racking: this machine has slightly less travel than stock | Send `G28 X Y`, then jog one axis at a time to 0 to find which one skips. **Decrease** both together on that axis until it stops |
 
 Binding before the corner is racking or a mechanical fault, not a config problem. After any config edit: hand under the gantry, `FIRMWARE_RESTART`, then check again.
 
@@ -1033,7 +1034,7 @@ Source: [Voron startup wizard § Quad gantry level](https://docs.vorondesign.com
 
 **You can now:** hold back the next step until its gate passes, and tell a correction that is converging from one that stalls or grows.
 
-Pause: ~15 min since the last pause — hot `PROBE_ACCURACY` passed and **QGL converges**. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first.
+Pause: ~15 min since the last pause — hot `PROBE_ACCURACY` passed and **QGL converges**. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish. If you had to stop it with `M112`, send `FIRMWARE_RESTART` with a hand under the gantry, heat up again, then send `G28` and `QUAD_GANTRY_LEVEL`.
 
 ---
 
@@ -1345,9 +1346,9 @@ Where things are: pick `Prusa CORE One HF0.4 nozzle` again from the printer list
 
     The Voron slicer guide's own starting point is 240 °C / 100 °C / 92 % flow for ABS. Use 260/110 here anyway: it is the Prusament ASA figure, and it makes this cube comparable with the B00 reference you caliper it against at [Ch 14 Step 14.11](14-calibration.md#step-1411-caliper-the-cube-against-the-prusa-printed-one).
 
-Host type **Moonraker** if your PrusaSlicer lists it, else **OctoPrint**: Moonraker answers OctoPrint's upload API through `[octoprint_compat]`. Already made the profile during the 13.31 soak? Just run the Check.
+**Host Type** is **Klipper (via Moonraker)**. Already made the profile during the 13.31 soak? Just run the Check.
 
-Source: [Voron-2 `STLs/Test_Prints/`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Test_Prints) · [Voron docs — first print](https://docs.vorondesign.com/build/slicer/first_print.html) · [Voron docs — slicer setup](https://docs.vorondesign.com/build/slicer/) · [Moonraker configuration § octoprint_compat](https://moonraker.readthedocs.io/en/latest/configuration/#octoprint_compat) · [PrusaSlicer 2.9 `LabelObjects.cpp`](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.2/src/libslic3r/GCode/LabelObjects.cpp) (Firmware-specific labels are `EXCLUDE_OBJECT_DEFINE` under Klipper) · [print/00-slicer-setup.md](print/00-slicer-setup.md) (the project's +0.08 `z_offset`) · [Ch 12 Step 12.36](12-software.md#step-1236-replace-print_start-with-a-skeleton-that-waits-on-the-chamber)
+Source: [Voron-2 `STLs/Test_Prints/`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Test_Prints) · [Voron docs — first print](https://docs.vorondesign.com/build/slicer/first_print.html) · [Voron docs — slicer setup](https://docs.vorondesign.com/build/slicer/) · [Moonraker configuration § octoprint_compat](https://moonraker.readthedocs.io/en/latest/configuration/#octoprint_compat) · [PrusaSlicer `PrintConfig.cpp`](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.7/src/libslic3r/PrintConfig.cpp#L2501-L2509) (the Host Type list) · [PrusaSlicer 2.9 `LabelObjects.cpp`](https://github.com/prusa3d/PrusaSlicer/blob/version_2.9.2/src/libslic3r/GCode/LabelObjects.cpp) (Firmware-specific labels are `EXCLUDE_OBJECT_DEFINE` under Klipper) · [print/00-slicer-setup.md](print/00-slicer-setup.md) (the project's +0.08 `z_offset`) · [Ch 12 Step 12.36](12-software.md#step-1236-replace-print_start-with-a-skeleton-that-waits-on-the-chamber)
 
 ---
 
@@ -1448,7 +1449,7 @@ A notched edge at the brush, or under 39 mm of bare top on the left, ends the ad
 
 Nothing is printed before the decision step, so these looks cost nothing. Bed leads, the WAGO mount and the Nevermore all belong inboard and below the tops.
 
-Source: [Printables 796563 — jinetix, nozzle scrubber w/ sheet stops](https://www.printables.com/model/796563) · [Voron manual p.161](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=161) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/v2_wire_guide/build_plate_mapping.png)
+Source: [Printables 796563 — jinetix, nozzle scrubber w/ sheet stops](https://www.printables.com/model/796563) · [Voron manual p.161](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=161) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/_files/v2-wire-guide/build-plate-mapping.png)
 
 ---
 
@@ -1690,7 +1691,7 @@ Source: [Printables 796563 — BOM](https://www.printables.com/model/796563) · 
 
 The Parts list is the full fit; without the stop bracket, two fewer T-nuts and three fewer screws. The page lists the stop screws with no length and no T-nuts: M3×8 and the roll-in T-nuts are this remix's choice (verify on bench).
 
-Source: [Printables 796563 — BOM](https://www.printables.com/model/796563) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe)
+Source: [Printables 796563 — BOM](https://www.printables.com/model/796563) · [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#assembling-the-nozzle-probe)
 
 **You can now:** check a printed part with a caliper before fitting it, and fit a bracket clear of the parts that set the machine's zero.
 
@@ -1855,7 +1856,7 @@ Source: [Printables 796563 — macros, revision 2025-12-22](https://www.printabl
 
 **Do:**
 
-1. With `M112` ready, send `G28`, then `NOZZLE_CLEAN`.
+1. With `M112` ready, send `G32`, then `NOZZLE_CLEAN`.
 2. Watch the nozzle stay on the bristles and the Omron pass over the bucket without touching.
 
 **Check:** Nothing touches except nozzle on silicone, the bucket stays hung, and the run ends at Z5.

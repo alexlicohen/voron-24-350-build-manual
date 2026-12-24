@@ -1159,7 +1159,7 @@ def d06_harness_map() -> Doc:
             ("USB-A ↔ USB-C, short", "", "Leviathan USB-C", "to the Raspberry Pi"),
             ("Ethernet patch", "RJ45", "Pi RJ45 → rear keystone", "CAT6 insert"),
             ("DSI ribbon", "FFC", "Pi DISPLAY → BTT Pi TFT43",
-             "contacts forward at the Pi, up at the screen"),
+             "contacts toward Pi's USB ports, up at screen"),
             ("USB", "", "Pi → USB adapter PCB", "carries the toolboard's USB data"),
         ]),
     ]

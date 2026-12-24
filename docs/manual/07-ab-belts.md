@@ -82,7 +82,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 - [Voron docs § Secondary printer tuning — A/B Belts](https://docs.vorondesign.com/tuning/secondary_printer_tuning.html) — the only sourced tension figure, 110 Hz over 150 mm, and the source of the spectrum image (GPL-3.0)
 - [Voron docs § V2 Gantry Squaring](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html) — why this tension is provisional
 - [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) — X-carriage variant check, probe insulation, p.145 skipped
-- [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) and [onetwo3D's 350 BOM](https://www.onetwo3d.co.uk/voron-bill-of-material/voron-2-4-350mm-bill-of-material/) — belt supplied as 6.21 m bulk, 2000 mm per belt
+- [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) and [onetwo3D's 350 BOM](https://www.onetwo3d.co.uk/voron-bill-of-material/voron-2-4-350mm-bill-of-material/) — belt supplied as 6.21 m bulk, 2000 mm per belt
 - [Voron 2.4r2 assembly manual, p.204](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=204) — the `[a]_cable_cover` arch, screwed onto the A drive over the Z-chain wire bundle in Ch 10
 
 **Video coverage (Steve Builds, pre-release LDO kit — differs from Rev D+):** [Part 4 @1:38:20](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5900s) (+6m), [Part 5 @1:52:44](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6764s) (+8m), [Part 6 @0:01:10](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=70s) (+18m), [Part 8 @1:43:45](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6225s) (+6m)
@@ -231,7 +231,7 @@ Source: [Voron manual p.129](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 ![Voron manual p.130](assets/manual-pages/manual-p130.png){ crop="0.14 0.155 0.84 0.86" }
 
-**What you're looking at:** These two M3×12 are stop screws, not fasteners. The 3 mm left between each head and the plastic sets how the two carriage halves meet over the belt, so the two screws must match each other as well as the number.
+**What you're looking at:** These two M3×12 are hooks, not fasteners. At Step 08.61 two open slots in the back of the tool cartridge, the block that holds the hotend, slide up behind their heads. The plastic at those slots is 3 mm thick, so a smaller gap keeps the cartridge off.
 
 **Parts:**
 
@@ -242,9 +242,9 @@ Source: [Voron manual p.129](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 1. In each carriage half, thread one M3×12 into the plain hole beside the belt slot shown on p.130, not into either heat-set insert.
 2. Stop when the head stands 3 mm off the plastic. Measure it with the caliper's depth blade.
 
-**Check:** both screws at 3 mm ±0.5 mm, and the same on both halves.
+**Check:** both screws at 3 to 3.5 mm, never under 3 mm, and the same on both halves.
 
-Source: [Voron manual p.130](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=130)
+Source: [Voron manual p.130](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=130) · [SB manual p.70](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=70) · [SB manual p.49](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=49)
 
 ---
 
@@ -266,13 +266,15 @@ Source: [Voron manual p.130](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 2. Lay the doubled belt flat and cut through both layers at the fold, square across. Then cut the reel side level with the free end.
 3. Mark one belt A with a dot on its smooth back near each end: it goes in the upper slot, and once threaded the two look identical.
 
-**Check:** two belts side by side against a square edge, far ends flush, and about 100 mm of tail at each clamp (verify on bench).
+**Check:** two belts side by side against a square edge, flush at both ends.
 
 ⚠ Cut carefully: a few millimetres of difference between the two belts is a permanent imbalance that the tensioners cannot remove.
 
+On this 350 the belt path takes about 1950 mm, worked out from Voron's CAD, so 2000 mm leaves only a few centimetres to pull on.
+
 Voron's own method, from p.125, works too: route the first belt off the reel as A, mark its length, take it off, cut it, then cut the second against it.
 
-Source: [Voron manual p.125](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=125) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [onetwo3D Voron 2.4 350 BOM](https://www.onetwo3d.co.uk/voron-bill-of-material/voron-2-4-350mm-bill-of-material/)
+Source: [Voron manual p.125](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=125) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [onetwo3D Voron 2.4 350 BOM](https://www.onetwo3d.co.uk/voron-bill-of-material/voron-2-4-350mm-bill-of-material/)
 
 **You can now:** make two parts match by setting or cutting one against the other, and say why that beats measuring each to a number.
 
@@ -285,7 +287,7 @@ Pause: ~30 min since the last pause — heat-set inserts and M3 nuts in the carr
 
 **Lesson 3 — Teeth, backs and planes.** You thread a belt by rule, not by copying a picture: teeth go on toothed wheels, the smooth back goes on plain bearing stacks, and each belt stays in its own plane from start to finish. It is the long session, about 80 minutes in one sitting, so start it only when you have the time. At the end you learn where tension really comes from: pulling both tails equal at the carriage, with the tensioners only trimming it.
 
-**What you're looking at:** The X carriage holds a belt by squeezing it between its two printed halves. Both belts' first ends go into the left half: A, whose pulley and idler sit 10 mm higher, in the upper slot and B in the lower.
+**What you're looking at:** Each printed half of the X carriage presses its belt ends flat against the metal rail carriage, the block that rides the X rail. Both first ends go into the left half, A above B because its pulley and idler sit 10 mm higher.
 
 **Parts:**
 
@@ -295,10 +297,12 @@ Pause: ~30 min since the last pause — heat-set inserts and M3 nuts in the carr
 
 **Do:**
 
-1. Feed belt A into the upper slot of the left half and B into the lower, teeth facing away from the extrusion.
-2. Hold the left half, belts in, against the rail carriage (the block that rides the X rail), and fully tighten both M3×8 screws, which hold these ends for good.
+1. Feed A into the upper slot and B into the lower, teeth facing away from the extrusion, with a short stub past the half, as p.131 draws.
+2. Hold the left half, belts in, against the rail carriage, and fully tighten both M3×8 screws, which hold these ends for good.
 
 **Check:** both ends held fast under a firm tug, the A mark in the upper slot, the teeth facing the same way, and neither belt twisted.
+
+Keep the stubs short: the spare belt is needed at the other end.
 
 Source: [Voron manual p.131](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=131)
 
@@ -596,7 +600,7 @@ Source: [Voron manual p.127](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 ![Voron manual p.139](assets/manual-pages/manual-p139.png){ crop="0.12 0.26 0.42 0.76" }
 ![Section through the X carriage: A belt in the upper slot, B in the lower, teeth facing away from the extrusion](assets/diagrams/703-belt-clamp-section.svg)
 
-**What you're looking at:** The right carriage half is the other jaw of the clamp. Each loose tail goes into the slot at its own height, so the two belts stay in their own planes right up to where they are gripped.
+**What you're looking at:** The right half clamps the other two ends against the rail carriage, just as the left half does. Each loose tail goes into the slot at its own height, so the two belts stay in their own planes right up to where they are gripped.
 
 **Parts:**
 
@@ -635,7 +639,7 @@ Source: [Voron manual p.140](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 ![Voron manual p.140](assets/manual-pages/manual-p140.png){ crop="0.527 0.18 0.86 0.76" }
 
-**What you're looking at:** The two M3×30 carriage screws pass through both halves into the M3 nuts you pressed into their pockets earlier. They squeeze the halves together onto the belts, and they stay light for now for the same reason as the clamp screws.
+**What you're looking at:** The two M3×30 carriage screws go in from the left half's side, through both halves, into the M3 nuts you pressed in earlier. They join the halves, and they stay light for now so the right half can still settle while you pull the belts.
 
 **Parts:**
 
@@ -652,7 +656,7 @@ Source: [Voron manual p.140](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 ### Step 07.27 — Pull both belts tight and equalise the tails
 
-![Both belt tails pulled out below the X carriage until a rule shows the same length on each](assets/diagrams/704-belt-tails-equal.svg)
+![Side view of the X carriage: both belt tails pulled straight out of its front, each from its own slot, A above B, until a rule reads the same length on each](assets/diagrams/704-belt-tails-equal.svg)
 ![Voron manual p.141](assets/manual-pages/manual-p141.png){ crop="0.06 0.28 0.46 0.88" }
 
 **What you're looking at:** This is where belt tension is really set; the tensioners only trim it. Because both belts and both paths are the same length, equal tails mean equal tension.
@@ -661,10 +665,10 @@ Source: [Voron manual p.140](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Do:**
 
-1. Grab both belt ends with pliers and pull the belt tight, until the same length sticks out of the carriage on both belts.
+1. Grab both belt ends with pliers and pull the belt tight, until the same length of each belt sticks out of its own slot.
 2. Pull one, then the other, then back again, because each pull changes the other. Tuck a little excess into the carriage. Leave the rest uncut: squaring in Ch 06b may need to free and re-clamp these ends.
 
-**Check:** tails that match on the rule, and still match after you move the gantry through its full XY travel. If one crept, back off its M3×8 and pull it again.
+**Check:** tails that measure the same, and still do after you move the gantry through its full XY travel. If one crept, back off its M3×8 and pull it again.
 
 **Helper:** Reads both tail lengths off the rule and says which belt sticks out further.
 
@@ -828,11 +832,11 @@ Pause: ~30 min since the last pause — belt-rub check clean at all fourteen con
 
 **Check:** the back and the bottom sensing face bare, the mounting holes clear, and the lead uncut with its connector on.
 
-⚠ **Rev D+ / LDO:** Do not cut the probe lead. p.143 says to cut the probe wires to about 150 mm, but this kit's lead comes pre-cut and crimped for the Nitehawk `PROBE` port, Step 08.60. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#insulating-the-z-probe)
+⚠ **Rev D+ / LDO:** Do not cut the probe lead. p.143 says to cut the probe wires to about 150 mm, but this kit's lead comes pre-cut and crimped for the Nitehawk `PROBE` port, Step 08.60. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#insulating-the-z-probe)
 
-Too much tape stops the probe triggering, so if it fails in Ch 13, peel some off.
+Too much tape stops the probe triggering, so if it fails in Ch 13, peel some off. LDO also suggests, as an option, leaving an opening over the probe's small LED, so you can see it light when the probe triggers.
 
-Source: [Voron manual p.143](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=143) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO wiring guide § Insulating the Z probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#insulating-the-z-probe) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [Voron manual p.143](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=143) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO wiring guide § Insulating the Z probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#insulating-the-z-probe) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ### Step 07.35 — Fit the probe and its retainer bracket
 
@@ -952,7 +956,7 @@ Pause: ~30 min since the last pause — inductive probe taped, fitted, set to he
 - [ ] The gantry moves through its full XY range by hand with even resistance, no ticking and no notchy spots.
 - [ ] The probe is taped on the front and sides only and fitted, its lead **uncut** with its factory connector, its tip 6 mm below the plastic, and its cable in the slot.
 - [ ] No hall-effect magnet is fitted (p.145 skipped).
-- [ ] Turn the A motor pulley by hand: the carriage moves diagonally. Turn both pulleys the same way: it moves in a straight line. That is CoreXY.
+- [ ] Hold the B motor pulley still and turn the A pulley by hand: the carriage moves diagonally. Turn both pulleys the same way: it moves in a straight line. That is CoreXY.
 
 ## Common mistakes
 

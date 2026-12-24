@@ -17,7 +17,7 @@ caption: Square the frame once, properly. Everything above copies this frame, in
 
 **Prerequisites:**
 
-- **Ch 00** is done: kit checked, extrusions counted, tools out.
+- **Ch 00**'s kit check and Lessons 1 to 4 are done: fasteners sorted, drawings read, rails washed and drying. Lessons 5 and 6 come after this chapter.
 - **No printed parts are needed.** You can build the frame the day the kit arrives, while the printer works on later batches. Ch 02 needs B00, B01 and B02 plates P1 to P3, so start it once those are off the bed and sorted ([print plan §2](../voron-print-plan.md)).
 
 **Tools**
@@ -69,7 +69,7 @@ C, D and E extrusions are sorted here but **not used** in this chapter — they 
 - **Frame squaring is the one irreversible quality decision in this build.** Re-check after every tightening pass. Gantry racking, quad-gantry-level and bed mesh all inherit what you set here (survey §4.4 #1).
 - Extrusion and roll-in T-nut tolerances are tight in this kit. LDO: *"Due to the tight tolerances of the extrusions and roll-in t-nuts it is advisable to either test fit before assembly to identify the sides of the extrusions that fits the best or to pre-load the t-nuts into the extrusions."* [src](https://docs.ldomotors.com/en/voron/voron2/build-faq)
 - Every **"M5 shim"** in the official manual is a **brass M5 precision spacer** in this kit — here and for the rest of the build, except p.104, which takes the black M5 washer (Step 00.26).
-- **Rev D+ / LDO: 20 Extrusion Blind Joint Seals** (*Electronics 2*) are black rubber plugs that stop chamber air leaking along the extrusion slots. One goes in each blind joint, in the vertical's slot hard against the horizontal, at Step 01.23 once the frame is square and before the Z rails cover four of those slots. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [listing](https://west3d.com/products/extrusion-blind-joint-seals-20-pieces-by-ldo-motors)
+- **Rev D+ / LDO: 20 Extrusion Blind Joint Seals** (*Electronics 2*) are black rubber plugs that stop chamber air leaking along the extrusion slots. One goes in each blind joint, in the vertical's slot hard against the horizontal, at Step 01.23 once the frame is square and before the Z rails cover four of those slots. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [listing](https://west3d.com/products/extrusion-blind-joint-seals-20-pieces-by-ldo-motors)
 - **Titanium extrusion backers are NOT installed in this chapter.** They go onto the gantry's X and Y extrusions during **Ch 05**, on the face opposite the rail. Leave them bagged; fitting them to frame extrusions now would be wrong and fitting them after the gantry is assembled costs a teardown (survey §4.4 #3, §5.2 W2). This is the only place this note appears.
 - Nothing here is printed. Build it the day the kit lands; the printer may be busy with later batches, and this chapter needs none of them.
 
@@ -658,7 +658,7 @@ Do not skip the four bottom joints on the left and right sides. From Step 02.06 
 
 LDO gives no dimensions for the seals. In Ch 02, check that the T-nuts for the Z rails and the Z belt covers clear them `(verify on bench)`. [src](https://store.dremc.com.au/products/ldo-motion-extrusion-blind-joint-seal)
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO seal listing (DREMC)](https://store.dremc.com.au/products/ldo-motion-extrusion-blind-joint-seal) · [LDO seal listing (West3D)](https://west3d.com/products/extrusion-blind-joint-seals-20-pieces-by-ldo-motors)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO seal listing (DREMC)](https://store.dremc.com.au/products/ldo-motion-extrusion-blind-joint-seal) · [LDO seal listing (West3D)](https://west3d.com/products/extrusion-blind-joint-seals-20-pieces-by-ldo-motors)
 
 **You can now:** say, with numbers, how square this frame is.
 

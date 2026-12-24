@@ -19,9 +19,9 @@ caption: Panels and a door, with four hands. Every printer looks finished the mo
 
 - **Ch 10 (Wiring)** is complete, including **Checkpoint 10**: LDO's Checkpoint #1 and the dead meter sweep (multimeter, unplugged). This is a hard gate: once the skirts and bottom panel go on, the bay is closed, and opening it again costs an hour (survey §5.2 W8).
 - **Ch 10** has also finished the LED routing and the extrusion covers. A skirt over an LED wire that is not yet routed has to come off again (survey §5.2 W5).
-- **Ch 12 Part 2 is complete**, from [Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) to Checkpoint 12: the bay powered once, both MCUs flashed, `printer.cfg` in. It runs with the bay **open**, before this part closes it. The touchscreen module (11.5–11.6) was already built at Ch 10 Step 10.50, and its screen proved at 12.11.
+- **Ch 12 Part 2 is complete**, from [Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) to Checkpoint 12: the bay powered once, the toolboard flashed (the Leviathan only if its factory firmware failed the test at 12.14), `printer.cfg` in. It runs with the bay **open**, before this part closes it. The touchscreen module (11.5–11.6) was already built at Ch 10 Step 10.50, and its screen proved at 12.11.
 - **Print batch B08**: skirts and front modules (5 plates, 26.5 h).
-- **Print batch B09**: panels, filtration and spool (5 plates, 20.7 h).
+- **Print batch B09**: panels, filtration and spool (5 plates, 20.8 h).
 - **Print batch B10**: the Clicky-Clack door (1 plate, 5.7 h), plus `Handle.stl` from **B02**.
 - **Print batch B02**: the blue accent parts used here: belt guards, fan grills, fan grill retainers, keystone blank, TFT faceplate and the Clicky-Clack handle.
 - **Print batch B07**: `handlebar_spacer_x4`, used at the top panel in step 11.60.
@@ -185,7 +185,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 Every count above is off the page, STL or source named in its row; rows marked *(verify on bench)* are the ones no source settles. The kit ships 283 M3×8 SHCS, 135 M3 roll-in T-nuts and 75 M3 hammerhead T-nuts, so you are not going to run short; with Part C, the Ch 13 scrubber add-on and Ch 14 Part H fitted, about 3 roll-in and 2 hammerhead M3 T-nuts are left over. The Clicky-Clack kit supplies everything in its mod BOM plus its own bag of 14 M3 T-nuts; Fabreeko's listing leaves only the panel and the printed parts to source.
 
-**The LDO panel stack for a 350** — read this table before you cut a single strip of foam tape. Thicknesses are from the [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+), except the two 469 × 469 panels, where the sources disagree and your caliper decides (Step 00.33); the clip assignment is derived in 11.53/11.57/11.59.
+**The LDO panel stack for a 350** — read this table before you cut a single strip of foam tape. Thicknesses are from the [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+), except the two 469 × 469 panels, where the sources disagree and your caliper decides (Step 00.33); the clip assignment is derived in 11.53/11.57/11.59.
 
 | Panel | Material | Size (mm) | Thickness | Foam tape | Clips | Screw |
 |---|---|---|---|---|---|---|
@@ -199,7 +199,7 @@ Every count above is off the page, STL or source named in its row; rows marked *
 
 Clip totals: 4 mm → 8 corner + 7 midspan = exactly `corner_panel_clip_4mm_x8` + `midspan_panel_clip_4mm_x7`. 6 mm → 8 corner + 8 midspan = exactly `corner_panel_clip_6mm_x8` + `midspan_panel_clip_6mm_x8`. Nothing short; the latch displaces one 6 mm midspan at 11.63, which becomes a spare. A corner clip takes **two** screws and two hammerhead nuts, a midspan one (p.239, p.241, p.243).
 
-⚠ **Deck panel thickness — unresolved conflict.** LDO's Build Notes for p.29–30 say *"The LDO deck panel has a 4mm nominal thickness, use deck_support_4mm instead of its 3mm counterpart"*, but LDO's own 350 Rev D+ BOM lists the deck panel as **469×469×3 mm** (and the *bottom* panel as 4 mm). The paper sheet in this kit (batch 2609) sides with the Build Notes: deck 4 mm, bottom 3 mm. One of the documents is wrong. **Caliper the deck panel; do not resolve this from documents** (print plan §6). This is a **Ch 02** decision — if you fitted `deck_support_4mm_x8` under a 3 mm panel, the deck rattles and the skirt ring will not sit flat, and you fix it now, before the ring goes on, not later. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+⚠ **Deck panel thickness — unresolved conflict.** LDO's Build Notes for p.29–30 say *"The LDO deck panel has a 4mm nominal thickness, use deck_support_4mm instead of its 3mm counterpart"*, but LDO's own 350 Rev D+ BOM lists the deck panel as **469×469×3 mm** (and the *bottom* panel as 4 mm). The paper sheet in this kit (batch 2609) sides with the Build Notes: deck 4 mm, bottom 3 mm. One of the documents is wrong. **Caliper the deck panel; do not resolve this from documents** (print plan §6). This is a **Ch 02** decision — if you fitted `deck_support_4mm_x8` under a 3 mm panel, the deck rattles and the skirt ring will not sit flat, and you fix it now, before the ring goes on, not later. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 **Notes behind "Read first"**
 
@@ -214,8 +214,8 @@ Clip totals: 4 mm → 8 corner + 7 midspan = exactly `corner_panel_clip_4mm_x8` 
 
 - [Voron 2.4r2 Assembly Manual](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf), pinned commit `de7e89d` — p.210–259 (the whole Skirts/Panels/Doors/Spool section; the dead pages listed below are shown but not followed)
 - [LDO Build Notes (build FAQ)](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) — the notes for p.214–216 and p.220–221 (BTT screen on Rev C/D) and p.250–253 and p.256 (Nevermore); LDO has no note for p.211 or p.245–249, which are dead here because of this build's screen and door (fetched 2026-11-20)
-- [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — panel sizes and thicknesses, bay fans; [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
-- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) — bay fans, LED strip, touchscreen; [BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+- [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — panel sizes and thicknesses, bay fans; [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
+- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) — bay fans, LED strip, touchscreen; [BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 - [LDO BTT Pi TFT4.3 mount](https://github.com/MotorDynamicsLab/LDOVoronTrident/tree/5b0496a/STLs/BTT%20Pi%20TFT4.3%20Mount) at commit `5b0496a` — the mount lives in the **Trident** repo, not Voron-2
 - [LDO Nevermore Micro V5 Duo guide](https://ldomotion.com/guides/nevermore-v5-duo---v24) (link-only, no stated licence) and the [Nevermore Micro repo](https://github.com/nevermore3d/Nevermore_Micro/tree/8740b34)
 - [KB3D Clicky-Clack install guide](https://wiki.kb-3d.com/en/home/LDO/LDO_Clicky_Clacky_Door_Mod) (link-only) and the [mod README](https://github.com/tanaes/whopping_Voron_mods/tree/62268ed/clickyclacky_door) at commit `62268ed`
@@ -256,7 +256,7 @@ Part A is done with the machine open and **unplugged**: Ch 12 Part 2 left it on,
 
 ⚠ **It stays dead through Part A.** Nothing here needs power. If a step tempts you to check something live, stop: the next plug-in is Ch 13's hand-on-the-switch power-on at 13.3, set up dead at 13.2, eyes only into the bay. At every Pause, the cord stays out of the room. [src](https://docs.vorondesign.com/build/electrical/)
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Mean Well LRS-200 datasheet — LED beside +V ADJ.](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Mean Well LRS-200 datasheet — LED beside +V ADJ.](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives)
 
 ---
 
@@ -289,7 +289,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 Pages p.222–224 draw the machine upside down from behind, so the inlet panel on the picture's left is the printer's left too: rear-left, where Ch 09 fitted it.
 
-Source: [Voron manual p.210](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=210) · [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [Video: Part 5 @4:18:21](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=15501s)
+Source: [Voron manual p.210](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=210) · [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [Video: Part 5 @4:18:21](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=15501s)
 
 ---
 
@@ -307,9 +307,9 @@ Source: [Voron manual p.210](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Check:** Every insert sits flush or just below the surface, none stands above it, and there is no bulge on the show face. An M3×8 SHCS turns in freely by hand.
 
-While the press is hot, do the rest of the chapter's inserts: the fans and retainers ×16 at 11.3, the Nevermore ×6 at 11.28, the latch ×1 at 11.49 and the exhaust cover ×2 at 11.54. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+While the press is hot, do the rest of the chapter's inserts: the fans and retainers ×16 at 11.3, the Nevermore ×6 at 11.28, the latch ×1 at 11.49 and the exhaust cover ×2 at 11.54. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
-Source: [Voron manual p.212](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=212) · [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+Source: [Voron manual p.212](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=212) · [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 ---
 
@@ -329,9 +329,9 @@ Source: [Voron manual p.212](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Check:** Sixteen inserts are flush and square, four per fan on its intake face and four per retainer, and no fan frame is cracked.
 
-One of the kit's two 3×2 XH splicer PCBs joins the two fans into a single "PCB FAN" run; the other splicer is the LED junction. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+One of the kit's two 3×2 XH splicer PCBs joins the two fans into a single "PCB FAN" run; the other splicer is the LED junction. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
-Source: [Voron manual p.213](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=213) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+Source: [Voron manual p.213](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=213) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 ---
 
@@ -414,11 +414,11 @@ Source: [LDO BTT Pi TFT4.3 mount README](https://github.com/MotorDynamicsLab/LDO
 
 **Helper:** Holds the mount steady, face down, while you seat the screen and drive its four screws.
 
-⚠ LDO: *"Incorrect orientation of the FFC cables can result in damage to your Raspberry Pi and/or touchscreen."* An FFC has no key to stop it going in the wrong way: the metal contacts are the only clue, and each end is latched exactly once in this build. [src](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+⚠ LDO: *"Incorrect orientation of the FFC cables can result in damage to your Raspberry Pi and/or touchscreen."* An FFC has no key to stop it going in the wrong way: the metal contacts are the only clue, and each end is latched exactly once in this build. [src](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
 Leave the front film on until the build is finished, and tape over the bare contacts on the ribbon's free end until Ch 10 Step 10.50 latches the Pi end.
 
-Source: [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide) · [LDO wiring photo PITFT43_FFC.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/PITFT43_FFC.jpg)
+Source: [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide) · [LDO wiring photo PITFT43_FFC.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/PITFT43_FFC.jpg)
 
 ---
 
@@ -437,8 +437,8 @@ Source: [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_
 **Do:**
 
 1. With two people, slide the gantry to the top and strap it as at 09.3, then roll the machine from its right side onto its head.
-2. Free the module from its tape, ribbon untouched, and roll three M3 T-nuts into the front extrusion.
-3. Centre the module, its rail flat on the extrusion, and drive three M3×8 SHCS snug.
+2. Free the module from its tape, ribbon untouched. Roll three M3 T-nuts into the front extrusion's upward slot, 29 mm apart.
+3. Centre the module, rail flat, and drive three M3×8 SHCS snug.
 
 **Check:** The machine is steady on its top, gantry strapped, and the module centred and level, rail flat on the extrusion.
 
@@ -461,7 +461,7 @@ Source: [Voron manual p.220](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Parts:**
 
-- reused: the FFC ribbon, Pi end contacts forward and blue tab rearward
+- reused: the FFC ribbon, Pi end contacts toward the USB ports, blue tab toward the nearest board edge
 
 **Do:**
 
@@ -471,11 +471,11 @@ Source: [Voron manual p.220](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Check:** Both latches are closed, the ribbon is square and goes in as deep as in LDO's photo, and nothing is pinched by a skirt or an extrusion edge.
 
-This is the LDO wiring guide's *"Connecting the FFC Cable, Ethernet Cable, USB Cable and Frame PE"* step, done at 10.50. Turning the picture the right way up (screen rotation) is a **Ch 12** software step, not wiring: 12.10 writes it into `/boot/firmware/cmdline.txt` as `video=DSI-1:…rotate=` and 12.11 proves it. Do **not** use `display_lcd_rotate`, the legacy fake-KMS path, which is dead on MainsailOS 3.x. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) · [src](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+This is the LDO wiring guide's *"Connecting the FFC Cable, Ethernet Cable, USB Cable and Frame PE"* step, done at 10.50. Turning the picture the right way up (screen rotation) is a **Ch 12** software step, not wiring: 12.10 turns the boot text with `video=DSI-1:…rotate=` in `/boot/firmware/cmdline.txt`, and KlipperScreen's picture and touch in `90-monitor.conf`; 12.11 proves it. Do **not** use `display_lcd_rotate`, the legacy fake-KMS path, which is dead on MainsailOS 3.x. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) · [src](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
 If [Ch 10 Step 10.50](10-wiring.md#step-1050-dsi-ribbon-raspberry-pi-touchscreen) had to leave the Pi end taped because the mount was not printed, connect it now exactly as 10.50 describes.
 
-Source: [Voron manual p.221](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=221) · [LDO wiring guide § Setting up the touch screen](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#setting-up-the-touch-screen) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide) · [LDO wiring photo RPI_DSI_FFC.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/RPI_DSI_FFC.jpg)
+Source: [Voron manual p.221](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=221) · [LDO wiring guide § Setting up the touch screen](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#setting-up-the-touch-screen) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide) · [LDO wiring photo RPI_DSI_FFC.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/RPI_DSI_FFC.jpg)
 
 ---
 
@@ -517,7 +517,7 @@ Source: [Voron manual p.217](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 - reused: the CAT6 keystone insert
 - `[a]_keystone_blank_insert` ×1
 
-**Do:** Snap the CAT6 keystone into whichever of the two slots suits your cable run to the Pi's Ethernet port, and the blue blank into the other. Both clip in from the inside face, with no screws.
+**Do:** Unplug the CAT6 keystone from the Ethernet cable in the bay. Snap it into whichever of the two slots suits the cable's run, and the blue blank into the other. Both clip in from the inside face, with no screws.
 
 **Check:** Both slots are filled, both inserts sit flush with the outside face and neither rattles, and the RJ45 opening faces out.
 
@@ -554,11 +554,11 @@ Source: [Voron manual p.217](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Helper:** Reads each fan's airflow arrow aloud and checks both point into the bay.
 
-The two 60×20 fans share one of the kit's two 3×2 splicers; the other is the LED junction. p.228 shows the fan support and p.225 the retainer support. LDO's Rev D bay photos S1, S4 and S6 put the fans beside the PSU. LDO gives no airflow direction. This build blows both into the bay, which is why 11.3 put the inserts on the intake face; turning a fan round now would leave its inserts on the wrong side. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+The two 60×20 fans share one of the kit's two 3×2 splicers; the other is the LED junction. p.228 shows the fan support and p.225 the retainer support. LDO's Rev D bay photos S1, S4 and S6 put the fans beside the PSU. LDO gives no airflow direction. This build blows both into the bay, which is why 11.3 put the inserts on the intake face; turning a fan round now would leave its inserts on the wrong side. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 `[a]_fan_grill_open_optional_x2` is an alternative grill with more open area and less filtering, if the bay runs warm. [src](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/STLs/Skirts)
 
-Source: [Voron manual p.225](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=225) · [Voron manual p.228](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=228) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Voron-2 `STLs/Skirts/`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Skirts)
+Source: [Voron manual p.225](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=225) · [Voron manual p.228](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=228) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Voron-2 `STLs/Skirts/`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Skirts)
 
 ---
 
@@ -644,7 +644,7 @@ Source: [Voron manual p.219](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 1. Fit the belt guard onto the plug panel with two M3×8 SHCS into its inserts.
 2. Put the `keystone_panel` into the **rear-right** corner, then `rear_center_skirt_350` into the gap.
-3. Feed the Ethernet cable through the keystone. Two M3×8 per segment: snug, close the joints, tighten.
+3. Two M3×8 per segment: snug, close the joints, tighten. Plug the Ethernet cable into the keystone.
 
 **Check:** The rear run is continuous and flush with all four guards on, the AC switch moves freely, the RJ45 keystone is square, and nothing pinches the Ethernet or AC leads.
 
@@ -764,9 +764,9 @@ Pause: ~20 min since the last pause — front, rear and both side skirt runs are
 
 **Check:** Both fans are on one splicer, the splicer sits on its spacer without touching aluminium, PCB FAN is plugged into FAN2/PF7, and no lead is within reach of a blade.
 
-⚠ Fan map for this build: PCB fan → `FAN2/PF7`; LED strip → `LED-Strip/PE6`; filter fan → `FAN3/PF9`. LDO: *"Please remember to mount 3x2 splicing PCBs using the printed part to prevent a short with the extrusion."* [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+⚠ Fan map for this build: PCB fan → `FAN2/PF7`; LED strip → `LED-Strip/PE6`; filter fan → `FAN3/PF9`. LDO: *"Please remember to mount 3x2 splicing PCBs using the printed part to prevent a short with the extrusion."* [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
-Source: [Voron manual p.228](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=228) · [Voron manual p.231](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=231) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+Source: [Voron manual p.228](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=228) · [Voron manual p.231](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=231) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 ---
 
@@ -844,11 +844,11 @@ Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Why a day: 3M's data sheet puts VHB at about 50 % of full strength after 20 minutes, 90 % after 24 hours and 100 % after 72 hours at room temperature, and slower in the cold. [src](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8651/3m-vhb-tape-595.pdf)
 
-The kit has two 469×469 black acrylic panels, one 3 mm and one 4 mm. The deck is the one whose thickness you wrote on its film at Step 00.33 and fitted in Ch 02; this is the other one. If you cannot tell which you are holding, caliper it. This kit's paper sheet says deck 4 mm and bottom 3 mm; LDO's web BOM says the reverse. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+The kit has two 469×469 black acrylic panels, one 3 mm and one 4 mm. The deck is the one whose thickness you wrote on its film at Step 00.33 and fitted in Ch 02; this is the other one. If you cannot tell which you are holding, caliper it. This kit's paper sheet says deck 4 mm and bottom 3 mm; LDO's web BOM says the reverse. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 The panel goes in first and the taped parts go over its edge, as p.233 and the CAD have it: pads on the panel's outer face, clips outside it. On its head, as p.232–233 draw it, the panel lies on the ring under its own weight while you press the pads down. Stood upright, it rests on the six pads, so its weight presses them rather than peeling them. Swinging it down hangs it from the two hinge pads: that is the load the day's wait is for.
 
-Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=232) · [Voron manual p.233](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=233) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · CAD: Voron 2.4r2 STEP @ de7e89d
+Source: [Voron manual p.232](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=232) · [Voron manual p.233](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=233) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · CAD: Voron 2.4r2 STEP @ de7e89d
 
 **You can now:** prepare a surface for adhesive tape, and say why a taped part waits a day before it takes a load.
 
@@ -936,7 +936,7 @@ Source: [Voron manual p.235](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 - reused: the three remaining loaded covers
 
-**Do:** Repeat 11.24 at the other three Z belt corners. Then move the gantry up and down its full travel slowly by hand and watch each cover. p.237 is a page of Voron history, with nothing to build.
+**Do:** Repeat 11.24 at the other three Z belt corners. Then, with a hand under each end of the gantry and both ends together, move it slowly up and down its full travel and watch each cover. p.237 is a page of Voron history, with nothing to build.
 
 **Check:** Four covers are on and all four belts run clear, with no rubbing anywhere in the full Z travel.
 
@@ -1234,12 +1234,12 @@ Pause: ~20 min since the last pause — plenum and cartridge magnets glued **in 
 
 ### Step 11.38 — Mount the plenum in the chamber
 
-![Top view, front at the bottom: the plenum fills the 130 mm gap between the bed extrusions just behind the front corner brackets, one M3×12 out through each end wall into a T-nut in the extrusion's inside face; the top slot is wrong](assets/diagrams/1105-plenum-on-bed-extrusions.svg)
+![Top view, front at the bottom: the plenum in the 130 mm gap between the bed extrusions, magnets toward the front, 7 cm left free in front of it for the cartridge; one M3×12 out through each end wall, beside the magnets, into a T-nut in the extrusion's inside face; the top slot is wrong](assets/diagrams/1105-plenum-on-bed-extrusions.svg)
 ![LDO photo of an older Nevermore base, not the V5 Duo plenum, placed between the bed extrusions with two T-nuts beside it](assets/remote/11-skirts-panels-door/nevermore_base_placement.jpg)
 
 **Lesson 9 — A guide written for another machine.** Sometimes the only guide was written for a different machine. The Nevermore guide was written for another mainboard, so you keep its shape but check every connection against this kit, then tag the plenum so the label and the config can be compared. The spool holder arm also goes on earlier than the manual shows, because Ch 13 prints from it.
 
-**What you're looking at:** The plenum fills the 130 mm gap between the two bed extrusions at their front end, just behind the corner brackets, below the bed and clear of the gantry. LDO's photo shows an older Nevermore base in that spot, not this plenum: use it for position only.
+**What you're looking at:** The plenum fills the 130 mm gap between the two bed extrusions, below the bed. Its open side, with the four magnets, faces the front: the cartridge slides in there at 11.39. LDO's photo shows an older base: use it for position only.
 
 **Parts:**
 
@@ -1247,9 +1247,15 @@ Pause: ~20 min since the last pause — plenum and cartridge magnets glued **in 
 - M3 roll-in T-nut ×2
 - M3×12 SHCS ×2
 
-**Do:** Roll one M3 T-nut into the **inside** face of each bed extrusion, *not* the top slot, and screw the plenum on with two M3×12 SHCS. The fan leads were cut to length for this position at 11.31.
+**Do:**
 
-**Check:** The plenum sits square between the extrusions at their front end, below the bed surface, both screws are snug, and the gantry can come down without touching it.
+1. Roll one M3 T-nut into the **inside** face of each bed extrusion, *not* the top slot.
+2. Set the plenum lid up, magnets to the front, with 7 cm of the extrusions clear in front of it.
+3. Drive an M3×12 SHCS outward beside each pair of magnets, snug.
+
+**Check:** The plenum sits square between the extrusions, below the bed, 7 cm free in front, both screws snug, and the gantry comes down clear of it.
+
+The 7 cm is room for the cartridge, which stands about 65 mm forward of the plenum in the STLs; LDO gives no figure. The fan leads were cut to length for this position at 11.31.
 
 The Nevermore project says to PID-tune the bed again once a Nevermore sits under it. Here the bed's only tune, 13.29, comes after this step, so it already does. [src](https://github.com/nevermore3d/Nevermore_Micro/tree/8740b34#final-thoughts-on-usage)
 
@@ -1261,9 +1267,9 @@ Source: [LDO Nevermore V5 Duo guide § Installation for Voron V2.4](https://ldom
 
 ### Step 11.40 — Connect the filter fan
 
-(no image — see [LDO wiring guide § Connecting the Fans and the LED Strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d))
+(no image — see [LDO wiring guide § Connecting the Fans and the LED Strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d))
 
-**What you're looking at:** The `FILTER FAN` extension is the kit lead already run to `FAN3` in Ch 10 Step 10.48, up through the rear deck notch and coiled there. The plenum sits at the front end of the bed extrusions, so the lead has to come forward to it.
+**What you're looking at:** The `FILTER FAN` extension is the kit lead already run to `FAN3` in Ch 10 Step 10.48, up through the rear deck notch and forward along the deck under the bed. Its free end is coiled near the front of the bed extrusions, where the plenum now sits.
 
 **Parts:**
 
@@ -1271,7 +1277,7 @@ Source: [LDO Nevermore V5 Duo guide § Installation for Voron V2.4](https://ldom
 
 **Do:**
 
-1. Run the FILTER FAN extension forward along the deck under the bed to the plenum.
+1. Find the FILTER FAN extension's coiled end by the plenum.
 2. Plug the Nevermore's pigtail into it. Its board end is tagged `FAN3 / PF9`; its 24 V jumper was checked at 10.75.
 3. If it only reaches pulled tight, fit the longer replacement lead 10.48 describes `(verify on bench)`.
 
@@ -1279,9 +1285,9 @@ Source: [LDO Nevermore V5 Duo guide § Installation for Voron V2.4](https://ldom
 
 **Helper:** Finds the FILTER FAN tag on the coiled lead and reads it aloud.
 
-The Nevermore guide was written for a BTT Octopus board and says *"Octopus Fan3 - Pinout PD13"*. This machine has a **Leviathan**, so use **FAN3 / PF9** from the Rev D wiring guide's fan table. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+The Nevermore guide was written for a BTT Octopus board and says *"Octopus Fan3 - Pinout PD13"*. This machine has a **Leviathan**, so use **FAN3 / PF9** from the Rev D wiring guide's fan table. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
-Source: [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [Video: Extras! @2:48:31](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=10111s)
+Source: [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip) · [Video: Extras! @2:48:31](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=10111s)
 
 ---
 
@@ -1347,9 +1353,11 @@ Source: [Voron manual p.257](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 **Do:**
 
 1. Press the two 86 mm PTFE lengths into the grooves along the arm.
-2. Roll the M5 T-nut into the rear vertical extrusion at spool height, hold the arm in place, and drive the M5×16 BHCS fully in.
+2. Roll the M5 T-nut into the **rear right** vertical's back slot at spool height, hold the arm upright, and drive the M5×16 BHCS fully in.
 
 **Check:** The arm is level and solid enough for a full 1 kg spool, both PTFE pieces are seated, and a spool spins with light finger pressure without binding.
+
+Spool height: the Voron CAD, drawn for the 250 mm printer, puts the arm's top about 55 mm below the top of the frame, clear of the back panel's 35 mm corner clip. The panel's edge passes right beside the arm's foot at 11.55, so keep the foot upright on its slot.
 
 Source: [Voron manual p.259](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=259) · [Video: Part 9 @3:11:11](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11471s)
 
@@ -1599,11 +1607,11 @@ Come back here at **11.52** once Checkpoint 13 is ticked. The rest of this chapt
 
 **Do:**
 
-1. Shut the Pi down from Mainsail. Once its ACT LED stops, switch off and unplug at the wall, then the inlet. Take off the spool, lay the machine on its side, open the bottom panel and meter +V to −V.
+1. Shut the Pi down. A minute after Mainsail loses the printer, switch off and unplug at the wall, then the inlet. Take off the spool, lay the machine on its right side, open the bottom panel and meter +V to −V.
 2. Fit the DC lids, shut the panel, stand the machine up and peel the films.
-3. Run **1 mm** foam round the panel's inside edge, corners butted.
+3. Run **1 mm** foam round the panel's inside edge, corners butted, leaving the notch bare.
 
-**Check:** The meter held 0 V for ten seconds, the DC lids sit with nothing pinched, and 1 mm tape lines all four edges.
+**Check:** The meter held 0 V for ten seconds, the DC lids pinch nothing, and 1 mm tape lines every edge but the notch.
 
 The DC loop lids close over the bay's wire ducts. They were left off at [Step 10.71](10-wiring.md#step-1071-leave-the-duct-covers-off) for the meter. Ch 13 has now run every motor, heater and fan, so they close now, before any panel. If Ch 09 fitted B11's fallback middle run (stock T junctions, an 82 mm straight and LDO's PVC middle duct), fit the fallback's own lids from the same bin, `CMD_V2_6B_T_REG_COVER` ×2 and `CMD_V2_6B_82mm_DUCT_COVER`, in place of the two 154N and two T_REG_N lids, and snap the PVC duct's cover on. With the LDO layout, snap the PVC duct covers on.
 
@@ -1623,7 +1631,7 @@ Source: [Voron manual p.238](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 - reused: the cartridge
 
-**Do:** Slide the cartridge along until the magnets take hold, and let it pull itself into place.
+**Do:** From the front of the printer, slide the cartridge in under the bed, between the two bed extrusions, until the plenum's magnets take hold and pull it into place.
 
 **Check:** The cartridge snaps square onto the plenum, all four magnets pulling, with no gap at the joint, and holds against a firm shake; it comes off with a deliberate pull but not with an accidental knock.
 
@@ -1655,7 +1663,7 @@ Source: [LDO Nevermore V5 Duo guide § Installation for Voron V2.4](https://ldom
 
 **Helper:** Counts out eleven screws and eleven hammerhead nuts, two per corner clip and one per midspan.
 
-The manual never says which clip goes on which panel; the print plan works it out: a 3 mm panel plus 1 mm foam = **4 mm**, so **7** back and **8** top clips match `_4mm_x7` and `_4mm_x8`, with **M3×8** here against **M3×12** on the sides. **Test-fit a 4 mm and a 6 mm clip before committing the 31.** [src](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/STLs/Panel_Mounting)
+The manual never says which clip goes on which panel; the print plan works it out: a 3 mm panel plus 1 mm foam = **4 mm**. The back's 4 corner and 3 midspan clips and the top's 4 and 4 use up `corner_panel_clip_4mm_x8` and `midspan_panel_clip_4mm_x7` exactly, with **M3×8** here against **M3×12** on the sides. **Test-fit a 4 mm and a 6 mm clip before committing the 31.** [src](https://github.com/VoronDesign/Voron-2/tree/Voron2.4/STLs/Panel_Mounting)
 
 A drop of threadlocker turns each hammerhead nut into a quarter-turn quick release, but only once the whole assembly is finished. [Voron manual p.239]
 
@@ -1864,9 +1872,9 @@ Source: [Voron manual p.243](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Helper:** Holds each handle square on its spacers while you drive the screws.
 
-LDO: *"This optional part offsets the top panel thickness and helps mount the included aluminium handle bar."* The 350 Rev D+ BOM ships two aluminium handles and four M5×14 BHCS. [src](https://github.com/MotorDynamicsLab/LDOVoron2/tree/main/STLs) · [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+LDO: *"This optional part offsets the top panel thickness and helps mount the included aluminium handle bar."* The 350 Rev D+ BOM ships two aluminium handles and four M5×14 BHCS. [src](https://github.com/MotorDynamicsLab/LDOVoron2/tree/main/STLs) · [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
-Source: [LDOVoron2 `STLs/`](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/STLs) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [LDOVoron2 `STLs/`](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/STLs) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ---
 
@@ -1920,9 +1928,9 @@ Pause: ~15 min since the last pause — top panel on its eight clips, handlebars
 
 **Do:**
 
-1. Tape the door in the opening. Roll four M3 T-nuts into the **left** front vertical, by the corner clips, and four into the door frame's hinge edge.
+1. Tape the door in the opening. Roll four M3 T-nuts into the **left** front vertical's side slot, by the corner clips, and four into the door frame's hinge edge.
 2. Screw each hinge on loosely, **pins up**, each printer half a small gap from its corner clip.
-3. Slide the halves until the door hangs parallel with an even gap, then tighten all eight screws.
+3. Slide the halves until the door hangs parallel with an even gap, then tighten all eight.
 
 **Check:** All eight screws are tight, pins up, and the door lifts off, drops back on and hangs parallel.
 
@@ -2013,7 +2021,9 @@ Pause: ~25 min since the last pause — door hinges hung, latch fitted, handle o
 
 **Check:** Every clip holds its panel, and the next day a quarter turn back on each of a clip's screws frees that clip, each nut still on its screw.
 
-Source: [Voron manual p.239](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=239)
+⚠ **Keep threadlocker off the panels and the clips.** Loctite does not recommend 243 on plastics: it can crack thermoplastics under stress, and the panels and clips are all thermoplastic. Work away from the panel, use one small drop, and wipe off what squeezes out before the clip goes back. [src](https://datasheets.tdx.henkel.com/LOCTITE-243-SG-en_GL.pdf)
+
+Source: [Voron manual p.239](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=239) · [Loctite 243 data sheet](https://datasheets.tdx.henkel.com/LOCTITE-243-SG-en_GL.pdf)
 
 ---
 
@@ -2030,7 +2040,7 @@ Source: [Voron manual p.239](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 **Do:**
 
 1. Peel off any film. Close the door and check every seam for daylight.
-2. Push the gantry slowly through full XY and Z by hand; nothing should touch.
+2. Open it. Move the gantry slowly through full Z, a hand under each end, then the toolhead through full XY.
 3. Confirm the touchscreen, AC switch, keystone and spool arm are clear.
 
 **Check:** No daylight shows at any panel seam or around the door, nothing touches through full XY or Z travel, and the door latches with one push.
@@ -2111,7 +2121,7 @@ pass: Both fit as printed. Skip the reprint at the next step and fit the B12 par
 
 The rows are independent: a failing camera row stops only the camera, and a high stack only reprints the frame at the next step.
 
-Source: [Printables 608769 — side mounted spool, 350](https://www.printables.com/model/608769) · [Printables 488020 — HappyCam](https://www.printables.com/model/488020) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · `slicer/addons/side-spool-608769/README.md` · `slicer/addons/happycam-488020/README.md`
+Source: [Printables 608769 — side mounted spool, 350](https://www.printables.com/model/608769) · [Printables 488020 — HappyCam](https://www.printables.com/model/488020) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · `slicer/addons/side-spool-608769/README.md` · `slicer/addons/happycam-488020/README.md`
 
 ---
 
@@ -2373,7 +2383,7 @@ Pause: ~40 min since the last pause — camera screwed in, the toolhead proven c
 
 - [ ] Checkpoint 10 passed and Ch 12 Part 2 (12.11–12.20, 12.23, 12.37, Checkpoint 12) done **before** any of this started. The deck panel is calipered and the Ch 02 deck supports match it.
 - [ ] All twelve skirt segments checked for rock on the flat reference. The ring is closed with flush, tight joints all round, and no mini12864 parts are anywhere on the machine.
-- [ ] The BTT TFT4.3 module is in the front-centre position. Its FFC is seated at both ends the right way round (contacts up at the screen, forward at the Pi), with a service loop.
+- [ ] The BTT TFT4.3 module is in the front-centre position. Its FFC is seated at both ends the right way round (contacts up at the screen, toward the USB ports at the Pi), with a service loop.
 - [ ] Two 60×20 bay fans, both in the **right-hand** fan support and both blowing the same way, joined by the 3×2 splicer PCB **on its printed spacer** and landing on FAN2/PF7. The left support's grills are on the two retainers.
 - [ ] The bottom panel is stuck on six VHB pads to two rear hinges and four clips, and was opened and closed once after the VHB cured. Four Z belt covers are on, the right version at each corner, with the belts clear through full Z travel.
 - [ ] The Nevermore is built and installed: 6 inserts, both 5015 fans modified and screwed down, the bridge PCB **meter-checked for shorts**, magnets matched in polarity, the plenum on the bed extrusions, the filter fan on **FAN3/PF9** with the 24 V jumper confirmed, and the cartridge closed with its fill state written on the lid.

@@ -23,18 +23,18 @@ Everything below is from LDO's or Fabreeko's own pages, not from blogs.
 |---|---|---|
 | Kit | LDO Voron 2.4 R2 **Rev D+**, 350 mm | [Fabreeko product page](https://www.fabreeko.com/products/ldo-voron-v2-4-kit) |
 | What "Rev D+" changes vs Rev D | "Nitehawk SB update with USB passthrough for USB based eddy current probes" (Mar 2026). **Mostly electrical — one printed-part change:** the V2 board's USB-adapter cover is `MotorDynamicsLab/Nitehawk-SB-V2/STLs/usb_adapter_mount_partial_cover.stl` (ground-lug mount), not the V1 `usb_adapter_mount.stl` cover — see batch B07. | [Fabreeko](https://www.fabreeko.com/products/ldo-voron-v2-4-kit) |
-| Mainboard | **LDO Leviathan** (5× TMC2209 + 2× TMC5160HV for A/B, 48 V capable, integrated Raspberry Pi mount) | [Fabreeko](https://www.fabreeko.com/products/ldo-voron-v2-4-kit); [LDO wiring guide Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) |
+| Mainboard | **LDO Leviathan** (5× TMC2209 + 2× TMC5160HV for A/B, 48 V capable, integrated Raspberry Pi mount) | [Fabreeko](https://www.fabreeko.com/products/ldo-voron-v2-4-kit); [LDO wiring guide Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) |
 | Toolhead board | **Nitehawk-SB V2** (STM32G0B1; USB toolhead PCB, **integrated ADXL**) — the "+" in Rev D+ | [LDO Voron 2.4 kit page](https://docs.ldomotors.com/en/voron/voron2) |
-| Bed probe | **Omron inductive probe included AND a Klicky Probe Kit included** — you pick one. LDO: *"Instead of the included Omron inductive probe, we also provide the parts to build your machine using the optional Klicky mod by jlas1."* Wiring guide: *"Connect the inductive probe or Klicky cable to the PROBE port."* | [LDO kit page](https://docs.ldomotors.com/en/voron/voron2); [Rev D wiring guide](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d); [Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) lists "Klicky Probe Kit ×1" |
-| Z endstop | LDO **nozzle-probe PCB**; the printed part `nozzle_probe_ldo.stl` **is supplied printed in the kit** | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) |
-| XY endstop | **D2F microswitch PCB** — print `[a]_endstop_pod_D2F_switch`, *not* the hall-effect pod. No hall effect anywhere in this kit. | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d); [Build Notes p.145](https://docs.ldomotors.com/voron/voron2/build-faq) |
-| Screen | **BigTreeTech Pi TFT4.3** (4.3" capacitive DSI). Print the LDO **BTT Pi TFT4.3 Mount**; **do not print the mini12864 parts.** | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d); [Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
-| Filtration | **Nevermore Micro V5 Duo** (6×3 mm magnets), *instead of* the stock Voron exhaust filter. The back panel is sealed with LDO's `exhaust_cover` + the stock `exhaust_filter_grill`. The stock exhaust housing set prints in B13 and is fitted only for the chamber exhaust fan, after the build and only if Ch 14 Step 14.25 passes (Ch 14 Part H). Carbon not included. | [LDO kit page](https://docs.ldomotors.com/en/voron/voron2); [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d); [LDO Nevermore guide](https://ldomotion.com/guides/nevermore-v5-duo---v24) |
+| Bed probe | **Omron inductive probe included AND a Klicky Probe Kit included** — you pick one. LDO: *"Instead of the included Omron inductive probe, we also provide the parts to build your machine using the optional Klicky mod by jlas1."* Wiring guide: *"Connect the inductive probe or Klicky cable to the PROBE port."* | [LDO kit page](https://docs.ldomotors.com/en/voron/voron2); [Rev D wiring guide](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d); [Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) lists "Klicky Probe Kit ×1" |
+| Z endstop | LDO **nozzle-probe PCB**; the printed part `nozzle_probe_ldo.stl` **is supplied printed in the kit** | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) |
+| XY endstop | **D2F microswitch PCB** — print `[a]_endstop_pod_D2F_switch`, *not* the hall-effect pod. No hall effect anywhere in this kit. | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d); [Build Notes p.145](https://docs.ldomotors.com/voron/voron2/build-faq) |
+| Screen | **BigTreeTech Pi TFT4.3** (4.3" capacitive DSI). Print the LDO **BTT Pi TFT4.3 Mount**; **do not print the mini12864 parts.** | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d); [Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
+| Filtration | **Nevermore Micro V5 Duo** (6×3 mm magnets), *instead of* the stock Voron exhaust filter. The back panel is sealed with LDO's `exhaust_cover` + the stock `exhaust_filter_grill`. The stock exhaust housing set prints in B13 and is fitted only for the chamber exhaust fan, after the build and only if Ch 14 Step 14.25 passes (Ch 14 Part H). Carbon not included. | [LDO kit page](https://docs.ldomotors.com/en/voron/voron2); [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d); [LDO Nevermore guide](https://ldomotion.com/guides/nevermore-v5-duo---v24) |
 | Hotend | E3D **Revo High-Flow (Revo Voron form factor)** → Stealthburner printhead files `revo_voron/*` | [Fabreeko](https://www.fabreeko.com/products/ldo-voron-v2-4-kit); [SB printhead compatibility table](https://github.com/VoronDesign/Voron-Stealthburner/blob/main/STLs/Stealthburner/Printheads/README.md) ("E3D Revo Voron → E-RV") |
-| Cable chains | **2-hole** ends → always take the `_2hole` variants, never `_3hole` | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) |
-| Power inlet | 1.0 mm AC inlet with integrated switch → `power_inlet_IECGS_1mm.stl` | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) |
-| Panels | Deck 3 mm acrylic, back 3 mm acrylic, bottom 4 mm acrylic, doors/sides/top 3 mm PC. Foam tape 1 mm and 3 mm both supplied. | [Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
-| Rails | 1× stainless MGN12H 400 (X) + 6× stainless MGN9H 400 (2× Y, 4× Z) → print **both** rail guides | [Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
+| Cable chains | **2-hole** ends → always take the `_2hole` variants, never `_3hole` | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) |
+| Power inlet | 1.0 mm AC inlet with integrated switch → `power_inlet_IECGS_1mm.stl` | [Rev D printed parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) |
+| Panels | Deck 3 mm acrylic, back 3 mm acrylic, bottom 4 mm acrylic, doors/sides/top 3 mm PC. Foam tape 1 mm and 3 mm both supplied. | [Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
+| Rails | 1× stainless MGN12H 400 (X) + 6× stainless MGN9H 400 (2× Y, 4× Z) → print **both** rail guides | [Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) |
 | Printed parts included | **NOT** included with the kit — except the ten LDO parts listed in §7 | [Fabreeko](https://www.fabreeko.com/products/ldo-voron-v2-4-kit) |
 | Clicky-Clack door kit | Hardware + extrusions only. **STLs come from GitHub**, panel bought separately (you did). | [Fabreeko Clicky-Clack page](https://www.fabreeko.com/products/clickyclackydoor-kit-by-ldo) |
 | Titanium backers | Gantry X/Y extrusion stiffeners; **no stock STL changes**. One long (Y) backer and the short X backer carry four Ø2 mm cable-chain pilot holes, which LDO's set has drilled and tapped M3 `(verify on bench)`; Ch 05 Step 05.16 checks them, and an unthreaded set is a question for Fabreeko or LDO, never a drill. See §6 note. | [Fabreeko backers](https://www.fabreeko.com/products/v2-4-trident-titanium-extrusion-backers); [whoppingpochard backer README](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) |
@@ -317,7 +317,7 @@ will use, so nothing is wasted.
 deck support clips"*, but the Rev D+ 350 BOM lists the deck panel as **3 mm** acrylic (the 4 mm panel is the
 *bottom* panel). B01-P2 prints both sets, `deck_support_3mm_x8` ×8 and `deck_support_4mm_x8` ×8
 (8 g and about 45 min for the second set), so the kit-day caliper only picks which set to fit; the other is a spare.
-([guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d), [BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+), [Build Notes p.29-30](https://docs.ldomotors.com/voron/voron2/build-faq))
+([guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d), [BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+), [Build Notes p.29-30](https://docs.ldomotors.com/voron/voron2/build-faq))
 
 ---
 
@@ -475,9 +475,9 @@ Notes:
 - **Hotend file choice is settled:** E3D Revo Voron → the `revo_voron` folder, `..._rear_cw2` for Clockwork 2 and 2.5
   ([SB printhead README](https://github.com/VoronDesign/Voron-Stealthburner/blob/main/STLs/Stealthburner/Printheads/README.md)).
 - **Do not print an ADXL mount** — the Nitehawk-SB has one on board
-  ([LDO Rev D guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)).
+  ([LDO Rev D guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)).
 - **Do not print a chain anchor** — the kit supplies "CW2 Chain Anchor Tilted" printed
-  ([Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)).
+  ([Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)).
 - The cable cover is the stock Clockwork 2.5 `cable_cover`. LDO's `cw2_captive_pcb_cover` (captive screw +
   chamber-thermistor anchor) is a Clockwork 2 part and is not printed; Ch 08 says where the thermistor tip goes.
 - Klicky dock: **fixed** mount chosen for simplicity. If you later add the Decontaminator purge bucket, you need
@@ -568,7 +568,7 @@ Notes:
   ([mount README](https://github.com/MotorDynamicsLab/LDOVoronTrident/tree/master/STLs/BTT%20Pi%20TFT4.3%20Mount)).
 - **Do not print** `mini12864_case_front/rear`, `[a]_mini12864_case_hinge`, `[a]_mini12864_case_front_insert`,
   `[a]_btt_knob_light_shield` — the touchscreen mount replaces that whole front module
-  ([LDO Rev D guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)).
+  ([LDO Rev D guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)).
 - Optional: `[a]_fan_grill_open_optional_x2` (more airflow, less filtering) instead of `[a]_fan_grill_a/b`;
   `ldo_bestagon_insert` (in B02) snaps into the skirt hexagons — print more copies if you like the look.
 
@@ -1155,10 +1155,10 @@ TOTAL B11,B11,all,24.4,335,petg
 
 **LDO**
 - LDO Voron 2.4 kit landing page — <https://docs.ldomotors.com/en/voron/voron2>
-- Rev D printed parts guide — <https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d>
-- Rev D wiring guide — <https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d>
+- Rev D printed parts guide — <https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d>
+- Rev D wiring guide — <https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d>
 - Build Notes / FAQ (manual deviations by page) — <https://docs.ldomotors.com/voron/voron2/build-faq>
-- Rev D+ 350 BOM — <https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+>
+- Rev D+ 350 BOM — <https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+>
 - LDO Nevermore V5 Duo assembly guide — <https://ldomotion.com/guides/nevermore-v5-duo---v24>
 - LDOVoron2 STLs — <https://github.com/MotorDynamicsLab/LDOVoron2/tree/main/STLs>
 - COB light strip mount counts — <https://github.com/MotorDynamicsLab/LDOVoron2/tree/main/STLs/COB%20Light%20Strip>

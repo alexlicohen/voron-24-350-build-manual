@@ -29,7 +29,7 @@ caption: Kit day is a counting day. The printer inside the box is currently a ru
 - Steel rule / straightedge ≥ 600 mm
 - Feeler gauge set
 - **Mintion Nutopress Pro** insert press with its **M3** tip (owned): sets every insert whose part fits under it, from Gate B on. Its throat is 54 mm (2⅛ in, tip axis to column, measured 2026-11-05), which reaches every insert on every printed part
-- Fallback only, for an insert the press cannot reach: the X-Tronic soldering iron (**900M-T** tip fitting, Hakko FX888D-style sleeve with a thumb ring) with the LDO brass M3 heat-set tip from the kit, which fits nothing else. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+- Fallback only, for an insert the press cannot reach: the X-Tronic soldering iron (**900M-T** tip fitting, Hakko FX888D-style sleeve with a thumb ring) with the LDO brass M3 heat-set tip from the kit, which fits nothing else. [src](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 - Hex drivers 1.5 / 2 / 2.5 / 3 / 4 mm: the kit wrenches or the Fabreeko precision set
 - Flush cutters
 - 10 ml syringe with a blunt tip (grease delivery), or use the grease tube nozzle
@@ -44,7 +44,7 @@ caption: Kit day is a counting day. The printer inside the box is currently a ru
 - **A carriage that slides off its rail spills its balls, and a dropped one is ruined.** Tape every carriage the moment a rail leaves its bag (Step 00.17).
 - **No iron, heater or flame in the room while the rails soak in IPA** (Step 00.18).
 - **The adult works the insert press.** Its tip burns at a touch (Step 00.14).
-- **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in an XY joint means taking the gantry apart.
+- **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in a Z drive means taking out six M3×40 and lifting the shaft assembly.
 
 <!-- reference -->
 
@@ -72,21 +72,21 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 **Notes behind "Read first"**
 
-- **The rails ship dry and must be cleaned and packed before they go on an extrusion.** The flip-and-pack method needs access to the *back* of the rail. Once a rail is bolted to a 2020 you cannot do this (survey §5.2 W9). [src](https://docs.ldomotors.com/guides/rail_grease_guide)
+- **The rails ship dry and must be cleaned and packed before they go on an extrusion.** The flip-and-pack method needs access to the *back* of the rail. Once a rail is bolted to a 2020 you cannot do this (survey §5.2 W9). [src](https://docs.ldomotors.com/guides/rail-grease-guide)
 - **A rail carriage will slide off its rail and spill its bearing balls, and dropping one ruins it.** Tape every carriage in place the moment you unbag a rail — the MGN12 comes out first, at Gate B (Step B00.7), so tape it there — and fit the two end-stop bands before the soak (Step 00.17; manual p.24, p.26).
-- **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in an XY joint costs a gantry teardown (survey §5.2 W3).
+- **Heat-set inserts go in per print batch, before the part enters any assembly.** One missed insert in a Z drive means taking out six M3×40 and lifting the shaft assembly (survey §5.2 W3).
 - **Caliper the deck panel during inventory.** LDO's guides and your kit's paper sheet say 4 mm, LDO's web BOM says 3 mm. B01-P2 prints both `deck_support_*` sets; this decides which one you fit, and it is a Ch 02 step, not a Ch 11 one (survey §4.3).
 - **Post the Discord question on day one** (Step 00.32). It has multi-day answer latency and gates batches B06 and B07.
 
 **Sources for this chapter:**
 
-- [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME) — find your batch tile from the kit serial
-- [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — the inventory checklist and every count in this chapter
-- [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) — which parts LDO supplies printed
+- [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350-bom/home) — find your batch tile from the kit serial
+- [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — the inventory checklist and every count in this chapter
+- [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) — which parts LDO supplies printed
 - [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) — the Rev D+ toolboard identification markers
-- [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide) — the mislabelled XY endstop cable batch
-- [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) — degrease, flip-and-pack, wipe
-- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) — the fallback brass tip: tongue adjustment and temperature technique
+- [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide) — the mislabelled XY endstop cable batch
+- [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) — degrease, flip-and-pack, wipe
+- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) — the fallback brass tip: tongue adjustment and temperature technique
 - [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) — the config Ch 12 loads for this toolboard; the `stm32g0b1xx` serial ID it expects is from the Nitehawk-SB V2 board doc
 - [Voron 2.4r2 assembly manual (pinned `de7e89d`)](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf) pages 4–11, 24–26, 31 — print spec, filenames, fastener names, drivers, blind joints, exploded-view conventions, rail handling, inserts
 - [Voron-2 `STLs/Tools`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Tools) and [Voron-2 `STLs/Test_Prints`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Test_Prints) — the B00 jigs and the practice coupon
@@ -135,15 +135,15 @@ caption: One bin per chapter now. The alternative is meeting every screw again a
 
 1. Caliper the deck panel and write the thickness on its film.
 2. Confirm the toolboard is a V2.
-3. Put the ten LDO printed parts in their bin.
+3. Put the ten kinds of LDO printed part, 14 pieces, in their bin.
 4. Find the four cast corner brackets.
 5. Read the XY endstop cable labels: `XES / YES`.
 
-**Check:** The deck thickness is written down, the toolboard is a V2, ten LDO parts are binned, four brackets are found and the cable labels are read.
+**Check:** The deck thickness is written down, the toolboard is a V2, ten kinds of LDO part are binned, four brackets are found and the cable labels are read.
 
-The reasoning lives at 00.4 (deck), 00.5 (toolboard), 00.6 (LDO parts) and 00.3 (brackets, cable labels).
+The reasoning lives at 00.4 (deck), 00.5 (toolboard), 00.6 (LDO parts) and 00.3 (brackets, cable labels). Labels that read **X Stop / Y Stop** instead mean the early, wrongly pinned cable: note it in the log, and re-pin it at [10.32](10-wiring.md#step-1032-repin-the-xy-endstop-cable-only-if-labelled-x-stop-y-stop) before it is plugged in.
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
 Pause: ~10 min since the last pause — adult only: the five kit details later chapters depend on are checked and written down. Nothing is open. Lesson 1 is next and needs only the fastener box and the manual.
 
@@ -256,7 +256,7 @@ Source: [Voron manual p.8](https://github.com/VoronDesign/Voron-2/blob/de7e89d/M
 
 The frame's M5 BHCS takes the 3 mm hex.
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
 ---
 
@@ -291,7 +291,7 @@ This session puts the names to work. Every bag of screws goes into the compartme
 
 Between sessions, stack the trays; each one closes the one below. The motion bags (bearings, pulleys, idlers and shafts) have no compartment and stay sealed in their box.
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [print plan § Bench prints](print/README.md#bench-prints-outside-the-plates) · [Video: Part 1 @2:05:08](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7508s)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [print plan § Bench prints](print/README.md#bench-prints-outside-the-plates) · [Video: Part 1 @2:05:08](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7508s)
 
 ---
 
@@ -440,7 +440,7 @@ A linear rail carries a moving part of the printer on a block full of small stee
 
 Manual p.26 asks for every carriage to be taped in place, or the rail's plastic stoppers refitted; the 15 mm tape bands are our own working figure. A small zip tie round the rail does the same job and is not softened by IPA; plastic end stoppers work too, if your rails shipped with them.
 
-Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=26) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:54:03](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6843s)
+Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=26) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Video: Part 1 @1:54:03](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6843s)
 
 ---
 
@@ -452,24 +452,24 @@ Source: [Voron manual p.26](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Parts:**
 
-- staged: the seven rails, one at a time, end stops on
+- staged: the seven rails, end stops on
 - consumable: IPA ≥ 90%
 - consumable: nitrile gloves
 - tool: clean towel
 
 **Do:**
 
-1. Cut a corner off the rail's bag and pour in **IPA ≥ 90%** until the rail is covered.
-2. Slide the carriage back and forth between the end stops for about **10 minutes**.
-3. Drain the bag and lay the rail on the towel to dry. Then do the next rail.
+1. Hold the bag opened end up and pour in **IPA ≥ 90%** until the rail is covered. Keep that end up.
+2. Soak for about **10 minutes**, sliding the carriage between the end stops now and then. Meanwhile, start the next rail.
+3. Drain the bag and lay the rail on the towel to dry.
 
-**Check:** There is no oil film on the rail's grooves and no wet IPA showing, both end-stop bands are still tight, and the carriage runs dry and slightly notchy. [src](https://docs.ldomotors.com/guides/rail_grease_guide)
+**Check:** There is no oil film on the rail's grooves and no wet IPA showing, both end-stop bands are still tight, and the carriage runs dry and slightly notchy. [src](https://docs.ldomotors.com/guides/rail-grease-guide)
 
 ⚠ Gloves on and window open for the soak, with no iron, heater or flame running in the room. IPA softens masking-tape adhesive, so re-wrap any end-stop band that has slipped before the grease goes in.
 
 The Nero 3D video linked from manual p.24 demonstrates this whole procedure: [voron.link/agu0nes](https://voron.link/agu0nes).
 
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [Nero 3D rail prep video](https://voron.link/agu0nes) · [Video: Part 1 @2:20:52](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8452s)
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [Nero 3D rail prep video](https://voron.link/agu0nes) · [Video: Part 1 @2:20:52](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8452s)
 
 ---
 
@@ -504,7 +504,7 @@ The balls inside a carriage need grease, and the way in is through the back of t
 
 **Check:** Grease shows where it oozed out of the carriage, and the carriage now runs smooth and silent along the rail, with no notchy feel.
 
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide)
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide)
 
 ---
 
@@ -534,7 +534,7 @@ Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_gu
 
 A guide that will not seat, with Gate A and Gate B both passed, is more likely caught on a rough edge (a burr) on the extrusion or a string of plastic in the guide than wrong in shape. Clean both and try again before you blame the print.
 
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 1 @1:58:46](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7126s)
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Video: Part 1 @1:58:46](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=7126s)
 
 ---
 
@@ -561,7 +561,7 @@ Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_gu
 
 **Helper:** Writes the seven rail labels X, Y1, Y2 and Z0 to Z3, and checks each bag.
 
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 1 @1:54:30](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6870s)
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 1 @1:54:30](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6870s)
 
 ---
 
@@ -618,9 +618,9 @@ A **heat-set insert** is a small brass sleeve, threaded inside, that is pressed 
 
 **Check:** At the stop, the face of the tip sits level with the top of the coupon, so a seated insert ends flush.
 
-The press's throat is 54 mm (2⅛ in), so it reaches any insert within 54 mm of one edge of its part. An insert it cannot reach, in a part too tall or wide or one already assembled, goes in with the X-Tronic iron and the kit's LDO brass tip: fit the tip to the cold iron and set its tongue to one insert's height. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+The press's throat is 54 mm (2⅛ in), so it reaches any insert within 54 mm of one edge of its part. An insert it cannot reach, in a part too tall or wide or one already assembled, goes in with the X-Tronic iron and the kit's LDO brass tip: fit the tip to the cold iron and set its tongue to one insert's height. [src](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
-Source: [Mintion Nutopress Pro product listing](https://www.3djake.com/mintion/nutopress-pro-heat-insert-press) (90 W, six tips M2–M8, 210 mm working height) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) (fallback tip) · [Video: Part 3 @1:16:49](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4609s)
+Source: [Mintion Nutopress Pro product listing](https://www.3djake.com/mintion/nutopress-pro-heat-insert-press) (90 W, six tips M2–M8, 210 mm working height) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) (fallback tip) · [Video: Part 3 @1:16:49](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4609s)
 
 ---
 
@@ -647,7 +647,7 @@ Source: [Mintion Nutopress Pro product listing](https://www.3djake.com/mintion/n
 
 The 10 °C steps are our own method. LDO publishes no temperature, only a target: plastic "very soft but not runny". The [technique guide](https://voron.link/m5ybt4d) linked from manual p.31 shows the method. ASA behaves differently from the PLA in most insert tutorials, so find the temperature on this ASA coupon, not on a PLA scrap, or the number will be wrong for every kit insert.
 
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
 ---
 
@@ -670,9 +670,9 @@ Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Check:** All seven inserts are flush, or stand no more than 0.2 mm above the surface, they are square, and no boss has bulged more than 0.2 mm.
 
-LDO asks for flush; the 2–3 s hold and both 0.2 mm limits are our own working figures. A bulged boss is a technique fault, too hot or lowered too fast, never a slicer fault. On a real part with a free-standing boss, caliper the boss before and after; on the coupon the raised ring shows it. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · print plan §1.4
+LDO asks for flush; the 2–3 s hold and both 0.2 mm limits are our own working figures. A bulged boss is a technique fault, too hot or lowered too fast, never a slicer fault. On a real part with a free-standing boss, caliper the boss before and after; on the coupon the raised ring shows it. [src](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) · print plan §1.4
 
-Source: [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:12:19](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11539s)
+Source: [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:12:19](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11539s)
 
 ---
 
@@ -710,15 +710,15 @@ Ch 01, 03, 06 and 12–13 fit none. The Clicky-Clack latch insert in Ch 11 comes
 
 LDO does not say whether 153 includes spares. The chapters leave 20 over, 28 if you skip Ch 14 Part H, and the practice seven are KADRICK inserts, so the spares stay for re-dos.
 
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ---
 
 **You can now:** set a heat-set insert flush and square, and say why inserts go in before a part is assembled.
 
-Pause: ~35 min since the last pause (pre-kit) — Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next.
+Pause: ~35 min since the last pause (pre-kit) — Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay in tray C for the build. Tick Checkpoint 00, then Ch 02 is next.
 
-**Next:** [Ch 02 Step 02.01](02-z-drives.md#step-0201-lay-out-and-label-the-chapters-printed-parts)
+**Next:** [Ch 02 Step 02.01](02-z-drives.md#step-0201-lay-out-and-label-the-chapters-printed-parts), once every line of [Checkpoint 00](00-before-you-start.md#checkpoint-00) is ticked.
 
 ## Already done before the build
 
@@ -744,7 +744,7 @@ Finished before the first build session (Alex, 2026-12-15: the kit is complete a
 
 Tip: a good lamp, 1.5 × 1.5 m of clear floor, and one bin for all packaging. Check the bin for parts before it goes out.
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [survey](../voron-build-instructions-survey.md)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [survey](../voron-build-instructions-survey.md)
 
 ---
 
@@ -759,16 +759,16 @@ Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/
 **Do:**
 
 1. The serial reads `V2-YYMMDD####`: batch, pack date, four-digit kit number.
-2. Open [350_BOM/HOME](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME) and open the batch tile whose `Kit#:` range contains your serial.
-3. Print the [Rev D+ page](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) or open it on the iPad: your checklist.
+2. Open [350_BOM/HOME](https://docs.ldomotors.com/en/voron/voron2/350-bom/home) and open the batch tile whose `Kit#:` range contains your serial.
+3. Print the [Rev D+ page](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) or open it on the iPad: your checklist.
 
 **Check:** The tile opens `V2.4 350 BOM (Rev. D)`, as every tile does; you inventory against the Rev D+ page instead.
 
 **Helper:** Reads the serial off the carton label and finds the batch tile that holds it.
 
-⚠ **Rev D+ / LDO:** the index lists batches up to **2612** (re-checked 2026-12-15), every tile linking the Rev D page. This kit's BOM is the separate [Rev D+ page](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+): Rev D minus the SD card, plus two ground wires and 20 blind-joint seals. Serial in no tile: use the Rev D+ page and ask Fabreeko for your batch sheet. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME)
+⚠ **Rev D+ / LDO:** the index lists batches up to **2612** (re-checked 2026-12-15), every tile linking the Rev D page. This kit's BOM is the separate [Rev D+ page](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+): Rev D minus the SD card, plus two ground wires and 20 blind-joint seals. Serial in no tile: use the Rev D+ page and ask Fabreeko for your batch sheet. [src](https://docs.ldomotors.com/en/voron/voron2/350-bom/home)
 
-Source: [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350-bom/home) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ---
 
@@ -822,9 +822,9 @@ Source: [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM
 
 **Helper:** Ticks each BOM line as you call out the count.
 
-⚠ **Rev D+ / LDO:** in the *Cable Kit* box, read the labels on the XY endstop cable now. LDO documents a batch where they read **"X Stop / Y Stop"** instead of **"XES / YES"** and need re-pinning before they will work. Finding this in Ch 10 with the bay half-closed is much worse than finding it now. [src](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+⚠ **Rev D+ / LDO:** in the *Cable Kit* box, read the labels on the XY endstop cable now. LDO documents a batch where they read **"X Stop / Y Stop"** instead of **"XES / YES"** and need re-pinning before they will work. Finding this in Ch 10 with the bay half-closed is much worse than finding it now. [src](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide) · [Video: Part 1 @0:03:01](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=181s) (differs: pre-release Dec-2021 LDO kit — printed parts, packaging and some hardware were revised before Rev D)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO XY endstop cable guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide) · [Video: Part 1 @0:03:01](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=181s) (differs: pre-release Dec-2021 LDO kit — printed parts, packaging and some hardware were revised before Rev D)
 
 ---
 
@@ -859,7 +859,7 @@ Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/
 
 ⚠ **Rev D+ / LDO:** LDO's Build Notes p.29–30 and Printed Parts Guide say **4 mm**, as does the kit's paper sheet; LDO's web BOM says **3 mm**. B01-P2 carries both sets, `deck_support_3mm_x8` and `deck_support_4mm_x8` ([B01 deck note](print/B01-z-drive-assemblies.md)). Ch 02 lists the 4 mm set; a 3 mm reading swaps in the 3 mm set, and the other set is a spare. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 ---
 
@@ -927,7 +927,7 @@ Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/n
 
 ⚠ **Rev D+ / LDO:** the USB-adapter mount base is supplied printed, but the **cover** changed for the V2 board. Plate **B07-P3** already prints the correct **V2** [`usb_adapter_mount_partial_cover.stl`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/STLs/usb_adapter_mount_partial_cover.stl) into bin `08-CW2`, plus a spare V1 cover in `spare-alt`. Fit the V2 one. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · survey §4.1 ⑤
 
-Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [Nitehawk-SB-V2 `STLs/`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/master/STLs)
+Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [Nitehawk-SB-V2 `STLs/`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/master/STLs)
 
 ---
 
@@ -980,7 +980,7 @@ Pause: ~40 min since the last pause — both cartons inventoried and repacked, e
 
 **Check:** Every "Buy" row has an order placed or a decision to skip written down.
 
-Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [survey](../voron-build-instructions-survey.md)
+Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [survey](../voron-build-instructions-survey.md)
 
 ---
 
@@ -1009,9 +1009,9 @@ Source: [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/
 
 **Check:** Grease and IPA are on the bench before you touch a rail; rail prep cannot start without them.
 
-⚠ **Rev D+ / LDO:** LDO's rail guide recommends an **NLGI 0 or 1** grease and in the same sentence names Super Lube 21030 as a community favourite. Super Lube's data lists 21030 as **NLGI 2**, one grade stiffer. The Voron community uses it and it works, so a tube marked NLGI 2 is not a wrong order. [src](https://docs.ldomotors.com/guides/rail_grease_guide) · [src](https://www.super-lube.com/product-sku/super-lube-multi-purpose-synthetic-grease-nlgi-2-sku-21030-3-oz-tube/)
+⚠ **Rev D+ / LDO:** LDO's rail guide recommends an **NLGI 0 or 1** grease and in the same sentence names Super Lube 21030 as a community favourite. Super Lube's data lists 21030 as **NLGI 2**, one grade stiffer. The Voron community uses it and it works, so a tube marked NLGI 2 is not a wrong order. [src](https://docs.ldomotors.com/guides/rail-grease-guide) · [src](https://www.super-lube.com/product-sku/super-lube-multi-purpose-synthetic-grease-nlgi-2-sku-21030-3-oz-tube/)
 
-Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Super Lube 21030 product data](https://www.super-lube.com/product-sku/super-lube-multi-purpose-synthetic-grease-nlgi-2-sku-21030-3-oz-tube/)
+Source: [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Super Lube 21030 product data](https://www.super-lube.com/product-sku/super-lube-multi-purpose-synthetic-grease-nlgi-2-sku-21030-3-oz-tube/)
 
 ---
 
@@ -1165,7 +1165,7 @@ Source: [Voron manual p.5](https://github.com/VoronDesign/Voron-2/blob/de7e89d/M
 
 **Check:** All three joined, notifications on for `#ldo_motors`.
 
-Source: [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350_BOM/HOME)
+Source: [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO batch BOM index](https://docs.ldomotors.com/en/voron/voron2/350-bom/home)
 
 ---
 
@@ -1192,7 +1192,7 @@ Source: [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-
 
 ⚠ LDO publishes Printed Parts Guides for Rev A/B, C and D only; `printed_part_guide_rev_d_plus` and `wiring_guide_rev_d_plus` return 404 (re-checked 2026-11-21), and the whole print plan runs on Fabreeko's statement that D+ is an electrical change.
 
-Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [survey](../voron-build-instructions-survey.md)
+Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [survey](../voron-build-instructions-survey.md)
 
 ---
 
@@ -1217,6 +1217,8 @@ Pause: ~20 min since the last pause (pre-kit) — the print rules and file names
 - [ ] Measurement log (Step 00.30) holds the flat-reference gap, the deck panel thickness and the inventory result.
 - [ ] Fabreeko Discord, Voron Discord and `#ldo_motors` joined; the gating question posted.
 
+**Next:** [Ch 02 Step 02.01](02-z-drives.md#step-0201-lay-out-and-label-the-chapters-printed-parts): the Z drives, once every line above is ticked.
+
 ## Common mistakes
 
 - **Installing a rail before greasing it.** Flip-and-pack needs the back of the rail. Once it is on an extrusion your only options are to take it off again or run it dry and wear it out (survey §5.2 W9).
@@ -1229,4 +1231,4 @@ Pause: ~20 min since the last pause (pre-kit) — the print rules and file names
 
 ## Next
 
-**Ch 01 — Frame**: sort and prepare the 18 extrusions and build the squared frame on the reference surface you just verified.
+[Ch 02 Step 02.01](02-z-drives.md#step-0201-lay-out-and-label-the-chapters-printed-parts): the four Z drives, their rails and the deck panel. The frame, Ch 01, was built while the rails dried, between Lessons 4 and 5.

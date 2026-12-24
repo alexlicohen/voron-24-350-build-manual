@@ -2,7 +2,7 @@
 
 <!-- style: plain -->
 
-You build every harness in the machine: mains, 24 V, motors, sensors, lighting and the toolhead cable. The chapter ends at the gate that must pass before the machine is ever plugged in.
+You build every harness in the machine: mains, 24 V, motors, sensors, lighting and the toolhead cable. The machine is powered once on the way, for ten seconds at LDO's Checkpoint #1, and the chapter ends at Checkpoint 10, the gate that must pass before the next power-on.
 
 **What you're building in this chapter:** Four systems of wires. The **mains side** carries wall power: the C14 inlet (the socket the cord plugs into, with its switch and fuse), three WAGO lever blocks for Live, Neutral and earth, the 24 V PSU (power supply), and the SSR (solid-state relay) that lets the firmware switch the mains bed heater. It goes in after the work above the deck, in LDO's order: inlet, WAGO bus and PSU, proved with a meter and powered once at LDO's Checkpoint #1, then the SSR and bed leads, wired dead. The **24 V side** runs from the PSU to the Leviathan mainboard, to the board's separate stepper supply, and to the USB adapter PCB that feeds the toolhead. The **signal side** is everything the machine senses and lights with: six motor cables, the XY endstop pod, the nozzle probe that sets Z=0, the bed thermistor, two COB light strips, the bay and filter fans, and the Pi's screen, network and USB links. The three **drag chains**, X, Y and Z, let every cable follow the moving gantry for years without wearing out. The work above the deck and the chains come first, with the printer upright, as LDO's guide puts them; then, on its right side, the mains and Checkpoint #1, the SSR and bed leads, and the board, 24 V, umbilical and bay. Section numbers are names, like step ids, not the order you work in: Sections 3 and 4, then 1, 2 and 2b, then 5 to 8. It ends unplugged, open and metered.
 
@@ -17,7 +17,7 @@ You build every harness in the machine: mains, 24 V, motors, sensors, lighting a
 - **Ch 07** is done: the probe wires already run along the X extrusion (manual p.143).
 - **Ch 08** is done: Stealthburner + CW2.5 + Nitehawk-SB **V2** assembled, every toolhead-side connector seated, and the USB-adapter PCB stack built.
 - **Ch 09** is done: the DIN rails; the B11 conduits (the DC loop at 09.6 and the AC conduit at 09.36, every lid off; layout v3); the Leviathan on its brackets; the Raspberry Pi on its standoffs with the HAT power adapter; the nozzle-probe PCB built and mounted; the bed WAGO mount fitted above the deck on the left bed extrusion; the SSR on its DIN bracket; the USB-adapter PCB on its DIN clip. **Ch 09 also fitted the inlet panel with its IEC module and mounted it on the rear extrusion (Steps 09.10–09.12), and built and mounted the mains WAGO block (Step 09.13).** Nothing in this chapter builds those; 10.4–10.7 only confirm and label them.
-- **Print batches: B05** (Z joints and the Z chain parts) and **B07** (electronics bay and lighting: the eight COB mounts across its three plates, and the 3×5 WAGO mount). B07 also carries `power_inlet_IECGS_1mm` on **plate B07-P1** (moved out of B08, index correction #11). One B08 part is needed early: `mount.stl` (plate B08-P4) gets its two inserts at Step 10.35, then goes together with the B02 `[a]_faceplate` at Step 10.50, because the touchscreen module has to exist before its ribbon is latched; so Ch 11 Steps 11.5–11.6 are done from there. Both are pre-kit prints. Nothing else from B08 is needed before Ch 11.
+- **Print batches: B05** (Z joints and the Z chain parts) and **B07** (electronics bay and lighting: the eight COB mounts across its three plates, and the 3×5 WAGO mount). B07 also carries `power_inlet_IECGS_1mm` on **plate B07-P1** (moved out of B08, index correction #11). One B08 part is needed early: `mount.stl` (plate B08-P5) gets its two inserts at Step 10.35, then goes together with the B02 `[a]_faceplate` at Step 10.50, because the touchscreen module has to exist before its ribbon is latched; so Ch 11 Steps 11.5–11.6 are done from there. Both are pre-kit prints. Nothing else from B08 is needed before Ch 11.
 - **Print batch B11**: `V2L_STRIP_FIN` and the AC conduit lids, both in bin 10-lids-AC, for Step 10.80.
 - **Camera:** its 3 m USB cable in hand for Step 10.81, before the slot covers go on at 10.38. Its mount prints in B12 and is fitted in Ch 11 Part C.
 - **DIN-rail earth lead**, bought before you start: a green/yellow lead with an M5 ring terminal, an M5×12 BHCS and an M5 serrated lock washer, for Step 10.82. None of it is in the kit.
@@ -36,7 +36,7 @@ You build every harness in the machine: mains, 24 V, motors, sensors, lighting a
 
 **Read first**
 
-- **Mains is the one part of this build that can kill you.** Nothing gets plugged in until Checkpoint #1 passes with a meter. LDO says mains wiring should only be done by certified people trained in local rules and safety standards. If that is not you, stop at step 10.8, the first mains run, and have Sections 1, 2 and 2b done by someone who is.
+- **Mains is the one part of this build that can kill you.** Nothing gets plugged in until Checkpoint #1 passes with a meter. LDO says mains wiring should only be done by certified people trained in local rules and safety standards. If that is not you, stop at step 10.5, where the inlet's own leads are checked or fitted, and have Sections 1, 2 and 2b done by someone who is.
 - **Set the PSU's 115/230 V switch before any mains wiring,** and check it again at Checkpoint #1. Getting it wrong destroys the PSU the first time it is switched on.
 - **Keep every wire loose inside every drag chain.** Tight wires wear out and break. It is LDO's most repeated warning, and the toolhead cable (the umbilical) is the one it kills.
 - **Close nothing until Checkpoint 10 passes,** except the AC lids at 10.80: no DC duct covers, no skirts, no bottom panel. Opening a closed bay again costs an hour and tempts you to skip the meter.
@@ -89,8 +89,8 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 **Notes behind "Read first"**
 
-- **Mains is the one step in this build that can kill you.** Nothing gets plugged in until Checkpoint #1 passes with a meter. LDO: *"Mains wiring should only be performed by certified personnel trained in local regulations and safety standards."* If that is not you, stop at step 10.8 — the first mains run — and get Sections 1, 2 and 2b done by someone who is: every mains lead, both earth leads and Checkpoint #1. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
-- **Set the PSU's 115/230 V selector before any mains wiring** and check it again at Checkpoint #1. Getting it wrong destroys the PSU on the first switch-on. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-power-supply-unit)
+- **Mains is the one step in this build that can kill you.** Nothing gets plugged in until Checkpoint #1 passes with a meter. LDO: *"Mains wiring should only be performed by certified personnel trained in local regulations and safety standards."* If that is not you, stop at step 10.5, where the inlet's own leads are checked or fitted, and get Sections 1, 2 and 2b done by someone who is: every mains lead, both earth leads and Checkpoint #1. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
+- **Set the PSU's 115/230 V selector before any mains wiring** and check it again at Checkpoint #1. Getting it wrong destroys the PSU on the first switch-on. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-power-supply-unit)
 - **Keep every wire loose inside every drag chain.** Taut wires fatigue and break — the single most-repeated LDO warning, and the umbilical is the cable it kills. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 - **Close nothing until Checkpoint 10 passes,** except the AC lids at 10.80. No DC duct covers, no skirts, no bottom panel. Re-opening a closed bay costs an hour and tempts you to skip the meter (survey §5.2 W8).
 - **Never plug or unplug a stepper, or the Micro-Fit umbilical connector, with power on.** Back-EMF kills drivers (general driver practice, not an LDO instruction); hot-plugging the umbilical can take out the Nitehawk or the Pi. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#cable-pinout-adapter-side)
@@ -101,12 +101,12 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 **Sources for this chapter:**
 
 - [Voron 2.4r2 Assembly Manual](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf), pinned commit `de7e89d` — p.143, p.156, p.181, p.194–195, p.197–204
-- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) — every connector step below cites its own section anchor
+- [LDO wiring guide, Rev D](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) — every connector step below cites its own section anchor
 - [LDO Build Notes (build FAQ)](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) — the per-page notes for p.152, p.156, p.162–163, p.172, p.190–191, p.194–196
-- [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) and [Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+- [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) and [Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 - [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) — board silkscreen, jumper block, port map
 - [Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) and the [Nitehawk-SB-V2 repo](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/42ae497) at commit `42ae497` (pinout, grounding and cable-chain images)
-- [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide) and [BTT 4.3" screen rotate guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+- [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide) and [BTT 4.3" screen rotate guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 - [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) at commit `667521d` — the pin assignments this chapter wires to
 - [Klipper `temperature_sensors.cfg`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/temperature_sensors.cfg) at commit `f0892d8` — the thermistor curve in step 10.76
 - Step images mirrored into `assets/remote/10-wiring/` — [LDOVoron2](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/Images/WiringGuide) at `8270e8c`, the [Nitehawk-SB-V2 images](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/42ae497/Images) at `42ae497`, and six diagrams from the LDO wiki. All are LDO Motors' work, mirrored with attribution for this non-commercial manual; owner, source URL, date and sha256 for each are in that folder's `SOURCES.txt`
@@ -117,7 +117,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 
 ## Section 3 — Above deck: probe, endstops, nozzle probe, lighting
 
-The chapter starts here, as LDO's guide does: the work above the deck and the chains come before the mains. **First, with two people, stand the printer upright from its head.** It stays upright to the end of 10.66, and the helper can work with you throughout. The leads these two sections drop through the deck hang unplugged in the bay until 10.1 parks them.
+The chapter starts here, as LDO's guide does: the work above the deck and the chains come before the mains. **First, with two people, stand the printer upright from its head, then take off the gantry strap or Z-belt clamps from 09.3, a hand under the gantry.** The printer stays upright to the end of 10.66, and the helper can work with you throughout. The leads these two sections drop through the deck hang unplugged in the bay until 10.1 parks them.
 
 <a id="step-1030-insulate-the-inductive-probe"></a>
 
@@ -134,11 +134,11 @@ The chapter starts here, as LDO's guide does: the work above the deck and the ch
 **Do:**
 
 1. Look at the probe on the carriage. Confirm the tape from Step 07.34 is intact on the front and sides.
-2. Leave it: LDO asks for at least two layers there. Patch a torn spot only. If the probe later fails to trigger, LDO's fix is to trim bits of tape away. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#insulating-the-z-probe)
+2. Leave it: LDO asks for at least two layers there. Patch a torn spot only. If the probe later fails to trigger, LDO's fix is to trim bits of tape away. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#insulating-the-z-probe)
 
 **Check:** The sensing face and the back are bare, and the tape does not bulge past the probe's lower rim.
 
-Source: [Voron manual p.143](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=143) · [LDO wiring guide § Insulating the Z-probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#insulating-the-z-probe) · [LDO wiki probe insulation photo](https://docs.ldomotors.com/v2_wire_guide/v2_revc/probe_insulation.jpg)
+Source: [Voron manual p.143](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=143) · [LDO wiring guide § Insulating the Z-probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#insulating-the-z-probe) · [LDO wiki probe insulation photo](https://docs.ldomotors.com/_files/v2-wire-guide/v2-revc/probe-insulation.jpg)
 
 ---
 
@@ -163,9 +163,9 @@ Source: [Voron manual p.143](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 | **XES** and **YES** | correct cable — go to step 10.33 |
 | **X Stop** and **Y Stop** | known bad batch — do step 10.32 first |
 
-Check now: a wrongly pinned cable will not damage the Leviathan, but X and Y homing simply will not work, and you would not find out until Ch 13. [src](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+Check now: a wrongly pinned cable will not damage the Leviathan, but X and Y homing simply will not work, and you would not find out until Ch 13. [src](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
-Source: [LDO wiring guide § Wiring the XY endstop](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-xy-endstop) · [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+Source: [LDO wiring guide § Wiring the XY endstop](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-xy-endstop) · [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
 ---
 
@@ -196,7 +196,7 @@ Source: [LDO wiring guide § Wiring the XY endstop](https://docs.ldomotors.com/e
 
 Pin numbers follow the drawings in LDO's reconnecting guide, open it beside you: on each plug the middle pin is 2, and the 4-pin plug's outer pin on the X Stop side is 4.
 
-Source: [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide) · [LDO guide image `retention_tab.jpg`](https://docs.ldomotors.com/en/guides/XY_Endstop_Cable_Reconnecting_Guide)
+Source: [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide) · [LDO guide image `retention_tab.jpg`](https://docs.ldomotors.com/en/guides/xy-endstop-cable-reconnecting-guide)
 
 ---
 
@@ -218,7 +218,7 @@ Source: [LDO XY endstop reconnecting guide](https://docs.ldomotors.com/en/guides
 
 **Check:** The connector is fully in, and the cable leaves the PCB without pressing on the switch bodies.
 
-Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_mapping.jpg) · [LDO wiring guide § Wiring the XY endstop](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-xy-endstop) · [LDO Build Notes p.162, p.163](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes)
+Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_mapping.jpg) · [LDO wiring guide § Wiring the XY endstop](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-xy-endstop) · [LDO Build Notes p.162, p.163](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes)
 
 ---
 
@@ -242,9 +242,9 @@ Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.
 
 **Helper:** Presses the probe shaft down and says when the switch clicks and the shaft springs back.
 
-**Layout v3:** the notch route adds about 44 mm; check the lead has spare during this fit `(verify on bench)`. If it is short, make a longer replacement lead, same 3-pin connector; a DC lead never enters the AC conduit. **LDO layout:** it drops through the round hole alongside the bed cables, per LDO's build-plate mapping. [LDO § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater)
+**Layout v3:** the notch route adds about 44 mm; check the lead has spare during this fit `(verify on bench)`. If it is short, make a longer replacement lead, same 3-pin connector; a DC lead never enters the AC conduit. **LDO layout:** it drops through the round hole alongside the bed cables, per LDO's build-plate mapping. [LDO § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-bed-heater)
 
-Source: [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#assembling-the-nozzle-probe) · [LDO wiring photo z_stop_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_final.jpg) · [Video: Part 8 @1:49:54](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6594s) (differs: Euclid probe (Klicky fitted later, Part 11); this kit uses the Omron inductive probe + LDO nozzle probe, Klicky bagged · BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
+Source: [LDO wiring guide § Assembling the nozzle probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#assembling-the-nozzle-probe) · [LDO wiring photo z_stop_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/z_stop_final.jpg) · [Video: Part 8 @1:49:54](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6594s) (differs: Euclid probe (Klicky fitted later, Part 11); this kit uses the Omron inductive probe + LDO nozzle probe, Klicky bagged · BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
 
 **You can now:** read a connector's labels and pin positions against a map, and say which probe levels the gantry and which one sets Z=0.
 
@@ -278,7 +278,7 @@ Pause: ~25 min since the last pause — probe tape confirmed, XY endstop cable r
 
 ⚠ The press tip and a freshly set insert both burn. Raise and park the head between inserts, keep the bench ventilated, hold parts by the far edge until they cool, and switch the press off between sessions.
 
-Source: [LDOVoron2 `STLs/COB Light Strip`](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/STLs/COB%20Light%20Strip) · [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#routing-the-led-strips)
+Source: [LDOVoron2 `STLs/COB Light Strip`](https://github.com/MotorDynamicsLab/LDOVoron2/tree/8270e8c/STLs/COB%20Light%20Strip) · [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#routing-the-led-strips)
 
 ---
 
@@ -304,7 +304,7 @@ Source: [LDOVoron2 `STLs/COB Light Strip`](https://github.com/MotorDynamicsLab/L
 
 **Helper:** Holds each COB mount in place on the top extrusion while the adult drives its screws.
 
-Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#routing-the-led-strips) · [LDO wiring photo led_route.png](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_route.png)
+Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#routing-the-led-strips) · [LDO wiring photo led_route.png](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_route.png)
 
 ---
 
@@ -328,7 +328,7 @@ Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/
 
 **Check:** **The spacer is fitted**, and nothing on the PCB's underside touches aluminium. LDO calls it out twice: screwing the bare PCB against the extrusion shorts it.
 
-Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#routing-the-led-strips) · [LDO wiring photo led_splitter_placement.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_splitter_placement.jpg)
+Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#routing-the-led-strips) · [LDO wiring photo led_splitter_placement.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_splitter_placement.jpg)
 
 ---
 
@@ -354,7 +354,7 @@ Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/
 
 The cable leaves the camera at its left end, hence the tail left of centre. If it falls short of the Pi, get a longer cable. If a lower slot is taken, use another free slot on that extrusion, never the top front inner slot, clear of Z travel `(verify on bench)`.
 
-Source: [HappyCam, Printables 488020](https://www.printables.com/model/488020) · `slicer/addons/happycam-488020/README.md` · [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#routing-the-led-strips)
+Source: [HappyCam, Printables 488020](https://www.printables.com/model/488020) · `slicer/addons/happycam-488020/README.md` · [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#routing-the-led-strips)
 
 ---
 
@@ -381,7 +381,7 @@ Source: [HappyCam, Printables 488020](https://www.printables.com/model/488020) �
 
 **Alternative:** you may instead route through the **Z-motor A opening**; if you do, print the [alternate Z-belt cover `z_belt_cover_a_led.stl`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/STLs/z_belt_cover_a_led.stl) for Ch 11. Decide now, not in Ch 11. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
-Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#routing-the-led-strips) · [LDO wiring photo led_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_final.jpg) · [LDOVoron2 `z_belt_cover_a_led.stl`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/8270e8c/STLs/z_belt_cover_a_led.stl) · [survey §5.2 W5](../voron-build-instructions-survey.md) · [Video: Part 9 @0:17:48](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1068s)
+Source: [LDO wiring guide § Routing the LED strips](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#routing-the-led-strips) · [LDO wiring photo led_final.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/led_final.jpg) · [LDOVoron2 `z_belt_cover_a_led.stl`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/8270e8c/STLs/z_belt_cover_a_led.stl) · [survey §5.2 W5](../voron-build-instructions-survey.md) · [Video: Part 9 @0:17:48](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1068s)
 
 ---
 
@@ -438,9 +438,9 @@ Pause: ~35 min since the last pause, ~45 with the camera cable — eight COB mou
 
 **Check:** Over full X travel, the chain rolls and never drags or pulls tight.
 
-The kit ships **2-hole** chain ends: print the `*_2hole` variants, never `*_3hole`. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+The kit ships **2-hole** chain ends: print the `*_2hole` variants, never `*_3hole`. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
-Source: [Voron manual p.197](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=197) · [LDO printed-parts guide Rev D](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [Video: Part 6 @0:34:57](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2097s)
+Source: [Voron manual p.197](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=197) · [LDO printed-parts guide Rev D](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [Video: Part 6 @0:34:57](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2097s)
 
 ---
 
@@ -469,7 +469,7 @@ Source: [Voron manual p.197](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 Ignore p.198's separate X and Y endstop wiring: the kit uses one 4-pin XY endstop PCB, p.198's own "endstop board" option (LDO notes p.162, p.163). [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
-LDO's cable-chain guide: fit each chain so its latches open where you can reach them without taking the chain off. [src](https://docs.ldomotors.com/en/guides/cable_chain_guide)
+LDO's cable-chain guide: fit each chain so its latches open where you can reach them without taking the chain off. [src](https://docs.ldomotors.com/en/guides/cable-chain-guide)
 
 Source: [Voron manual p.199](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=199) · [Voron manual p.198](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=198) · [LDO Build Notes p.162–163](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [Video: Part 6 @0:39:55](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2395s)
 
@@ -513,7 +513,7 @@ Source: [Voron manual p.200](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Do:**
 
-1. Screw the bottom anchor to the rear-bottom extrusion at deck level with the M5 T-nut and M5×10 BHCS, p.201.
+1. Screw the bottom anchor to the rear-bottom extrusion, at the deck's notch, with the M5 T-nut and M5×10 BHCS, p.201.
 2. Seat a retainer bracket in the anchor's pocket and fix the chain's lower end to it with one M3×10 FHCS, p.202, latches on the side you can reach.
 
 **Check:** The anchor is square to the extrusion and the chain hangs in a clean vertical loop.
@@ -598,13 +598,13 @@ Pause: ~35 min since the last pause — X, Y and Z chains all mounted at both en
 
 **Helper:** Holds each chain latch open with the flat screwdriver while the adult lays the cables in.
 
-⚠ Pry a latch only in the small notch on its screwdriver-icon side. Prying the other side breaks the latch. [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable_chain_guide)
+⚠ Pry a latch only in the small notch on its screwdriver-icon side. Prying the other side breaks the latch. [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable-chain-guide)
 
 ⚠ Rev D+ / LDO: LDO note p.194–195: *"When running wires in the cable chain, it is important to keep the wires loose. Pulling the wires tight inside the cable chain will result to excessive wire fatigue and possible pre-mature wire breaks."* This is the most-repeated warning in the whole LDO documentation set. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
 The umbilical's nominal bend radius is **28 mm** and the X and Y chains are **R18**. LDO ships this combination and rates the cable for drag-chain use, but it is the cable most likely to fail first, which is exactly why 10.66 and 10.67 exist.
 
-Source: [Voron manual p.195](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=195) · [Voron manual p.194](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=194) · [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable_chain_guide) · [LDO Build Notes p.194–195](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [Video: More Extras! @2:18:20](https://www.youtube.com/watch?v=D_44fDp9xt8&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8300s) (differs: no toolboard — loom to the mainboard; this kit runs a Nitehawk-SB V2 on one USB+24 V umbilical)
+Source: [Voron manual p.195](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=195) · [Voron manual p.194](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=194) · [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable-chain-guide) · [LDO Build Notes p.194–195](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [Video: More Extras! @2:18:20](https://www.youtube.com/watch?v=D_44fDp9xt8&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=8300s) (differs: no toolboard — loom to the mainboard; this kit runs a Nitehawk-SB V2 on one USB+24 V umbilical)
 
 ---
 
@@ -666,7 +666,7 @@ The parked leads stay there until each is plugged in, from Section 5 on. Tape th
 
 ⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult at the machine from 10.1 to the end of Section 2b. The helper is out of the room for Sections 1, 2 and 2b, and is back for 10.40. In Section 8, with the printer unplugged, the helper records the readings you call out; you hold the probes.
 
-Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
 ---
 
@@ -688,11 +688,11 @@ Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/Mot
 
 **Check:** The number in the window, read out loud, matches your wall socket.
 
-⚠ Rev D+ / LDO: EU kits may ship the **Meanwell RSP-200-24** instead. LDO: it has power-factor correction and *"a universal AC input range, so no switching is needed."* Read the model on the PSU's label, not the missing switch: **RSP-200-24**, skip this step; **LRS-200-24** and you cannot find the switch, stop and ask LDO before going on. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-power-supply-unit)
+⚠ Rev D+ / LDO: EU kits may ship the **Meanwell RSP-200-24** instead. LDO: it has power-factor correction and *"a universal AC input range, so no switching is needed."* Read the model on the PSU's label, not the missing switch: **RSP-200-24**, skip this step; **LRS-200-24** and you cannot find the switch, stop and ask LDO before going on. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-power-supply-unit)
 
 The yellow warning label on the PSU lid says the same thing: *"AC INPUT VOLTAGE CAN BE SELECTED BY SWITCH, CHECK INPUT VOLTAGE AVOIDING DAMAGE BEFORE POWER ON."*
 
-Source: [Voron manual p.181](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=181) · [LDO wiring guide § Preparing the power supply unit](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-power-supply-unit) · [LDO wiring photo psu_switch.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/psu_switch.jpg)
+Source: [Voron manual p.181](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=181) · [LDO wiring guide § Preparing the power supply unit](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-power-supply-unit) · [LDO wiring photo psu_switch.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/psu_switch.jpg)
 
 ---
 
@@ -712,7 +712,7 @@ Source: [Voron manual p.181](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 ⚠ Rev D+ / LDO: this build uses an **active** toolboard, so the Leviathan's own probe port and Fan0/Fan1 stay unused and without jumpers. Only Ch 14 Part H's optional exhaust fan later takes FAN0 and a third jumper. A 24 V jumper on a port feeding a 5 V device destroys the device. [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · Leviathan V1.3 manual p.7
 
-Source: [LDO wiring guide § Preparing the mainboard](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-mainboard-ldo-voron-leviathan-board) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [Leviathan repo `wiring_V1.3.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/Leviathan/878c3c4/Media/wiring_V1.3.jpg)
+Source: [LDO wiring guide § Preparing the mainboard](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-mainboard-ldo-voron-leviathan-board) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [Leviathan repo `wiring_V1.3.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/Leviathan/878c3c4/Media/wiring_V1.3.jpg)
 
 ---
 
@@ -735,7 +735,7 @@ Which way the earth pin points is the module's own layout, not something you set
 
 ⚠ Rev D+ / LDO: LDO's note for p.156 says the panel is `power_inlet_IECGS_1mm` (a 1.0 mm AC inlet with built-in switch), never the manual's stock plug panel. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
-Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=156) · [LDO Build Notes p.156](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet) · [Video: Part 7 @0:15:11](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=911s)
+Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=156) · [LDO Build Notes p.156](https://docs.ldomotors.com/voron/voron2/build-faq#build-notes) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-inlet) · [Video: Part 7 @0:15:11](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=911s)
 
 **You can now:** put the machine into a known dead state before mains work, and check the settings that must be right before it is ever switched on.
 
@@ -762,6 +762,8 @@ Pause: ~15 min since the last pause — printer on its right side, PSU switch se
 2. Kit inlet cable still loose? Push it on as the diagram shows, each spade (flat push-on connector) fully home: green/yellow on E, brown and blue on the rocker's L and N outputs (verify on bench).
 3. Unplugged, test each row with the meter on continuity (it beeps when the probes are connected).
 
+**Which pin is which:** the back of the module is moulded **E**, **L** and **N** beside its three socket terminals, as LDO's photo shows. Before you start the table, touch one probe to the terminal by the **L** and find the front pin that beeps: that is the L pin. Do the same for **N**, and mark both on a slip of tape beside the socket `(verify on bench)`.
+
 **Check:** Every row of the table matches.
 
 | C14 pin → wire | rocker | expect |
@@ -771,9 +773,9 @@ Pause: ~15 min since the last pause — printer on its right side, PSU switch se
 | **N** → blue | ON only | **beeps** |
 | **L** → brown, fuse pulled | ON | **open**; refit the fuse |
 
-Any reading that does not match that pattern means the inlet is miswired: stop and fix it before anything else. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet)
+Any reading that does not match that pattern means the inlet is miswired: stop and fix it before anything else. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-inlet)
 
-Source: [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet) · [LDO wiki inlet layout diagram](https://docs.ldomotors.com/v01_wire_guide/inlet_layout.png)
+Source: [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-inlet) · [LDO wiki inlet layout diagram](https://docs.ldomotors.com/_files/v01-wire-guide/inlet-layout.png)
 
 ---
 
@@ -792,7 +794,7 @@ Source: [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/
 
 **Check:** The C14 socket faces out the back, the rocker can be reached with the printer upright, and the three wires reach the WAGO block with slack to spare `(verify on bench)`.
 
-Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=156) · [LDO wiring guide § General placement](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#general-placement) · [LDO Rev D photo S0 general placement](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S0General_Placement.jpg)
+Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=156) · [LDO wiring guide § General placement](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#general-placement) · [LDO Rev D photo S0 general placement](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S0General_Placement.jpg)
 
 ---
 
@@ -807,11 +809,11 @@ Source: [Voron manual p.156](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 - reused: the three WAGO 221-415 blocks in their mount
 - tool: label maker
 
-**Do:** Label the three blocks left to right **N**, **L**, **PE**, with the label maker.
+**Do:** Label the three blocks with the label maker, starting at the rear-left Z motor and working toward the deck notch: **N**, **L**, **PE**.
 
 **Check:** The three 5-way blocks are labelled, all levers are up, and all fifteen ports are empty.
 
-Source: [LDO Rev D photo S2 inlet/WAGO mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S2_mapping.jpg) · [LDO wiring guide § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-inlet-and-wago) · [Video: Part 7 @1:30:02](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5402s)
+Source: [LDO Rev D photo S2 inlet/WAGO mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S2_mapping.jpg) · [LDO wiring guide § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-inlet-and-wago) · [Video: Part 7 @1:30:02](https://www.youtube.com/watch?v=eHo0k2wQsJw&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5402s)
 
 ---
 
@@ -835,9 +837,9 @@ Source: [LDO Rev D photo S2 inlet/WAGO mapping](https://raw.githubusercontent.co
 
 **Check:** Each core stays put when you tug it hard, and no copper shows outside any WAGO port.
 
-⚠ **LDO layout:** route the run inside LDO's rear PVC duct instead, as the photo shows. [LDO § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-inlet-and-wago)
+⚠ **LDO layout:** route the run inside LDO's rear PVC duct instead, as the photo shows. [LDO § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-inlet-and-wago)
 
-Source: [LDO Rev D photo S2 inlet wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S2_inlet.jpg) · [LDO wiring guide § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-inlet-and-wago) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, Enclosure
+Source: [LDO Rev D photo S2 inlet wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S2_inlet.jpg) · [LDO wiring guide § Connecting inlet and WAGO](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-inlet-and-wago) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, Enclosure
 
 ---
 
@@ -861,9 +863,9 @@ Source: [LDO Rev D photo S2 inlet wired](https://raw.githubusercontent.com/Motor
 
 **Check:** Screw **1 L** is outermost, then **2 N**, then **3 FG** innermost beside −V, and all six ends pass a pull test.
 
-⚠ **LDO layout:** the cable runs from the WAGO bus along LDO's rear PVC duct to the PSU screws, as the mapping photo shows. [LDO § Connecting WAGO and PSU](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-wago-and-psu)
+⚠ **LDO layout:** the cable runs from the WAGO bus along LDO's rear PVC duct to the PSU screws, as the mapping photo shows. [LDO § Connecting WAGO and PSU](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-wago-and-psu)
 
-Source: [LDO Rev D photo S3 WAGO/PSU mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S3_mapping.jpg) · [LDO wiring guide § Connecting WAGO and PSU](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-wago-and-psu) · [Mean Well LRS-200 datasheet — terminal pin assignment](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, SSR run
+Source: [LDO Rev D photo S3 WAGO/PSU mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S3_mapping.jpg) · [LDO wiring guide § Connecting WAGO and PSU](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-wago-and-psu) · [Mean Well LRS-200 datasheet — terminal pin assignment](https://www.meanwell.com/webapp/product/search.aspx?prod=LRS-200) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, SSR run
 
 **You can now:** verify a pre-wired part with a meter before you trust it, and land a mains core in a lever clamp so it passes a hard tug.
 
@@ -898,9 +900,9 @@ Those Ω limits are our own working figures, not LDO's or Voron's; LDO asks only
 
 LDO fits FRAME PE last. This build fits it, and the rail lead at 10.82, before the first power-on: neither adds a live part, and both keep the metalwork safe if that power-on finds a fault. That order is our choice, not LDO's.
 
-⚠ **Layout v3:** the lug sits between the WAGO-mount screw and the notch, at the drawing's magenta ring, clear of the notch's DC bundle. "Left" is the printer's left, whichever way it lies. **LDO layout:** the rear extrusion right of the deck notch, as the photo shows. Same washers, same bare metal, same check. [LDO § Frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
+⚠ **Layout v3:** the lug sits between the WAGO-mount screw and the notch, at the drawing's magenta ring, clear of the notch's DC bundle. "Left" is the printer's left, whichever way it lies. **LDO layout:** the rear extrusion right of the deck notch, as the photo shows. Same washers, same bare metal, same check. [LDO § Frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe)
 
-Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe) · `review/2026-09-23-bay-mods/layout-v2/layout-v2.md` bench check 12 · `layout-v3/layout-v3.json` components_moved · drawings: `layout-v3/work/leads_v3.py`
+Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe) · `review/2026-09-23-bay-mods/layout-v2/layout-v2.md` bench check 12 · `layout-v3/layout-v3.json` components_moved · drawings: `layout-v3/work/leads_v3.py`
 
 ---
 
@@ -964,7 +966,7 @@ LDO runs Checkpoint #1 with only the inlet, the WAGO bus and the PSU on the main
 
 ⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult at the machine from here to the end of Section 2b. The helper is out of the room until 10.40, the first step of Section 5; at 10.23 nobody but the person with a hand on the switch is within reach of the machine.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 ---
 
@@ -1018,7 +1020,7 @@ The SSR and bed rows come later, in their own steps, once those leads are on: 10
 
 A node that does not beep is a core that did not seat in its WAGO lever, or a screw terminal clamped on insulation. Strip it again and re-seat it, then repeat that colour's whole list.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 ---
 
@@ -1045,7 +1047,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 A short tick on 1 L ↔ 2 N as the PSU's input filter charges from the meter is normal; a steady beep is not.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 ---
 
@@ -1066,7 +1068,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 **Check:** The meter beeps with the rocker **on** and is silent with it **off**, for both. If either stays connected, go back to step 10.5.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 ---
 
@@ -1085,7 +1087,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 **Check:** The number in the window matches your mains. If you have the EU RSP-200-24, there is no switch and nothing to check.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring photo psu_switch.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/psu_switch.jpg)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [LDO wiring photo psu_switch.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/psu_switch.jpg)
 
 ---
 
@@ -1117,9 +1119,9 @@ Everything from here to the end of the chapter is done dead, with the machine un
 
 ⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult, standing to the side, hand on the switch. Nobody else within reach of the machine; the helper is out of the room.
 
-⚠ Rev D+ / LDO: this is the only power-on in the chapter. The Leviathan, Pi and toolboard stay unpowered: the PSU's DC terminals are empty. Never meter a live block: the PSU's +V/−V screws share an uncovered block with live N and L. Free hand behind your back; both hands off the bay until the cord is out. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+⚠ Rev D+ / LDO: this is the only power-on in the chapter. The Leviathan, Pi and toolboard stay unpowered: the PSU's DC terminals are empty. Never meter a live block: the PSU's +V/−V screws share an uncovered block with live N and L. Free hand behind your back; both hands off the bay until the cord is out. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 **You can now:** explain what Checkpoint #1 proves on a dead machine, and why the machine is powered only after every row has passed.
 
@@ -1153,13 +1155,13 @@ LDO wires the SSR and the bed after Checkpoint #1, and so does this chapter: eve
 
 **Check:** The PSU held 0 V on both pairs. You can point at terminals 1 to 4 without hesitating, with the LED on the photo's side.
 
-⚠ Rev D+ / LDO: *"The SSR connection is **critical**, an incorrect connection can cause catastrophic damage."* Nothing else in this chapter carries that warning. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+⚠ Rev D+ / LDO: *"The SSR connection is **critical**, an incorrect connection can cause catastrophic damage."* Nothing else in this chapter carries that warning. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
-**How LDO tags its cables.** Every pre-made lead in the kit carries a tag, and the two kinds of tag say different things. A **TO …** tag names where the *far* end goes: **TO SSR** sits at the WAGO end of *SSR to Wago*; **TO MB**, **TO MB HV** and **TO TOOLHEAD** sit at the PSU ends of the board supply, the HV stepper supply and *24V power*. The other end of each of those carries the *name of the rail* it lands on, **24V**, **HV**, **24V IN**, **SSR SIG**, not a destination. Read a TO tag as "this cable is going to …" and a rail tag as "this is the … rail", then check the connector type and the red/black polarity at both ends. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+**How LDO tags its cables.** Every pre-made lead in the kit carries a tag, and the two kinds of tag say different things. A **TO …** tag names where the *far* end goes: **TO SSR** sits at the WAGO end of *SSR to Wago*; **TO MB**, **TO MB HV** and **TO TOOLHEAD** sit at the PSU ends of the board supply, the HV stepper supply and *24V power*. The other end of each of those carries the *name of the rail* it lands on, **24V**, **HV**, **24V IN**, **SSR SIG**, not a destination. Read a TO tag as "this cable is going to …" and a rail tag as "this is the … rail", then check the connector type and the red/black polarity at both ends. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
 The SSR body is also marked *EARTH THE MOUNTING RAIL*: that is Omron's instruction for this part, and LDO's photos show the same marking on the kit's G3NB. LDO's build runs no PE wire to the DIN rail; this build added one at 10.82, before the first power-on, and 10.18 metered it. Never power on with a rail that does not beep to the C14 earth pin.
 
-Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [Video: Part 8 @1:29:57](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5397s)
+Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [Video: Part 8 @1:29:57](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5397s)
 
 ---
 
@@ -1182,9 +1184,9 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 **Check:** The meter beeps from the C14 L pin, rocker ON, through to SSR terminal 2, and terminal 1 is still empty.
 
-⚠ **LDO layout:** the cable runs from the WAGO bus along LDO's rear PVC duct to the SSR, as the mapping photo shows. [LDO § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+⚠ **LDO layout:** the cable runs from the WAGO bus along LDO's rear PVC duct to the SSR, as the mapping photo shows. [LDO § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
-Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [Video: Part 8 @1:24:57](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5097s)
+Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [Video: Part 8 @1:24:57](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5097s)
 
 ---
 
@@ -1210,9 +1212,9 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 ⚠ Never put L and N in one block: each 2-way WAGO is one node, everything in it connected, so a block is all Live or all Neutral. Do **not** take the **M4×6 BHCS** out; back it out three turns only. It is the screw [Step 03.6](03-build-plate.md#step-036-verify-the-pe-screw-and-identify-the-three-cables) left in place for this moment.
 
-⚠ **Layout v3:** the round deck hole carries mains only, so the splicer's TH cable goes over the deck to the Z-chain notch at 10.44. **LDO layout:** it drops through the round hole with the bed leads. [LDO § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater)
+⚠ **Layout v3:** the round deck hole carries mains only, so the splicer's TH cable goes over the deck to the Z-chain notch at 10.44. **LDO layout:** it drops through the round hole with the bed leads. [LDO § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-bed-heater)
 
-Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/v2_wire_guide/build_plate_mapping.png) · `review/2026-09-23-bay-mods/layout-v2/layout-v2.md` § Component shifts, bench check 2 · [Video: Part 8 @0:54:59](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3299s)
+Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-bed-heater) · [LDO wiki build-plate mapping](https://docs.ldomotors.com/_files/v2-wire-guide/build-plate-mapping.png) · `review/2026-09-23-bay-mods/layout-v2/layout-v2.md` § Component shifts, bench check 2 · [Video: Part 8 @0:54:59](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3299s)
 
 ---
 
@@ -1231,13 +1233,13 @@ Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/e
 
 1. Set the meter to Ω, resistance. Measure **Bed L → Bed N** at the free ends of the two extensions.
 2. Measure **Bed L → the aluminium plate** and **Bed N → the aluminium plate**, touching the M4×6 PE screw head.
-3. Read the pad's label voltage, under the plate `(verify on bench)`. If it does not match your mains, stop: do not connect the pad.
+3. Read the volts, watts and ohms on the pad's label, under the plate `(verify on bench)`. If the volts do not match your mains, stop: do not connect the pad.
 
 **Check:** All three readings land in the table's bands, and the label voltage matches your mains.
 
 | Measurement | Expected |
 |---|---|
-| Bed L → Bed N | a stable reading in the **tens of ohms**. Not 0 Ω. Not `OL`. |
+| Bed L → Bed N | within a few ohms of the figure on the pad's label, in the **tens of ohms**. Not 0 Ω. Not `OL`. |
 | Bed L → plate / PE | `OL` on your meter's highest Ω range |
 | Bed N → plate / PE | `OL` on your meter's highest Ω range |
 
@@ -1245,13 +1247,13 @@ A dead short means the pad is damaged and must not be connected. `OL` (over limi
 
 ??? note "Why 'tens of ohms', and how to compute your own target"
 
-    LDO does not publish the pad's wattage on the Rev D+ BOM, so derive the number
-    yourself: **R = V² ÷ P**, using the mains voltage the pad is wound for and the
+    LDO does not publish the pad's wattage on the Rev D+ BOM. If your pad's label
+    gives no ohms figure, derive it yourself: **R = V² ÷ P**, using the mains voltage the pad is wound for and the
     wattage printed on the pad's own label. Worked examples — *not* your value:
     750 W at 120 V → 19.2 Ω; 750 W at 230 V → 70.5 Ω. Read your own label, do the
     division, and expect the meter to land within a few ohms of it.
 
-Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO wiring guide image `bed_heater_wires_revd.jpg`](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-bed-heater)
+Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-bed-heater) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [LDO wiring guide image `bed_heater_wires_revd.jpg`](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-bed-heater)
 
 ---
 
@@ -1273,9 +1275,9 @@ Source: [LDO wiring guide § Wiring the bed heater](https://docs.ldomotors.com/e
 
 **Check:** On Ω, LOAD 1 reads under 1 Ω to the pad's Bed L lead at the bed WAGO and about your 10.13 figure to its N lead. Terminal 2 holds mains Live, and the lead lies slack.
 
-⚠ **Layout v3:** this route is about 47 mm longer than LDO's; check the spare against LDO's route during this fit `(verify on bench)`. Never stretch a mains lead: if it is short, make a longer Bed L lead, same gauge and connector `(verify on bench)`. **LDO layout:** through the hole, then LDO's rear PVC duct, to LOAD 1. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate)
+⚠ **Layout v3:** this route is about 47 mm longer than LDO's; check the spare against LDO's route during this fit `(verify on bench)`. Never stretch a mains lead: if it is short, make a longer Bed L lead, same gauge and connector `(verify on bench)`. **LDO layout:** through the hole, then LDO's rear PVC duct, to LOAD 1. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate)
 
-Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_mapping.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate)
+Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_mapping.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate)
 
 ---
 
@@ -1298,9 +1300,9 @@ Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.c
 
 **Check:** From the C14 earth pin, the plate's M4×6 screw head reads under 1 Ω, our own limit. Rocker ON, on Ω, the C14 N pin reads under 1 Ω to the pad's N lead at its bed-WAGO port and about your 10.13 figure to its L lead.
 
-⚠ **LDO layout:** both leads run from the round hole along LDO's rear PVC duct to the WAGO bus, as the photo shows. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate)
+⚠ **LDO layout:** both leads run from the round hole along LDO's rear PVC duct to the WAGO bus, as the photo shows. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate)
 
-Source: [LDO Rev D photo S5 bed wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_bed.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate) · [Video: Part 8 @0:59:54](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3594s)
+Source: [LDO Rev D photo S5 bed wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_bed.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate) · [Video: Part 8 @0:59:54](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3594s)
 
 ---
 
@@ -1327,7 +1329,7 @@ L↔PE or N↔PE not `OL`: a bed lead sits in the wrong WAGO, or the pad leaks t
 
 This catches a hard short through the relay; LDO's checkpoint has no SSR row, so this step is ours. It cannot prove that the SSR switches correctly at mains voltage; the first real test of that is the bed heating, and stopping, under Klipper in Ch 13.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring photo SSR_Close_Up.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/SSR_Close_Up.jpg)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [LDO wiring photo SSR_Close_Up.jpg](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/SSR_Close_Up.jpg)
 
 **You can now:** add a part to a proven mains circuit and prove the whole again, and explain what an SSR does and why only unplugging makes the bed wiring safe to touch.
 
@@ -1371,7 +1373,7 @@ pose: cable
 caption: Tag every cable before it goes in. An anonymous connector is a fault that gets to hide.
 ```
 
-Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_mapping.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 6 @0:25:08](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1508s)
+Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_mapping.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) · [Video: Part 6 @0:25:08](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1508s)
 
 ---
 
@@ -1394,9 +1396,9 @@ Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/M
 
 ⚠ Never plug or unplug a stepper with power on, and never spin a connected motor **fast** by hand or shove the gantry. A fast move makes back-EMF, a voltage the driver has to absorb. The slow hand moves Ch 13 and Ch 06b ask for are fine, with those drivers disabled first. General driver practice, not an LDO instruction.
 
-**Layout v3:** this route adds about 195 mm to A over LDO's route; [B11.9](print/B11-bay-ducting.md#step-b119-confirm-the-ab-motor-leads-after-checkpoint-06) confirmed the lead reaches with spare, or a longer replacement lead was made `(verify on bench)`. **LDO layout:** route the lead as `S1_mapping.jpg` shows. [LDO § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+**Layout v3:** this route adds about 195 mm to A over LDO's route; [B11.9](print/B11-bay-ducting.md#step-b119-confirm-the-ab-motor-leads-after-checkpoint-06) confirmed the lead reaches with spare, or a longer replacement lead was made `(verify on bench)`. **LDO layout:** route the lead as `S1_mapping.jpg` shows. [LDO § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
-Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_steppers.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_steppers.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
 ---
 
@@ -1414,11 +1416,11 @@ Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/Mo
 
 **Check:** A and B are in the two 5160 ports and nowhere else, because LDO's config and port map drive the A and B motors from `HV-STEPPER-0` and `HV-STEPPER-1`.
 
-**Layout v3:** this route adds about 129 mm to B over LDO's route; [B11.9](print/B11-bay-ducting.md#step-b119-confirm-the-ab-motor-leads-after-checkpoint-06) confirmed the lead reaches with spare, or a longer replacement lead was made `(verify on bench)`. **LDO layout:** follow `S1_mapping.jpg`, and the alternate below if B is short. [LDO § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+**Layout v3:** this route adds about 129 mm to B over LDO's route; [B11.9](print/B11-bay-ducting.md#step-b119-confirm-the-ab-motor-leads-after-checkpoint-06) confirmed the lead reaches with spare, or a longer replacement lead was made `(verify on bench)`. **LDO layout:** follow `S1_mapping.jpg`, and the alternate below if B is short. [LDO § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
-**On LDO's layout, if your B motor cable is too short** to follow the mapping photo, LDO publishes an alternate route: [alternate B-motor mapping](assets/remote/10-wiring/ldo-b-motor-alternate-mapping.jpg) and [B-motor cable wiring](assets/remote/10-wiring/ldo-b-motor-cable-wiring.jpg). Take the alternate route rather than pulling the cable tight. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+**On LDO's layout, if your B motor cable is too short** to follow the mapping photo, LDO publishes an alternate route: [alternate B-motor mapping](assets/remote/10-wiring/ldo-b-motor-alternate-mapping.jpg) and [B-motor cable wiring](assets/remote/10-wiring/ldo-b-motor-cable-wiring.jpg). Take the alternate route rather than pulling the cable tight. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
-Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_mapping.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_mapping.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
 ---
 
@@ -1440,7 +1442,7 @@ Source: [LDO Rev D photo S1 stepper mapping](https://raw.githubusercontent.com/M
 
 **Checked later:** the definitive test is `STEPPER_BUZZ` per motor in Ch 13. If a corner buzzes that you did not name, swap the two cables; do not edit the config.
 
-Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_steppers.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S1_steppers.jpg) · [LDO wiring guide § Connecting steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
 ---
 
@@ -1461,9 +1463,9 @@ Source: [LDO Rev D photo S1 steppers wired](https://raw.githubusercontent.com/Mo
 
 **Check:** It is in `TH1`, not TH0. TH0 is the hotend port and is unused on a Nitehawk build; the config reads the bed on `PA2` = TH1.
 
-**Layout v3:** the notch route adds about 44 mm; check spare during this fit `(verify on bench)`. If it is short, make a longer Bed TH lead (2-pin JST-XH); a DC lead never enters the AC conduit. **LDO layout:** up the round hole, then LDO's rear, right and front PVC ducts to TH1, as the photo shows. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate)
+**Layout v3:** the notch route adds about 44 mm; check spare during this fit `(verify on bench)`. If it is short, make a longer Bed TH lead (2-pin JST-XH); a DC lead never enters the AC conduit. **LDO layout:** up the round hole, then LDO's rear, right and front PVC ducts to TH1, as the photo shows. [LDO § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate)
 
-Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_mapping.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.9)
+Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S5_mapping.jpg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.9)
 
 ---
 
@@ -1483,7 +1485,7 @@ Source: [LDO Rev D photo S5 build-plate mapping](https://raw.githubusercontent.c
 
 **Helper:** Presses each microswitch on the gantry PCB and says when it clicks.
 
-Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_mapping.jpg) · [LDO wiring guide § Connecting the gantry cables](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-gantry-cables)
+Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_mapping.jpg) · [LDO wiring guide § Connecting the gantry cables](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-gantry-cables)
 
 ---
 
@@ -1503,7 +1505,7 @@ Source: [LDO Rev D photo S6 gantry-cable mapping](https://raw.githubusercontent.
 
 The stock config's comment says *"Connected to Z-PROBE"* above a `nhk:` pin. The comment is out of date; the pin is what counts. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
-Source: [LDO Rev D photo S6 endstops wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_Endstop.jpg) · [LDO wiring guide § Connecting the gantry cables](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-gantry-cables) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg)
+Source: [LDO Rev D photo S6 endstops wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S6_Endstop.jpg) · [LDO wiring guide § Connecting the gantry cables](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-gantry-cables) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
 **You can now:** connect cables to a board from a written map, and trace any tagged cable back to the part it came from.
 
@@ -1529,7 +1531,7 @@ Pause: ~30 min since the last pause — six steppers tagged and plugged into the
 
 **Do:**
 
-1. Screw the splicer PCB to its printed spacer and mount the pair to a frame extrusion in the bay.
+1. Screw the splicer PCB and its printed spacer to the inner side of the right-hand bottom extrusion, about halfway along, where LDO's photo shows it.
 2. Run the *PCB FAN* cable from it to the Leviathan port `FAN2`, pin `PF7`. Leave the two fans boxed.
 
 **Check:** The spacer is fitted, the same short-circuit rule as the LED junction, and two splicer ports are free for the fans.
@@ -1542,7 +1544,7 @@ The fans get inserts and their skirt support in Ch 11, and plug into this splice
 | LED strip | `LED STRIP` | `LED-Strip` / `PE6` |
 | Filter fan | `FILTER FAN` | `FAN3` / `PF9` |
 
-Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_mapping.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_mapping.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 ---
 
@@ -1563,9 +1565,9 @@ Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/M
 
 **Check:** The cable is at the board, and its free end is parked where Ch 11 will need it.
 
-**Layout v3:** the notch route adds about 44 mm; check the lead has spare during this fit `(verify on bench)`. If it is short, make a longer replacement FILTER FAN lead, same connector `(verify on bench)`; the lead never enters the AC conduit. **LDO layout:** up through the round deck hole, as LDO's fan mapping shows. [LDO § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+**Layout v3:** the notch route adds about 44 mm; check the lead has spare during this fit `(verify on bench)`. If it is short, make a longer replacement FILTER FAN lead, same connector `(verify on bench)`; the lead never enters the AC conduit. **LDO layout:** up through the round deck hole, as LDO's fan mapping shows. [LDO § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
-Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_fan.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip)
+Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_fan.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip)
 
 ---
 
@@ -1583,7 +1585,7 @@ Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorD
 
 **Check:** It is in `LED-Strip`, not `Neopixel`: `LED-Strip` is a dimmable 350 mA constant-current output, and `Neopixel` is data. The Stealthburner LEDs are addressable and hang off the toolboard, not this port.
 
-Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_mapping.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.5)
+Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_mapping.jpg) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.5)
 
 ---
 
@@ -1611,11 +1613,11 @@ Source: [LDO Rev D photo S7 fan/LED mapping](https://raw.githubusercontent.com/M
 
 **Check:** Both latches are closed evenly and the ribbon is square, with no fold or crease and no bare contacts outside either connector. Match the photo (verify on bench).
 
-⚠ Rev D+ / LDO: *"Incorrect orientation of the FFC cables can result in damage to your Raspberry Pi and/or touchscreen."* The metal contacts are the only clue. LDO's Pi photo is taken from the USB end, so its "contacts face forward" means toward the USB and Ethernet ports, not toward the front of the printer. [src](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+⚠ Rev D+ / LDO: *"Incorrect orientation of the FFC cables can result in damage to your Raspberry Pi and/or touchscreen."* The metal contacts are the only clue. LDO's Pi photo is taken from the USB end, so its "contacts face forward" means toward the USB and Ethernet ports, not toward the front of the printer. [src](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
 If the mount is not printed yet, seat the **screen end only**, tape the Pi end's bare contacts, and connect it at 11.8 instead; the pause below and Checkpoint 10 then accept the Pi end taped.
 
-Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Setting up the touch screen](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#setting-up-the-touch-screen) · [LDO BTT 4.3" rotate guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Setting up the touch screen](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#setting-up-the-touch-screen) · [LDO BTT 4.3" rotate guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
 ---
 
@@ -1637,9 +1639,9 @@ Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDyn
 
 **Check:** Both plugs click, and the run neither crosses the PSU's AC terminals nor lies against the SSR.
 
-**LDO layout:** run it through LDO's PVC ducts to the rear-right of the bay, as the photo shows. [LDO § Ethernet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
+**LDO layout:** run it through LDO's PVC ducts to the rear-right of the bay, as the photo shows. [LDO § Ethernet](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe)
 
-Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_Misc.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
+Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_Misc.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe)
 
 ---
 
@@ -1659,7 +1661,7 @@ Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.c
 
 The Leviathan can also talk over UART on its dedicated 6-pin Raspberry Pi power/UART port, J9; Ch 12 decides. Wire USB now: the Rev D+ config addresses the mainboard as `/dev/serial/by-id/...`, which is USB. [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · Leviathan V1.3 manual p.5
 
-Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_Misc.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.5)
+Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_Misc.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.5)
 
 ---
 
@@ -1677,7 +1679,7 @@ Source: [LDO Rev D photo VS8 Ethernet/USB wired](https://raw.githubusercontent.c
 
 **Check:** Both ends are seated, and the USB adapter PCB now has USB in and its umbilical socket still empty.
 
-Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
+Source: [LDO Rev D photo VS8 mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS8_mapping.jpg) · [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe)
 
 **You can now:** tell a power port from a data link, and seat a ribbon with no key the right way round.
 
@@ -1709,7 +1711,7 @@ Pause: ~40 min since the last pause — bay-fan splicer, filter fan and LED stri
 
 **Check:** Polarity is read twice at both ends, and the cable is tagged at the board end.
 
-Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.8)
+Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.8)
 
 ---
 
@@ -1727,7 +1729,7 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 **Check:** The polarity is right, and each fork lug sits alone and fully under its own screw, as LDO's photo shows, with nothing crossing between +V and −V.
 
-Source: [LDO Rev D photo S4 mainboard/PSU wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_MB_PSU.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+Source: [LDO Rev D photo S4 mainboard/PSU wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_MB_PSU.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
 ---
 
@@ -1745,7 +1747,7 @@ Source: [LDO Rev D photo S4 mainboard/PSU wired](https://raw.githubusercontent.c
 
 **Check:** The polarity at the USB adapter end matches the printing on the board, and the adapter PCB's cover is the **partial** cover; see step 10.57.
 
-Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
 ---
 
@@ -1767,11 +1769,11 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 **Check:** Red is on 3, black on 4, and red on the Leviathan HEATBED **+**, traced with a finger from board to relay. The SSR's cover is on.
 
-⚠ Rev D+ / LDO: *"The SSR connection is **critical**, an incorrect connection can cause catastrophic damage. Pay close attention to the numbers labelled on the SSR and position of the yellow LED light."* The control pair goes only on **3** and **4**, the INPUT side beside the yellow LED, never on 1/2. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+⚠ Rev D+ / LDO: *"The SSR connection is **critical**, an incorrect connection can cause catastrophic damage. Pay close attention to the numbers labelled on the SSR and position of the yellow LED light."* The control pair goes only on **3** and **4**, the INPUT side beside the yellow LED, never on 1/2. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
 Our own note, not LDO's: reversed 3/4 only stops the SSR firing. A *shorted* relay is worse, leaving the bed on with no control; 10.21 and 10.78 can catch a hard short but cannot prove the relay switches correctly.
 
-Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [Omron G3NB datasheet (J164-E1)](https://www.omron-ap.com/data_pdf/cat/g3nb-1_j164-e1_4_3_csm1013815.pdf), p.10, the terminal cover
+Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg) · [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [Omron G3NB datasheet (J164-E1)](https://www.omron-ap.com/data_pdf/cat/g3nb-1_j164-e1_4_3_csm1013815.pdf), p.10, the terminal cover
 
 ---
 
@@ -1790,9 +1792,9 @@ Source: [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/
 
 **Check:** There are exactly two jumpers on the board, both on the 24 V pins, on Fan2 and Fan3. Count them.
 
-⚠ Rev D+ / LDO: on a Nitehawk build the hotend, part fan and probe all live on the toolboard, so the Leviathan's probe and Fan0/Fan1 ports stay unused, and that is why they stay without jumpers. Only Ch 14 Part H's optional exhaust fan later takes FAN0. [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · [BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+⚠ Rev D+ / LDO: on a Nitehawk build the hotend, part fan and probe all live on the toolboard, so the Leviathan's probe and Fan0/Fan1 ports stay unused, and that is why they stay without jumpers. Only Ch 14 Part H's optional exhaust fan later takes FAN0. [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · [BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
-Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Leviathan repo `wiring_V1.3.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/Leviathan/878c3c4/Media/wiring_V1.3.jpg)
+Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Leviathan repo `wiring_V1.3.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/Leviathan/878c3c4/Media/wiring_V1.3.jpg)
 
 ---
 
@@ -1813,7 +1815,7 @@ Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-
 
 **Check:** Each shows a finite resistance that **rises**, hundreds of ohms climbing into the kΩ, the same at all three inputs. Nothing reads **0 Ω** or beeps continuously.
 
-Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [survey §5.2 W8](../voron-build-instructions-survey.md)
+Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [survey §5.2 W8](../voron-build-instructions-survey.md)
 
 **You can now:** wire a DC supply with the right polarity and prove, with the power off, that the rail is not shorted.
 
@@ -1938,7 +1940,7 @@ Those Ω limits are ours, not LDO's; LDO gives the path, not a number.
 
 ⚠ Rev D+ / LDO: **use the supplied grounding cable.** LDO: *"using larger O ring connectors may cause inadvertent shorting of the PCB boards."*
 
-⚠ **DC Ground Wire or Extruder Motor Ground Wire missing from *Electronics 2*?** Both are Rev D+ BOM rows: report the shortage to Fabreeko and wait for the part. Do not improvise a ground. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [ESD hardening](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#esd-hardening)
+⚠ **DC Ground Wire or Extruder Motor Ground Wire missing from *Electronics 2*?** Both are Rev D+ BOM rows: report the shortage to Fabreeko and wait for the part. Do not improvise a ground. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [ESD hardening](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#esd-hardening)
 
 Detail photos: [toolboard ground routing](assets/remote/10-wiring/nitehawk-sb-v2-toolboard-ground-routing.jpg) · [USB-adapter ground point](assets/remote/10-wiring/nitehawk-sb-v2-usb-adapter-gnd.jpg)
 
@@ -1990,9 +1992,9 @@ Pause: ~30 min since the last pause — the three Rev D+ toolhead deviations che
 
 **Check:** No cable is loose on the deck, nothing rests on the PSU's AC terminals or the SSR, and the conduits are 12 mm or more apart `(verify on bench)`.
 
-⚠ **LDO layout:** push every run into LDO's PVC ducts as the finished photo shows; LDO's rear duct carries the bed mains leads beside the stepper leads, and its guide gives no separation rule. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+⚠ **LDO layout:** push every run into LDO's PVC ducts as the finished photo shows; LDO's rear duct carries the bed mains leads beside the stepper leads, and its guide gives no separation rule. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
-Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, Separation
+Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line) · `review/2026-09-23-bay-mods/layout-v3/layout-v3.md` § AC conduit, Separation
 
 ---
 
@@ -2010,9 +2012,9 @@ Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/Mot
 
 **Check:** The strain stops at its tie when you lift each bundle above the deck, and no connector below the deck moves.
 
-⚠ **LDO layout:** the round hole carries bed L/N/PE/TH, the nozzle probe and the filter fan together; the notch carries the Z-chain bundle. Tie each just below its opening. [LDO § Below-deck wiring](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#below-deck-wiring)
+⚠ **LDO layout:** the round hole carries bed L/N/PE/TH, the nozzle probe and the filter fan together; the notch carries the Z-chain bundle. Tie each just below its opening. [LDO § Below-deck wiring](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#below-deck-wiring)
 
-Source: [LDO wiring guide § Below-deck wiring](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#below-deck-wiring)
+Source: [LDO wiring guide § Below-deck wiring](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#below-deck-wiring)
 
 ---
 
@@ -2032,7 +2034,7 @@ Source: [LDO wiring guide § Below-deck wiring](https://docs.ldomotors.com/en/vo
 
 **Helper:** Reads every tag aloud and says where its far end goes.
 
-Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
 ---
 
@@ -2048,11 +2050,11 @@ Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/vo
 
 **Check:** Every DC run is open, and every terminal can be reached with a meter probe.
 
-**LDO layout:** every PVC lid stays off, and 10.80 does not apply. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+**LDO layout:** every PVC lid stays off, and 10.80 does not apply. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
 Survey §5.2 W8: closing the bay before the checkpoint costs an hour to re-open and tempts you to skip the meter entirely.
 
-Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line) · [survey §5.2 W8](../voron-build-instructions-survey.md)
+Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line) · [survey §5.2 W8](../voron-build-instructions-survey.md)
 
 ---
 
@@ -2089,7 +2091,7 @@ Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/vo
 
 **Helper:** Reads each row of the walk table aloud and ticks it off when the adult points to it.
 
-Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line) · `review/2026-09-23-bay-mods/layout-v3/overlay-v3.jpg`
+Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/VS9_Final.jpg) · [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line) · `review/2026-09-23-bay-mods/layout-v3/overlay-v3.jpg`
 
 ---
 
@@ -2118,7 +2120,7 @@ Source: [LDO Rev D photo VS9 finished bay](https://raw.githubusercontent.com/Mot
 
 **Check:** Screws 1–3 are on the fin's mains side and −V and +V on the other, with the fin at least 2 mm from both and no lower than the PSU top `(verify on bench)`.
 
-⚠ **Layout v3:** if your PSU's screw labels run in another order, the fin moves: stop and re-check before sticking it. Never loosen or bend a terminal to make room, and no lead may be pinched under a lid. **LDO layout:** skip this step; LDO's build has no fin and its lids stay off. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+⚠ **Layout v3:** if your PSU's screw labels run in another order, the fin moves: stop and re-check before sticking it. Never loosen or bend a terminal to make room, and no lead may be pinched under a lid. **LDO layout:** skip this step; LDO's build has no fin and its lids stay off. [LDO § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
 10.80 comes here, before the 10.73 sweep, on purpose. It was added to the chapter last, so it carries the last number.
 
@@ -2153,7 +2155,7 @@ Pause: ~30 min since the last pause — below-deck runs dressed, mains in the AC
 
 ⚠ **Unplugged, AC lids on:** nothing in this section powers anything on. Every probe point is reachable with the AC lids on, PSU 3 FG and the SSR screws included (10.77, 10.78), so the sweep re-checks the closed mains side. A row fails: lids off, trace and fix, refit, repeat that step. **LDO layout:** every lid is still off.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1)
 
 ---
 
@@ -2185,7 +2187,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 A continuous beep on a + → − row is a reversed lead or a stray strand: find it now. A beep on −V → PE is not a fault; a continuous `+V → PE` beep is.
 
-Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v)
+Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v)
 
 ---
 
@@ -2217,7 +2219,7 @@ Source: [LDO Build Notes p.152, p.172, p.190](https://docs.ldomotors.com/voron/v
 
 (no image — see text)
 
-**What you're looking at:** A thermistor's resistance falls as it gets hotter. All three of this machine's are the same ATC Semitec part, nominally 100 kΩ at 25 °C. Measuring them cold catches a crushed or broken lead before any heater runs.
+**What you're looking at:** A thermistor's resistance falls as it gets hotter. The bed and hotend sensors are the same ATC Semitec part, nominally 100 kΩ at 25 °C; the chamber sensor's type is settled in Ch 12. Measuring them cold catches a crushed or broken lead before any heater runs.
 
 **Parts:**
 
@@ -2248,7 +2250,7 @@ Source: [LDO Build Notes p.152, p.172, p.190](https://docs.ldomotors.com/voron/v
 
 Derived from the `[thermistor ATC Semitec 104NT-4-R025H42G]` definition in [Klipper's `temperature_sensors.cfg`](https://github.com/Klipper3d/klipper/blob/master/klippy/extras/temperature_sensors.cfg) (100 kΩ at 25 °C), which is the curve the printer will actually use.
 
-Source: [Klipper `temperature_sensors.cfg`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/temperature_sensors.cfg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-build-plate)
+Source: [Klipper `temperature_sensors.cfg`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/temperature_sensors.cfg) · [LDO wiring guide § Connecting build plate](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-build-plate)
 
 ---
 
@@ -2288,7 +2290,7 @@ Source: [Klipper `temperature_sensors.cfg`](https://github.com/Klipper3d/klipper
 
 Every Ω figure is above your shorted-probe reading, and every limit is our own working figure, not LDO's or Voron's: LDO asks only for continuity. A failed row here is a missing PE lead, anodising under a washer, or a probe on anodising. Fix it before Ch 11 closes the bay.
 
-Source: [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe)
+Source: [LDO wiring guide § Connecting the FFC cable, Ethernet cable, USB cable and frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe)
 
 ---
 
@@ -2321,7 +2323,7 @@ If mains-to-control is not open, something joins mains to the 24 V side; do not 
 
 These readings catch a hard short or a broken barrier. They cannot prove the SSR switches correctly at mains voltage; Ch 13's first bed heat does that.
 
-Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-24v) · [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg)
+Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-24v) · [LDO Rev D photo S4 24 V/SSR mapping](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S4_mapping.jpg)
 
 ---
 
@@ -2342,7 +2344,7 @@ Source: [LDO wiring guide § Connecting 24V](https://docs.ldomotors.com/en/voron
 
 **Helper:** Reads the connector list aloud, one port at a time, and ticks each one pressed home.
 
-Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#finish-line)
+Source: [LDO wiring guide § Finish line](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#finish-line)
 
 **You can now:** run a dead meter sweep from a table, say what each reading proves, and find the faults a meter cannot.
 

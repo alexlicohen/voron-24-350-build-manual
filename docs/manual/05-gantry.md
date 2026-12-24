@@ -18,7 +18,7 @@ caption: Build the gantry on the bench, not in the frame. Clear the whole table,
 **Prerequisites:**
 
 - **Ch 04** is done: the A drive, the B drive and both front idler assemblies are built and checked (manual p.62–81). This chapter uses them whole.
-- **Ch 00** is done: all seven rails are cleaned and packed with grease *before* they go on an extrusion ([LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide)), and the rail guides `Tools/MGN9_rail_guide_x2.stl` and `Tools/MGN12_rail_guide_x2.stl` are printed (batch **B00**). The rails still wear their Ch 00 end bands (Step 00.17); they come off at Steps 05.11 and 05.33.
+- **Ch 00** is done: all seven rails are cleaned and packed with grease *before* they go on an extrusion ([LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide)), and the rail guides `Tools/MGN9_rail_guide_x2.stl` and `Tools/MGN12_rail_guide_x2.stl` are printed (batch **B00**). The rails still wear their Ch 00 end bands (Step 00.17); they come off at Steps 05.11 and 05.33.
 - **Printed parts:** batch **B04** (XY joints and X carriage, plate B04-P1, 8.8 h, black) and batch **B02**, blue plates P1, P2 and P4: the endstop pod is on P1, the 2-hole cable bridge on P2 and the raised cable bridge on P4, and the four upper Z-belt clips are one each on P1 and P2 and two on P4 ([print plan §B04](../voron-print-plan.md)). B04 needs Gate B (Step B00.7).
 - **The titanium backer set** (Fabreeko/LDO, 350 size) is unpacked and counted, and **61 M3 roll-in T-nuts** are counted out from the kit bag: 32 for the rails and extrusion ends, 29 for the backers. The backer set ships none.
 - **Extrusions:** the **C ×2, D ×1 and E ×1** you bagged in Ch 01.
@@ -110,10 +110,10 @@ The West3D/Fabreeko titanium set ships **22× M3×8 FHCS and 10× M3×6 FHCS**, 
 
 - [Voron 2.4r2 assembly manual, p.82–107](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=82) — the page sequence this chapter transcribes, pinned at commit `de7e89d`
 - [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) — Rev D kit deviations, T-nut pre-loading, rail stoppers
-- [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) — 2-hole cable bridge, D2F endstop pod
+- [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) — 2-hole cable bridge, D2F endstop pod
 - [Voron 2.4r2 assembly manual, p.163–164](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=163) — the XY endstop pod, fitted early at Step 05.49 so the right XY joint has all four screws before Ch 06
-- [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) — rail clean-and-pack, done in Ch 00
-- [LDO cable-chain guide](https://docs.ldomotors.com/guides/cable_chain_guide) — chain sizing, latches and end links (Ch 10); the 2-hole pattern comes from the printed-parts guide
+- [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) — rail clean-and-pack, done in Ch 00
+- [LDO cable-chain guide](https://docs.ldomotors.com/guides/cable-chain-guide) — chain sizing, latches and end links (Ch 10); the 2-hole pattern comes from the printed-parts guide
 - [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) — which face the backers go on, and why; source of the two backer images (GPL-3.0)
 - [Fabreeko](https://www.fabreeko.com/products/v2-4-trident-titanium-extrusion-backers) and [West3D](https://west3d.com/products/titanium-backers-for-voron-2-4-trident-3-pack) backer sets — supplied screw counts
 - [Voron docs § V2 Gantry Squaring](https://docs.vorondesign.com/build/mechanical/v2_gantry_squaring.html) — why nothing is squared or tensioned in this chapter
@@ -179,7 +179,7 @@ Source: [Voron manual p.83](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 ![Voron manual p.84](assets/manual-pages/manual-p084.png){ crop="0.50 0.18 0.82 0.68" }
 
-**What you're looking at:** The cable bridge is the blue arch on the right XY joint that lifts the toolhead's drag chain (the hinged track carrying its cables) clear of the belts. It comes in two printed versions: three holes or two. LDO's printed-parts guide picks the 2-hole configuration for this kit's chains, so every chain part here is the 2-hole version. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+**What you're looking at:** The cable bridge is the blue arch on the right XY joint that lifts the toolhead's drag chain (the hinged track carrying its cables) clear of the belts. It comes in two printed versions: three holes or two. LDO's printed-parts guide picks the 2-hole configuration for this kit's chains, so every chain part here is the 2-hole version. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 **Parts:**
 
@@ -194,7 +194,7 @@ Source: [Voron manual p.83](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 The raised alternate, `XY_cable_chain_bridge-Igus-3mm_backer.stl`, has the same 2-hole pattern but stands 3 mm taller, to match the titanium Y backer under the chain's fixed end. Step 05.35 picks it. [src](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers)
 
-Source: [Voron manual p.84](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=84) · [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · [Video: Part 3 @1:43:24](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6204s)
+Source: [Voron manual p.84](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=84) · [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · [Video: Part 3 @1:43:24](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=6204s)
 
 ---
 
@@ -272,11 +272,11 @@ Source: [Voron manual p.85](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 **Do:**
 
 1. Push the A drive onto one end of the E extrusion, motor pointing **down**. It stays this way up until the flip at Step 05.41.
-2. Seat it until the printed part is flush (level) with the extrusion end.
+2. Slide it on until the extrusion end stops about 5 mm short of the printed post beside the motor, as p.87's lower drawing shows.
 
-**Check:** The plastic is flush with the aluminium end face, and you can see the four M5 T-nuts through the drive frame's screw holes.
+**Check:** A gap of about 5 mm (verify on bench) shows between the extrusion end and the post, and the four M5 T-nuts show through the drive frame's screw holes.
 
-Source: [Voron manual p.85](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=85)
+Source: [Voron manual p.85](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=85) · [Voron manual p.87](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=87) · CAD: Voron 2.4r2 STEP @ de7e89d
 
 ---
 
@@ -313,10 +313,10 @@ Source: [Voron manual p.86](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Push the B drive onto the free end of the E extrusion, motor down, flush with the end face.
+1. Push the B drive onto the free end of the E extrusion, motor down, with the same gap of about 5 mm at the post.
 2. Look at the motor cable exits: they must point **towards each other**. If they point apart, the drives are swapped end for end.
 
-**Check:** Both motor cable exits face inward, and both printed parts are flush.
+**Check:** Both motor cable exits face inward, and the gap between extrusion end and post is the same on both drives.
 
 Source: [Voron manual p.86](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=86)
 
@@ -396,11 +396,13 @@ Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 2. Sit the rail on the extrusion, centred by an MGN9 guide at each end.
 3. Start holes **2** and **19**, then the rest.
 
+The taped carriage hides hole 10. Start the other nine screws, then untape the carriage, slide it along with a hand on it, tape it again and start the last one.
+
 **Check:** The rail is centred by both guides, with **25 mm** from extrusion end to rail end, measured equal at both ends.
 
 **Helper:** Holds both rail jigs steady on the extrusion while you start holes 2 and 19.
 
-Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=88) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 3 @1:34:58](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5698s)
+Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=88) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Video: Part 3 @1:34:58](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5698s)
 
 ---
 
@@ -408,7 +410,7 @@ Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 ![Voron manual p.88](assets/manual-pages/manual-p088.png){ crop="0.33 0.74 0.88 0.87" }
 
-**What you're looking at:** Now the rail is pulled flat onto the extrusion. Tightening from the centre outwards pushes any bow out to the free ends instead of trapping it in the middle; a rail screwed down bowed has a tight spot the carriage hits on every pass.
+**What you're looking at:** Now the rail is pulled flat onto the extrusion. Tightening from the centre outwards pushes any bow out to the free ends instead of trapping it in the middle.
 
 **Parts:**
 
@@ -417,7 +419,7 @@ Source: [Voron manual p.88](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 **Do:**
 
 1. Run every screw in finger-tight, then re-check the guides at both ends and the middle.
-2. Tighten from the centre outwards in two passes. No torque is specified: firm and even, not as hard as you can.
+2. Untape the carriage and keep a hand on it. Tighten from the centre outwards in two passes, sliding the carriage off each screw as you reach it. No torque is specified: firm and even, not as hard as you can.
 3. Fit a guide again afterwards to confirm nothing moved.
 
 **Check:** No gap shows under the rail, the guide slides on at both ends and mid-span, and the carriage runs the full length freely.
@@ -860,7 +862,7 @@ Source: [Voron manual p.98](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Drop the 20T idler into its pocket.
+1. Slide the 20T idler into its pocket from the side, and line it up with the open hole in the plate.
 2. Run an M5×40 SHCS down through it. This screw threads **directly into plastic** and only positions the idler.
 
 **Check:** The idler spins under a fingernail flick with no drag and no wobble.
@@ -979,7 +981,7 @@ Source: [Voron manual p.101](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Check:** **15 mm** of bare extrusion shows beyond each rail end, equal at both ends; the carriage runs with no tight spot, and no gap shows underneath.
 
-Source: [Voron manual p.101](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=101) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [Video: Part 3 @1:34:46](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5686s)
+Source: [Voron manual p.101](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=101) · [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) · [LDO rail-grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [Video: Part 3 @1:34:46](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5686s)
 
 ---
 
@@ -1032,9 +1034,9 @@ Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whoppin
 
 ⚠ The press tip and a freshly set insert both burn. Raise and park the head between inserts, and hold the part by its far edge until it cools.
 
-"Igus" in the file name means the 2-hole chain-end pattern, the one LDO's printed-parts guide picks for this kit. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) Both bridge STLs have the same 5 mm foot, so the same M5×16 fit either one.
+"Igus" in the file name means the 2-hole chain-end pattern, the one LDO's printed-parts guide picks for this kit. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) Both bridge STLs have the same 5 mm foot, so the same M5×16 fit either one.
 
-Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · both bridge STLs (foot) · CAD: Voron 2.4r2 STEP @ de7e89d
+Source: [Ti extrusion-backers README (tanaes)](https://github.com/tanaes/whopping_Voron_mods/tree/main/extrusion_backers) · [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · both bridge STLs (foot) · CAD: Voron 2.4r2 STEP @ de7e89d
 
 **You can now:** reuse a method on a new part and spot the details that change, such as which rail holes take screws.
 
@@ -1332,7 +1334,7 @@ Source: [Voron manual p.129](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 (no image of the raised bridge: the CAD has only the stock 2-hole bridge. The one on your right joint is the raised version from Step 05.38, same two holes, 3 mm taller)
 
-**What you're looking at:** The renders show both either-or choices: the D2F XY endstop pod you fitted, never the hall-effect pod, and the stock 2-hole cable bridge you bag as the spare, never a 3-hole one. LDO's kit includes the XY microswitch board, so the D2F pod is the one to print. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+**What you're looking at:** The renders show both either-or choices: the D2F XY endstop pod you fitted, never the hall-effect pod, and the stock 2-hole cable bridge you bag as the spare, never a 3-hole one. LDO's kit includes the XY microswitch board, so the D2F pod is the one to print. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 **Parts:**
 
@@ -1346,7 +1348,7 @@ Source: [Voron manual p.129](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Helper:** Labels the two bags and writes what is inside each one.
 
-Source: [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · CAD: Voron 2.4r2 STEP @ de7e89d
+Source: [LDO printed-parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · CAD: Voron 2.4r2 STEP @ de7e89d
 
 ---
 

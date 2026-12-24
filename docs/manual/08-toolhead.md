@@ -21,7 +21,7 @@ caption: Small fasteners, tight spaces. Build over a tray, because carpet eats M
 - **Ch 07 (A/B belts)** is done: the X carriage halves (`x_frame_V2TR_MGN12_left/right`) are built with their heat-set inserts and M3 nuts (Step 07.6), and the belts are clamped into the carriage and tensioned. The carriage must be finished before anything hangs off it.
 - **Print batches: B02** for the blue accent parts (`[a]_stealthburner_main_body`, `[a]_guidler_a/b` and `[a]_latch` from plate B02-P5, `[a]_latch_shuttle` from B02-P4, and a spare `[a]_pcb_spacer`), **B06** for the Stealthburner `revo_voron` printheads, the LED parts, the Clockwork 2.5 black parts `main_body_collet`, `motor_plate` and `cable_cover`, and the Klicky set, **B04** for the carriage, and **B07** for the USB adapter's `usb_adapter_mount_partial_cover` (plate B07-P3, Step 08.64). Batch ids come from `docs/voron-print-plan.md`.
 - **Bought, not in the kit BOM:** a 4 mm Bowden collet and its clip for the extruder's PTFE inlet (Step 08.14; SB p.21). The 350 BOM lists one 4 mm Bowden coupler, which Ch 11 fits in the back panel.
-- **Printed parts LDO supplies, so you print none of them:** CW2 Chain Anchor Tilted ×1, CW2 PCB Spacer ×1, Stealthburner LED Diffuser ×1 (clear PETG), LDO Nozzle Probe ×1, NH Adapter Mount ×1. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+- **Printed parts LDO supplies, so you print none of them:** CW2 Chain Anchor Tilted ×1, CW2 PCB Spacer ×1, Stealthburner LED Diffuser ×1 (clear PETG), LDO Nozzle Probe ×1, NH Adapter Mount ×1. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 **Tools**
 
@@ -112,17 +112,17 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 - **Do the insert pass before you assemble anything.** A missed insert in the CW2.5 main body means stripping the extruder back to bare plastic (survey §5.2 W3). All 17 go in first, in Steps 08.3–08.7.
 - **Five of the six Rev D+ deltas land in this chapter.** PROBE / TH0 / XY-Endstop are **JST-PH2.0**, not XH2.5; the board-to-board fan header is **keyed and gender-reversed**; there is no ADXL mount; the USB-adapter cover is the V2 part; and two ground wires carry LDO's ESD grounding scheme (Steps 08.43, 08.53; survey §4.1).
 - **The kit ships both probes and you build the inductive one.** LDO's wiring guide, the Rev D+ Klipper config and survey §4.3 all assume the Omron inductive probe for QGL plus the LDO nozzle probe as the Z endstop. The Klicky parts are printed; bag them (Step 08.54).
-- **Skip the ADXL mount entirely.** The Nitehawk-SB has an ADXL345 on board. Do not fit the two extra inserts SB p.46 highlights, and do not print `ADXL345_Mounts/*`. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
-- **The XY-endstop port on the toolboard is unused** in a standard build, and the PROBE port's third pin is 24 V — Klicky must not have it populated. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb)
+- **Skip the ADXL mount entirely.** The Nitehawk-SB has an ADXL345 on board. Do not fit the two extra inserts SB p.46 highlights, and do not print `ADXL345_Mounts/*`. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
+- **The XY-endstop port on the toolboard is unused** in a standard build, and the PROBE port's third pin is 24 V — Klicky must not have it populated. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb)
 - **Bench-only work, good for a short session**: Steps 08.3–08.7 (inserts), 08.9–08.11 (idler, guidler, thumbscrew), 08.12–08.14 (bearings), 08.27 (Revo) and 08.33–08.36 (leads, 5015 ears, LED chain) need no printer. The inlet panel (plate B07-P1, Ch 09 Step 09.10) and LDO's supplied bed WAGO mount (Ch 09 Step 09.34) are already on the bench, so heat-set both in the same iron session as 08.3–08.7 — those two steps then become a confirm.
 
 **Sources for this chapter**
 
 - [Stealthburner assembly manual](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=11), pinned commit `1572a42`, the Stealthburner r2 / Clockwork 2.5 release — pp. 11–21, 23–38, 45–64, 68, 73–76. The spine of this chapter: 49 of the 65 steps. Pages this build skips: p.22 (the ECAS04 body option; this build fits the collet body), pp. 39–42 (the optional hall-effect filament sensor, not fitted), p.67 (a four-screw toolhead mounting this build does not use; its carriage drawing shows the same four inserts as p.68) and pp. 77–78 (the ADXL mount; the Nitehawk-SB V2 has its own accelerometer).
 - [Voron 2.4r2 assembly manual](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=129), pinned commit `de7e89d` — pp. 129–130 (carriage prep), 144 (probe), 146–147 (the hand-off to and from the SB manual).
-- LDO Rev D wiring guide — [§ Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb) and [§ Assembling the Nozzle Probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d).
-- [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) — which parts LDO supplies printed and which are on the do-not-print list.
-- [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — fan voltages, supplied printed parts.
+- LDO Rev D wiring guide — [§ Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb) and [§ Assembling the Nozzle Probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d).
+- [LDO Rev D printed-parts guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) — which parts LDO supplies printed and which are on the do-not-print list.
+- [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — fan voltages, supplied printed parts.
 - [LDO Build Notes / build FAQ](https://docs.ldomotors.com/voron/voron2/build-faq) — the per-page deviations for pp. 129–130, 144, 146–147.
 - [LDO Nitehawk-SB V2 board doc § ESD Hardening](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#esd-hardening) — the grounding scheme (Step 08.53).
 - [Nitehawk-SB-V2 repo](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2) — board [pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/nhsbv2_pcb_pinout.jpg), [fan-adapter pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/sbv2_fan_adapter_pcb_pinout.jpg), [grounding scheme](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/grounding_scheme.jpg), [ground routing](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/toolboard_ground_routing.jpg), [chain ties](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/cable_chain_ties.jpg), [USB-adapter ground](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/usb_adapter_gnd.jpg), [`STLs/`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/master/STLs). The repo carries no LICENSE file (re-checked 2026-09-05); the six board images this chapter needs are nevertheless mirrored into `assets/remote/08-toolhead/` under Alex's 2026-09-05 image-licensing ruling (CONVENTIONS.md — LDO / Nitehawk-SB V2 / Leviathan / LDOVoron2 material, attributed, non-commercial), with the original URLs kept in every Source line. See that folder's `SOURCES.txt`.
@@ -212,7 +212,7 @@ Source: [SB manual p.53](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 ⚠ The press tip and a freshly set insert both burn, and stay hot for minutes. Park the press head up between inserts, never touch brass you have just pressed, and switch the press off when the last insert of this pass is in.
 
-⚠ Rev D+ / LDO: the p.13 "OPTIONAL: TOOLHEAD PCB" inserts are not optional here. The Nitehawk-SB V2 bolts to the CW2.5 with two M3×8 into these inserts, one in the main body and one in the motor plate. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb)
+⚠ Rev D+ / LDO: the p.13 "OPTIONAL: TOOLHEAD PCB" inserts are not optional here. The Nitehawk-SB V2 bolts to the CW2.5 with two M3×8 into these inserts, one in the main body and one in the motor plate. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb)
 
 Source: [SB manual p.11](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=11) · [SB manual p.13](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=13)
 
@@ -286,7 +286,7 @@ Source: [SB manual p.15](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Check:** A chain end plate offered to the anchor has its two screw holes over your two inserts, and the count is 3 `(verify on bench)`.
 
-⚠ Rev D+ / LDO: do not print `Clockwork2.5/chain_anchor_2hole.stl`. LDO supplies its own **tilted** anchor, already printed, and the print plan leaves the Voron file out on purpose. For every other printed part that meets a drag chain, LDO's rule is the `_2hole` version, never `_3hole`. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+⚠ Rev D+ / LDO: do not print `Clockwork2.5/chain_anchor_2hole.stl`. LDO supplies its own **tilted** anchor, already printed, and the print plan leaves the Voron file out on purpose. For every other printed part that meets a drag chain, LDO's rule is the `_2hole` version, never `_3hole`. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 Source: [SB manual p.14](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=14)
 
@@ -589,7 +589,7 @@ Source: [SB manual p.25](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 1. Push filament down the path: it must land on the gear's **toothed** section, not the shoulder.
 2. If it is off, loosen the set screw, nudge the gear and tighten again. A one-piece IDGA: check both bearings are fully seated `(verify on bench)`.
-3. Sand the shaft's end face if it sticks up.
+3. Sand the shaft's motor-side end if it stands above the plastic.
 
 **Check:** The filament centres on the gear teeth, and the shaft end sits at or below the plastic surface when fully seated.
 
@@ -674,7 +674,7 @@ Source: [SB manual p.30](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 ![Stealthburner manual p.31](assets/sb-pages/sb-p031.png){ crop="0.06 0.20 0.90 0.82" }
 
-**What you're looking at:** The pancake stepper is a slim NEMA14 motor. Its pinion drives the 50 T gear, and that gear reduction gives the extruder its pushing force. Both its screws stay loose to start with, because the motor's position in its slots **is** the gear-mesh adjustment.
+**What you're looking at:** The pancake stepper is a slim NEMA14 motor. Its pinion drives the 50 T gear, and that gear reduction gives the extruder its pushing force. Both its screws stay loose to start with, because swinging the motor about its upper screw **is** the gear-mesh adjustment.
 
 **Parts:**
 
@@ -696,7 +696,7 @@ Source: [SB manual p.31](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 ![Stealthburner manual p.32](assets/sb-pages/sb-p032.png){ crop="0.08 0.17 0.90 0.86" }
 
-**What you're looking at:** The second motor screw is reached from the front of the extruder through an access hole. It is the screw people forget, and a motor held by one screw slowly turns in its slots under load until the gears no longer mesh.
+**What you're looking at:** The second motor screw is reached from the front of the extruder through an access hole. It is the screw people forget, and a motor held by one screw slowly swings under load until the gears no longer mesh.
 
 **Parts:**
 
@@ -708,7 +708,7 @@ Source: [SB manual p.31](https://github.com/VoronDesign/Voron-Stealthburner/blob
 1. Put the washer on the M3×8 SHCS and drive it into the second motor position, through the access hole at the **front** of the extruder.
 2. Leave this one loose too.
 
-**Check:** Both motor screws are started and still finger-loose, and the motor can be nudged in its slots.
+**Check:** Both motor screws are started and still finger-loose, and the motor still swings a little about the upper one.
 
 Source: [SB manual p.32](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=32)
 
@@ -726,7 +726,7 @@ Source: [SB manual p.32](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Do:**
 
-1. Slide the motor until the pinion and the 50T teeth fully overlap with a **very small** gap between the tooth faces. Turn the drive shaft by hand as you adjust.
+1. Swing the motor about its upper screw until the pinion and 50T teeth fully overlap with a **very small** gap between the tooth faces. Turn the drive shaft by hand as you adjust.
 2. Tighten both screws; SB p.33 warns the front-access M3×8 is easy to forget.
 
 **Check:** Turning the drive gear by hand shows a barely noticeable backlash and no tight spot anywhere through a full turn, and both screws are tight.
@@ -752,6 +752,8 @@ Source: [SB manual p.33](https://github.com/VoronDesign/Voron-Stealthburner/blob
 2. Sit it over the motor at the rear of the CW2.5, its chain holes on top as SB p.34 draws them, and fix it with one M3×20 SHCS.
 
 **Check:** The anchor is solid on the body, with its chain holes on top. How far LDO's tilted part leans is `(verify on bench)`.
+
+LDO tilts this anchor slightly on purpose, so the drag chain clears the left XY joint and does not rub the toolboard's `CT` connector. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#printed-parts)
 
 Voron's Clockwork 2.5 anchor is its Clockwork 2 anchor with chamfered edges, the same shape and screw holes, so LDO's tilted anchor, drawn for the Clockwork 2, should take the same two screws `(verify on bench)`.
 
@@ -806,7 +808,7 @@ Pause: ~25 min since the last pause — the Clockwork 2.5 is a complete sub-asse
 2. Screw the nozzle in **finger-tight only**, with no tools.
 3. Aim the cables by turning the HeaterCore **anti-clockwise only**; turning it clockwise releases the spring.
 
-**Check:** The nozzle is fully in and hand-tight, the HeaterCore is captive under spring load, and the cables point to the rear.
+**Check:** The nozzle is fully in and hand-tight, the HeaterCore is captive under spring load, and the cables run up beside the heatsink, as p.47 draws them.
 
 Source: [SB manual p.47](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=47) · [E3D Revo Voron support](https://e3d-online.com/pages/revo-support-voron)
 
@@ -850,7 +852,7 @@ Source: [SB manual p.47](https://github.com/VoronDesign/Voron-Stealthburner/blob
 1. Route the hotend wires up the side of the front half as SB p.48 shows.
 2. Bend the HeaterCore's stainless strain relief clear of the printed part, holding the HeaterCore firmly so no load goes on the nozzle.
 
-**Check:** The relief clears its wall, the nozzle still turns the last part-turn in by hand, and the wires leave rearwards, clear of the nozzle.
+**Check:** The relief clears its wall, the nozzle still turns the last part-turn in by hand, and the wires leave upwards at the top, on the side p.48 draws.
 
 Source: [SB manual p.48](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=48)
 
@@ -915,7 +917,7 @@ Source: [SB manual p.50](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Do:**
 
-1. Push the PTFE down into the tool cartridge until it stops on the heatsink.
+1. Push the PTFE down through the tool cartridge and into the heatsink until it stops, about 7 mm below the heatsink's top.
 2. Cut it so exactly **11 mm** stands above the printed part. Cut square: a slanted cut leaves a step that catches filament.
 
 **Check:** The caliper reads 11 mm across the part that sticks out, and 1.75 mm filament pushed through enters the hotend without catching.
@@ -1025,7 +1027,7 @@ Source: [SB manual p.55](https://github.com/VoronDesign/Voron-Stealthburner/blob
 **Do:**
 
 1. Check the toolhead cable bag: whether the LEDs come wired, with a plug, is `(verify on bench)`.
-2. Otherwise solder **OUT to IN**: 120 mm to logo 1, 100 mm to right 2, 75 mm to left 3. Crimp a 3-pin JST-PH2.0 housing on the free end, in the `5V / GND / RGB` order printed beside P3.
+2. Otherwise solder **OUT to IN**: 120 mm to logo 1, 100 mm to right 2, 75 mm to left 3. Crimp a 3-pin JST-PH2.0 housing on the free end, in the `5V / GND / LED` order printed beside P3.
 3. Seat the logo LED in its carrier, wires leaving upwards, as p.55 shows.
 
 **Check:** Data runs from the plug to logo DIN, then each DOUT to the next DIN; 5 V and GND are common and not shorted together.
@@ -1170,7 +1172,7 @@ Source: [SB manual p.62](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Check:** The blower sits square in the upper pocket with the 4010 below it, its impeller spinning freely and its outlet aimed down the duct. Nothing holds it until 08.44, so keep the body face-down.
 
-Source: [SB manual p.64](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=64) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb)
+Source: [SB manual p.64](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=64) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb)
 
 **You can now:** read a fan's airflow arrow, keep wires clear of its impeller, and turn a drawing made from behind into your own left and right.
 
@@ -1206,7 +1208,7 @@ Pause: ~20 min since the last pause — the Stealthburner body is fully loaded: 
 
 A screw that will not start means a tilted insert. The ground wire's motor end waits for Step 08.53.
 
-Source: [SB manual p.36](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=36) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb) · [`toolboard_ground_routing.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/toolboard_ground_routing.jpg) · [Nitehawk-SB V2 doc § ESD Hardening](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#esd-hardening)
+Source: [SB manual p.36](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=36) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb) · [`toolboard_ground_routing.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/toolboard_ground_routing.jpg) · [Nitehawk-SB V2 doc § ESD Hardening](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#esd-hardening)
 
 ---
 
@@ -1229,7 +1231,7 @@ Source: [SB manual p.36](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Check:** The board lies flat against the fan, the fan is held firm, and the P1 header points at the toolboard's header when the body is offered up.
 
-Source: [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb) · [SB manual p.64](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=64) · [SB V2 fan adapter pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/sbv2_fan_adapter_pcb_pinout.jpg)
+Source: [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb) · [SB manual p.64](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=64) · [SB V2 fan adapter pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/sbv2_fan_adapter_pcb_pinout.jpg)
 
 ---
 
@@ -1276,7 +1278,7 @@ Source: [SB V2 fan adapter pinout](https://github.com/MotorDynamicsLab/Nitehawk-
 | Port | What plugs in | Pinout, silkscreen order |
 |---|---|---|
 | **P2** | 4010 axial **hotend fan** | `+` / `A1` (tacho) / `−` |
-| **P3** | **Neopixel** LED chain | `5V` / `GND` / `RGB` |
+| **P3** | **Neopixel** LED chain | `5V` / `GND` / `LED` (LDO's graphic calls it `RGB`) |
 | **P4** | 5015 **part cooling** blower | `−` / `A2` (tacho) / `+` |
 
 If you ever re-crimp a fan lead, take the polarity from the silkscreen next to the port, not from the fan's wire colours.
@@ -1379,7 +1381,7 @@ Source: [Nitehawk-SB V2 pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-
 
 **Check:** You can trace GND / SIG / 24V against the silkscreen, and nothing is plugged into `PROBE`.
 
-⚠ Rev D+ / LDO: the third pin is a live **24 V** feed. If you ever fit a Klicky here, its 24 V pin must be left unpopulated, with no contact in that slot of the housing. If you fit a TAP-style board, confirm it is 24 V-tolerant first. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb)
+⚠ Rev D+ / LDO: the third pin is a live **24 V** feed. If you ever fit a Klicky here, its 24 V pin must be left unpopulated, with no contact in that slot of the housing. If you fit a TAP-style board, confirm it is 24 V-tolerant first. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb)
 
 Source: [Nitehawk-SB V2 pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/nhsbv2_pcb_pinout.jpg)
 
@@ -1555,9 +1557,9 @@ Source: [Voron manual p.144](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Boundary:** Ch 09 Steps 09.27–09.29 own the assembly and 09.30 the mounting (**2× M3×25 SHCS** into the bed extrusion's side slot); Ch 10 lands the cable. If LDO changes the assembly, correct Ch 09 and keep this pointer.
 
-LDO's nozzle probe replaces the official Voron endstop and uses LDO's own printed part: `nozzle_probe.stl` and `nozzle_probe_ldo.stl` are both on the do-not-print list because the part is supplied. [src](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d)
+LDO's nozzle probe replaces the official Voron endstop and uses LDO's own printed part: `nozzle_probe.stl` and `nozzle_probe_ldo.stl` are both on the do-not-print list because the part is supplied. [src](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
-Source: [LDO wiring guide § Assembling the Nozzle Probe](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+Source: [LDO wiring guide § Assembling the Nozzle Probe](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
 **You can now:** explain which probe sets Z zero, which one levels the gantry, and why the Klicky parts stay in their bag.
 
@@ -1653,17 +1655,17 @@ Source: [SB manual p.74](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Check:** Both plugs are fully in, the probe lead reaches `PROBE` without pulling tight, and the cable's free end is coiled and labelled, clear of the bed.
 
-Source: [Nitehawk-SB V2 pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/nhsbv2_pcb_pinout.jpg) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb) · [SB manual p.73](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=73)
+Source: [Nitehawk-SB V2 pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/nhsbv2_pcb_pinout.jpg) · [LDO wiring guide § Wiring the Toolhead PCB](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb) · [SB manual p.73](https://github.com/VoronDesign/Voron-Stealthburner/blob/1572a42e6df5d2f0ddf04a2145be4dc9c3693723/Manual/Assembly_Manual_SB.pdf#page=73)
 
 ---
 
 ### Step 08.61 — Slide the tool cartridge in and land the hotend leads
 
-![The tool cartridge pushed up under the extruder and held by its body, not the nozzle, until the body screws; heater leads with ferrules into HE0, the thermistor into TH0 to its left](assets/diagrams/803-cartridge-he0-th0.svg)
+![The tool cartridge pushed up under the extruder, its slots behind the two M3×12 heads, and held by its body, not the nozzle, until the body screws; heater leads with ferrules into HE0, the thermistor into TH0 to its left](assets/diagrams/803-cartridge-he0-th0.svg)
 ![Stealthburner manual p.75](assets/sb-pages/sb-p075.png){ crop="0.20 0.20 0.80 0.82" }
 ![Nitehawk-SB V2 board pinout — HE0 and TH0 (© LDO Motors)](assets/remote/08-toolhead/nhsbv2_pcb_pinout.jpg)
 
-**What you're looking at:** The tool cartridge pushes up under the Clockwork 2.5, and the PTFE picks up the extruder's filament path. The body's screws at 08.62 hold it for good.
+**What you're looking at:** The tool cartridge pushes up under the Clockwork 2.5 and hooks behind two screw heads on the carriage. The body's screws at 08.62 hold it for good.
 
 **Parts:**
 
@@ -1674,11 +1676,13 @@ Source: [Nitehawk-SB V2 pinout](https://github.com/MotorDynamicsLab/Nitehawk-SB-
 
 **Do:**
 
-1. Push the tool cartridge up into place under the CW2.5, leads fed up past the extruder. Hold it up by the cartridge, never the nozzle: what holds it before 08.62 is `(verify on bench)`.
+1. Push the cartridge up under the CW2.5, leads fed up past the extruder. The two slots in its back go behind the M3×12 heads from Step 07.7, and its foot sits on the carriage's bottom lip. Keep holding the cartridge, never the nozzle, until 08.62.
 2. Fasten both heater leads in `HE0`; tighten each one and tug it to test.
 3. Plug the thermistor into `TH0`.
 
 **Check:** The cartridge sits square, nozzle centred, still supported. No copper shows outside either ferrule, neither heater lead pulls out, and the `TH0` housing is fully seated.
+
+Whether the cartridge stays up by itself once it is hooked is `(verify on bench)`, so keep a hand on it.
 
 E3D asks for slack in the HeaterCore leads and no tight bend right beside their Micro-Fit plugs: repeated pulling damages the HeaterCore, and a tight bend there damages the crimps. [src](https://e3d-online.com/pages/revo-support-60w-104nt-heatercore)
 
@@ -1688,7 +1692,7 @@ Source: [SB manual p.75](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 ### Step 08.62 — Fit the Stealthburner body and mate the board-to-board header
 
-![The cover's M3×16 from the front and M3×6 into its side; then the body pushed straight back so the fan adapter's pins enter the toolboard's socket, A1 A2 row on top](assets/diagrams/804-cover-and-header.svg)
+![The extruder from the front with its latch open at the upper left, the cover's M3×16 going in through the hole there and the M3×6 into the cover's side at the lower right; then the body pushed straight back so the fan adapter's pins enter the toolboard's socket, A1 A2 row on top](assets/diagrams/804-cover-and-header.svg)
 ![Stealthburner manual p.76](assets/sb-pages/sb-p076.png){ crop="0.13 0.18 0.88 0.80" }
 ![Stealthburner manual p.37](assets/sb-pages/sb-p037.png){ crop="0.08 0.17 0.90 0.84" }
 ![Stealthburner manual p.38](assets/sb-pages/sb-p038.png){ crop="0.10 0.19 0.90 0.84" }
@@ -1708,7 +1712,7 @@ Source: [SB manual p.75](https://github.com/VoronDesign/Voron-Stealthburner/blob
 
 **Do:**
 
-1. Open the latch, hold the cover on and drive the M3×16 into it from the front; add the M3×6 BHCS, then close the latch.
+1. Open the latch, hold the cover on and drive the M3×16 in from the front, through the hole at the upper left; add the M3×6 BHCS, then close the latch.
 2. Close the body on, mating the headers. **Keyed: resistance means backwards.**
 3. Fit **two M3×25** upper and **two M3×50** lower.
 
@@ -1761,7 +1765,7 @@ Source: [`cable_chain_ties.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB
 
 **Do:**
 
-1. Stack the USB adapter into its mount base and close it with the **V2 partial cover**, not the full V1 `usb_adapter_mount.stl` cover. It leaves open the point for the adapter-to-frame ground lead, Step 10.58.
+1. Stack the mount base, the USB adapter and the **V2 partial cover**, not the full V1 `usb_adapter_mount.stl` cover, and join them with the three M3×10 SHCS. One head sits on the bare board, for the ground lead of Step 10.58.
 2. Bag the assembly for Ch 09.
 
 **Check:** One mounting screw head shows and can be reached through the cover, and the board's `24V IN` terminal and its 6-pin, 2×3 Micro-Fit 3.0 umbilical socket can both be reached.
@@ -1770,7 +1774,7 @@ Source: [`cable_chain_ties.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB
 
 The Nitehawk-SB-V2 repo's `STLs/` folder contains exactly one file, `usb_adapter_mount_partial_cover.stl`, and it is the cover this kit needs (print plan §0, correction #1). B07 also prints the V1 `Nitehawk-SB/STLs/usb_adapter_mount.stl`, for a spare **base** only. [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/master/STLs)
 
-Source: [`usb_adapter_gnd.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/usb_adapter_gnd.jpg)
+Source: [`usb_adapter_gnd.jpg`](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Images/usb_adapter_gnd.jpg) · [LDO printed part guide](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d)
 
 ---
 
@@ -1810,7 +1814,7 @@ Do all of this with the printer **unplugged**. It is the last chance to find a t
 - [ ] **Fan direction, checked by eye.** The hotend fan's moulded arrow points **into** the heatsink and its wires leave at the top. The 5015 blows down into the ducts. Both impellers spin freely with a flick of a finger and no rub. Ch 13 *Verify Fans* confirms the powered spin-up.
 - [ ] **Fan-voltage jumpers.** `V_HEF` and `V_PCF` both on **24 V**, nothing cut, nothing bridged to 5 V.
 - [ ] **Fan ports.** Axial on **P2**, blower on **P4**, LEDs on **P3**. If the wrong fan spins in Ch 13, fix it in the config, not by re-crimping (see *Common mistakes*).
-- [ ] **Board-to-board header** fully seated, and the Stealthburner front snapped on with **no gap** along the joint.
+- [ ] **Board-to-board header** fully seated, and the Stealthburner front held by its four screws, two M3×25 and two M3×50, with **no gap** along the joint.
 - [ ] **Mechanical.** The extruder shaft turns freely by hand; the gear mesh has a faint play; the tension arm swings; the latch closes; the Bowden clip is on the collet; and filament runs from the CW2.5 collet through the PTFE to the nozzle without catching.
 - [ ] **Probe height** still about 6 mm below the plastic, with the tape intact on the front and sides only. It was set in Ch 07 Steps 07.34–07.37 and checked again at Step 08.55.
 - [ ] **Cable discipline.** Move X to both ends by hand: the parked umbilical never goes tight, nothing rubs a belt and nothing touches the nozzle. The secondary USB port is still reachable. The chain slack and the chain ties are Ch 10 Steps 10.59 and 10.66.

@@ -426,13 +426,13 @@ def d1104_door_frame_order() -> Doc:
 
 # ============================================================ 1105 (11.38) ===
 def d1105_plenum_mount() -> Doc:
-    """Top view, FRONT at the bottom: the plenum filling the 130 mm gap between the bed
-    extrusions just behind the front corner brackets, one M3x12 out through each end wall
-    into a T-nut in the extrusion's inside face. Below: that face end-on, and the top
-    slot marked wrong."""
+    """Top view, FRONT at the bottom: the plenum in the 130 mm gap between the bed
+    extrusions, magnet edge to the front, 7 cm left free in front of it for the cartridge
+    (dashed), one M3x12 out through each end wall beside the magnets into a T-nut in the
+    extrusion's inside face. Below: that face end-on, and the top slot marked wrong."""
     d = Doc(1075, "Nevermore plenum between the bed extrusions, T-nuts in the inside faces")
     top = step_header(d, "Plenum between the bed extrusions")
-    k = 3.2
+    k = 2.8
     W = 20 * k
     cx = 600
     gap = 130 * k
@@ -447,13 +447,18 @@ def d1105_plenum_mount() -> Doc:
         _break(d, x - 8, x + W + 8, yb)
         d.rect(x - 10, ry0 - 26, W + 20, 26 + W - 6, fill=GREY_F, stroke=GREY, sw=2.5,
                rx=4)                                  # front corner bracket
-    # plenum: 130 x 68.6 mm, just behind the brackets; bores 6.2 mm from its rear edge
-    pf = ry0 - 30 - 6                                 # front edge (schematic distance)
+    # plenum: 130 x 68.6 mm, its magnet edge 70 mm behind the extrusions' front ends
+    pf = ry0 - 70 * k                                 # magnet edge, toward the front
     pr = pf - 68.6 * k
+    # the cartridge's place, 65.5 mm forward of the joint (fitted at 11.39)
+    d.rect(lx1 + 3, pf + 3, gap - 6, 65.5 * k - 3, fill="none", stroke=MUTED, sw=3,
+           dash="14 9", rx=10)
+    d.text(cx, pf + 84, "cartridge", size=T_LAB, anchor="middle", weight=700, fill=MUTED)
+    d.text(cx, pf + 122, "goes here at 11.39", size=T_MIN, anchor="middle", fill=MUTED)
     d.rect(lx1, pr, gap, pf - pr, fill=BLACKPART_F, stroke=BLACKPART, sw=3.5, rx=10)
-    d.text(cx, (pf + pr) / 2 + 24, "plenum", size=T_LAB + 6, anchor="middle", weight=800,
-           fill=BLACKPART)
-    sy = pr + 6.2 * k
+    d.text(cx, (pf + pr) / 2 + 4, "plenum, lid up", size=T_LAB + 6, anchor="middle",
+           weight=800, fill=BLACKPART)
+    sy = pf - 6.2 * k                                 # screw bores, 6.2 mm behind that edge
     for x_face, sg in ((lx1, -1), (rx0, 1)):
         # T-nut inside the extrusion just behind its inside face, M3x12 out to it
         tx = x_face + sg * 5.5 * k
@@ -463,17 +468,30 @@ def d1105_plenum_mount() -> Doc:
         d.rect(min(hx, hx - sg * 3 * k), sy - 2.75 * k, 3 * k, 5.5 * k, fill=GREY_F,
                stroke=GREY, sw=2.5)
         d.line(hx, sy, x_face + sg * 6 * k, sy, stroke=GREY, sw=5 * k * 0.5)
-    d.text(lx0 - 20, (yb + pr) / 2, "bed", size=T_LAB, anchor="end", weight=700, fill=BLUE)
-    d.text(lx0 - 20, (yb + pr) / 2 + 38, "extrusion", size=T_LAB, anchor="end", weight=700,
+        # the magnet pair at this end, one above the other, in the front edge
+        mx = x_face - sg * 5 * k
+        d.rect(mx - 3 * k, pf - 3 * k, 6 * k, 3 * k, fill=ORANGE, stroke=INK, sw=1.5)
+    d.text(cx, pf - 16, "magnets to the front", size=T_MIN, anchor="middle", weight=700,
+           fill=ORANGE)
+    d.text(lx0 - 20, yb + 70, "bed", size=T_LAB, anchor="end", weight=700, fill=BLUE)
+    d.text(lx0 - 20, yb + 108, "extrusion", size=T_LAB, anchor="end", weight=700,
            fill=BLUE)
-    d.leader(rx1 - 18, sy - 2, 900, yb + 60, col=INK)
-    d.text(910, yb + 50, "M3\u00d712 into a", size=T_LAB, weight=700)
-    d.text(910, yb + 88, "T-nut in the", size=T_LAB, weight=700)
-    d.text(910, yb + 126, "inside face", size=T_LAB, weight=700)
-    dmy = pr - 70
+    d.leader(rx0 + 7 * k, sy, 900, sy - 60, col=INK)
+    d.text(910, sy - 90, "M3\u00d712 into a", size=T_LAB, weight=700)
+    d.text(910, sy - 52, "T-nut in the", size=T_LAB, weight=700)
+    d.text(910, sy - 14, "inside face", size=T_LAB, weight=700)
+    dmy = pr - 34
     _arrow(d, cx, dmy, lx1 + 3, dmy, col=MUTED, sw=3, mk="arwm")
     _arrow(d, cx, dmy, rx0 - 3, dmy, col=MUTED, sw=3, mk="arwm")
-    label_bg(d, cx, dmy - 14, "130 mm", size=T_MIN, fill=MUTED, bg=dd.BG)
+    label_bg(d, cx, dmy + 10, "130 mm", size=T_MIN, fill=MUTED, bg=dd.BG)
+    # the free length in front of the plenum
+    dmx = lx0 - 50
+    for y in (pf, ry0):
+        d.line(dmx - 14, y, lx0 - (6 if y == pf else 14), y, stroke=INK, sw=2)
+    _arrow(d, dmx, (pf + ry0) / 2, dmx, pf + 3, sw=3)
+    _arrow(d, dmx, (pf + ry0) / 2, dmx, ry0 - 3, sw=3)
+    d.text(dmx - 22, (pf + ry0) / 2 - 4, "7 cm", size=T_LAB, anchor="end", weight=800)
+    d.text(dmx - 22, (pf + ry0) / 2 + 34, "free", size=T_LAB, anchor="end", weight=800)
     d.text(cx, ry0 + W + 44, "FRONT", size=T_LAB, anchor="middle", weight=800, fill=BLUE)
     d.text(1150, ry0 + W + 44, "seen from above", size=T_MIN, anchor="end", fill=MUTED)
 
@@ -770,9 +788,10 @@ DIAGRAMS = [
         "title": "Nevermore plenum between the bed extrusions, T-nuts in the inside faces",
         "fn": d1105_plenum_mount,
         "shows": [
-            "Top view, FRONT at the bottom: the plenum filling the 130 mm gap between the two "
-            "bed extrusions, just behind the front corner brackets.",
-            "One M3×12 SHCS out through each end wall, near its rear edge, into a T-nut in the "
+            "Top view, FRONT at the bottom: the plenum in the 130 mm gap between the two bed "
+            "extrusions, lid up, magnets toward the front, with 7 cm left free in front of it "
+            "and the cartridge's place there as a dashed outline.",
+            "One M3×12 SHCS out through each end wall, beside the magnets, into a T-nut in the "
             "inside face of each bed extrusion.",
             "Below: the inside-face slot end-on with the T-nut and screw, and the top slot "
             "marked wrong.",
@@ -781,11 +800,12 @@ DIAGRAMS = [
             ("11-skirts-panels-door.md", "Step 11.38", "first image: what the hands do"),
         ],
         "verify": [
-            "The plenum's distance behind the front corner brackets is schematic; LDO's CAD "
-            "image (guide § Installation for Voron V2.4) shows it just behind them.",
+            "The 7 cm is ours, not an LDO figure: Regular_Cartridge stands 65.5 mm forward of "
+            "the joint in its STL. LDO's CAD images (guide § Installation for Voron V2.4, "
+            "V24Nevermore2 and V24Cart) show the plenum set back, magnets forward, and the "
+            "cartridge going in from the front.",
             "From V2_Duo_Plenum.stl: 130.0 mm wide, one Ø3.2 bore along X through each end "
-            "wall, 6.2 mm from one long edge; that edge is drawn as the rear, as LDO's CAD "
-            "image shows the screws.",
+            "wall, 6.2 mm behind the magnet edge.",
         ],
     },
     {

@@ -71,7 +71,7 @@ caption: Nothing moves this chapter. The machine is reading its own manual, slow
 - [MainsailOS docs](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) (imaging, first boot) and [Mainsail docs](https://docs.mainsail.xyz/configuration/mainsail-cfg/) (`mainsail.cfg`, error FAQ)
 - [Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) — menuconfig, `make flash`, Katapult; repo images at commit `42ae497`
 - [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12), [Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) and the [Leviathan repo](https://github.com/MotorDynamicsLab/Leviathan) — the contested MCU question in step 12.13
-- [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup) and the [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper_id)
+- [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) and the [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper-id)
 - [Katapult](https://github.com/Arksine/katapult/tree/3b973a4) at commit `3b973a4` (`flashtool.py`, bootloader request over USB) and Klipper's [`error_mcu.py`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/error_mcu.py) (the `MCU Protocol error` text) — the factory-firmware test at 12.14 and the no-button flash at 12.15
 - [KIAUH](https://github.com/dw-0/kiauh), [KlipperScreen](https://klipperscreen.github.io/KlipperScreen/Installation/), [Moonraker configuration](https://moonraker.readthedocs.io/en/latest/configuration/)
 - Screenshots mirrored into `assets/remote/12-software/` from LDOVoron2 (`8270e8c`) and Nitehawk-SB-V2 (`42ae497`) — LDO Motors' work, mirrored with attribution for this non-commercial manual; see that folder's `SOURCES.txt`
@@ -105,9 +105,9 @@ caption: Nothing moves this chapter. The machine is reading its own manual, slow
 
 **Check:** The **Storage** page lists the SD card at its own size, not your laptop's disk.
 
-LDO's wiring guide tells you to install **Raspberry Pi OS Lite (32-bit)** and add Klipper, Moonraker and Mainsail with KIAUH. MainsailOS ships those plus Crowsnest, Sonar, Timelapse and the input-shaper dependencies, already set up to work together: the same end state in four fewer passes. Take the MainsailOS path. It does **not** include KlipperScreen, so you still need KIAUH in Step 12.8 for that. [src](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup)
+LDO's wiring guide tells you to install **Raspberry Pi OS Lite (32-bit)** and add Klipper, Moonraker and Mainsail with KIAUH. MainsailOS ships those plus Crowsnest, Sonar, Timelapse and the input-shaper dependencies, already set up to work together: the same end state in four fewer passes. Take the MainsailOS path. It does **not** include KlipperScreen, so you still need KIAUH in Step 12.8 for that. [src](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup)
 
-Source: [MainsailOS install docs](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup) · [Video: Part 8 @2:31:43](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=9103s)
+Source: [MainsailOS install docs](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) · [Video: Part 8 @2:31:43](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=9103s)
 
 ---
 
@@ -160,7 +160,7 @@ Pause: ~15 min since the last pause (pre-kit) — the bought microSD carries Mai
 
 **Check:** You can find the Pi's SD slot and its Ethernet port, and you have a way to power it that is not the printer's mains.
 
-The build index runs Part 1 on kit day, before Ch 09 mounts the Pi. If yours is already on the Leviathan, unscrew it from its standoffs and lift off the HAT power adapter for Part 1, then refit both as at 09.22–09.23 before 12.11.
+The build index runs Part 1 shortly before Ch 09, which mounts the Pi. If yours is already on the Leviathan, unscrew it from its standoffs and lift off the HAT power adapter for Part 1, then refit both as at 09.22–09.23 before 12.11.
 
 ⚠ **Rev D+ / LDO:** the Leviathan feeds the Pi from its own dedicated Pi power rail, so on the assembled machine "power the Pi" means "switch on the printer". That first happens at Step 12.11, after Checkpoint 10. Part 1 never powers the printer: it is bench work on the Pi alone (survey §4.4 #8). [src](https://github.com/MotorDynamicsLab/Leviathan)
 
@@ -280,6 +280,8 @@ cd ~ && git clone https://github.com/dw-0/kiauh.git
 ./kiauh/kiauh.sh
 ```
 
+The first `sudo` asks for the password you set in Imager. Nothing appears on the screen as you type it: type it and press Enter.
+
 You land in KIAUH's main menu. Do **not** use it to install Klipper, Moonraker or Mainsail: MainsailOS already has them, and a second install will fight the first.
 
 **Check:** KIAUH's status panel shows Klipper, Moonraker and Mainsail as already installed, and KlipperScreen as not installed.
@@ -298,15 +300,15 @@ Source: [KIAUH README](https://github.com/dw-0/kiauh) · [Video: Extras! @1:30:0
 
 **Do:**
 
-1. From KIAUH's main menu choose **Install** → **KlipperScreen**. Press Enter at each of its three questions: standalone service, X11 and NetworkManager. The last one reboots the Pi; log in again.
+1. From KIAUH's main menu choose **Install** → **KlipperScreen**. Press Enter at each question: standalone service, then X11.
 2. Confirm that Moonraker gained an `[update_manager KlipperScreen]` block in `~/printer_data/config/moonraker.conf`.
 3. If it did not, add the block by hand from the KlipperScreen install docs and restart Moonraker.
 
 **Check:** `systemctl status KlipperScreen` shows the service loaded. It will not display anything useful yet, because there is no `printer.cfg`.
 
-The three questions and the reboot come from KlipperScreen's own install script ([src](https://github.com/KlipperScreen/KlipperScreen/blob/a4ef4d2/scripts/KlipperScreen-install.sh)). If the reboot lands before KIAUH has added the update block, step 3 puts it in by hand.
+The questions come from KlipperScreen's own install script ([src](https://github.com/KlipperScreen/KlipperScreen/blob/f35277519545ea9a7ec29fcebf0fbfd3882cdfb7/scripts/KlipperScreen-install.sh)). Older versions also asked about NetworkManager, the Pi's network service, and then rebooted the Pi; the current one skips that when NetworkManager is already installed, as on MainsailOS 3. If yours still asks, press Enter and log in again after the reboot. If that reboot lands before KIAUH has added the update block, step 3 puts it in by hand.
 
-Source: [KlipperScreen installation](https://klipperscreen.github.io/KlipperScreen/Installation/) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide) · [LDO wiring photo KIAUH_install_opt.png](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/KIAUH_install_opt.png)
+Source: [KlipperScreen installation](https://klipperscreen.github.io/KlipperScreen/Installation/) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide) · [LDO wiring photo KIAUH_install_opt.png](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevC/KIAUH_install_opt.png)
 
 ---
 
@@ -349,9 +351,9 @@ The Raspberry Pi docs say the `rotate=` setting only turns the text console ([sr
 
 Whether a tap lands where you touch is first tested at the touchscreen E-stop in Ch 13 (verify on bench). If it lands somewhere else, change only the nine numbers of the matrix to another one from that touch page, and reboot.
 
-LDO's touchscreen guide tells you to edit `/boot/config.txt`, comment out `dtoverlay=vc4-fkms-v3d` and set `display_lcd_rotate=2`. That is the **legacy fake-KMS path**, an older display system. MainsailOS 3.x is built on a current Raspberry Pi OS: the boot partition is mounted at **`/boot/firmware/`**, and the display system is full KMS (`vc4-kms-v3d`), where `display_lcd_rotate` does nothing. LDO's guide inverts touch in both directions as well, the same 180° turn the matrix makes. Use the two blocks above. [src](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Rotation/) · [src](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+LDO's touchscreen guide tells you to edit `/boot/config.txt`, comment out `dtoverlay=vc4-fkms-v3d` and set `display_lcd_rotate=2`. That is the **legacy fake-KMS path**, an older display system. MainsailOS 3.x is built on a current Raspberry Pi OS: the boot partition is mounted at **`/boot/firmware/`**, and the display system is full KMS (`vc4-kms-v3d`), where `display_lcd_rotate` does nothing. LDO's guide inverts touch in both directions as well, the same 180° turn the matrix makes. Use the two blocks above. [src](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Rotation/) · [src](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
-Source: [KlipperScreen rotation](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Rotation/) · [KlipperScreen docs image `main_panel.png`](https://github.com/KlipperScreen/KlipperScreen/blob/3f08a9f/docs/img/panels/main_panel.png) (AGPL-3.0) · [KlipperScreen touch issues](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Touch_issues/) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt_43_rotate_guide)
+Source: [KlipperScreen rotation](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Rotation/) · [KlipperScreen docs image `main_panel.png`](https://github.com/KlipperScreen/KlipperScreen/blob/3f08a9f/docs/img/panels/main_panel.png) (AGPL-3.0) · [KlipperScreen touch issues](https://klipperscreen.github.io/KlipperScreen/Troubleshooting/Touch_issues/) · [LDO BTT 4.3" screen guide](https://docs.ldomotors.com/en/guides/btt-43-rotate-guide)
 
 **You can now:** explain why the host and the board firmware must come from one version, and record that version so you can prove it later.
 
@@ -651,9 +653,9 @@ and that `[extruder]` reads `full_steps_per_rotation: 200`.
 
 **Check:** X and Y read 400, the extruder 200, and none of the four `[stepper_z*]` sections has a `full_steps_per_rotation` line: they inherit the 200 default.
 
-The Rev D+ A/B motors are `LDO-42STH48-2004MAH(VRN)`, **0.9°**, which is 400 full steps per turn. The Z motors (`LDO-42STH48-2004AC(VRN)`) and the extruder motor (`LDO-36STH20-1004AHG(VRN)`) are 1.8°. LDO already sets this correctly in the `-sbv2` config. The value is on this checklist only because it is the one thing that silently halves or doubles every X/Y dimension if someone "fixes" it. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+The Rev D+ A/B motors are `LDO-42STH48-2004MAH(VRN)`, **0.9°**, which is 400 full steps per turn. The Z motors (`LDO-42STH48-2004AC(VRN)`) and the extruder motor (`LDO-36STH20-1004AHG(VRN)`) are 1.8°. LDO already sets this correctly in the `-sbv2` config. The value is on this checklist only because it is the one thing that silently halves or doubles every X/Y dimension if someone "fixes" it. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
-Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L47-132) · [LDO Rev D+ 350 BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L47-132) · [LDO Rev D+ 350 BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 **You can now:** switch a setting on or off in a config file, and prove the edit by counting the live lines.
 
@@ -711,7 +713,7 @@ samples_tolerance_retries: 3
 
 **Check:** Exactly one live `[probe]` section is left: `grep -c '^\[probe\]' printer-350.cfg` returns 1.
 
-The PROBE port on the Nitehawk-SB **V2** is a 3-pin **JST-PH2.0**. LDO's V2 change list says the Probe, TH0 and XY endstop ports moved from JST-XH2.5 to JST-PH2.0, so a short lead (pigtail) crimped to XH2.5 will not fit (survey §4.1 ③). The fibreglass tape goes on the **front and sides** of the Omron only, never the back or bottom, or it will not sense. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) · [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2)
+The PROBE port on the Nitehawk-SB **V2** is a 3-pin **JST-PH2.0**. LDO's V2 change list says the Probe, TH0 and XY endstop ports moved from JST-XH2.5 to JST-PH2.0, so a short lead (pigtail) crimped to XH2.5 will not fit (survey §4.1 ③). The fibreglass tape goes on the **front and sides** of the Omron only, never the back or bottom, or it will not sense. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) · [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2)
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L308-326) · [Klipper docs § probe](https://www.klipper3d.org/Config_Reference.html#probe) · [Nitehawk-SB V2 doc § Port and pin definitions](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#port-and-pin-definitions) · [Video: More Extras! @3:24:00](https://www.youtube.com/watch?v=D_44fDp9xt8&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=12240s) (differs: Euclid probe (Klicky fitted later, Part 11); this kit uses the Omron inductive probe + LDO nozzle probe, Klicky bagged)
 
@@ -747,7 +749,7 @@ pid_kd = 131.721
 
 E3D publishes the Revo 60 W 104NT HeaterCore as *Thermistor Type: Semitec 104NT-4-R025H42G*, *Klipper Setting: "ATC Semitec 104NT-4-R025H42G"*, *60W*, *Max Printing Temperature: 300°C*. Use the Revo's **integrated** thermistor lead into TH0; the loose Semitec 104NT in the kit bag is a spare. [src](https://e3d-online.com/pages/revo-support-60w-104nt-heatercore)
 
-⚠ **Rev D+ / LDO:** the wiring guide says the TH0 connector is *"JST-XH2.5 two pin"*. On the V2 board it is **JST-PH2.0** (survey §4.1 ③). The heater screw terminal and the E0508 ferrule spec are unchanged. If you fitted a Rapido HF instead of the Revo, its thermistor is a different part: check `sensor_type` against its datasheet again before power-up. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+⚠ **Rev D+ / LDO:** the wiring guide says the TH0 connector is *"JST-XH2.5 two pin"*. On the V2 board it is **JST-PH2.0** (survey §4.1 ③). The heater screw terminal and the E0508 ferrule spec are unchanged. If you fitted a Rapido HF instead of the Revo, its thermistor is a different part: check `sensor_type` against its datasheet again before power-up. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L236-287) · [Klipper docs § extruder](https://www.klipper3d.org/Config_Reference.html#extruder) · [E3D Revo 60 W heatercore / 104NT thermistor](https://e3d-online.com/pages/revo-support-60w-104nt-heatercore)
 
@@ -792,7 +794,7 @@ gcode_id: chamber_th
 
 If the chamber reads wrong while the bed and hotend read correctly, suspect the CT port's pull-up resistor. LDO's board-level config for that port specifies `pullup_resistor: 4700`, Klipper's default, which is why the kit config leaves the line out. Add an explicit value only if the reading is wrong.
 
-The two LDO files also disagree on the chamber thermistor's type: the kit config says `ATC Semitec 104NT-4-R025H42G`, LDO's board-level `nitehawk-sbv2.cfg` says `Generic 3950`. Both read alike at room temperature, so the check above cannot tell them apart; read the type off the thermistor or its bag and keep the matching name `(verify on bench)`. A 3950 read as a 104NT would read a few degrees low in the 45–60 °C chamber range, by our own estimate. [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/42ae497/Configs/nitehawk-sbv2.cfg)
+Keep `ATC Semitec 104NT-4-R025H42G` for the chamber: LDO's firmware notes say the kit changed to that external thermistor at Rev C ([src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/README.md)). LDO's board-level `nitehawk-sbv2.cfg` says `Generic 3950`, but lists that line among the things to change or check for your own part. Both read alike at room temperature, so the check above cannot tell them apart: if your thermistor or its bag is marked 3950, change the name `(verify on bench)`. A 3950 read as a 104NT would read a few degrees low in the 45–60 °C chamber range, by our own estimate. [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/42ae497/Configs/nitehawk-sbv2.cfg)
 
 `max_power: 0.6` on the bed is deliberate: a 355×355 heat pad at full power warps the plate. Do not raise it. The Leviathan README specifies *"4x Thermistor ports with 2k2 ohm pullup resistors"*, which is where the bed's `2200` comes from. [src](https://github.com/MotorDynamicsLab/Leviathan) · [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/master/Configs/nitehawk-sbv2.cfg)
 
@@ -871,9 +873,9 @@ cycle_time: 0.00025
 
 LDO's caselight section sets `value` **twice**: `value: 0.20` and then `value:1`. Klipper reads its config with `RawConfigParser(strict=False)`, so duplicate keys are accepted silently and the **last one wins**. The COB strips then come up at full brightness on every boot, and the 0.20 you thought you set does nothing. The same duplicate is in LDO's Leviathan-repo configs, so it is not a copying mistake in your file. [src](https://github.com/Klipper3d/klipper/blob/master/klippy/configfile.py)
 
-The stock exhaust-filter fan is **not included** in the Rev D kit, so nothing else wants FAN3. The Nevermore Micro V5 Duo is built in Ch 11 and is the only thing on that port. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+The stock exhaust-filter fan is **not included** in the Rev D kit, so nothing else wants FAN3. The Nevermore Micro V5 Duo is built in Ch 11 and is the only thing on that port. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
-Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_fan.jpg) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L327-410) · [Klipper docs § fan](https://www.klipper3d.org/Config_Reference.html#fan) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-fans-and-the-led-strip) · [Video: Extras! @4:00:25](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=14425s)
+Source: [LDO Rev D photo S7 fans wired](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/S7_fan.jpg) · [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L327-410) · [Klipper docs § fan](https://www.klipper3d.org/Config_Reference.html#fan) · [LDO wiring guide § Connecting the fans and the LED strip](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-fans-and-the-led-strip) · [Video: Extras! @4:00:25](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=14425s)
 
 **You can now:** explain why the config must name the exact part fitted, and tell a fan the slicer controls from one that runs by itself whenever its heater is on.
 
@@ -905,7 +907,7 @@ z_hop:10
 
 **Check:** `home_xy_position` still reads `-10,-10`, and you understand that `G28 Z` will fail in Ch 13 with **"Move out of range"** until you replace it.
 
-`-10,-10` is outside `position_min: 0` for both X and Y, so Klipper refuses the move instead of trying it. That refusal *is* the safety interlock. Putting in a plausible-looking value, bed centre for example, makes `G28 Z` drive the nozzle down where there is no pin, into the build plate. The LDO nozzle probe's real XY position is read off the machine on the startup wizard's *Z Endstop* page in Ch 13. [src](https://docs.vorondesign.com/build/startup/) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+`-10,-10` is outside `position_min: 0` for both X and Y, so Klipper refuses the move instead of trying it. That refusal *is* the safety interlock. Putting in a plausible-looking value, bed centre for example, makes `G28 Z` drive the nozzle down where there is no pin, into the build plate. The LDO nozzle probe's real XY position is read off the machine on the startup wizard's *Z Endstop* page in Ch 13. [src](https://docs.vorondesign.com/build/startup/) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 
 Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L458-470) · [Klipper docs § safe_z_home](https://www.klipper3d.org/Config_Reference.html#safe_z_home) · [Voron startup wizard](https://docs.vorondesign.com/build/startup/)
 
@@ -1097,7 +1099,7 @@ gcode:
 
 **Check:** The macro is read without error at the config check. Do not run it: `G28` will fail until the TODO from Step 12.33 is closed in Ch 13.
 
-⚠ **`TEMPERATURE_WAIT` has no timeout.** If the chamber never reaches `CHAMBER`, the macro waits forever, and the only way out is cancelling the print. Keep `CHAMBER=0` (timed soak) until you have measured what your chamber actually reaches with the door shut and the bed at your print temperature. [src](https://www.klipper3d.org/G-Codes.html#temperature_wait)
+⚠ **`TEMPERATURE_WAIT` has no timeout.** If the chamber never reaches `CHAMBER`, the macro waits forever, and **Cancel** only queues behind it. The way out is Mainsail's red **Emergency Stop**, then `FIRMWARE_RESTART`: the heaters go off, and the gantry sinks when the Z motors let go. Keep `CHAMBER=0` (timed soak) until you have measured your chamber, door shut, bed at print temperature. [src](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/heaters.py#L367-L389)
 
 `FILAMENT=` comes from the slicer profile Ch 13 makes. `filtered` is Prusa's own filtration list for the Core One (ASA, ABS, HIPS, PC, PP, FLEX) plus PA; PLA, PETG and PVB print with the Nevermore off, which spares its carbon. After a filtered print, `PRINT_END` keeps the Nevermore running for `scrub_min` minutes, then stops it; the next filtered print cancels that timer, and an unfiltered one lets it finish. `PRINT_END` already ends with `BED_MESH_CLEAR`, which pairs with the mesh you just added.
 
@@ -1170,7 +1172,7 @@ The text after the USB ID reads `Klipper 3d-Printer Firmware` or an MCU name suc
 
 ⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult, standing to the side, hand on the switch; nobody else within reach. Your helper is out of the room from here through Checkpoint 12, and until [11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead) has proved the machine dead.
 
-Source: [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup) · [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [Nitehawk-SB-V2 repo](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/42ae497) · [Ch 10 Step 10.23](10-wiring.md#step-1023-first-power-on-then-off-again) · [Ch 00a Step 00a.11](00a-mains-safety.md)
+Source: [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) · [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [Nitehawk-SB-V2 repo](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/tree/42ae497) · [Ch 10 Step 10.23](10-wiring.md#step-1023-first-power-on-then-off-again) · [Ch 00a Step 00a.11](00a-mains-safety.md)
 
 ---
 
@@ -1201,9 +1203,9 @@ A Leviathan listed as `usb-katapult_…` instead is waiting in its bootloader wi
 
 **Check:** Exactly two Klipper devices are listed, one toolboard `stm32g0b1xx` and one mainboard `stm32f446xx` or `stm32h743xx`, and you know which physical board each belongs to.
 
-The wiring guide says the toolboard ID will look like `usb-Klipper_rp2040_…`. **It will not**: Rev D+ ships the STM32G0B1 Nitehawk-SB V2. Matching on `rp2040` gives the *mainboard's* ID to `[mcu nhk]`, or finds nothing (survey §4.1 ②). The guide also writes `stmf446xx`; the real string is `stm32f446xx`. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup) · [src](https://docs.ldomotors.com/guides/klipper_id) · [src](https://ldomotion.com/p/guide/VORON-Leviathan-V12)
+The wiring guide says the toolboard ID will look like `usb-Klipper_rp2040_…`. **It will not**: Rev D+ ships the STM32G0B1 Nitehawk-SB V2. Matching on `rp2040` gives the *mainboard's* ID to `[mcu nhk]`, or finds nothing (survey §4.1 ②). The guide also writes `stmf446xx`; the real string is `stm32f446xx`. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) · [src](https://docs.ldomotors.com/guides/klipper-id) · [src](https://ldomotion.com/p/guide/VORON-Leviathan-V12)
 
-Source: [LDO Rev D photo, `ls /dev/serial/by-id` output](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/serial_by_id_output.png) · [LDO Rev D photo, Mainsail config devices](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/mainsail_cfg_devices.png) · [LDO wiring guide § Determining the USB ID of your mainboard and toolboards](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#determining-the-usb-id-of-your-mainboard-and-toolboards) · [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper_id) · [Video: Extras! @0:24:38](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1478s) (differs: BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
+Source: [LDO Rev D photo, `ls /dev/serial/by-id` output](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/serial_by_id_output.png) · [LDO Rev D photo, Mainsail config devices](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/8270e8c/Images/WiringGuide/RevD/mainsail_cfg_devices.png) · [LDO wiring guide § Determining the USB ID of your mainboard and toolboards](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#determining-the-usb-id-of-your-mainboard-and-toolboards) · [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper-id) · [Video: Extras! @0:24:38](https://www.youtube.com/watch?v=0aPi1rBwDC0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=1478s) (differs: BTT Octopus + separate Raspberry Pi; this kit is a Leviathan with the Pi mounted on it)
 
 ---
 
@@ -1309,9 +1311,9 @@ cp config.leviathan ~/printer_data/config/
 
 **Check:** Either Mainsail showed Ready and you skip to 12.17, or the screen showed `Clock Reference (12 MHz crystal)` or `25 MHz` before saving, the build ends `Creating bin file out/klipper.bin`, and `config.leviathan` is in Mainsail.
 
-⚠ **Rev D+ / LDO:** the bootloader offset is dangerous: build with **no** offset and the Katapult flash wipes the bootloader, recoverable only through DFU at Step 12.16. The clock is the sneaky one: a wrong clock or processor flashes cleanly, then the board never returns as `usb-Klipper_…`. Recover at 12.15, fix menuconfig, rebuild, flash again. [src](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · [src](https://github.com/Klipper3d/klipper/blob/f0892d8/src/stm32/Kconfig#L351)
+⚠ **Rev D+ / LDO:** a wrong bootloader offset or clock flashes cleanly, then the board never returns as `usb-Klipper_…`. Katapult survives, because it refuses to write over itself: recover at 12.15, fix menuconfig, rebuild, flash again. Go to 12.16 only if 12.15's recovery finds no `usb-katapult_…` line. [src](https://github.com/Arksine/katapult/blob/3b973a4/src/flashcmd.c#L84-L101) · [src](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [src](https://ldomotion.com/guides/voron-leviathan-v1-3) · [src](https://github.com/Klipper3d/klipper/blob/f0892d8/src/stm32/Kconfig#L351)
 
-Source: [LDO wiring guide § Mainboard Firmware Setup: "pre-programmed when you receive it"](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#mainboard-firmware-setup) · [LDO Leviathan V1.3 guide: "ship out already flashed with USB firmware"](https://ldomotion.com/guides/voron-leviathan-v1-3) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [Klipper `error_mcu.py`, the `MCU Protocol error` text](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/error_mcu.py#L96-L122) · [Klipper `msgproto.py`, `Command format mismatch`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/msgproto.py#L310-L331) · [Klipper Config Reference § None Kinematics](https://www.klipper3d.org/Config_Reference.html#none-kinematics) · [Klipper docs § Building and flashing the micro-controller](https://www.klipper3d.org/Installation.html#building-and-flashing-the-micro-controller)
+Source: [LDO wiring guide § Mainboard Firmware Setup: "pre-programmed when you receive it"](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#mainboard-firmware-setup) · [LDO Leviathan V1.3 guide: "ship out already flashed with USB firmware"](https://ldomotion.com/guides/voron-leviathan-v1-3) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [Klipper `error_mcu.py`, the `MCU Protocol error` text](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/extras/error_mcu.py#L96-L122) · [Klipper `msgproto.py`, `Command format mismatch`](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/msgproto.py#L310-L331) · [Klipper Config Reference § None Kinematics](https://www.klipper3d.org/Config_Reference.html#none-kinematics) · [Klipper docs § Building and flashing the micro-controller](https://www.klipper3d.org/Installation.html#building-and-flashing-the-micro-controller)
 
 ---
 
@@ -1343,13 +1345,13 @@ test -e ~/katapult && (cd ~/katapult && git pull) || (cd ~ && git clone https://
 | `Detected USB device running Katapult` | you pointed it at a `usb-katapult_…` path from 12.12; it flashes the same way |
 | `timed out`, or there was no Leviathan line to point it at | recovery, below |
 
-The `<id>` belongs to the chip, not the firmware, so it is the same as before. `Programming Complete` but no `usb-Klipper_…` line after 30 s means the menuconfig clock or processor was wrong, as Step 12.14's Rev D+ box warns. Katapult is intact, but no Klipper is running to ask it: use the recovery below, then go back to 12.14; do **not** go to 12.16. [src](https://github.com/Arksine/katapult/blob/3b973a4/scripts/flashtool.py#L1117-L1126)
+The `<id>` belongs to the chip, not the firmware, so it is the same as before. `Programming Complete` but no `usb-Klipper_…` line after 30 s means the menuconfig offset or clock was wrong, as Step 12.14's Rev D+ box warns. Katapult is intact, but no Klipper is running to ask it: use the recovery below, then go back to 12.14; do **not** go to 12.16. [src](https://github.com/Arksine/katapult/blob/3b973a4/scripts/flashtool.py#L1117-L1126)
 
 **Recovery, LDO's method, live:** with one fingertip, double-click **SW1, RESET**, quickly, with the other hand behind your back and nothing else touched, then take your hand straight out. `ls /dev/serial/by-id/*` then shows `usb-katapult_stm32f446xx_<id>-if00`, or `stm32h743xx`: run the `flashtool.py` line with that path after `-d`. No `usb-katapult_…` line: go to 12.16.
 
 ⚠ **LDO's buttons: recovery only, one of two live touches, [00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives).** SW1 is beside the processor; the PSU, SSR and mains WAGOs are behind the middle duct. With the machine on its right side, reach in from the bay's upper edge, arm in front of that duct: the picture's red line. Touch only the button, for the press only. [src](https://ldomotion.com/guides/voron-leviathan-v1-3)
 
-Source: [Katapult README § Uploading Klipper: flashtool requests the bootloader from a running Klipper](https://github.com/Arksine/katapult/blob/3b973a4/README.md#uploading-klipper) · [Katapult `flashtool.py` USB request and the "Device is not Katapult" exit](https://github.com/Arksine/katapult/blob/3b973a4/scripts/flashtool.py#L962-L1007) · [Klipper `usb_cdc.c`, the 1200-baud bootloader request](https://github.com/Klipper3d/klipper/blob/f0892d8/src/generic/usb_cdc.c#L450-L459) · [Klipper `armcm_reset.c`, Katapult if present](https://github.com/Klipper3d/klipper/blob/f0892d8/src/generic/armcm_reset.c) · [Klipper `dfu_reboot.c`, else ROM DFU](https://github.com/Klipper3d/klipper/blob/f0892d8/src/stm32/dfu_reboot.c) · [LDO Leviathan V1.3 guide § Klipper Firmware Installation, SW1 photo](https://ldomotion.com/guides/voron-leviathan-v1-3) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [LDO wiring guide § Mainboard Firmware Setup](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#mainboard-firmware-setup) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives)
+Source: [Katapult README § Uploading Klipper: flashtool requests the bootloader from a running Klipper](https://github.com/Arksine/katapult/blob/3b973a4/README.md#uploading-klipper) · [Katapult `flashtool.py` USB request and the "Device is not Katapult" exit](https://github.com/Arksine/katapult/blob/3b973a4/scripts/flashtool.py#L962-L1007) · [Klipper `usb_cdc.c`, the 1200-baud bootloader request](https://github.com/Klipper3d/klipper/blob/f0892d8/src/generic/usb_cdc.c#L450-L459) · [Klipper `armcm_reset.c`, Katapult if present](https://github.com/Klipper3d/klipper/blob/f0892d8/src/generic/armcm_reset.c) · [Klipper `dfu_reboot.c`, else ROM DFU](https://github.com/Klipper3d/klipper/blob/f0892d8/src/stm32/dfu_reboot.c) · [LDO Leviathan V1.3 guide § Klipper Firmware Installation, SW1 photo](https://ldomotion.com/guides/voron-leviathan-v1-3) · [LDO Leviathan V1.2 guide](https://ldomotion.com/p/guide/VORON-Leviathan-V12) · [LDO wiring guide § Mainboard Firmware Setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#mainboard-firmware-setup) · [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives)
 
 ---
 
@@ -1436,7 +1438,9 @@ cp config.nitehawk ~/printer_data/config/
 
 **Check:** `~/klipper/out/klipper.bin` exists and is newer than any Leviathan build, and the screen showed `Clock Reference (12 MHz crystal)` before you saved.
 
-⚠ **Rev D+ / LDO:** this is the change that defines Rev D+. The Nitehawk-SB **V1** is an RP2040 and takes a different menuconfig; the **V2** is an STM32G0B1, and choosing RP2040 produces a binary the board cannot run. The **8 KiB bootloader offset is mandatory**: build with no offset and the Katapult flash erases the bootloader. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [menuconfig screenshot](assets/remote/12-software/nitehawk-sb-v2-make-menuconfig.png)
+⚠ **Rev D+ / LDO:** this is the change that defines Rev D+. The Nitehawk-SB **V1** is an RP2040 and takes a different menuconfig; the **V2** is an STM32G0B1, and choosing RP2040 produces a binary the board cannot run. The **8 KiB bootloader offset is mandatory**: without it, Klipper never starts. Recover at 12.19. [src](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [menuconfig screenshot](assets/remote/12-software/nitehawk-sb-v2-make-menuconfig.png)
+
+LDO's page says a missing offset erases the Katapult bootloader. Flashed through Katapult, as in the next step, it cannot: Katapult refuses any write to its own area. [src](https://github.com/Arksine/katapult/blob/3b973a4/src/flashcmd.c#L84-L101)
 
 The ACT LED lights at start-up because of `!PC6`, but the kit config's `[output_pin pcb_led] pin: !nhk:PC6`, default `value: 0`, drives PC6 high once Klipper connects, so the LED goes **dark** at `Ready`. That is expected. LDO's own `nitehawk-sbv2.cfg` uses `pin: nhk:PC6`; drop the `!` to keep it lit. [src](https://github.com/MotorDynamicsLab/Nitehawk-SB-V2/blob/42ae497/Configs/nitehawk-sbv2.cfg)
 
@@ -1540,7 +1544,7 @@ Copy both full paths, including the `-if00` ending, somewhere you can paste from
 
 If `ls /dev/serial/by-id/*` comes back empty on a machine that was working a moment ago, investigate that first: check `dmesg | tail` for USB enumeration errors, where the Pi failed to recognise a device, before touching the config (survey §4.3).
 
-Source: [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper_id) · [LDO wiring guide § Determining the USB ID of your mainboard and toolboards](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#determining-the-usb-id-of-your-mainboard-and-toolboards)
+Source: [LDO Klipper-ID guide](https://docs.ldomotors.com/guides/klipper-id) · [LDO wiring guide § Determining the USB ID of your mainboard and toolboards](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#determining-the-usb-id-of-your-mainboard-and-toolboards)
 
 ---
 
@@ -1576,9 +1580,9 @@ restart_method: command
 
 **Check:** The two paths differ from each other, both start `/dev/serial/by-id/usb-Klipper_`, and both end `-if00`.
 
-Swapping these two is the most common Rev D+ mistake: the guide primes you to look for `rp2040`, and there isn't one. `[mcu nhk]` gets the **`stm32g0b1xx`** path. At Step 12.37, `Unknown spi_bus 'spi4'` means the two serial paths are swapped: the X and Y drivers sit on the Leviathan's SPI bus 4, which the toolboard's chip does not have. `Pin 'gpio21' is not a valid pin name on mcu 'nhk'` means you loaded `leviathan-printer-rev-d.cfg`, not the `-sbv2` file. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#software-setup) · [src](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/pins.py)
+Swapping these two is the most common Rev D+ mistake: the guide primes you to look for `rp2040`, and there isn't one. `[mcu nhk]` gets the **`stm32g0b1xx`** path. At Step 12.37, `Unknown spi_bus 'spi4'` means the two serial paths are swapped: the X and Y drivers sit on the Leviathan's SPI bus 4, which the toolboard's chip does not have. `Pin 'gpio21' is not a valid pin name on mcu 'nhk'` means you loaded `leviathan-printer-rev-d.cfg`, not the `-sbv2` file. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) · [src](https://github.com/Klipper3d/klipper/blob/f0892d8/klippy/pins.py)
 
-Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L18-31) · [LDO wiring guide § Klipper configuration](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#klipper-configuration)
+Source: [`leviathan-printer-rev-d-sbv2.cfg`](https://github.com/MotorDynamicsLab/LDOVoron2/blob/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg#L18-31) · [LDO wiring guide § Klipper configuration](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#klipper-configuration)
 
 ---
 
@@ -1630,7 +1634,7 @@ Pause: ~30 min since the last pause — both boards flashed and re-read, your be
 
 ## Checkpoint 12
 
-**Built:** two flashed boards and a printer.cfg that knows it is a 350
+**Built:** two connected boards and a printer.cfg that knows it is a 350
 
 - [ ] MainsailOS boots, answers at your hostname, and every component in the Update Manager is up to date.
 - [ ] The Klipper version string from Step 12.7 is written down. The Nitehawk was flashed from that working copy; so was the Leviathan, or its factory firmware passed 12.14's test and 12.37.
@@ -1653,7 +1657,7 @@ Pause: ~30 min since the last pause — both boards flashed and re-read, your be
 - **Downloading `leviathan-printer-rev-d.cfg`.** The wiring guide links it and it looks right, but every `nhk:` pin in it belongs to an RP2040. Grep for `nhk:PB8` before you upload anything.
 - **Looking for `rp2040` in `/dev/serial/by-id/`.** There is no RP2040 in a Rev D+ kit: the toolboard is `stm32g0b1xx`. The guide is wrong; the board is not.
 - **Building MCU firmware before running the Update Manager.** You will flash both boards twice. Update the host first, then flash.
-- **Leaving out the bootloader offset in `make menuconfig`.** It is 8 KiB for the Nitehawk, and 32 KiB (F446) or 128 KiB (H743) for the Leviathan. Flash with no offset and Katapult is gone, and the only way back is DFU with the board buttons.
+- **Leaving out the bootloader offset in `make menuconfig`.** It is 8 KiB for the Nitehawk, and 32 KiB (F446) or 128 KiB (H743) for the Leviathan. With no offset the flash finishes but Klipper never starts. Double-click SW1 (Leviathan, 12.15) or RESET (Nitehawk, 12.19) for Katapult, fix the setting and flash again.
 - **Never seeing `Clock Reference` in menuconfig.** It appears only once *Enable extra low-level configuration options* is ticked. Without it the build quietly uses 8 MHz, flashes cleanly and never shows up over USB. Double-click SW1 for Katapult, fix the setting and flash again: no DFU needed.
 - **Following the V1.3 Leviathan guide on a V1.2 board.** That is STM32H743/25 MHz/128 KiB against STM32F446/12 MHz/32 KiB. Read the processor chip and the serial ID before menuconfig, not after.
 - **Filling in `home_xy_position` with a guess.** `-10,-10` failing is the safety interlock working. A plausible wrong value drives the nozzle into the plate.

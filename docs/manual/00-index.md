@@ -4,7 +4,7 @@ This is the single track for building an **LDO Voron 2.4 R2 Rev D+, 350 mm, blue
 
 Every printed part is made here, on a **Prusa Core One+** on Gen 1 GT2 belts (the Gen 2 belt upgrade is deferred to the INDX rebuild this winter), in Prusament ASA Galaxy Black with a Prusament ASA Blue accent: 33 plates, 177.4 h, 2017 g black + 445 g blue; B11's bay ducts are PETG, outside those totals — see [Plate plans](../print/plate-plans.md) for every diagram at a glance.
 
-Begin with the [pre-B00 checks](print/B00-calibration-and-jigs.md#before-b00-belt-and-hot-bed-checks) — a belt pluck check, a hot first-layer check and the brim-gap ladder, on the current Gen 1 belts and the cold-probe start — and until then with [slicer setup](print/00-slicer-setup.md) and the `(pre-kit)` steps of Ch 00 — the [home page](../index.md) lists the order. The Voron kit is expected in **early November 2026**, before the 177.4 h run (all thirteen batches, 33 plates) has finished. Keep printing in numeric order, B00 → B10, then B12 and B13; start Ch 01–03 when the kit lands while later batches print, and start each chapter once the bins its row's "needs" list names are full. [**Ch 00 — Before you start**](00-before-you-start.md) opens the day the cartons land and needs only the B00 bins.
+**The print run is finished and the kit is here (15 December 2026), so the build starts at row 36, the [Ch 00 kit check](00-before-you-start.md#kit-check).** On a new device, open the [plate board](../print/plate-board.md) first and tap **Print run finished: mark everything**. Rows 1, 2, 4–13 and 32–35 are the print run, kept for reference: B00 → B10, then B12 and B13, with B11 cut in after B07. Start each build row once the rows and bins in its "needs" list are done.
 
 Keep two pages open at the bench: [**Tonight**](00-tonight.md), a fresh 30/60/90-minute session planner built from every chapter's `Time:` and `Pause:` lines and every plate's print time, for deciding what fits in the time you have — including "start plate X, then …" when the printer is free; and the print pages — [checklists](../print/checklists.md) and [bin labels with QR codes](../print/bin-labels.md) — for the garage bench where a tablet doesn't survive.
 
@@ -93,7 +93,7 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
     - *Gate:* none: row 36 repeats the five details later chapters depend on
     - *Sessions:* 3 × ~30 min, all done
 - **36 · Build** — [Ch 00 — Kit check](00-before-you-start.md#kit-check) **KIT** · ~0.2 of Ch 00's 3.0–4.5 · needs: the kit; adult only
-    - *Gate:* deck panel thickness written down, toolboard a V2, ten LDO parts binned, four corner brackets found, XY endstop labels read (Step 00.33)
+    - *Gate:* deck panel thickness written down, toolboard a V2, ten kinds of LDO part binned, four corner brackets found, XY endstop labels read (Step 00.33)
     - *Sessions:* 1 × ~10 min
 - **37 · Build** — [Ch 00 Lessons 1–2 — name the fasteners, sort the kit into the trays](00-before-you-start.md#lesson-1-name-the-fasteners) **KIT** · ~0.75 of Ch 00's 3.0–4.5 · needs: row 36; the three printed hardware trays
     - *Gate:* every fastener bag in its labelled tray compartment (Steps 00.25–00.26, 00.7, 00.12)
@@ -131,7 +131,7 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
 - **15 · Build** — [Ch 12 Part 1 — image the Pi, install Klipper/Moonraker/Mainsail, edit `printer.cfg` on the bench](12-software.md) **KIT** · ~1.5 of Ch 12's 2.0–3.0 · needs: the Pi from carton 1 (*Electronics 1*), the bought microSD card and a USB-C supply — no hardware gate
     - *Gate:* Pi on the network, web UI up, bench-powered from USB-C
     - *Sessions:* 6 × ~30 min (the first, Steps 12.2–12.3, before the kit)
-- **3 · Build** — [Ch 00a — Mains safety](00a-mains-safety.md) · 0.75–1.0 · needs: Ch 00 Steps 00.8 and 00.30 as reading (the tool table and the log) — no kit part is touched
+- **3 · Build** — [Ch 00a — Mains safety](00a-mains-safety.md) · 0.75–1.0 · needs: Ch 00 Steps 00.8 and 00.30 as reading (the tool table and the log) — no kit part is fitted or wired
     - *Gate:* Checkpoint 00a: mains-work owner and room rule written down, meter tested live and dead, "what to do when it smokes/trips/bites" decided
     - *Sessions:* 2 × ~30 min
 - **24 · Build** — [Ch 09 — Electronics bay](09-electronics-bay.md) **KIT** · 3.0–4.5 · needs: Ch 01–03, Ch 06, Ch 08 (the USB-adapter stack), Ch 00a; bins for Ch 09 full (B07, all seven B11 plates)
@@ -140,7 +140,7 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
 - **25 · Build** — [Ch 10 — Wiring](10-wiring.md) **KIT** · 5.0–7.0 · needs: Ch 03, Ch 06, Ch 07, Ch 08, Ch 09; bins for Ch 10 full (B05, B07, B08 `mount.stl`, B02 `[a]_faceplate`, B11 strip fin and AC lids) — the TFT module is built at 10.50; the camera's 3 m USB cable, laid at 10.81
     - *Gate:* **Checkpoint 10**: LDO Checkpoint #1, the SSR/bed re-check (10.21) and the dead sweep (10.73–10.79), machine unplugged. Hard gate: the bay does not close until it passes (survey W8)
     - *Sessions:* 14 × ~30 min
-- **26 · Build** — [Ch 12 Part 2 — flash both MCUs, paste the serial paths, config check](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) **KIT** · ~1.0 of 2.0–3.0 · needs: Ch 10
+- **26 · Build** — [Ch 12 Part 2 — flash the toolboard, and the Leviathan only if its factory firmware fails the test; paste the serial paths, config check](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) **KIT** · ~1.0 of 2.0–3.0 · needs: Ch 10
     - *Gate:* Checkpoint 12: toolboard ID reads `stm32g0b1xx` (survey W13); every 350 mm value uncommented (survey W14)
     - *Sessions:* 3 × ~30 min
 - **27 · Build** — [Ch 11 Part A — skirts, bay fans, bottom panel, Z belt covers, Nevermore, spool, door hinges](11-skirts-panels-door.md#part-a-before-ch-13-machine-unplugged) **KIT** · 3.0–4.0 · needs: Ch 10 Checkpoint 10, Ch 12 Part 2; bins for Ch 11 full (B02, B07, B08, B09, B10)
@@ -161,13 +161,15 @@ Markers: **KIT** = needs the Voron kit to have arrived · **2P** = two people ·
 
 **No second person tonight?** A **2P** row (16, 20, 21, 29) can wait while bench work that touches no frame goes ahead, each once its bins are full: Ch 04's sub-assemblies (Steps 04.1–04.37), the Nevermore plenum and cartridge (Steps 11.26–11.37) and the Clicky-Clack door parts (Steps 11.44–11.50).
 
-**Row 1, and why the whole run stays on Gen 1.** The Gen 2 belt upgrade (Prusa order 1787919456, shipped) is deferred to this winter, done together with the INDX 8-tool conversion — Prusa documents the combined install (<https://help.prusa3d.com/article/assemblling-the-prusa-indx-core-one-with-the-gen-2-upgrade_1147602>). The printer is commissioned and printing well, the upgrade fixes neither open issue on the bench (loadcell/heater noise, PETG infill strands), and a heatbed swap now would put the closed bed calibration at risk and force a belt retune, XY-homing recal and a start-G-code re-sync of all 29 3MFs — one teardown instead of two. Row 1's three checks (belt pluck, hot first layer, brim-gap ladder) confirm the machine is fit to carry the whole 150.9 h run. Revised 2026-10-01: the kit's expansion joints and nozzle wiper were to be fitted before those checks (correction #34); revised again 2026-10-28 (Alex): neither is fitted, the plates keep the cold-probe start, and only the GT1.5 belts wait for INDX.
+**Row 1, and why the whole run stays on Gen 1.** The Gen 2 belt upgrade (Prusa order 1787919456, shipped) is deferred to this winter, done together with the INDX 8-tool conversion — Prusa documents the combined install (<https://help.prusa3d.com/article/assemblling-the-prusa-indx-core-one-with-the-gen-2-upgrade_1147602>). The printer is commissioned and printing well, the upgrade fixes neither open issue on the bench (loadcell/heater noise, PETG infill strands), and a heatbed swap now would put the closed bed calibration at risk and force a belt retune, XY-homing recal and a start-G-code re-sync of every plate project — one teardown instead of two. Row 1's three checks (belt pluck, hot first layer, brim-gap ladder) confirm the machine is fit to carry the whole run. Revised 2026-10-01: the kit's expansion joints and nozzle wiper were to be fitted before those checks (correction #34); revised again 2026-10-28 (Alex): neither is fitted, the plates keep the cold-probe start, and only the GT1.5 belts wait for INDX.
 
 **Dependencies inside B02.** The accent day prints once, but its parts are consumed at five different times: plates P1 to P3 gate Ch 02 (the Z drive baseplates, belt tensioners and Z tensioners are shared out across them); the raised cable bridge (P4, fitted), its stock 2-hole fallback (P2) and the endstop pod (P1) go to Ch 05; the Stealthburner accent parts go to Ch 08: the r2 main body, both guidlers and the latch from P5, the latch shuttle from P4 (their Clockwork 2 copies on P1, P2 and P4 are superseded); **B02-P2 and B02-P4** gate Ch 04 (the left and right A/B tensioners); the upper Z belt clips (one each on P1 and P2, two on P4) go to Ch 05 and the lower ones, split the same way, to Ch 06 Part A; the cable cover (P4) goes to bin 07-X; the chain retainer brackets (P1, P2) to Ch 10, bagged with the chain at Step 06.26; the TFT faceplate (P1) to Ch 10 Step 10.50; and the belt guards, fan grills, keystone blanks and door `Handle` are not needed until Ch 11.
 
 ---
 
 ## Critical path
+
+The print and calendar rows below are the plan as it stood before the run; what is left is the hands-on time.
 
 | | |
 |---|---|
@@ -190,8 +192,8 @@ Assumptions: 22 h/week of hands-on (2 h on each of five weekdays, 6 h on each of
 
 | Chapter | Scope | Time (h) | Sessions | Prerequisites |
 |---|---|---|---|---|
-| [00 — Before you start](00-before-you-start.md) | Inventory against the BOM, tools, flat reference, heat-set practice, clean and grease all seven rails | 3.0–4.5 | 9 × ~30 min | The kit; B00 (both rail guides; `Heatset_Practice` is spent at Gate B before the kit). Gate B's **rail row** (Step B00.7) runs on kit day, out of carton 1 |
-| [00a — Mains safety](00a-mains-safety.md) | Decide who does the mains work, buy and test the meter, agree the who's-in-the-room and smoke/trip/bite rules — read before Ch 09 | 0.75–1.0 | 2 × ~30 min | Ch 00 Steps 00.8 and 00.30 as reading. No kit part, no printed part — doable before the kit |
+| [00 — Before you start](00-before-you-start.md) | Inventory against the BOM, tools, flat reference, heat-set practice, clean and grease all seven rails | 3.0–4.5 | 10 × ~30 min | The kit; B00 (both rail guides; `Heatset_Practice` is spent at Gate B before the kit). Gate B's **rail row** (Step B00.7) runs on kit day, out of carton 1 |
+| [00a — Mains safety](00a-mains-safety.md) | Decide who does the mains work, buy and test the meter, agree the who's-in-the-room and smoke/trip/bite rules — read before Ch 09 | 0.75–1.0 | 2 × ~30 min | Ch 00 Steps 00.8 and 00.30 as reading. No printed part; no kit part is fitted, Lesson 2 only looks at the ferrules and the AC inlet |
 | [01 — Frame](01-frame.md) | 2020 frame and the two bed extrusions, squared on a verified-flat surface | 2.5–4.0 | 4 × ~40 min | Ch 00. No printed part required |
 | [02 — Z drives, Z idlers, Z rails, deck](02-z-drives.md) | Four Z drives, four Z idlers, four Z rails, deck panel and supports | 4.25–6.25 | 11 × ~30 min | Ch 01; B00, B01, B02 (B05's rail stops optional, Step 02.10) |
 | [03 — Build plate](03-build-plate.md) | 355×355×10 mm plate, magnet sheet, bed leads left loose above deck for Ch 09's WAGO breakout | 1.5–2.5 | 4 × ~30 min | Ch 01, Ch 02. No printed part required |
@@ -200,11 +202,11 @@ Assumptions: 22 h/week of hands-on (2 h on each of five weekdays, 6 h on each of
 | [06 Part A — Z axis](06-z-axis-and-gantry-squaring.md#part-a-chapter-06-z-axis-mechanical) | Hang the gantry on the Z joints, belt all four Z corners | 3.5–5.0 | 8 × ~30 min | Ch 02, Ch 05; B02, B05 |
 | [06b — Gantry squaring](06-z-axis-and-gantry-squaring.md#part-b-chapter-06b-gantry-squaring) | The real squaring pass, **cold** — needs motor control, so it runs out of Ch 13; ends at provisional A/B tension. The hot soak and final tension are Ch 14 | ~1.0 | 1 × ~60 min, unbroken | Ch 13 Step 13.34 |
 | [07 — A/B belts](07-ab-belts.md) | Cut, route and clamp both CoreXY belts; provisional tension; inductive probe on the carriage | 2.5–4.0 | 5 × ~30 min | Ch 04, Ch 05, Ch 06 Part A; B02, B03, B04 |
-| [08 — Toolhead](08-toolhead.md) | Stealthburner r2, Clockwork 2.5, Revo Voron (HF nozzle), Nitehawk-SB V2, hung on the carriage; Klicky bagged | 3.0–4.5 | 10 × ~30 min | Ch 05, Ch 07; B02, B04, B06 |
+| [08 — Toolhead](08-toolhead.md) | Stealthburner r2, Clockwork 2.5, Revo Voron (HF nozzle), Nitehawk-SB V2, hung on the carriage; Klicky bagged | 3.0–4.5 | 10 × ~30 min | Ch 05, Ch 07; B02, B04, B06, B07 (`usb_adapter_mount_partial_cover`) |
 | [09 — Electronics bay](09-electronics-bay.md) | DIN rails, ducts, PSU, SSR, Leviathan and Pi, mains inlet, WAGOs, both endstops — mounted, not wired | 3.0–4.5 | 8 × ~30 min | Ch 01–03, Ch 06, Ch 08 (USB-adapter stack), Ch 00a; B07, B11 (all seven plates) |
 | [10 — Wiring](10-wiring.md) | Every harness, ending at Checkpoint 10, the dead meter sweep | 5.0–7.0 | 14 × ~30 min | Ch 03, Ch 06, Ch 07, Ch 08, Ch 09; B05, B07, B08 (`mount.stl`), B02 (`[a]_faceplate`) — both at Step 10.50; B11 (strip fin, AC lids) at Step 10.80 |
 | [11 — Skirts, panels, door, filtration](11-skirts-panels-door.md) | Part A closes the bay and builds the door hinges and handle; Part B fits the back, side and top panels and hangs the Clicky-Clack door after Ch 06b; Part C fits the side spool holder and camera | 3.0–4.0 + 1.0–2.0 | 11 + 5 × ~30 min (19 with Part C) | Part A: Ch 10 + Checkpoint 10, Ch 12 Part 2; B02, B07, B08, B09, B10 (by Step 11.46). Part B also Ch 13, Ch 06b; B09, B10, B02 `Handle`, B07 `handlebar_spacer_x4`, B11 DC lids |
-| [12 — Software](12-software.md) | Pi image, Klipper/Moonraker/Mainsail, both MCUs flashed, `printer.cfg` for a 350 Rev D+ | 2.0–3.0 | 9 × ~30 min | Part 1: the Pi only. Part 2: Ch 10 + Checkpoint 10. No printed part required |
+| [12 — Software](12-software.md) | Pi image, Klipper/Moonraker/Mainsail, the toolboard flashed (the Leviathan only if Step 12.14's test fails), `printer.cfg` for a 350 Rev D+ | 2.0–3.0 | 9 × ~30 min | Part 1: the Pi only. Part 2: Ch 10 + Checkpoint 10. No printed part required |
 | [13 — Initial startup](13-initial-startup.md) | First power-on through temps, fans, motors, endstops, homing, PID, QGL, Z=0, bed mesh and the first cube; optional nozzle scrubber (Part L) | 2.5–4.0 | 10 × ~30 min (14 with Part L) | Ch 06 Part A, Ch 07, Ch 10, Ch 11 Part A, Ch 12. No printed part required |
 | [14 — Calibration and tuning](14-calibration.md) | Hot soak with the chamber closed, Z joints tightened hot, final belt tension, squaring and QGL re-check; then rotation distance, chamber and `PRINT_START`, cube measurement, input shaper, PA, flow; the chamber exhaust fan from B13, if Step 14.25 passes (Part H) | 3.0–4.5 | 14 × ~30 min (20 with Part H) | Ch 13, Ch 06b, Ch 11 Part B, Ch 12; the B00 reference cube and Ch 13's cube |
 
@@ -217,7 +219,7 @@ Assumptions: 22 h/week of hands-on (2 h on each of five weekdays, 6 h on each of
 
 ### Print batches
 
-Full table with grams and plate counts: [print/README.md](print/README.md). Profile, overrides and the two-part calibration gate: [print/00-slicer-setup.md](print/00-slicer-setup.md). Print order is the timeline above — all thirteen batches in numeric order, B00 → B10, then B12 and B13, overlapping the build. B11, the PETG V0 bay ducting, is outside the run and its totals (rows 32–33): P1–P3 print between B07 and B08, P4 and P5 at the next free slot after the kit-day bay measurements.
+Full table with grams and plate counts: [print/README.md](print/README.md). Profile, overrides and the two-part calibration gate: [print/00-slicer-setup.md](print/00-slicer-setup.md). Print order is the timeline above — all thirteen batches in numeric order, B00 → B10, then B12 and B13, overlapping the build. B11, the PETG V0 bay ducting, is outside the run and its totals (rows 32–33): P1–P3 and P6 print between B07 and B08, P4, P5 and P7 at the next free slot after the kit-day bay measurements.
 
 | Batch | Scope | Plates · hours | Print gate |
 |---|---|---|---|

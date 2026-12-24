@@ -2435,9 +2435,9 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next.",
+     "leave_state": "Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay in tray C for the build. Tick Checkpoint 00, then Ch 02 is next.",
      "helpers": [],
-     "text": "Lesson 6 — Heat-set inserts · Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay bagged for the build. Ch 02 is next."
+     "text": "Lesson 6 — Heat-set inserts · Step 00.13 → Step 00.16 · ~35 min · leave-state: Gate B's insert row is done: the press's height stop is set, the working temperature is written on tape on the press and the seven KADRICK inserts fill the coupon's seven pockets. Raise and park the head, switch the press off and let the tip cool before you walk away; the kit's own 153 inserts stay in tray C for the build. Tick Checkpoint 00, then Ch 02 is next."
     }
    ]
   },
@@ -2558,7 +2558,7 @@
       ],
       [
        "02.12",
-       "Reads the caliper display aloud so you can check it against the tape."
+       "Reads the caliper display aloud so you can check it against the film."
       ],
       [
        "02.13",
@@ -5055,7 +5055,7 @@
   },
   {
    "n": 26,
-   "label": "Ch 12 Part 2 — flash both MCUs, paste the serial paths, config check",
+   "label": "Ch 12 Part 2 — flash the toolboard, and the Leviathan only if its factory firmware fails the test; paste the serial paths, config check",
    "kind": "Build",
    "kit": true,
    "segments": [
@@ -5707,9 +5707,9 @@
      "plate": null,
      "print_hours": null,
      "run": null,
-     "leave_state": "hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first.",
+     "leave_state": "hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish. If you had to stop it with `M112`, send `FIRMWARE_RESTART` with a hand under the gantry, heat up again, then send `G28` and `QUAD_GANTRY_LEVEL`.",
      "helpers": [],
-     "text": "Lesson 7 — Gates and shrinking numbers · Step 13.32 → Step 13.33 · ~15 min · leave-state: hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish, or send `SET_STEPPER_ENABLE STEPPER=stepper_x ENABLE=0` / `…stepper_y…` (never `M84`) and home again first."
+     "text": "Lesson 7 — Gates and shrinking numbers · Step 13.32 → Step 13.33 · ~15 min · leave-state: hot `PROBE_ACCURACY` passed and QGL converges. Heaters can go off; `SET_IDLE_TIMEOUT TIMEOUT=1800` puts the timeout back (Ch 06b raises it again at Step 06b.1). Do not stop mid-QGL with the gantry at an unknown tilt; let the macro finish. If you had to stop it with `M112`, send `FIRMWARE_RESTART` with a hand under the gantry, heat up again, then send `G28` and `QUAD_GANTRY_LEVEL`."
     },
     {
      "id": "13-initial-startup#7",

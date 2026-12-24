@@ -194,7 +194,7 @@ if __name__ == "__main__":
             "- Pull the fuse: C14 L → outgoing brown now **open** even with the rocker on. "
             "Put the fuse back.\n\n"
             "Any deviation from that pattern means the inlet is miswired — stop and fix it "
-            "before anything else. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)\n"
+            "before anything else. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)\n"
         ),
         "Source line, plain": (
             "Source: [Voron manual p.15](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=15) · "

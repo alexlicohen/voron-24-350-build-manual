@@ -343,14 +343,17 @@ def _gantry_side(d, x0, x1, y, motors_down, rail_col=dd.STEEL):
     my = y + 50 if motors_down else y - 50 - 120
     d.rect(x1 - 60, my, 100, 120, fill=dd.GREY_F, stroke=dd.GREY, sw=3, rx=6)
     d.text(x1 - 10, my + 70, "motor", size=dd.T_MIN, anchor="middle", weight=700)
-    # X extrusion section mid-way, hanging from the Y carriage on the rail side,
-    # its rail on the front face
+    # XY joint wrapped round the Y extrusion, 27 mm past it on the rail side and 7 mm on
+    # the other (CAD); the X extrusion section sits level with the Y extrusion, its rail
+    # on the front face. 2.2 px/mm, as the Y extrusion.
     xc = (x0 + x1) / 2 - 40
-    xy = y + rs * (22 + 12 + 34)
-    d.rect(xc - 40, min(ry, xy) + (12 if motors_down else 0), 80,
-           abs(xy - ry) - 12 + 26, fill=dd.BLACKPART_F, stroke=dd.BLACKPART, sw=3, rx=4)
-    dd.profile2020(d, xc, xy, 2.6)
-    d.rect(xc - 26 - 12, xy - 20, 12, 40, fill=rail_col, stroke=dd.GREY, sw=2)
+    jy0, jy1 = (y - 37, y + 81) if motors_down else (y - 81, y + 37)
+    d.rect(xc - 86, jy0, 108, jy1 - jy0, fill=dd.BLACKPART_F, stroke=dd.BLACKPART, sw=3,
+           rx=6)
+    dd.profile2020(d, xc, y, 2.2)
+    d.rect(xc - 40, y - 13, 18, 26, fill=rail_col, stroke=dd.GREY, sw=2)
+    # the tape that keeps the joint from rolling along the Y rail
+    d.rect(xc - 124, y - 11, 66, 22, fill=dd.AMBER_F, stroke=dd.AMBER, sw=3, rx=3)
 
 
 def _tape(d, x, y, s):
@@ -364,6 +367,7 @@ def d605_turn_over_and_mark() -> dd.Doc:
     top = dd.step_header(d, "Turn it over, mark the ends")
     py = top + 18
     x0, x1 = 200, 960
+    xj = (x0 + x1) / 2 - 40              # the X beam and its joint
 
     # now: upside down on the bench
     d.panel(30, py, 1140, 380)
@@ -374,12 +378,16 @@ def d605_turn_over_and_mark() -> dd.Doc:
     d.text(x1 - 10, py + 358, "back", size=dd.T_MIN, anchor="middle", weight=600,
            fill=dd.MUTED)
 
-    # turn over, in the gap between the panels
-    ay = py + 428
-    d.path(f"M 470 {ay - 30} C 540 {ay + 40} 660 {ay + 40} 730 {ay - 30}",
-           stroke=dd.ORANGE, sw=7, marker="arwo")
-    dd.callout(d, 400, ay - 20, 1)
-    d.text(770, ay + 2, "turn it over", size=dd.T_LAB, weight=700)
+    d.text(xj - 104, py + 168, "tape the joint to", size=dd.T_MIN, anchor="end", weight=700)
+    d.text(xj - 104, py + 204, "the Y extrusion", size=dd.T_MIN, anchor="end", weight=700)
+
+    # roll about the front-to-back line, in the gap between the panels
+    ay = py + 425
+    d.line(400, ay, 640, ay, stroke=dd.MUTED, sw=3, dash="14 8")
+    d.path(f"M 540 {ay - 34} A 22 28 0 1 0 540 {ay + 12}", stroke=dd.ORANGE, sw=5,
+           marker="arwo")
+    dd.callout(d, 350, ay, 1)
+    d.text(670, ay + 11, "roll it side over side", size=dd.T_LAB, weight=700)
 
     # right way up, marked
     by = py + 470
@@ -390,7 +398,7 @@ def d605_turn_over_and_mark() -> dd.Doc:
     d.text(x0 + 330, gy + 150, "rails underneath", size=dd.T_MIN, weight=600,
            fill=dd.MUTED)
     d.text(x0 + 70, gy + 150, "X rail", size=dd.T_MIN, weight=600, fill=dd.MUTED)
-    d.leader(500, gy + 68, x0 + 150, gy + 125, col=dd.MUTED)
+    d.leader(xj - 32, gy + 8, x0 + 150, gy + 125, col=dd.MUTED)
     d.text(x0 + 70, gy + 186, "to the front", size=dd.T_MIN, weight=600, fill=dd.MUTED)
     _tape(d, x0 + 30, gy - 90, "FRONT")
     _tape(d, x1 - 150, gy - 90, "BACK")
@@ -498,16 +506,18 @@ DIAGRAMS = [
         "fn": d605_turn_over_and_mark,
         "shows": [
             "The gantry from the left side, front on the left: upside down on the bench "
-            "with the A/B motors up (as Ch 05 left it), turned over (1) to motors down, Y "
-            "rails underneath and the X rail facing front, then FRONT and BACK tape on its "
-            "ends (2) and the same marks on the frame.",
+            "with the A/B motors up (as Ch 05 left it), the XY joint taped to the Y extrusion, "
+            "rolled side over side (1) to motors down, Y rails underneath and the X rail "
+            "facing front, then FRONT and BACK tape on its ends (2) and the same marks on "
+            "the frame. The X beam is level with the Y extrusions; only its joint wraps "
+            "onto the rail side (CAD).",
         ],
         "insert": [
             ("06-z-axis-and-gantry-squaring.md", "Step 06.11", "the turn-over and the marks"),
         ],
         "verify": [
-            "Which axis the gantry rolls about is not drawn; the front stays on the left in "
-            "both views and the tape marks settle it. Parts are blocks, not outlines.",
+            "Parts are blocks, not outlines. The tape on the joint is our own precaution, not "
+            "the manual's; its size and place are schematic.",
         ],
     },
 ]

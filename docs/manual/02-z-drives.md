@@ -100,11 +100,11 @@ The `_xN` suffix is the quantity you need, not the number of copies in the file 
 | Rubber foot, 38×19 mm | 4 |
 | Deck panel, acrylic black 469×469 | 1 |
 
-Quantities cross-checked against the LDO Rev D+ 350 BOM ([350_BOM/Rev_D+](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)); the LDO kit ships 6× MGN9H-400 and 1× MGN12H-400 — four of the MGN9s are yours here, the other two are the gantry Y rails in Chapter 05.
+Quantities cross-checked against the LDO Rev D+ 350 BOM ([350_BOM/Rev_D+](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)); the LDO kit ships 6× MGN9H-400 and 1× MGN12H-400 — four of the MGN9s are yours here, the other two are the gantry Y rails in Chapter 05.
 
 **Notes behind "Read first"**
 
-- **The rails were cleaned and greased in Ch 00, not here.** Flip-and-pack needs access to the back of the rail, which you lose the moment it is bolted to an extrusion — so if any of Z0–Z3 was missed, fix it before Step 02.06, not after ([rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide); survey §4.4 #5, §5.2 W9).
+- **The rails were cleaned and greased in Ch 00, not here.** Flip-and-pack needs access to the back of the rail, which you lose the moment it is bolted to an extrusion — so if any of Z0–Z3 was missed, fix it before Step 02.06, not after ([rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide); survey §4.4 #5, §5.2 W9).
 - **The Z motors are the only place in the whole printer that uses 16T pulleys.** They look almost identical to the 20T. Get them off the bench when this chapter is done (p.38; survey §4.4 #7).
 - **Every set screw gets threadlocker and must land on the flat/D-cut of the shaft.** Loose set screws are the single most reported failure on this machine (p.32; §5.2 W12).
 - **Two corners take `_a` parts, two take `_b`, and diagonal corners share a hand** — `_a` at Z0 (front-left) and Z2 (rear-right), `_b` at Z1 (rear-left) and Z3 (front-right); map at Step 02.02, dry-fit at Step 02.29. A wrong-hand drive bolts on fine and is only found in Ch 06 when the Z belt goes on and the 20T is not under its idler.
@@ -116,13 +116,13 @@ Quantities cross-checked against the LDO Rev D+ 350 BOM ([350_BOM/Rev_D+](https:
 
 - [Voron 2.4r2 assembly manual (pinned `de7e89d`)](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf) pages 22–51 — Z rails, deck panel, drive assemblies, motor mounts, corner installs, Z idlers
 - [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) — deck supports at p.29–30, the second-hole rail rule, precision spacers, tight T-nuts
-- [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — quantities, motor and rail part numbers, the deck panel line (3 mm on the web page, 4 mm on the kit's paper sheet)
-- [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) — the flip-and-pack method the four Z rails were prepped with in Ch 00
-- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) — the 36-insert pass
-- [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) — Z0–Z3 → `STEPPER-0`…`STEPPER-3`
-- [LDO wiring guide § Installing the DIN Rails and Wire Ducts](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#installing-the-din-rails-and-wire-ducts) — why the four deck bolts wait for Ch 09
+- [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — quantities, motor and rail part numbers, the deck panel line (3 mm on the web page, 4 mm on the kit's paper sheet)
+- [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) — the flip-and-pack method the four Z rails were prepped with in Ch 00
+- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) — the 36-insert pass
+- [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) — Z0–Z3 → `STEPPER-0`…`STEPPER-3`
+- [LDO wiring guide § Installing the DIN Rails and Wire Ducts](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#installing-the-din-rails-and-wire-ducts) — why the four deck bolts wait for Ch 09
 - [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) — `gear_ratio: 80:16`, `rotation_distance: 40`
-- [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) — the optional `z_rail_stop_x4`
+- [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) — the optional `z_rail_stop_x4`
 - [Voron-2 `STLs/Z_Drive`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Z_Drive), [Voron-2 `STLs/Z_Idlers`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Z_Idlers), [Voron-2 `STLs/Panel_Mounting`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Panel_Mounting), [Voron-2 `STLs/Tools`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Tools)
 - [survey](../voron-build-instructions-survey.md) §4.3, §4.4, §5.2 · [print plan](../voron-print-plan.md) batches B00/B01/B02
 
@@ -163,7 +163,7 @@ To tell the hands apart, lay the parts with their cradles (the half-round bearin
 
 Reprint a warped `z_drive_main` rather than forcing it: it holds the shaft in line for the whole Z axis. That is our own quality rule; LDO's printed parts guide does not say it.
 
-Source: [Voron manual p.22](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=22) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:08:47](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11327s)
+Source: [Voron manual p.22](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=22) · [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [print plan](../voron-print-plan.md) · [Video: Part 1 @3:08:47](https://www.youtube.com/watch?v=feTxcc0LIWM&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=11327s)
 
 ### Step 02.02 — Learn the four Z positions before you build anything
 
@@ -183,11 +183,11 @@ Source: [Voron manual p.22](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Helper:** Writes Z0 to Z3 on four tape flags and sticks one per corner.
 
-The kit's wiring and Klipper settings assume these names: on the Leviathan board, Z0 plugs into `STEPPER-0`, Z1 into `STEPPER-1`, Z2 into `STEPPER-2` and Z3 into `STEPPER-3`. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+The kit's wiring and Klipper settings assume these names: on the Leviathan board, Z0 plugs into `STEPPER-0`, Z1 into `STEPPER-1`, Z2 into `STEPPER-2` and Z3 into `STEPPER-3`. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
 The hand map comes from the official CAD model, not from a manual page. Step 02.29 confirms it by dry-fitting the first drive at Z0 before any screw goes in.
 
-Source: [Voron manual p.23](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=23) · [Voron manual p.40](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=40) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Voron-2 CAD `Voron_2.4r2_Assembly_STEP.zip` @ `de7e89d`](https://github.com/VoronDesign/Voron-2/blob/de7e89d/CAD/Voron_2.4r2_Assembly_STEP.zip) (corner map)
+Source: [Voron manual p.23](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=23) · [Voron manual p.40](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=40) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) · [Voron-2 CAD `Voron_2.4r2_Assembly_STEP.zip` @ `de7e89d`](https://github.com/VoronDesign/Voron-2/blob/de7e89d/CAD/Voron_2.4r2_Assembly_STEP.zip) (corner map)
 
 ### Step 02.03 — Confirm the Gate B press temperature on the first real insert
 
@@ -210,9 +210,9 @@ Source: [Voron manual p.23](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 ⚠ The press tip and a freshly set insert both burn. Raise and park the head between inserts, keep the bench ventilated, hold parts by the far edge until they cool, and switch the press off between sessions.
 
-LDO's guide asks for plastic that goes very soft but not runny. A bulge means it got too hot: our rule of thumb, not LDO's, is 10 °C cooler and a slower push for the next insert, and the retainer gets reprinted. The kit supplies 153 inserts for the whole build. This one is the first of the 36 in the drive parts, and none go into a coupon. [src](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+LDO's guide asks for plastic that goes very soft but not runny. A bulge means it got too hot: our rule of thumb, not LDO's, is 10 °C cooler and a slower push for the next insert, and the retainer gets reprinted. The kit supplies 153 inserts for the whole build. This one is the first of the 36 in the drive parts, and none go into a coupon. [src](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ### Step 02.04 — Seat the heat-set inserts in the Z drive parts
 
@@ -241,7 +241,7 @@ Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 Before you start, count the insert pockets on your own parts. A pocket is **Ø4.7 mm wide and 5 mm deep**; a plain M3 screw hole is Ø3.4 mm. If a part shows a different number of pockets than this step says, trust the part.
 
-Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+Source: [Voron manual p.31](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=31) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
 **You can now:** tell an `_a` part from its `_b` mirror, and set a heat-set insert straight and flush, with no bulge in the plastic around it.
 
@@ -271,9 +271,9 @@ How do you fasten something long and thin without bending it? A linear rail has 
 
 **Helper:** Runs each carriage end to end over the bench and says smooth or notchy.
 
-If a rail was missed, do Ch 00 Steps 00.18–00.20 on it now and let it dry completely before it goes near the frame. The kit includes **no** grease, and the rails ship with a shipping oil, not a lubricant. If you have to prep a rail here, use NLGI 0 or NLGI 1 grease: Super Lube 21030, Mobilux EP1/EP2, or white lithium. [src](https://docs.ldomotors.com/guides/rail_grease_guide)
+If a rail was missed, do Ch 00 Steps 00.18–00.20 on it now and let it dry completely before it goes near the frame. The kit includes **no** grease, and the rails ship with a shipping oil, not a lubricant. If you have to prep a rail here, use NLGI 0 or NLGI 1 grease: Super Lube 21030, Mobilux EP1/EP2, or white lithium. [src](https://docs.ldomotors.com/guides/rail-grease-guide)
 
-Source: [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail_grease_guide) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq)
+Source: [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=24) · [LDO rail grease guide](https://docs.ldomotors.com/guides/rail-grease-guide) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq)
 
 ### Step 02.06 — Fit the first Z rail, centred, with the MGN9 guides
 
@@ -294,7 +294,9 @@ Source: [Voron manual p.24](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 1. With the rail flat on the bench, peel off the end-stop bands from Step 00.17 and tape the carriage at mid-rail.
 2. Choose the bottom end. Tape-mark holes 2, 4 and on up to 18 from that end, and slip a `MGN9_rail_guide` over each end.
-3. Roll nine M3 T-nuts into that slot, swapping any that jams. Stand the rail on the hex key and start the nine screws finger-tight.
+3. Roll nine M3 T-nuts into that slot, swapping any that jams. Stand the rail on the hex key and start the screws finger-tight.
+
+The taped carriage always hides at least one marked hole. Start the screws you can reach, then untape the carriage, slide it along with a hand on it, tape it again and start the last one.
 
 **Check:** The rail is centred, standing on the key, carriage taped, nine screws started, and holes 1, 19 and 20 empty.
 
@@ -318,8 +320,8 @@ Source: [Voron manual p.25](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Tighten from the middle of the rail outward, one above, then one below. Make each one snug, just tight with no force: an M3 screw in a T-nut strips easily.
-2. Take the two guides off, peel the tape off the carriage and, keeping a hand on it, run it along the rail.
+1. Untape the carriage and keep a hand on it. Tighten from the middle outward, one above, then one below, sliding the carriage off each screw as you reach it. Snug, no force: an M3 screw in a T-nut strips easily.
+2. Take the two guides off and run the carriage along the rail.
 3. If you feel a tight spot, loosen the screws and tighten again from the centre.
 
 **Check:** The carriage feels the same at every point over the rail's whole length. Any tight spot means the rail is not lying flat.
@@ -400,7 +402,7 @@ Do not confuse these with the rubber rail stopper LDO also uses under the Z join
 
 The CAD picture shows the 250 machine: an MGN9 300 mm rail on a 430 mm vertical, with about 107 mm bare above it. The stop clips to the rail's end, not at a measured height.
 
-Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed_part_guide_rev_d) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [CAD render — assets/cad/PILOT.md](assets/cad/PILOT.md) · [Video: Part 4 @1:27:15](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5235s) · CAD: Voron 2.4r2 STEP @ de7e89d
+Source: [LDO printed parts guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/printed-part-guide-rev-d) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [CAD render — assets/cad/PILOT.md](assets/cad/PILOT.md) · [Video: Part 4 @1:27:15](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5235s) · CAD: Voron 2.4r2 STEP @ de7e89d
 
 **You can now:** repeat a fitting four times the same way, and say which face each Z rail goes on and which rail it faces.
 
@@ -438,7 +440,7 @@ Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 ![Voron manual p.28](assets/manual-pages/manual-p028.png){ crop="0.40 0.57 0.90 0.84" }
 ![`deck_support_3mm` — the printed clip; the manual never draws it](assets/parts/deck_support_3mm_x8.png){ width=240 }
 
-**What you're looking at:** The deck panel is the acrylic floor between the electronics bay below and the print chamber above. Its clips must match its thickness, and the sources disagree: LDO's note for p.29–30 and this kit's paper parts sheet say **4 mm**, so `deck_support_4mm`; LDO's web parts list says **3 mm**. Your caliper decides. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+**What you're looking at:** The deck panel is the acrylic floor between the electronics bay below and the print chamber above. Its clips must match its thickness, and the sources disagree: LDO's note for p.29–30 and this kit's paper parts sheet say **4 mm**, so `deck_support_4mm`; LDO's web parts list says **3 mm**. Your caliper decides. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 **Parts:**
 
@@ -449,14 +451,14 @@ Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Read the kit-day thickness taped on the panel's film (Step 00.4) and confirm it on one edge with the caliper.
+1. Read the thickness written on the panel's film at Step 00.33 and confirm it on one edge with the caliper.
 2. Lay out the eight clips of that thickness. B01-P2 printed **both** sets: bag the other set as spares.
 
-**Check:** The caliper agrees with the taped number within 0.1 mm, the number is logged, and eight matching clips are on the bench.
+**Check:** The caliper agrees with the number on the film within 0.1 mm, the number is logged, and eight matching clips are on the bench.
 
-**Helper:** Reads the caliper display aloud so you can check it against the tape.
+**Helper:** Reads the caliper display aloud so you can check it against the film.
 
-Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=28) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 2 @0:56:54](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3414s)
+Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=28) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 2 @0:56:54](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3414s)
 
 ### Step 02.13 — Drop the deck panel in, notch to the back
 
@@ -478,7 +480,7 @@ Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Helper:** Holds the far edge of the deck panel level as it lowers into the frame.
 
-Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=28) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [Voron manual p.28](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=28) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ### Step 02.14 — Fit the deck support clips
 
@@ -524,7 +526,7 @@ Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 If a DIN rail's own slots will not line up when you get there, Ch 09 shortens the DIN rail by a few mm rather than moving the panel. [src](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=29)
 
-Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=29) · [LDO wiring guide § Installing the DIN Rails and Wire Ducts](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#installing-the-din-rails-and-wire-ducts)
+Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=29) · [LDO wiring guide § Installing the DIN Rails and Wire Ducts](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#installing-the-din-rails-and-wire-ducts)
 
 ### Step 02.16 — Fix the printer's orientation in your head
 
@@ -536,7 +538,7 @@ Source: [Voron manual p.29](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. Stick a strip of masking tape on the **front bottom frame extrusion**, the one the front ends of the two bed extrusions run into, and write FRONT on it.
+1. Stick a strip of masking tape on the **front bottom frame extrusion**, the one opposite the deck panel's notch, and write FRONT on it.
 2. Stand facing the FRONT tape and learn the corners upside down: Z0 is near you on your right, Z3 near you on your left, Z1 far right and Z2 far left.
 
 **Check:** The front is marked, and with the printer upside down you can point at Z0, Z1, Z2 and Z3 without looking them up.
@@ -575,15 +577,15 @@ A pulley has to hold on to its shaft, and a set screw is how. A set screw is a s
 
 **Helper:** Reads the caliper aloud: 33 mm from the long shaft end to the pulley.
 
-The kit's M4×4 set screws arrive with threadlocker already on them, a thread glue that stops screws shaking loose, so add no more. If a screw has clearly been used before or shows no compound, add Loctite 243, and keep it off the printed parts. [src](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+The kit's M4×4 set screws arrive with threadlocker already on them, a thread glue that stops screws shaking loose, so add no more. If a screw has clearly been used before or shows no compound, add Loctite 243, and keep it off the printed parts. [src](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
-Source: [Voron manual p.32](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=32) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
+Source: [Voron manual p.32](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=32) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)
 
 ### Step 02.18 — Verify the pulley at 33 mm, then repeat ×4
 
 ![Voron manual p.32](assets/manual-pages/manual-p032.png){ crop="0.60 0.20 0.93 0.68" }
 
-**What you're looking at:** The same 33 mm on all four shafts puts the four 20T pulleys in one plane, so the four corners lift evenly.
+**What you're looking at:** The 33 mm sets where the 20T sits inside the drive's housing, so that the shaft and pulley match the drawing on manual p.35. All four shafts need the same measurement.
 
 **Parts:**
 
@@ -605,7 +607,7 @@ Source: [Voron manual p.32](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 ### Step 02.19 — Build the bearing/pulley stack on each shaft
 
-![The shaft stack from the side: 625, 20T, two spacers, 625, two spacers, 80T, 625, with 33 mm from the long end to the 20T](assets/diagrams/201-z-shaft-stack.svg)
+![The shaft stack from the side: 625 level with the short shaft end, a small gap, 20T, two spacers, 625, two spacers, 80T, a small gap, 625, with 33 mm from the long end to the 20T](assets/diagrams/201-z-shaft-stack.svg)
 ![Voron manual p.33](assets/manual-pages/manual-p033.png){ crop="0.14 0.14 0.84 0.50" }
 ![Z drive gear train and Z belt loop](assets/diagrams/04-z-drive-gear-train.svg)
 
@@ -620,9 +622,11 @@ Source: [Voron manual p.32](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. On each shaft, slide a 625 against the 20T's collar, the plain sleeve with the set screws.
+1. On each shaft, slide a 625 onto the short end, level with the shaft's end.
 2. On the 20T's other side, in order: **two spacers, a 625, two spacers, the 80T, and the last 625 at the end.**
 3. Press each on by hand, pushing only on a bearing's inner ring.
+
+Manual p.33 draws two gaps of about 2 mm: one between the short-end bearing and the 20T's collar, the plain sleeve with the set screws, and one between the 80T and the last bearing. Bearings pushed hard against the pulleys miss their cradles when the shaft goes into the housing.
 
 **Check:** The stack matches the p.33 drawing, both outer bearings spin freely, no spacer sits crooked, and the 80T runs true without rim wobble.
 
@@ -692,7 +696,7 @@ Check an assembly while you can still see inside it. Once the main body goes on,
 
 1. Start with an `_a` retainer, inserts facing down and cradles facing up.
 2. Lower the shaft in so each 625 drops into a cradle, belt loop in the pocket.
-3. If a bearing will not seat by hand, lift the shaft and look for a crooked spacer or a plastic blob in the cradle. Never heat or hammer it.
+3. If a bearing will not seat by hand, slide it along the shaft to its cradle, and look for a crooked spacer or plastic blob. Never heat or hammer.
 
 **Check:** All three bearings sit in their cradles, the shaft lies parallel to the flat face, and the loop lies in its pocket.
 
@@ -850,9 +854,9 @@ Source: [Voron manual p.38](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 To tell the mounts apart, stand one on its print face with the foot arm on your right, running toward you: the motor plate, the arm with the half-round notch, is the far edge on `_a` and the near edge on `_b`. Go by the notch, not by thickness: the arms differ by only 1.5 mm and the picture is not to scale.
 
-In Ch 10 the four motor cables look the same; each gets its corner name at Step 02.38. The Voron manual's own motor wiring does **not** apply to this kit. Wire the Z motors by LDO's Rev D wiring guide: Z0 front-left to `STEPPER-0`, Z1 rear-left to `STEPPER-1`, Z2 rear-right to `STEPPER-2`, Z3 front-right to `STEPPER-3`. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [wiring guide](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers)
+In Ch 10 the four motor cables look the same; each gets its corner name at Step 02.38. The Voron manual's own motor wiring does **not** apply to this kit. Wire the Z motors by LDO's Rev D wiring guide: Z0 front-left to `STEPPER-0`, Z1 rear-left to `STEPPER-1`, Z2 rear-right to `STEPPER-2`, Z3 front-right to `STEPPER-3`. [src](https://docs.ldomotors.com/voron/voron2/build-faq) · [wiring guide](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers)
 
-Source: [Voron manual p.39](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=39) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 2 @1:19:26](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4766s)
+Source: [Voron manual p.39](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=39) · [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) · [Video: Part 2 @1:19:26](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4766s)
 
 **You can now:** explain what the 80:16 gearing does for Z, and why a pulley with the wrong tooth count is a mistake you cannot see.
 
@@ -1077,7 +1081,7 @@ One finished corner now becomes three more. Diagonal corners share a hand, so Z2
 
 **Helper:** Writes Z0 to Z3 on the motor cable labels by physical corner.
 
-Source: [Voron manual p.47](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=47) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-steppers) · [Video: Part 2 @0:02:14](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=134s)
+Source: [Voron manual p.47](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=47) · [LDO wiring guide § Connecting Steppers](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-steppers) · [Video: Part 2 @0:02:14](https://www.youtube.com/watch?v=2U0YahE8w_0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=134s)
 
 **You can now:** build the mirror image of a finished assembly at the right corner, and label each part by where it really is.
 

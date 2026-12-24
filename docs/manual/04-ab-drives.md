@@ -84,7 +84,7 @@ All ten are in Voron-2 `STLs/Gantry/AB_Drive_Units/` and `STLs/Gantry/Front_Idle
 **Notes behind "Read first"**
 
 - **A and B parts are mirrored and swap silently.** The A drive's printed frames carry a **cutout** the B frames do not have (p.73, circled). Only `a_drive_frame_upper` has the two heat-set insert bosses — `b_drive_frame_upper` has none. Build one complete assembly at a time; never have both sets of frames loose on the bench together.
-- **Where each assembly ends up, standing in front of the printer: A = rear right, B = rear left.** The official manual shows it (p.63, p.83 — A on the right, B on the left, seen from the front) but never writes it; the LDO wiring guide does, and the LDO Klipper config repeats it (`## B Stepper - Left`, `## A Stepper - Right`). It follows that the A idler is the **front right** pair and the B idler the **front left** pair. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d)
+- **Where each assembly ends up, standing in front of the printer: A = rear right, B = rear left.** The official manual shows it (p.63, p.83 — A on the right, B on the left, seen from the front) but never writes it; the LDO wiring guide does, and the LDO Klipper config repeats it (`## B Stepper - Left`, `## A Stepper - Right`). It follows that the A idler is the **front right** pair and the B idler the **front left** pair. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d)
 - **The bearing stacks are the mistake everyone makes.** Every F695 pair goes **flange-out** — the two plain faces touch, the two flanges face away from each other — with one spacer above the pair and one below. The drive's far post takes **two** such pairs (4 bearings, 4 spacers); the near post and each front idler take **one** (2 bearings, 2 spacers).
 - **The A and B pulleys sit at different heights and face opposite ways**: A is hub-down at 16.5 mm (p.75), B is hub-up at 6.5 mm (p.79). That difference is what stacks the two belt planes. No amount of belt tension in Ch 07 will fix it if you set them the same.
 - **Short a bearing, spacer or pulley?** This chapter needs exactly 16 F695, 16 spacers and the two 6 mm pulleys. Recount against your Ch 00 inventory sheet, then contact Fabreeko support. Never borrow a 9 mm Z pulley.
@@ -93,11 +93,11 @@ All ten are in Voron-2 `STLs/Gantry/AB_Drive_Units/` and `STLs/Gantry/Front_Idle
 **Sources for this chapter:**
 
 - [Voron 2.4r2 assembly manual (pinned `de7e89d`)](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf) pages 62–81 — idler stacks, tension arms, drive frames, bearing stack-ups, pulley heights, motor orientation
-- [LDO wiring guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) — A = rear right, B = rear left; the manual draws it (p.63, p.83) but never writes it
+- [LDO wiring guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) — A = rear right, B = rear left; the manual draws it (p.63, p.83) but never writes it
 - [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) — `## A Stepper - Right` / `## B Stepper - Left`, and `full_steps_per_rotation: 400` for the 0.9° A/B motors
 - [LDO Build Notes (Rev D)](https://docs.ldomotors.com/voron/voron2/build-faq) — no entry exists for p.62–81; the only deviation is the standing brass M5 precision spacer substitution from their p.19 note
-- [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — the two 6 mm 20T pulleys vs the four 9 mm Z pulleys, and the 0.9° motor part number
-- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide) — the four-insert pass
+- [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) — the two 6 mm 20T pulleys vs the four 9 mm Z pulleys, and the 0.9° motor part number
+- [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide) — the four-insert pass
 - [Voron-2 `STLs/Gantry/AB_Drive_Units`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Gantry/AB_Drive_Units), [Voron-2 `STLs/Gantry/Front_Idlers`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Gantry/Front_Idlers), [Voron-2 `STLs/Tools`](https://github.com/VoronDesign/Voron-2/tree/de7e89d/STLs/Tools)
 - [survey](../voron-build-instructions-survey.md) §4.4 · [print plan](../voron-print-plan.md) batches B00/B02/B03
 
@@ -162,9 +162,9 @@ Source: [Voron manual p.62](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 The upper idler frames are the other way round: `front_idler_right_upper` is 12.0 mm tall and `front_idler_left_upper` 21.6 mm. Measure those if the lower pair is unclear. The 10 mm difference between the lower frames is what splits the two belts onto two levels.
 
-Which motor is A comes from LDO's wiring guide, not the Voron manual: **A = rear right → HV-STEPPER-1**, **B = rear left → HV-STEPPER-0**. [src](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) Get this backwards and a jog along Y runs the wrong way, or X and Y trade places; the motor chart at Step 13.23 catches it. [src](https://raw.githubusercontent.com/VoronDesign/Voron-Documentation/main/build/startup/images/V2-motor-configuration-guide.png)
+Which motor is A comes from LDO's wiring guide, not the Voron manual: **A = rear right → HV-STEPPER-1**, **B = rear left → HV-STEPPER-0**. [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) Get this backwards and a jog along Y runs the wrong way, or X and Y trade places; the motor chart at Step 13.23 catches it. [src](https://raw.githubusercontent.com/VoronDesign/Voron-Documentation/main/build/startup/images/V2-motor-configuration-guide.png)
 
-Source: [Voron manual p.63](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=63) · [LDO wiring guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [Video: Part 3 @1:18:02](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4682s)
+Source: [Voron manual p.63](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=63) · [LDO wiring guide (Rev D)](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [Video: Part 3 @1:18:02](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4682s)
 
 ---
 
@@ -191,7 +191,7 @@ Source: [Voron manual p.63](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 If you ran the B03 insert pass that Step 00.16 plans, just confirm the two inserts are there and move on.
 
-Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=64) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=64) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
 ---
 
@@ -215,7 +215,7 @@ Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 ⚠ The press tip and a freshly set insert both burn. Raise and park the head between inserts, keep the bench ventilated, hold parts by the far edge until they cool, and switch the press off between sessions.
 
-Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=64) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset_insert_tool_guide)
+Source: [Voron manual p.64](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=64) · [LDO heat-set insert tool guide](https://docs.ldomotors.com/guides/heatset-insert-tool-guide)
 
 ---
 
@@ -639,7 +639,7 @@ Source: [Voron manual p.74](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 2. Squeeze the two frames together and turn the drive over, so the screw heads are on top. Turn the two screws down alternately, two turns at a time, until the frames meet.
 3. **Do not over-tighten: these screws thread into plastic.**
 
-**Check:** both bearing pairs still spin freely with the frames closed, and neither screw went past closed and snug.
+**Check:** all three bearing pairs still spin freely with the frames closed, and neither screw went past closed and snug.
 
 Source: [Voron manual p.74](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=74)
 
@@ -682,7 +682,7 @@ Stand the jig on its long bottom edge on the flat of the motor face, beside the 
 
 The two A/B motors are **0.9°** (`LDO-42STH48-2004MAH(VRN)`); the four Z motors are 1.8° and look the same. Read the label: **-2004MAH** is A/B (0.9°), **-2004AC** is Z (1.8°), so take an A/B motor, not a spare Z motor. This is why the LDO config carries `full_steps_per_rotation: 400` in `[stepper_x]` and `[stepper_y]`, set in Ch 12. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
-Source: [Voron manual p.75](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=75) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 3 @1:11:48](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4308s)
+Source: [Voron manual p.75](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=75) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg) · [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+) · [Video: Part 3 @1:11:48](https://www.youtube.com/watch?v=ii14-2COjuA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=4308s)
 
 ---
 
@@ -723,7 +723,7 @@ Source: [Voron manual p.75](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 - reused: the A motor with its pulley
 
-**Do:** Keep the drive the right way up, screw heads on top, and fit the motor into the frame from below with the **cable exit facing inboard**: toward the middle of the rear extrusion, where the B drive sits.
+**Do:** Keep the drive the right way up, screw heads on top, and fit the motor into the frame from below with the **cable exit facing inboard**. On the bench, that is the side of the flange **without** the belt ridges, where the rear extrusion goes in.
 
 **Check:** with A at the rear right, its motor cable exits toward the middle of the machine, not out toward the right skirt.
 
@@ -877,7 +877,7 @@ Source: [Voron manual p.78](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 1. Lower `b_drive_frame_lower` onto both stacks. Squeeze the two frames together, turn the drive over so the screw heads are on top, and turn the two M5×30 BHCS down alternately until the frames meet.
 2. **Do not over-tighten: these screws thread straight into plastic.**
 
-**Check:** both bearing pairs spin freely with the frames closed.
+**Check:** all three bearing pairs spin freely with the frames closed.
 
 Source: [Voron manual p.78](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=78)
 
@@ -946,7 +946,7 @@ Source: [Voron manual p.79](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 - reused: the B motor with its pulley
 
-**Do:** Keep the drive the right way up, screw heads on top, and fit the motor from below with the **cable exit facing inboard**, mirrored from the A drive, so that with B at the rear left its cable also points toward the middle of the machine.
+**Do:** Keep the drive the right way up, screw heads on top, and fit the motor from below with the **cable exit facing inboard**, mirrored from the A drive: again the side of the flange **without** the belt ridges.
 
 **Check:** the two cable exits face each other when you hold both drives in their build positions. That is the manual's own test.
 

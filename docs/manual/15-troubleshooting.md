@@ -169,7 +169,7 @@ Four taps, worst case: the phase you are in, the symptom, what you actually see,
     - Nothing powers on, or something was destroyed
         - Nothing powers on at all
 
-            The inlet is miswired, or the machine is unplugged as designed. Re-run the inlet continuity pattern, then Checkpoint #1, then the bus re-check that follows the SSR and bed leads. [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it) · [10.23](10-wiring.md#step-1023-first-power-on-then-off-again) · [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered)
+            Unplugged as designed, a tripped GFCI or breaker, a blown inlet fuse, or a miswired inlet. If it tripped, unplug and find the cause before you reset it. Otherwise, unplugged: test the fuse cap to cap, then the inlet continuity pattern, then Checkpoint #1, then the bus re-check that follows the SSR and bed leads. [00a.12](00a-mains-safety.md#step-00a12-decide-now-what-you-do-when-it-smokes-trips-or-bites) · [10.18](10-wiring.md#step-1018-colour-groups-are-shorted) · [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it) · [10.23](10-wiring.md#step-1023-first-power-on-then-off-again) · [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered)
 
         - The PSU was destroyed on first switch-on
 
@@ -229,10 +229,10 @@ Four taps, worst case: the phase you are in, the symptom, what you actually see,
 
             A rubber rail stopper is still on the rail, or the gantry is racked. Pull the stoppers, then square the gantry. [13.1](13-initial-startup.md#step-131-clear-the-machine-and-stage-the-bench) · [06b.14](06-z-axis-and-gantry-squaring.md#step-06b14-de-rack-the-gantry-then-tighten-the-xy-joints)
 
-    - Klipper will not start, or every pin is wrong at once
-        - Every nhk pin behaves wrongly at once
+    - Klipper will not start, or a board is missing
+        - Pin gpio21 is not a valid pin name on mcu nhk
 
-            The Rev D config was loaded instead of the sbv2 file. Grep for nhk:PB8 before uploading; Rev D+ needs the sbv2 config. [12.21](12-software.md#step-1221-download-the-correct-config-file)
+            The Rev D config was loaded instead of the sbv2 file, and Klipper refuses to start on it. Fetch the sbv2 file again. [12.21](12-software.md#step-1221-download-the-correct-config-file)
 
         - Unable to open serial port
 
@@ -464,7 +464,7 @@ Source: [Ch 08 Common mistakes](08-toolhead.md#common-mistakes) · [Ch 13 — Wh
 
 | Symptom | Likely cause | Fix | Owned by |
 |---|---|---|---|
-| Nothing powers on at all | inlet miswired, or the machine is unplugged as designed | re-run the inlet continuity pattern, then Checkpoint #1, then the bus re-check after the SSR and bed leads | [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it), [10.23](10-wiring.md#step-1023-first-power-on-then-off-again), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered) |
+| Nothing powers on at all | unplugged as designed, the outlet's GFCI or breaker has tripped, the inlet fuse has blown, or the inlet is miswired | tripped: unplug, and find out why before you reset it. Otherwise, unplugged: test the fuse cap to cap, re-run the inlet continuity pattern, then Checkpoint #1, then the bus re-check after the SSR and bed leads | [00a.12](00a-mains-safety.md#step-00a12-decide-now-what-you-do-when-it-smokes-trips-or-bites), [10.18](10-wiring.md#step-1018-colour-groups-are-shorted), [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it), [10.23](10-wiring.md#step-1023-first-power-on-then-off-again), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered) |
 | PSU destroyed on first switch-on | 115/230 V selector set for the wrong mains | there is no fix after the fact — the selector is checked twice for this reason | [10.2](10-wiring.md#step-102-set-the-psu-input-voltage-selector), [10.22](10-wiring.md#step-1022-re-check-the-voltage-selector) |
 | A 24 V node beeps continuously against its ground | reversed lead or a stray strand | find it before power-on; every node must read finite and rising, never 0 Ω | [10.74](10-wiring.md#step-1074-24-v-rails), [10.29](10-wiring.md#step-1029-meter-the-24-v-rail-for-shorts) |
 | A PE row fails the bonding sweep | missing PE lead, or anodising under a washer | scrape the anodising; re-land the lead | [10.77](10-wiring.md#step-1077-protective-earth-bonding), [10.16](10-wiring.md#step-1016-frame-pe) |
@@ -561,10 +561,13 @@ Source: [Ch 05 Step 05.44](05-gantry.md#step-0544-run-the-x-axis-end-to-end) · 
 
 | Symptom | Likely cause | Fix | Owned by |
 |---|---|---|---|
-| Every `nhk:` pin behaves wrongly at once | `leviathan-printer-rev-d.cfg` loaded instead of the `-sbv2` file | grep for `nhk:PB8` before uploading; Rev D+ needs the `-sbv2` config | [12.21](12-software.md#step-1221-download-the-correct-config-file), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
+| Klipper stops with `Pin 'gpio21' is not a valid pin name on mcu 'nhk'`, or `Option 'probe_points' in section 'resonance_tester' must be specified` | `leviathan-printer-rev-d.cfg` loaded instead of the `-sbv2` file, or the 350 mm lines still commented | `grep -c gpio printer.cfg`: 20 is the wrong file, so fetch the `-sbv2` one; 0 is the right one, so uncomment its 350 mm lines | [12.21](12-software.md#step-1221-download-the-correct-config-file), [12.27](12-software.md#step-1227-350-mm-resonance-probe-point-and-the-g32-homing-end-position), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
 | `mcu 'nhk': Unable to connect`, with `mcu 'nhk': Unable to open serial port` lines in `klippy.log` | serial path not pasted, or the board is not flashed | re-read both paths and paste them | [12.23](12-software.md#step-1223-paste-the-two-serial-paths), [13.4](13-initial-startup.md#step-134-connect-klipper-and-confirm-both-mcus) |
-| Katapult is gone and the board will not flash | bootloader offset omitted in `make menuconfig` | recover over DFU with the board buttons, then re-flash with the right offset | [12.16](12-software.md#step-1216-recovery-only-reinstall-katapult-on-the-leviathan-over-dfu), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
-| `menuconfig` settings do not match the board | following the V1.3 Leviathan guide on a V1.2 board (or the reverse) | read the silkscreen and the serial ID *before* menuconfig | [12.13](12-software.md#step-1213-identify-your-leviathan-revision-before-you-build-anything), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
+| The flash finished but the board never comes back as `usb-Klipper_…` | wrong bootloader offset or clock in `make menuconfig` | Leviathan: 12.15's recovery, fix menuconfig, rebuild, flash again; DFU at 12.16 only if no `usb-katapult_…` line appears. Nitehawk: 12.19 | [12.15](12-software.md#step-1215-flash-the-leviathan-through-katapult), [12.16](12-software.md#step-1216-recovery-only-reinstall-katapult-on-the-leviathan-over-dfu), [12.19](12-software.md#step-1219-fallback-flash-the-nitehawk-through-katapult), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
+| `MCU Protocol error`, ending `Command format mismatch` or `Unknown command` | the firmware on the board it names and the Klipper on the Pi come from different versions, usually after an update | rebuild from the current `~/klipper` and flash that board: `mcu 'nhk'` is the toolboard, `mcu 'mcu'` the Leviathan | [12.37](12-software.md#step-1237-the-config-compiles-check), [12.17](12-software.md#step-1217-build-klipper-firmware-for-the-nitehawk-sb-v2), [12.14](12-software.md#step-1214-build-klipper-firmware-for-the-leviathan) |
+| `Unknown spi_bus 'spi4'` | the two serial paths are swapped | `[mcu]` gets the Leviathan's path, `[mcu nhk]` the `stm32g0b1xx` one | [12.23](12-software.md#step-1223-paste-the-two-serial-paths) |
+| A print sits at *Chamber … C* and **Cancel** does nothing | `TEMPERATURE_WAIT` has no timeout, and **Cancel** queues behind it | Mainsail's red Emergency Stop, then `FIRMWARE_RESTART`; the gantry sinks when the Z motors let go. Then set `CHAMBER=` below what 14.8 measured | [12.36](12-software.md#step-1236-replace-print_start-with-a-skeleton-that-waits-on-the-chamber), [14.8](14-calibration.md#step-148-set-the-chamber-target-and-understand-the-soak) |
+| `menuconfig` settings do not match the board | following the V1.3 Leviathan guide on a V1.2 board (or the reverse) | read the processor chip and the serial ID *before* menuconfig | [12.13](12-software.md#step-1213-identify-your-leviathan-revision-before-you-build-anything), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
 | Both boards flashed twice, for no reason | MCU firmware built before the Update Manager ran | update the host first, then flash | [Ch 12 Common mistakes](12-software.md#common-mistakes) |
 | `Unknown command:"BED_MESH_CLEAR"` at the end of a print | no `[bed_mesh]` section | add it — a warning, not a failure, but you have no mesh | [12.34](12-software.md#step-1234-add-a-bed_mesh-section), [13.38](13-initial-startup.md#step-1338-confirm-the-bed_mesh-section-from-ch-12) |
 | The whole mesh is offset by a constant | `[bed_mesh]` added without `zero_reference_position` | the Omron's `z_offset` is 0 by design; pin the reference to bed centre | [12.34](12-software.md#step-1234-add-a-bed_mesh-section), [Ch 12 Common mistakes](12-software.md#common-mistakes) |
@@ -586,7 +589,7 @@ These have no symptom until they are expensive. They are in the chapters' *Commo
 | Trap | What it costs | Owned by |
 |---|---|---|
 | Fitting a rail before greasing it | the rail comes off again, or runs dry for the life of the machine | [00.19](00-before-you-start.md#step-0019-flip-and-pack), [02.05](02-z-drives.md#step-0205-confirm-the-four-z-rails-are-already-cleaned-and-greased) |
-| Missing a heat-set insert before a part is closed | six M3×40 out and the shaft assembly lifted (Z drive); a gantry teardown (XY joint) | [00.16](00-before-you-start.md#step-0016-plan-the-153-inserts), [02.04](02-z-drives.md#step-0204-seat-the-heat-set-inserts-in-the-z-drive-parts), [08.03](08-toolhead.md#step-083-inserts-clockwork-25-main-body) |
+| Missing a heat-set insert before a part is closed | six M3×40 out and the shaft assembly lifted (Z drive); the extruder stripped back to bare plastic (Clockwork 2.5) | [00.16](00-before-you-start.md#step-0016-plan-the-153-inserts), [02.04](02-z-drives.md#step-0204-seat-the-heat-set-inserts-in-the-z-drive-parts), [08.03](08-toolhead.md#step-083-inserts-clockwork-25-main-body) |
 | Fitting the titanium backers after the gantry is built | ~3 h teardown — their T-nut slots are capped by the drive and idler frames | [05.16](05-gantry.md#step-0516-unpack-and-identify-the-titanium-backers), [Ch 05 Common mistakes](05-gantry.md#common-mistakes) |
 | Using a **Y** rail's end hole | the rail comes off and goes back on — the Y end holes are where the p.89–90 T-nuts pass; the X rail uses both end holes (p.101) | [00.22](00-before-you-start.md#step-0022-understand-the-rail-jigs-before-you-need-them), [05.11](05-gantry.md#step-0511-centre-and-start-the-first-mgn9-rail) |
 | Skipping the reserved T-nuts at p.90 | Ch 06's Z joints and Ch 10's chain hardware have nowhere to bolt to | [05.13](05-gantry.md#step-0513-second-y-axis-then-load-the-end-m5-t-nuts), [Ch 05 Common mistakes](05-gantry.md#common-mistakes) |

@@ -512,7 +512,7 @@ Pause: ~25 min since the last pause (plus the 1½–2 h soak) — all six belts 
 
 **Do:**
 
-1. Filament loaded, heat the hotend to 260 °C, the ASA print temperature.
+1. Filament loaded, send `G28` and `G0 X175 Y10 Z50 F6000`, then heat the hotend to 260 °C.
 2. Send `M83` and `G1 E1 F60` so the motor is on and holding. Pull the clip off the collet, the push-in ring on top of the extruder, press the ring down and pull the PTFE tube out. Tape the filament **120 mm** above the collet, then send:
 
 ```
@@ -586,7 +586,7 @@ Then click **SAVE & RESTART**, so Klipper loads the edited macro; if you have ho
 
 ⚠ Run it from the console with the machine cold, and watch Ch 12's order: it homes, heats the bed, soaks for a set time, runs QGL hot, re-homes Z, meshes, parks at X5 Y5, heats the nozzle, then purges. Send `PRINT_END` afterwards, or the hand run leaves the heaters on.
 
-⚠ **Keep `CHAMBER=0` until the previous step has told you what your chamber actually reaches.** `TEMPERATURE_WAIT` has **no timeout**: a `CHAMBER=50` the machine never reaches blocks the print forever, and the only way out is cancelling it. [src](https://www.klipper3d.org/G-Codes.html#temperature_wait)
+⚠ **Keep `CHAMBER=0` until the previous step has told you what your chamber actually reaches.** `TEMPERATURE_WAIT` has **no timeout**: a `CHAMBER=50` the machine never reaches blocks the print forever, and Mainsail's Cancel only queues behind it. The way out is `M112` alone on the line, then `FIRMWARE_RESTART`; the gantry sinks when the Z motors let go. [src](https://www.klipper3d.org/FAQ.html#how-do-i-cancel-an-m109m190-wait-for-temperature-request)
 
 The slicer side already exists: the `Voron 2.4 350` printer preset from Ch 13 calls `PRINT_START BED=[first_layer_bed_temperature] EXTRUDER=[first_layer_temperature] CHAMBER=0 FILAMENT={filament_type[initial_tool]}` and `PRINT_END`, and the purge line needs nothing from it, because it lives in the macro. Only `CHAMBER=` changes, once, and per filament, never as a number in the printer preset, where PLA and PETG would wait for it too: change `CHAMBER=0` to `CHAMBER={chamber_minimal_temperature[initial_tool]}`. Save the Prusament ASA filament preset as `Voron ASA` and set its Chamber temperature *Minimal* a few degrees **below** 14.8's settled value, never at or above it. Prusa's PLA and PETG presets carry Minimal 0: no wait.
 
@@ -641,7 +641,7 @@ Source: [Voron-2 `STLs/Test_Prints/`](https://github.com/VoronDesign/Voron-2/tre
 | Y, mid-height | 30.00 mm | ______ | ______ | ±0.15 mm | see below |
 | Z (total height) | 30.00 mm | ______ | ______ | ±0.10 mm | over → first layer under-squished; under → over-squished |
 | X at first layer | — | ______ | ______ | within 0.15 mm of mid-height X | elephant-foot compensation wrong; adjust in 0.05 mm steps |
-| Corner snap test | — | pass/fail | pass/fail | must not delaminate along a layer line | chamber too cold or fan too high |
+| Corner snap test, last: bend one corner off with pliers | — | pass/fail | pass/fail | must not delaminate along a layer line | chamber too cold or fan too high |
 
 **Check:** Both cubes are inside tolerance, X and Y within ±0.15 mm and Z within ±0.10 mm of 30.00 mm, and within 0.15 mm of *each other*.
 
@@ -1107,7 +1107,7 @@ Pause: ~30 min since the last pause — both extrusion-multiplier passes done, e
 **Do:**
 
 1. Print one more cube, or any wide flat part, and repeat the live-Z procedure (nudging the nozzle height while the first layer prints) from [Ch 13 Step 13.42](13-initial-startup.md#step-1342-print-it-and-set-the-first-layer-squish).
-2. Once the print has ended, save with `Z_OFFSET_APPLY_ENDSTOP`, then `SAVE_CONFIG`; a save mid-print restarts Klipper and ends the print.
+2. Once the print has ended, send `Z_OFFSET_APPLY_ENDSTOP`, then `G0 Z30` if the nozzle is lower. With a hand under the gantry, send `SAVE_CONFIG`; mid-print it would end the print.
 
 **Check:** The bottom surface is smooth, with the lines still individually visible and no gaps.
 
@@ -1382,7 +1382,7 @@ Pause: ~30 min since the last pause — the housing on the back panel, the exhau
 
 ### Step 14.30 — Shut down, unplug and prove it dead
 
-![Only after the Pi is shut down and the cord is out of the wall, the inlet and the room: the PSU's terminals with L, N and FG in red as mains, never probed, and the meter on minus V and plus V holding 0 V for ten seconds](assets/diagrams/1405-psu-prove-dead.svg)
+![Only after the Pi is shut down, a minute has passed and the cord is out of the wall, the inlet and the room: the PSU's terminals with L, N and FG in red as mains, never probed, and the meter on minus V and plus V holding 0 V for ten seconds](assets/diagrams/1405-psu-prove-dead.svg)
 
 **Lesson 18 — Dead before the bay opens.** This session teaches the routine for any work inside the electronics bay: shut down, unplug, take the cord away and prove the machine dead with a meter before a hand goes in. A jumper sets each fan port's voltage and a wrong one destroys the fan or the board, so you count the jumpers against the list before power returns. One adult does the shut-down and the proving; the helper stays out of the room until the meter holds 0 V and the cord is gone.
 
@@ -1394,7 +1394,7 @@ Pause: ~30 min since the last pause — the housing on the back panel, the exhau
 
 **Do:**
 
-1. Shut the Pi down from Mainsail and wait for its ACT LED to stop.
+1. Shut the Pi down from Mainsail, then wait a minute after Mainsail loses the printer.
 2. Switch the rocker off, unplug the cord from the wall and then from the inlet, and take the cord out of the room.
 3. Lay the machine on its side, open the bottom panel, and measure DC volts from +V to −V.
 
@@ -1402,7 +1402,7 @@ Pause: ~30 min since the last pause — the housing on the back panel, the exhau
 
 ⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult at the machine until this Check passes. The helper stays out of the room until the meter holds 0 V and the cord is gone.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Ch 11 Step 11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Ch 11 Step 11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead)
 
 ---
 
@@ -1412,7 +1412,7 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 ![Diagram — the Leviathan's five selection headers after Part H: Fan0, Fan2 and Fan3 jumpered at 24 V, Probe and Fan1 bare, the fan's 2-pin plug on FAN0 with red on +](assets/diagrams/exhaust-b-jumpers.svg)
 ![Diagram — the fan lead's route from the housing through the Z-chain notch and the bay to FAN0](assets/diagrams/exhaust-a-lead-route.svg)
 
-**What you're looking at:** FAN0 is the first of the Leviathan's four fan sockets, a 3-pin XH socket on pin `PB7`: power, ground and a speed signal left unused. The jumper block sets each port's voltage.
+**What you're looking at:** FAN0 is the first of the Leviathan's four fan sockets, a 3-pin XH socket printed `T PB7 +`: speed signal, switched ground, power. The jumper block sets each port's voltage.
 
 **Parts:**
 
@@ -1424,14 +1424,16 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 **Do:**
 
 1. Join the extension to the fan lead and run it down the inside of the back panel on VHB tie points, through the Z-chain notch.
-2. Plug it into FAN0's power and ground pins, red on the same side as FAN2's red.
+2. Plug it onto FAN0's `PB7` and `+` pins, red on `+` as on FAN2, with `T` left empty.
 3. Put the jumper on Fan0's 24 V pins.
 
 **Check:** There are exactly three jumpers, on Fan0, Fan2 and Fan3, all on the 24 V pins, with Fan1 and Probe bare, and the lead is clear of the bed and the gantry.
 
+LDO's V1.3 board files label the same three pins `PB8(T) | PB7(-) | (+)`, in the same order, so your board may read that instead.
+
 ⚠ From here on this machine has three jumpers and a live FAN0, not the two jumpers Ch 10 checks for. A jumper on 5 V, or a 5 V fan on 24 V, destroys the fan or the board.
 
-Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [Leviathan `voron2_leviathan.cfg` — FAN0 = PB7](https://github.com/MotorDynamicsLab/Leviathan/blob/878c3c4/Klipper_config/voron2_leviathan.cfg#L324-L327) · [Leviathan V1.3 schematic — FAN_0 is a JST XH 3-pin](https://github.com/MotorDynamicsLab/Leviathan/blob/878c3c4/KiCad/V1.3/Leviathan_V1.3.sch)
+Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-v1-3) (manual p.7) · [Leviathan `voron2_leviathan.cfg` — FAN0 = PB7](https://github.com/MotorDynamicsLab/Leviathan/blob/878c3c4/Klipper_config/voron2_leviathan.cfg#L324-L327) · [LDO photo: V1.3 fan ports and their labels](https://raw.githubusercontent.com/MotorDynamicsLab/Leviathan/878c3c4/Media/voltageselection_V1.3.jpg) · [Leviathan V1.3 board file — FAN0 is J22](https://github.com/MotorDynamicsLab/Leviathan/blob/878c3c4/KiCad/V1.3/Leviathan_V1.3.kicad_pcb) · [Leviathan V1.3 schematic — FAN_0 is a JST XH 3-pin](https://github.com/MotorDynamicsLab/Leviathan/blob/878c3c4/KiCad/V1.3/Leviathan_V1.3.sch)
 
 ---
 
@@ -1439,18 +1441,18 @@ Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-
 
 (no image — see text)
 
-**What you're looking at:** The first power-on after the bay was open repeats Ch 13's routine: a hand on the rocker switch and eyes on the board. A new lead and a third jumper are the only changes since the last good start.
+**What you're looking at:** The first power-on after the bay was open repeats Ch 13's closed-bay routine: a hand on the rocker switch, and eyes on the toolboard's lights and the touchscreen. A new lead and a third jumper are the only changes since the last good start.
 
 **Parts:** none.
 
 **Do:**
 
 1. Close the bottom panel, stand the machine upright, and plug the cord back in.
-2. Power on with a hand on the rocker, as at [13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch).
+2. Power on with a hand on the rocker, as at [13.9](13-initial-startup.md#step-139-hotend-fan-stealthburner-bottom-fan).
 
 **Check:** Klipper shows Ready with both MCUs, there is no smell or smoke, and the exhaust fan is still, because nothing drives FAN0 yet.
 
-Source: [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Ch 13 Step 13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch)
+Source: [Ch 00a Step 00a.11](00a-mains-safety.md#step-00a11-know-the-two-power-on-rituals-before-either-one-arrives) · [Ch 13 Step 13.9](13-initial-startup.md#step-139-hotend-fan-stealthburner-bottom-fan)
 
 **You can now:** prove a machine dead before working in its bay, and check every voltage jumper before the power goes back on.
 
@@ -1562,7 +1564,7 @@ Source: [Klipper docs § temperature_fan](https://www.klipper3d.org/Config_Refer
 **Do:**
 
 1. Send the first two lines below and feel air blow out; then send the third: it stops.
-2. With the door shut, send `M140 S110` and log `chamber_temp` once it settles, up to 45 min.
+2. With the door shut, send `G28`, `G0 X175 Y175 Z30` and `M140 S110`, then log `chamber_temp` once it settles, up to 45 min.
 3. Send the next two: the fan runs, then stops. Then send the last two.
 
 ```
@@ -1710,7 +1712,7 @@ Fill this in as you go: one row per change, both of you initialling. It is the r
 - [ ] All four Z belts at about 140 Hz over a measured 150 mm span, even with each other, set at the Z idler tensioner screws with the belt clamps untouched.
 - [ ] One closed-chamber soak of at least 1½–2 h, Steps 14.3 and 14.6, panels and door on, with the settled `chamber_temp` and the hot mesh Range logged from it; QGL run 3–5× hot with shrinking corrections; the machinist square clean at both front corners, hot; the four Z joint M5×40 screws tightened **hot**; and the idle timeout set back with `SET_IDLE_TIMEOUT TIMEOUT=1800` after the last hot check.
 - [ ] `QUAD_GANTRY_LEVEL` settles in 3 retries or fewer, hot, after the lock; `PROBE_ACCURACY` σ < 0.003 mm with no trend.
-- [ ] `rotation_distance` checked against the Ch 13 value: 100 mm requested measures 99.5–100.5 mm, and `22.6789511` appears nowhere in `printer.cfg`.
+- [ ] `rotation_distance` checked against the Ch 13 value: 100 mm requested measures 99.5–100.5 mm, and the live `rotation_distance:` line in `[extruder]` holds the value that gave it.
 - [ ] `PRINT_START` (Ch 12 Step 12.36, with Step 14.9's purge line) homes, heats the bed, soaks, runs QGL, re-homes Z, meshes, heats the nozzle and purges, tested on its own from the console with `CHAMBER=0`.
 - [ ] The chamber reaches this manual's 50–60 °C band with the panels and door closed.
 - [ ] The Voron cube (printed in Ch 13) measured: X and Y within ±0.15 mm and Z within ±0.10 mm of 30.00 mm.

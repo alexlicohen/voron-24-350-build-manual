@@ -174,7 +174,8 @@ def d803_cartridge_leads() -> Doc:
     d.mono(hx, hy - 56, "HE0", size=T_LAB, anchor="middle", weight=700, fill="#FFFFFF")
 
     # the cartridge just below the extruder: its four screws sit recessed in the top,
-    # so nothing stands proud; the body screws at 08.62 hold it, a hand holds it till then
+    # so nothing stands proud; two slots in its back go behind the carriage's M3x12 heads
+    # (07.7), the body screws at 08.62 hold it, a hand holds it till then
     cy0 = 620
     d.rect(250, cy0, 440, 190, fill=BLACKPART_F, stroke=BLACKPART, sw=4, rx=14)
     d.poly([(450, cy0 + 190), (490, cy0 + 190), (478, cy0 + 222), (462, cy0 + 222)],
@@ -208,9 +209,8 @@ def d803_cartridge_leads() -> Doc:
     y = legend_row(d, 850, top + 120, 1, ["push it up,", "hold it by the", "cartridge"])
     y = legend_row(d, 850, y + 30, 2, ["heater leads", "into HE0,", "tug each one"])
     y = legend_row(d, 850, y + 30, 3, ["thermistor", "into TH0"])
-    d.text(850, y + 60, "what holds it", size=T_MIN, weight=700)
-    d.text(850, y + 98, "before 08.62:", size=T_MIN, weight=700)
-    bench_tag(d, 1010, y + 160, "on the bench", anchor="middle")
+    for i, ln in enumerate(("slots go behind", "the two M3×12", "heads;", "keep holding it")):
+        d.text(850, y + 60 + i * 38, ln, size=T_MIN, weight=700)
     return d
 
 
@@ -223,27 +223,31 @@ def d804_body_header() -> Doc:
     ay = top + 16
     d.panel(30, ay, 1140, 360)
     d.text(54, ay + 50, "Extruder from the front", size=T_MIN, weight=700, fill=MUTED)
-    ex0, ex1, ey0, ey1 = 280, 610, ay + 90, ay + 330
+    ex0, ex1, ey0, ey1 = 280, 610, ay + 122, ay + 328
+    # latch flipped open, upper left (SB p.37-38); it closes again once both screws are in
+    d.poly([(350, ey0 + 14), (262, ey0 - 46), (236, ey0 - 18), (300, ey0 + 40)],
+           fill=ORANGE_F, stroke=ORANGE, sw=3)
     d.rect(ex0, ey0, ex1 - ex0, ey1 - ey0, fill=BLACKPART_F, stroke=BLACKPART, sw=4, rx=14)
     d.rect(ex1, ey0 + 20, 70, ey1 - ey0 - 30, fill="#B9BFC8", stroke=BLACKPART, sw=4, rx=10)
     d.text(ex1 + 90, ey0 + 80, "cable cover", size=T_MIN, weight=700)
-    # latch flipped open, top right; it closes again once both screws are in
-    d.poly([(560, ey0 + 4), (640, ey0 - 50), (660, ey0 - 26), (590, ey0 + 18)],
-           fill=ORANGE_F, stroke=ORANGE, sw=3)
-    d.text(690, ey0 - 14, "latch: open, then close", size=T_MIN, weight=700, fill=ORANGE)
-    # M3x16 straight in through the front access hole (into the page)
-    sx, sy = 590, ey0 + 70
+    # the filament collet on top, a landmark: the hole is to its left
+    d.rect(424, ey0 - 22, 42, 22, fill=GREY_F, stroke=GREY, sw=3, rx=4)
+    d.text(500, ey0 - 14, "latch: open, then close", size=T_MIN, weight=700, fill=ORANGE)
+    d.path(f"M 490 {ey0 - 34} C 440 {ey0 - 58} 350 {ey0 - 56} 296 {ey0 - 30}", stroke=ORANGE,
+           sw=3)
+    # M3x16 straight in through the front access hole (into the page), upper left
+    sx, sy = 366, ey0 + 56
     d.circle(sx, sy, 24, fill=PANEL, stroke=INK, sw=3)
     d.line(sx - 14, sy - 14, sx + 14, sy + 14, stroke=INK, sw=4)
     d.line(sx - 14, sy + 14, sx + 14, sy - 14, stroke=INK, sw=4)
-    d.text(54, ey0 + 82, "M3×16 in from", size=T_LAB, weight=700)
-    d.text(54, ey0 + 122, "the front", size=T_LAB, weight=700)
-    d.leader(sx - 30, sy + 4, 250, ey0 + 100, col=INK)
+    d.text(54, ey0 + 92, "M3×16 in from", size=T_LAB, weight=700)
+    d.text(54, ey0 + 132, "the front", size=T_LAB, weight=700)
+    d.leader(sx - 26, sy + 6, 272, ey0 + 82, col=INK)
     # M3x6 BHCS into the cover's side wall, low at the front
     bx, by = ex1 + 70, ey1 - 50
     arrow(d, bx + 110, by, bx + 8, by, col=INK, sw=7)
     d.text(bx + 130, by + 11, "M3×6 into its side", size=T_LAB, weight=700)
-    callout(d, 445, ey0 + 160, 1)
+    callout(d, 470, ey0 + 130, 1)
     bench_tag(d, 1160, by + 58, "reach: on the bench", anchor="end")
 
     # ---- panel B: body onto the toolboard, side view, front on the left
@@ -438,8 +442,8 @@ DIAGRAMS = [
         "fn": d803_cartridge_leads,
         "shows": [
             "Side view from the toolboard side, front on the left: the tool cartridge pushed "
-            "up under the extruder, held by the cartridge, not the nozzle (the body screws at 08.62 hold it; "
-            "what holds it before then is tagged for the bench); the heater pair with "
+            "up under the extruder, held by the cartridge, not the nozzle, until the body screws at "
+            "08.62; a note says its slots go behind the two M3×12 heads; the heater pair with "
             "ferrules into the HE0 screw terminal; the thermistor pair into TH0, the 2-pin "
             "socket to the left of HE0 (board pinout).",
             "Callouts 1 to 3 are the Do numbers of Step 08.61.",
@@ -448,8 +452,9 @@ DIAGRAMS = [
             ("08-toolhead.md", "Step 08.61", "first image: what the hands do"),
         ],
         "verify": [
-            "Schematic: board, terminal and socket sizes are not to scale. No screw heads or "
-            "keyholes are drawn: the cartridge's four M3×8 sit in Ø5.8 counterbores in its top "
+            "Schematic: board, terminal and socket sizes are not to scale. The slots and the "
+            "M3×12 heads (rear printhead STL, SB p.49 and p.70) are named, not drawn; whether the "
+            "cartridge stays up by itself is the step's (verify on bench). The cartridge's four M3×8 sit in Ø5.8 counterbores in its top "
             "(STL) and clamp the Revo heatsink (SB p.50). TH0-left-of-HE0 and the board's front edge "
             "forward are from LDO's pinout and ground-routing photo.",
         ],
@@ -460,9 +465,10 @@ DIAGRAMS = [
         "title": "Cover, header, body",
         "fn": d804_body_header,
         "shows": [
-            "Top: the extruder from the front with the latch open (closed again after), the "
-            "M3×16 straight in through the front access hole (SB p.37-38) and the M3×6 BHCS "
-            "into the cable cover's side wall, low at the front (SB p.38).",
+            "Top: the extruder from the front with the latch open at the upper left (closed "
+            "again after), the M3×16 straight in through the access hole at the upper left, left "
+            "of the filament collet (SB p.37-38), and the M3×6 BHCS into the cable cover's side "
+            "wall, low at the right (SB p.38).",
             "Bottom: side view from the toolboard side, front on the left: the fan adapter's P1 "
             "pins pointing back, the toolboard's socket on its front edge, A1/A2 row on top and "
             "the 24V row at the bottom, the body pushed straight back; two M3×25 upper and two "

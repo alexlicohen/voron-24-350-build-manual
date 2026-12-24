@@ -18,7 +18,7 @@ caption: Four corners agreeing on one height. Get this right and every print rem
 **Prerequisites:**
 
 - **Ch 02** is done: four Z drives built and screwed in, four Z idlers at the tops of the verticals, and four MGN9 Z rails on the verticals with their carriages on. The 16T/20T pulley stack is checked, the set screws carry threadlocker (survey §5.2 W12), and the deck panel is in.
-- **Ch 05** is done: the complete gantry, with its X and Y extrusions, XY joints, X carriage and the titanium backers already fitted. Backers fitted after this point mean taking the gantry apart (survey §5.2 W2). It stays off the printer, as the manual leaves it at p.106–107.
+- **Ch 05** is done: the complete gantry, with its X and Y extrusions, XY joints, X rail and the titanium backers already fitted. Backers fitted after this point mean taking the gantry apart (survey §5.2 W2). It stays off the printer, as the manual leaves it at p.106–107.
 - **Print batch B05**: the Z joints and the Z chain parts (`docs/voron-print-plan.md` §3 B05). Black ASA, 1 plate, 6.2 h.
 - **Print batch B02**: the single blue accent session, which carries the four lower Z belt clips and the Z chain retainer brackets. The four upper clips went on in Ch 05 (Steps 05.19–05.23).
 - No heat-set inserts in Part A: the Z joints take M5 nuts (Step 06.3).
@@ -69,7 +69,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 | M5×30 BHCS | 4 | one per corner, same stack, p.111. The second belt end clamps under the Ch 05 M5×16 pair instead |
 | M3×20 SHCS | 16 | four per `z_joint_lower` into the MGN9 carriage, p.115 |
 | M5×40 SHCS | 4 | one per Z joint, up from the lower joint into the block's M5 nut, p.115 |
-| Gates open belt, 2GT, 9 mm | 4 × **~1400 mm** (manual minimum ≥1200 mm) | manual p.111 minimum for the 350; the kit ships **6 m** of 9 mm belt, so 4 × 1400 mm leaves ~400 mm spare for a mis-cut ([LDO 350 Rev D+ BOM](https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)) |
+| Gates open belt, 2GT, 9 mm | 4 × **~1400 mm** (manual minimum ≥1200 mm) | manual p.111 minimum for the 350; the kit ships **6 m** of 9 mm belt, so 4 × 1400 mm leaves ~400 mm spare for a mis-cut ([LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://docs.ldomotors.com/en/voron/voron2/350_BOM/Rev_D+)) |
 | 6×3 mm magnet | **0** | hall-effect option only — not used |
 | Zip tie, 3×150 mm (belt tails) | 4 | manual p.120 |
 | Zip tie, long (gantry support) | 0–4 | only if you skip the rubber-rail-stopper trick |
@@ -91,7 +91,7 @@ Parts arrive in the bins named below (see the bin map in print/README.md#bins); 
 - [Ellis' Print Tuning Guide § V2 gantry squaring](https://ellis3dp.com/Print-Tuning-Guide/articles/voron_v2_gantry_squaring.html) — the same procedure, in Ellis' words
 - [Voron docs § Secondary printer tuning](https://docs.vorondesign.com/tuning/secondary_printer_tuning.html) — the 140 Hz Z and 110 Hz A/B belt targets
 - [LDO Build Notes § Voron 2.4 build FAQ](https://docs.ldomotors.com/en/voron/voron2/build-faq) — p.115–116-before-p.114 ordering, hall-effect skips
-- [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable_chain_guide) — Z chain, fitted later in Ch 10
+- [LDO cable-chain guide](https://docs.ldomotors.com/en/guides/cable-chain-guide) — Z chain, fitted later in Ch 10
 - [Voron forum — de-racking thread](https://forum.vorondesign.com/threads/de-racking-again.1342/) and [Nero3D's de-racking video](https://www.youtube.com/watch?v=cOn6u9kXvy0) — the de-racking method Voron's step 12 delegates to
 
 **Video coverage (Steve Builds, pre-release LDO kit — differs from Rev D+):** [Part 4 @0:12:41](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=761s) (+18m), [Part 4 @0:55:52](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3352s) (+32m), [Part 4 @1:30:00](https://www.youtube.com/watch?v=ViB5Ulc9zDI&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5400s) (+14m), [Part 5 @0:46:00](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=2760s) (+14m), [Part 5 @1:03:16](https://www.youtube.com/watch?v=hTKCBrk36R0&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=3796s) (+10m), [Part 6 @1:34:40](https://www.youtube.com/watch?v=8pWoYkY1DiA&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=5680s) (+2m), [Part 9 @2:49:00](https://www.youtube.com/watch?v=dmNwxUm4oik&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=10140s) (+5m)
@@ -211,8 +211,8 @@ Pause: ~30 min since the last pause — M5 nuts are seated in all four Z bearing
 **Do:**
 
 1. Work on the gantry off the printer, upside down, with the A/B motors up.
-2. Lay one belt end on the serrated pad of a front idler or drive, **teeth down**.
-3. Line the belt end up with the far edge of the serrations.
+2. Lay one belt end on the serrated pad, **teeth down**.
+3. Set the belt end at the pad's **outer** edge, with the long tail leaving toward the **inside** of the gantry.
 
 **Check:** The belt teeth sit down in the pad's ridges, not on top of them, and the belt leaves the pad straight, not skewed.
 
@@ -355,11 +355,11 @@ Pause: ~25 min since the last pause — four lower Z joints are on the Z carriag
 
 ### Step 06.11 — Turn the gantry over and stage the lift
 
-![The gantry seen from the side: upside down with the motors up, turned over to motors down, then FRONT and BACK tape on its ends](assets/diagrams/605-turn-over-and-mark.svg)
+![The gantry seen from the side: upside down with the motors up and the XY joint taped to the Y extrusion, rolled side over side to motors down, then FRONT and BACK tape on its ends](assets/diagrams/605-turn-over-and-mark.svg)
 
 **Lesson 4 — A planned two-person lift.** Two people can move something large and awkward without damaging it if they plan the lift: mark which end is which, agree out loud who holds what, and hold it only by the Y extrusions. Both of you lift together from start to finish, without a break, and when it is down you let go one at a time while the other still holds. Then you learn why a screw is sometimes left light on purpose: these joints must still swivel while the gantry is squared.
 
-**What you're looking at:** The gantry turns back the way it runs: A/B motors hanging **down** below the rear extrusion, Y rails underneath, X rail facing the front, and the four Z bearing blocks at the corners with their tails hanging. The gantry is not the same front and back.
+**What you're looking at:** The gantry turns back the way it runs: motors hanging **down** below the rear extrusion, Y rails underneath, belt tails hanging from the four corners. Front and back are not the same.
 
 **Parts:**
 
@@ -367,7 +367,7 @@ Pause: ~25 min since the last pause — four lower Z joints are on the Z carriag
 
 **Do:**
 
-1. Turn the gantry the right way up: A/B motors **down**, Y rails underneath, X rail to the front.
+1. Tape both XY joints to the Y extrusions so the X beam cannot slide. Then roll the gantry side over side until the A/B motors hang **down** and the X rail faces the front.
 2. Mark **Front** and **Back** with tape on the gantry and on the frame.
 3. Agree out loud who lifts which end.
 
@@ -383,7 +383,7 @@ Source: [Voron manual p.113](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 ![Voron manual p.114](assets/manual-pages/manual-p114.png){ crop="0.155 0.19 0.42 0.74" }
 
-**What you're looking at:** This is the lift itself. The gantry will not pass the four verticals lying flat, so it goes in tilted and levels out inside the frame. Hold it by the Y extrusions only: the X carriage, the drive units and the belts are not handles.
+**What you're looking at:** This is the lift itself. The gantry will not pass the front verticals lying flat, so it goes in tilted and levels out inside the frame. Hold it by the Y extrusions only: the X beam, the drive units and the belts are not handles.
 
 **Parts:**
 
@@ -394,7 +394,7 @@ Source: [Voron manual p.113](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 1. Cover the bed with a towel.
 2. Lift with **two people**, one per Y extrusion, hands on the extrusions only.
-3. Lift from above and tilt **side to side**: one Y extrusion goes into the frame first, then bring the high side down.
+3. Go in through the **front**, drives first, tilted **side to side** to pass between the front verticals, as p.114 draws it. Then bring the high side down.
 
 **Check:** The gantry is inside the frame and level, its front at the front, each Z bearing block over its lower joint, and no belt pinched.
 
@@ -550,10 +550,10 @@ Source: [Voron manual p.118](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Do:**
 
-1. Run the belt up the far run to the top of the vertical, over the Z idler pulley, and back down the rail side toward the Z joint.
+1. Feed the belt up through the rectangular slot in the gantry corner, through both halves of the printed frame. Take it on up, over the Z idler pulley, and back down the rail side toward the Z joint.
 2. Keep the teeth on the inside of the loop.
 
-**Check:** The belt sits centred in the idler's groove between its flanges, and both runs hang straight up and down, clear of the extrusion.
+**Check:** The up run passes through the slot, the belt sits centred between the idler's flanges, and both runs hang straight, clear of the extrusion.
 
 Source: [Voron manual p.119](https://github.com/VoronDesign/Voron-2/blob/de7e89d/Manual/Assembly_Manual_2.4r2.pdf#page=119)
 
@@ -572,7 +572,7 @@ Source: [Voron manual p.119](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Do:**
 
-1. Feed the returning belt end between the upper clip and the frame's serrated top, teeth down.
+1. Feed the returning belt end in from the **inside** of the gantry, between the upper clip and the frame's serrated top, teeth down, so the tail comes out on the outer side.
 2. Pull the tail hard and hold it while you tighten both M5×16, firmly but without crushing the belt.
 
 **Check:** The long run plucks with real tension, not a floppy note, the tail does not slip, and the first belt end is still clamped.
@@ -675,7 +675,7 @@ Source: [Voron manual p.121](https://github.com/VoronDesign/Voron-2/blob/de7e89d
 
 **Do:**
 
-1. Push the X extrusion back until both XY joints hit the A and B drives at the same time.
+1. Untape the XY joints. Push the X extrusion back until both hit their drives together.
 2. Hold it there and tighten the three screws at each joint that clamp it to the X extrusion: two BHCS from above, one M5×30 from below. Leave the Z belt-clamp screws alone.
 
 **Check:** Looking down, the X extrusion is parallel to the rear frame extrusion when pushed fully back, and to the front extrusion when pushed fully forward.
@@ -1122,7 +1122,7 @@ Source: [Voron docs § V2 Gantry Squaring, step 12](https://docs.vorondesign.com
 
 **Do:**
 
-1. Move the X extrusion until the XY joint idler centres are **150 mm** from the front idlers.
+1. If you released the belt ends, first clamp them again ([07.27](07-ab-belts.md#step-0727-pull-both-belts-tight-and-equalise-the-tails)). Move the X extrusion until the XY joint idler centres are **150 mm** from the front idlers.
 2. Pluck that span and adjust each front tensioner to **about 110 Hz**, going back and forth until both match.
 3. Move the extrusion and check again.
 

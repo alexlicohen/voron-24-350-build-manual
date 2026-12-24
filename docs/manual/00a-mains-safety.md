@@ -11,7 +11,7 @@ pose: warn
 caption: Mains can kill. Unplug at the wall and prove it dead before you touch anything.
 ```
 
-**Time:** 0.75–1.0 h hands-on, first build: reading, one shopping decision and one outlet check. No kit parts are touched.
+**Time:** 0.75–1.0 h hands-on, first build: reading, one shopping decision and one outlet check. No kit part is fitted or wired; Lesson 2 takes out two to look at, the ferrule bag and the AC inlet.
 
 **Sessions:** 2 × ~30 min
 
@@ -46,7 +46,7 @@ caption: Mains can kill. Unplug at the wall and prove it dead before you touch a
 
 | Fastener / part | Qty | Note |
 |---|---|---|
-| — nothing is consumed in this chapter — | 0 | every mains part stays in its box until [Ch 09](09-electronics-bay.md) |
+| — nothing is consumed in this chapter — | 0 | every mains part waits in its box until [Ch 09](09-electronics-bay.md); 00a.8 and 00a.10 only look at the ferrules and the inlet's fuse |
 
 **Notes behind "Read first"**
 
@@ -74,7 +74,7 @@ caption: Mains can kill. Unplug at the wall and prove it dead before you touch a
 **Do:**
 
 1. Read LDO's rule below, which asks for a certified person, and your local rules for mains connections in a dwelling.
-2. If that person is not you, write it down today. You build the machine and mount every part, then hand over at [10.8](10-wiring.md#step-108-inlet-wago-bus).
+2. If that person is not you, write it down today. You build the machine and mount every part, then hand over at [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it).
 3. Write one dated line in the build log naming who lands the mains conductors.
 
 LDO's wiring guide opens with the rule: *"Mains wiring should only be performed by certified personnel trained in local regulations and safety standards."*
@@ -83,7 +83,7 @@ The one region that can kill you is **Ch 10 Sections 1, 2 and 2b, [10.1](10-wiri
 
 **Check:** The build log has one line naming who lands the mains conductors, dated before the kit ships.
 
-Source: [LDO wiring guide, Rev D (opening note)](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d) · [Ch 10 — Read first](10-wiring.md) · [Voron forum — Mains Wiring Safety](https://forum.vorondesign.com/threads/mains-wiring-safety.1998/) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/)
+Source: [LDO wiring guide, Rev D (opening note)](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d) · [Ch 10 — Read first](10-wiring.md) · [Voron forum — Mains Wiring Safety](https://forum.vorondesign.com/threads/mains-wiring-safety.1998/) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/)
 
 ---
 
@@ -129,14 +129,14 @@ Source: [Ch 00 Step 00.30](00-before-you-start.md#step-0030-start-the-measuremen
 1. Buy a meter with **CAT III 600 V** printed on its face. CAT III leaves margin if you ever probe at a panel.
 2. Use leads rated at least the same category as the meter.
 
-A meter's **CAT rating** says what size transient it can survive where you are using it, not what voltage it can display; a meter with no category rating, or the wrong one, can fail violently. Fluke's definitions: **CAT II** is *"Single-phase receptacle-connected loads such as appliances and portable tools"*; **CAT III** is *"3-phase distribution including single-phase commercial lighting and equipment in fixed locations such as switchgear and polyphase motors."* This printer is a receptacle-connected appliance, so CAT II is the category; CAT III is simply the common rating on decent meters. The four functions in the table are the ones Ch 10's Checkpoint #1 asks for.
+A meter's **CAT rating** says what size transient it can survive where you are using it, not what voltage it can display; a meter with no category rating, or the wrong one, can fail violently. Fluke's definitions: **CAT II** is *"Single-phase receptacle-connected loads such as appliances and portable tools"*; **CAT III** is *"3-phase distribution including single-phase commercial lighting and equipment in fixed locations such as switchgear and polyphase motors."* This printer is a receptacle-connected appliance, so CAT II is the category; CAT III is simply the common rating on decent meters. The table shows where this build uses each of the meter's four functions.
 
 | Function | Why this build needs it | Used at |
 |---|---|---|
 | Continuity / beeper | every Checkpoint #1 measurement, and the SSR check after it | [10.17](10-wiring.md#step-1017-de-energise-and-set-up)–[10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered) |
 | Resistance (Ω) | bed heater, thermistors, PE bonding, 24 V shorts | [10.13](10-wiring.md#step-1013-measure-the-bed-heater-before-you-connect-it), [10.74](10-wiring.md#step-1074-24-v-rails), [10.76](10-wiring.md#step-1076-thermistors-at-room-temperature), [10.77](10-wiring.md#step-1077-protective-earth-bonding) |
-| DC volts | confirm dead — 0 V across the PSU's +V/−V, held ten seconds, before the DC side is touched; never a live reading | [10.10](10-wiring.md#step-1010-read-the-ssr-terminal-numbers-before-you-wire-it), [10.24](10-wiring.md#step-1024-psu-leviathan-board-supply), [10.73](10-wiring.md#step-1073-confirm-dead) |
-| AC volts, 600 V range | the meter self-test in [00a.4](#step-00a4-test-the-meter-before-you-trust-it-and-again-after); never used inside the machine | this chapter only |
+| DC volts | confirm dead — 0 V across the PSU's +V/−V, and across 1 L and 2 N at 10.10, held ten seconds, before the DC side is touched; never a live reading | [10.10](10-wiring.md#step-1010-read-the-ssr-terminal-numbers-before-you-wire-it), [10.24](10-wiring.md#step-1024-psu-leviathan-board-supply), [10.73](10-wiring.md#step-1073-confirm-dead) |
+| AC volts, 600 V range | the meter self-test in [00a.4](#step-00a4-test-the-meter-before-you-trust-it-and-again-after), and one confirm-dead reading, 0 V across the unplugged PSU's **1 L** and **2 N**; never a live reading inside the machine | [10.10](10-wiring.md#step-1010-read-the-ssr-terminal-numbers-before-you-wire-it) |
 
 Two details worth getting right. **Resistance range:** Ch 10's tool list asks for *"a 2 MΩ or 20 MΩ resistance range you can select by hand"*. [10.19](10-wiring.md#step-1019-l-n-and-pe-are-isolated-from-each-other), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered) and [10.78](10-wiring.md#step-1078-ssr-polarity-and-isolation-one-last-time) read L↔N on the 2 MΩ range as 100 kΩ or more, or `OL`, because the PSU input sits across L and N; [10.13](10-wiring.md#step-1013-measure-the-bed-heater-before-you-connect-it) wants the bed heater to read `OL` to earth *"on your meter's highest Ω range"*; and [10.76](10-wiring.md#step-1076-thermistors-at-room-temperature) reads thermistors up to 162 kΩ. A meter that only autoranges may not let you hold the 2 MΩ range. **Leads:** they carry their own CAT rating, and Fluke's rule is leads that match or exceed the meter's category: the pair is only as safe as its lower-rated half. Do not put unrated leads on a rated meter. [src](https://www.fluke.com/en-us/learn/blog/digital-multimeters/testing-your-test-leads)
 
@@ -250,7 +250,7 @@ The whole chain is proved in one sweep at [10.77](10-wiring.md#step-1077-protect
 
 ⚠ **Rev D+ / LDO:** the bed's PE screw is **already fitted to the plate** and is an **M4×6 BHCS**, not the M3×6 the official manual asks you to supply. Verify it is tight at [Step 03.6](03-build-plate.md#step-036-verify-the-pe-screw-and-identify-the-three-cables); do not remove it and refit it. Its serrated washer is what bites through the surface to make the bond. [src](https://docs.ldomotors.com/voron/voron2/build-faq)
 
-Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [RepRap — Safety](https://reprap.org/wiki/Safety) · [Mean Well LRS-200 spec sheet — terminal pin assignment](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF) · [LDO wiring guide § Frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-fame-pe) · [image: LDO `VS9_Final.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/main/Images/WiringGuide/RevD/VS9_Final.jpg) · [Ch 10 Step 10.77](10-wiring.md#step-1077-protective-earth-bonding)
+Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [RepRap — Safety](https://reprap.org/wiki/Safety) · [Mean Well LRS-200 spec sheet — terminal pin assignment](https://www.meanwell.com/Upload/PDF/LRS-200/LRS-200-SPEC.PDF) · [LDO wiring guide § Frame PE](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#connecting-the-ffc-cable-ethernet-cable-usb-cable-and-frame-pe) · [image: LDO `VS9_Final.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/main/Images/WiringGuide/RevD/VS9_Final.jpg) · [Ch 10 Step 10.77](10-wiring.md#step-1077-protective-earth-bonding)
 
 ---
 
@@ -310,7 +310,7 @@ On conductor size, Voron's electrical page sets the floor: *"Use at least 18 AWG
 
 ⚠ **No whiskers.** A strand of exposed copper beside a live terminal is the failure mode: if one shows, re-terminate that core. Mains conductors are at least 18 AWG (0.75 mm²); every one in this kit arrives pre-made, so this matters only if you lengthen or replace one.
 
-Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [LDO wiring guide § Wiring the toolhead PCB (E0508 ferrules)](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#wiring-the-toolhead-pcb) · [image: LDO `S3_wago_PSU.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/main/Images/WiringGuide/RevD/S3_wago_PSU.jpg) · [Ch 09 — Hardware](09-electronics-bay.md) · [Ch 10 Step 10.8](10-wiring.md#step-108-inlet-wago-bus), [Step 10.9](10-wiring.md#step-109-wago-bus-psu)
+Source: [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [LDO wiring guide § Wiring the toolhead PCB (E0508 ferrules)](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#wiring-the-toolhead-pcb) · [image: LDO `S3_wago_PSU.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/main/Images/WiringGuide/RevD/S3_wago_PSU.jpg) · [Ch 09 — Hardware](09-electronics-bay.md) · [Ch 10 Step 10.8](10-wiring.md#step-108-inlet-wago-bus), [Step 10.9](10-wiring.md#step-109-wago-bus-psu)
 
 ---
 
@@ -356,7 +356,7 @@ Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [LDO Build Notes 
 
 1. Learn the inlet's three properties below, because [10.5](10-wiring.md#step-105-verify-the-pre-wired-inlet-before-you-trust-it) asks you to prove all three with the meter.
 2. Keep the fuse at the rating supplied. Never fit a larger one.
-3. Read the fitted fuse's rating off the drawer and write it in the build log.
+3. Unbox the inlet module, open its fuse drawer and write the fuse's rating in the build log. Then box it again.
 
 The kit's AC inlet is a **single module** — C14 socket, illuminated rocker switch and fuse drawer in one body — not the official manual's separate filtered inlet plus rocker ([09.11](09-electronics-bay.md#step-0911-fit-the-combined-iec-inlet-module), [10.4](10-wiring.md#step-104-fit-the-ac-inlet-into-the-printed-plug-panel)). The three properties:
 
@@ -366,9 +366,9 @@ The kit's AC inlet is a **single module** — C14 socket, illuminated rocker swi
 
 What the fuse is for: Omron's datasheet for your SSR says *"The G3NB may rupture if a short-circuit is applied to it. To protect against short-circuit accidents, install a protective device, such as a quick-burning fuse, on the power supply line."* The inlet fuse is the protective device on that line: Omron lists a 32 A quick-break fuse for this relay, and the inlet's fuse is far smaller. What it is **not** for: it does not protect a person. A fault current small enough to kill will not blow a mains fuse — that is the RCD's job ([00a.5](#step-00a5-put-the-printer-on-an-rcdgfci-outlet-you-can-reach)) and the PE chain's ([00a.6](#step-00a6-learn-the-protective-earth-chain-in-this-build)). Never fit a larger fuse to stop nuisance blowing; a fuse that keeps blowing is reporting a fault. LDO does not publish the fitted value, so read it off the drawer.
 
-**Check:** You can find the fuse drawer with the machine upright, and its rating is written in the build log (verify on bench).
+**Check:** You can find the module's fuse drawer, and the fuse's rating is in the build log (verify on bench).
 
-Source: [Omron — G3NB datasheet (J164-E1)](https://www.omron-ap.com/data_pdf/cat/g3nb-1_j164-e1_4_3_csm1013815.pdf) · [RepRap — Safety](https://reprap.org/wiki/Safety) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#preparing-the-inlet) · [image: LDO `inlet_layout.png`](https://docs.ldomotors.com/v01_wire_guide/inlet_layout.png)
+Source: [Omron — G3NB datasheet (J164-E1)](https://www.omron-ap.com/data_pdf/cat/g3nb-1_j164-e1_4_3_csm1013815.pdf) · [RepRap — Safety](https://reprap.org/wiki/Safety) · [LDO wiring guide § Preparing the inlet](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#preparing-the-inlet) · [image: LDO `inlet_layout.png`](https://docs.ldomotors.com/_files/v01-wire-guide/inlet-layout.png)
 
 ---
 
@@ -399,7 +399,7 @@ Why the rituals are written this way. Nothing is measured live: the PSU's +V/−
 
 ⚠ **Live with the bay open = eyes only.** Position the machine and open the bay before plug-in. While live: no hand, tool or probe in the bay, and never move or tilt the machine. To touch: rocker off, unplug, 0 V held ten seconds, as at [10.73](10-wiring.md#step-1073-confirm-dead). Two bounded exceptions, recovery only: Leviathan SW1/SW2 and Nitehawk RESET/BOOT0.
 
-Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#checkpoint-1) · [LDO wiring guide § Mainboard Firmware Setup](https://docs.ldomotors.com/en/voron/voron2/wiring_guide_rev_d#mainboard-firmware-setup) · [LDO Leviathan V1.3 guide: SW1/SW2 photo, Katapult and Klipper flashing](https://ldomotion.com/guides/voron-leviathan-v1-3) · [Katapult README § Uploading Klipper](https://github.com/Arksine/katapult/blob/3b973a4/README.md#uploading-klipper) · [Nitehawk-SB V2 doc § Installing the Katapult bootloader: RESET/BOOT0](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#installing-the-katapult-bootloader) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Ch 12 Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) · [Ch 13 Step 13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch) · [00-index — build order](00-index.md)
+Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [LDO wiring guide § Mainboard Firmware Setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#mainboard-firmware-setup) · [LDO Leviathan V1.3 guide: SW1/SW2 photo, Katapult and Klipper flashing](https://ldomotion.com/guides/voron-leviathan-v1-3) · [Katapult README § Uploading Klipper](https://github.com/Arksine/katapult/blob/3b973a4/README.md#uploading-klipper) · [Nitehawk-SB V2 doc § Installing the Katapult bootloader: RESET/BOOT0](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2#installing-the-katapult-bootloader) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Ch 12 Step 12.11](12-software.md#step-1211-gate-power-the-bay-and-confirm-both-mcus-enumerate) · [Ch 13 Step 13.3](13-initial-startup.md#step-133-power-on-again-hand-on-the-switch) · [00-index — build order](00-index.md)
 
 ---
 
@@ -427,9 +427,11 @@ Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/v
 
 Two standing rules on top of the table. **Never re-energise a circuit that tripped without finding out why** — a second trip is not new information and it is not a test. And keep the extinguisher from [Step 13.1](13-initial-startup.md#step-131-clear-the-machine-and-stage-the-bench) permanently by the machine, not just on startup day: RepRap's position on unattended printing is that *"No printer shall remain unattended"*, and this one runs multi-hour ASA prints in a hot chamber. No Voron or LDO source specifies an extinguisher class. Buy an **ABC** extinguisher: A covers burning plastic, C covers live electrical equipment (NFPA 10 classes). Check the label shows the C before it goes by the machine.
 
+⚠ **Flames, not just smoke:** everyone out, kill the breaker from outside the room, call 911. Use the extinguisher only if the fire is small and in one place, someone has called 911, you are clear of the smoke and your way out is open. Adults only. If you are unsure, leave the building and call from outside.
+
 **Check:** All five responses are agreed out loud, the breaker is labelled, and the extinguisher is in reach of the machine rather than in a cupboard.
 
-Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [Ch 13 — What if](13-initial-startup.md#what-if-first-start-failures-and-what-they-actually-mean) · [Ch 10 Steps 10.19](10-wiring.md#step-1019-l-n-and-pe-are-isolated-from-each-other), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered), [10.73](10-wiring.md#step-1073-confirm-dead)
+Source: [RepRap — Safety](https://reprap.org/wiki/Safety) · [Ch 13 — What if](13-initial-startup.md#what-if-first-start-failures-and-what-they-actually-mean) · [Ch 10 Steps 10.19](10-wiring.md#step-1019-l-n-and-pe-are-isolated-from-each-other), [10.21](10-wiring.md#step-1021-the-ssr-is-open-when-unpowered), [10.73](10-wiring.md#step-1073-confirm-dead) · [USFA: choosing and using fire extinguishers](https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/)
 
 ---
 
