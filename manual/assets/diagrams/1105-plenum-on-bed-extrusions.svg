@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1075" width="1200" height="1075" role="img" aria-label="Nevermore plenum between the bed extrusions, T-nuts in the inside faces" style="color:#14181D">
+<title>Nevermore plenum between the bed extrusions, T-nuts in the inside faces</title>
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14181D"/></marker>
+<marker id="arwm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C6675"/></marker>
+<marker id="arwa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E8F86"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4FD6"/></marker>
+<marker id="arwo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8751A"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker>
+<marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+<pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="7" stroke="#9AA3AF" stroke-width="2.6"/></pattern>
+</defs>
+<rect width="1200" height="1075" fill="#FBFAF8"/>
+<text x="40.0" y="66.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" text-anchor="start" fill="currentColor" letter-spacing="0">Plenum between the bed extrusions</text>
+<line x1="40.0" y1="92.0" x2="1160.0" y2="92.0" stroke="#D6DAE0" stroke-width="2" stroke-linecap="round"/>
+<rect x="120.0" y="612.0" width="960.0" height="56.0" rx="0" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3"/>
+<line x1="123.0" y1="631.3" x2="1077.0" y2="631.3" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<line x1="123.0" y1="648.7" x2="1077.0" y2="648.7" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<rect x="362.0" y="132.0" width="56.0" height="480.0" rx="0" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3"/>
+<line x1="381.3" y1="135.0" x2="381.3" y2="609.0" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<line x1="398.7" y1="135.0" x2="398.7" y2="609.0" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<path d="M 354.0 122.0 L 366.0 142.0 L 378.0 122.0 L 390.0 142.0 L 402.0 122.0 L 414.0 142.0 L 426.0 122.0" fill="none" stroke="#5C6675" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="352.0" y="586.0" width="76.0" height="76.0" rx="4" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<rect x="782.0" y="132.0" width="56.0" height="480.0" rx="0" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3"/>
+<line x1="801.3" y1="135.0" x2="801.3" y2="609.0" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<line x1="818.7" y1="135.0" x2="818.7" y2="609.0" stroke="#2A6FB5" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+<path d="M 774.0 122.0 L 786.0 142.0 L 798.0 122.0 L 810.0 142.0 L 822.0 122.0 L 834.0 142.0 L 846.0 122.0" fill="none" stroke="#5C6675" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772.0" y="586.0" width="76.0" height="76.0" rx="4" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<rect x="421.0" y="419.0" width="358.0" height="180.4" rx="10" fill="none" stroke="#5C6675" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="600.0" y="500.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#5C6675" letter-spacing="0">cartridge</text>
+<text x="600.0" y="538.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#5C6675" letter-spacing="0">goes here at 11.39</text>
+<rect x="418.0" y="223.9" width="364.0" height="192.1" rx="10" fill="#E2E4E8" stroke="#3E4550" stroke-width="3.5"/>
+<text x="600.0" y="324.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle" fill="#3E4550" letter-spacing="0">plenum, lid up</text>
+<rect x="394.2" y="384.6" width="8.4" height="28.0" rx="0" fill="#7E8794" stroke="#14181D" stroke-width="2"/>
+<rect x="434.8" y="390.9" width="8.4" height="15.4" rx="0" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<line x1="434.8" y1="398.6" x2="401.2" y2="398.6" stroke="#7E8794" stroke-width="7.0" stroke-linecap="round"/>
+<rect x="423.6" y="407.6" width="16.8" height="8.4" rx="0" fill="#E8751A" stroke="#14181D" stroke-width="1.5"/>
+<rect x="797.4" y="384.6" width="8.4" height="28.0" rx="0" fill="#7E8794" stroke="#14181D" stroke-width="2"/>
+<rect x="756.8" y="390.9" width="8.4" height="15.4" rx="0" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<line x1="765.2" y1="398.6" x2="798.8" y2="398.6" stroke="#7E8794" stroke-width="7.0" stroke-linecap="round"/>
+<rect x="759.6" y="407.6" width="16.8" height="8.4" rx="0" fill="#E8751A" stroke="#14181D" stroke-width="1.5"/>
+<text x="600.0" y="400.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#E8751A" letter-spacing="0">magnets to the front</text>
+<text x="342.0" y="202.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="end" fill="#2A6FB5" letter-spacing="0">bed</text>
+<text x="342.0" y="240.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="end" fill="#2A6FB5" letter-spacing="0">extrusion</text>
+<line x1="801.6" y1="398.6" x2="900.0" y2="338.6" stroke="#14181D" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="801.6" cy="398.6" r="2.4" fill="#14181D" stroke="none" stroke-width="0"/>
+<text x="910.0" y="308.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="currentColor" letter-spacing="0">M3×12 into a</text>
+<text x="910.0" y="346.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="currentColor" letter-spacing="0">T-nut in the</text>
+<text x="910.0" y="384.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="currentColor" letter-spacing="0">inside face</text>
+<path d="M 600.0 189.9 L 421.0 189.9" fill="none" stroke="#5C6675" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arwm)"/>
+<path d="M 600.0 189.9 L 779.0 189.9" fill="none" stroke="#5C6675" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arwm)"/>
+<rect x="543.6" y="175.3" width="112.8" height="32.4" rx="4" fill="#FBFAF8" stroke="none" stroke-width="0"/>
+<text x="600.0" y="199.9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#5C6675" letter-spacing="0">130 mm</text>
+<line x1="298.0" y1="416.0" x2="356.0" y2="416.0" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="298.0" y1="612.0" x2="348.0" y2="612.0" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<path d="M 312.0 514.0 L 312.0 419.0" fill="none" stroke="#14181D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arw)"/>
+<path d="M 312.0 514.0 L 312.0 609.0" fill="none" stroke="#14181D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arw)"/>
+<text x="290.0" y="510.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" text-anchor="end" fill="currentColor" letter-spacing="0">7 cm</text>
+<text x="290.0" y="548.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" text-anchor="end" fill="currentColor" letter-spacing="0">free</text>
+<text x="600.0" y="712.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle" fill="#2A6FB5" letter-spacing="0">FRONT</text>
+<text x="1150.0" y="712.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="400" text-anchor="end" fill="#5C6675" letter-spacing="0">seen from above</text>
+<rect x="30.0" y="738.0" width="1140.0" height="321.0" rx="10" fill="#FFFFFF" stroke="#D6DAE0" stroke-width="1.5"/>
+<path d="M 364.0 842.0 L 402.6 842.0 L 402.6 852.1 L 389.2 852.1 L 389.2 861.0 L 403.8 876.2 L 436.2 876.2 L 450.8 861.0 L 450.8 852.1 L 437.4 852.1 L 437.4 842.0 L 476.0 842.0 L 476.0 880.6 L 465.9 880.6 L 465.9 867.2 L 457.0 867.2 L 441.8 881.8 L 441.8 914.2 L 457.0 928.8 L 465.9 928.8 L 465.9 915.4 L 476.0 915.4 L 476.0 954.0 L 437.4 954.0 L 437.4 943.9 L 450.8 943.9 L 450.8 935.0 L 436.2 919.8 L 403.8 919.8 L 389.2 935.0 L 389.2 943.9 L 402.6 943.9 L 402.6 954.0 L 364.0 954.0 L 364.0 915.4 L 374.1 915.4 L 374.1 928.8 L 383.0 928.8 L 398.2 914.2 L 398.2 881.8 L 383.0 867.2 L 374.1 867.2 L 374.1 880.6 L 364.0 880.6 Z" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="420.0" cy="898.0" r="11.8" fill="#FFFFFF" stroke="#2A6FB5" stroke-width="2"/>
+<polygon points="375.2,925.4 375.2,870.6 381.4,870.6 395.9,883.4 395.9,912.6 381.4,925.4" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<rect x="330.4" y="808.4" width="33.6" height="179.2" rx="0" fill="#E2E4E8" stroke="#3E4550" stroke-width="3"/>
+<rect x="313.6" y="882.6" width="16.8" height="30.8" rx="0" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<rect x="330.4" y="889.6" width="67.2" height="16.8" rx="0" fill="#E7E9EC" stroke="#7E8794" stroke-width="2"/>
+<path d="M 507.2 888.0 L 529.6 910.4 L 571.2 862.4" fill="none" stroke="#2E7D32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80.0" y="786.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#2E7D32" letter-spacing="0">Right: the inside face</text>
+<text x="347.2" y="1027.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" fill="#5C6675" letter-spacing="0">plenum wall</text>
+<path d="M 885.0 863.0 L 916.0 863.0 L 916.0 871.1 L 905.2 871.1 L 905.2 878.3 L 917.0 890.5 L 943.0 890.5 L 954.8 878.3 L 954.8 871.1 L 944.0 871.1 L 944.0 863.0 L 975.0 863.0 L 975.0 894.0 L 966.9 894.0 L 966.9 883.2 L 959.7 883.2 L 947.5 895.0 L 947.5 921.0 L 959.7 932.8 L 966.9 932.8 L 966.9 922.0 L 975.0 922.0 L 975.0 953.0 L 944.0 953.0 L 944.0 944.9 L 954.8 944.9 L 954.8 937.7 L 943.0 925.5 L 917.0 925.5 L 905.2 937.7 L 905.2 944.9 L 916.0 944.9 L 916.0 953.0 L 885.0 953.0 L 885.0 922.0 L 893.1 922.0 L 893.1 932.8 L 900.3 932.8 L 912.5 921.0 L 912.5 895.0 L 900.3 883.2 L 893.1 883.2 L 893.1 894.0 L 885.0 894.0 Z" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="930.0" cy="908.0" r="9.5" fill="#FFFFFF" stroke="#2A6FB5" stroke-width="2"/>
+<polygon points="908.0,872.0 952.0,872.0 952.0,877.0 941.7,888.6 918.3,888.6 908.0,877.0" fill="#E7E9EC" stroke="#7E8794" stroke-width="2.5"/>
+<line x1="1003.0" y1="831.0" x2="1047.0" y2="875.0" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>
+<line x1="1003.0" y1="875.0" x2="1047.0" y2="831.0" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>
+<text x="790.0" y="786.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start" fill="#C0392B" letter-spacing="0">Wrong: top slot</text>
+</svg>

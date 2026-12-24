@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Pull both tails until the same length sticks out of each slot" style="color:#14181D">
+<title>Pull both tails until the same length sticks out of each slot</title>
+<defs>
+<marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#14181D"/></marker>
+<marker id="arwm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C6675"/></marker>
+<marker id="arwa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E8F86"/></marker>
+<marker id="arwb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4FD6"/></marker>
+<marker id="arwo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8751A"/></marker>
+<marker id="arwr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C0392B"/></marker>
+<marker id="arwg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+<pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="7" stroke="#9AA3AF" stroke-width="2.6"/></pattern>
+</defs>
+<rect width="1200" height="900" fill="#FBFAF8"/>
+<text x="40.0" y="66.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" text-anchor="start" fill="currentColor" letter-spacing="0">Same length on both tails</text>
+<line x1="40.0" y1="92.0" x2="1160.0" y2="92.0" stroke="#D6DAE0" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="780.0" height="776.0" rx="10" fill="#FFFFFF" stroke="#D6DAE0" stroke-width="1.5"/>
+<text x="54.0" y="156.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#5C6675" letter-spacing="0">From the right, front on the left</text>
+<path d="M 588.8 356.8 L 648.1 356.8 L 648.1 372.3 L 627.5 372.3 L 627.5 386.0 L 649.9 409.3 L 699.7 409.3 L 722.1 386.0 L 722.1 372.3 L 701.5 372.3 L 701.5 356.8 L 760.8 356.8 L 760.8 416.1 L 745.3 416.1 L 745.3 395.5 L 731.6 395.5 L 708.3 417.9 L 708.3 467.7 L 731.6 490.1 L 745.3 490.1 L 745.3 469.5 L 760.8 469.5 L 760.8 528.8 L 701.5 528.8 L 701.5 513.3 L 722.1 513.3 L 722.1 499.6 L 699.7 476.3 L 649.9 476.3 L 627.5 499.6 L 627.5 513.3 L 648.1 513.3 L 648.1 528.8 L 588.8 528.8 L 588.8 469.5 L 604.3 469.5 L 604.3 490.1 L 618.0 490.1 L 641.3 467.7 L 641.3 417.9 L 618.0 395.5 L 604.3 395.5 L 604.3 416.1 L 588.8 416.1 Z" fill="#DCE9F6" stroke="#2A6FB5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="674.8" cy="442.8" r="18.1" fill="#FFFFFF" stroke="#2A6FB5" stroke-width="2"/>
+<rect x="563.0" y="391.2" width="25.8" height="103.2" rx="0" fill="#B6BDC6" stroke="#7E8794" stroke-width="2.5"/>
+<rect x="477.0" y="327.6" width="86.0" height="232.2" rx="4" fill="#E7E9EC" stroke="#7E8794" stroke-width="3"/>
+<polygon points="352.3,322.4 421.1,322.4 421.1,202.0 602.6,202.0 602.6,324.1 477.0,324.1 477.0,563.2 614.6,563.2 614.6,752.4 563.0,795.4 335.1,795.4 335.1,761.0 352.3,755.0" fill="#E2E4E8" stroke="#3E4550" stroke-width="3"/>
+<text x="477.0" y="683.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#5C6675" letter-spacing="0">right half</text>
+<rect x="167.4" y="374.0" width="184.9" height="51.6" rx="0" fill="#0E8F86" stroke="#0E8F86" stroke-width="1"/>
+<rect x="352.3" y="374.0" width="111.8" height="51.6" rx="0" fill="none" stroke="#0E8F86" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="259.9" y="412.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">A</text>
+<path d="M 157.4 399.8 L 101.4 399.8" fill="none" stroke="#E8751A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arwo)"/>
+<rect x="167.4" y="460.0" width="184.9" height="51.6" rx="0" fill="#7A4FD6" stroke="#7A4FD6" stroke-width="1"/>
+<rect x="352.3" y="460.0" width="111.8" height="51.6" rx="0" fill="none" stroke="#7A4FD6" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="259.9" y="498.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">B</text>
+<path d="M 157.4 485.8 L 101.4 485.8" fill="none" stroke="#E8751A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arwo)"/>
+<circle cx="127.4" cy="322.4" r="28.0" fill="#E8751A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="127.4" y="334.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="33.6" font-weight="800" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">1</text>
+<rect x="124.4" y="563.2" width="227.9" height="51.6" rx="3" fill="#B6BDC6" stroke="#7E8794" stroke-width="2.5"/>
+<line x1="343.7" y1="563.2" x2="343.7" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="335.1" y1="563.2" x2="335.1" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="326.5" y1="563.2" x2="326.5" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="317.9" y1="563.2" x2="317.9" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="309.3" y1="563.2" x2="309.3" y2="587.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.7" y1="563.2" x2="300.7" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="292.1" y1="563.2" x2="292.1" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="283.5" y1="563.2" x2="283.5" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="274.9" y1="563.2" x2="274.9" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="266.3" y1="563.2" x2="266.3" y2="587.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="257.7" y1="563.2" x2="257.7" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="249.1" y1="563.2" x2="249.1" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.5" y1="563.2" x2="240.5" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="231.9" y1="563.2" x2="231.9" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="223.3" y1="563.2" x2="223.3" y2="587.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="214.7" y1="563.2" x2="214.7" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="206.1" y1="563.2" x2="206.1" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="197.5" y1="563.2" x2="197.5" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="188.9" y1="563.2" x2="188.9" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="180.3" y1="563.2" x2="180.3" y2="587.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="171.7" y1="563.2" x2="171.7" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="163.1" y1="563.2" x2="163.1" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="154.5" y1="563.2" x2="154.5" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="145.9" y1="563.2" x2="145.9" y2="575.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<line x1="137.3" y1="563.2" x2="137.3" y2="587.2" stroke="#14181D" stroke-width="2" stroke-linecap="round"/>
+<text x="238.4" y="654.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#5C6675" letter-spacing="0">rule</text>
+<line x1="167.4" y1="348.2" x2="167.4" y2="589.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+<line x1="352.3" y1="348.2" x2="352.3" y2="589.0" stroke="#2E7D32" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+<text x="259.9" y="301.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle" fill="#2E7D32" letter-spacing="0">same</text>
+<text x="259.9" y="337.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" text-anchor="middle" fill="#2E7D32" letter-spacing="0">length</text>
+<rect x="830.0" y="108.0" width="340.0" height="776.0" rx="10" fill="#FFFFFF" stroke="#D6DAE0" stroke-width="1.5"/>
+<circle cx="878.0" cy="170.8" r="28.0" fill="#E8751A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="878.0" y="182.6" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="33.6" font-weight="800" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">1</text>
+<text x="922.0" y="182.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="currentColor" letter-spacing="0">pull both</text>
+<text x="922.0" y="220.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="currentColor" letter-spacing="0">tails tight</text>
+<circle cx="878.0" cy="283.6" r="28.0" fill="#E8751A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="878.0" y="295.4" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="33.6" font-weight="800" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">2</text>
+<text x="922.0" y="294.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="currentColor" letter-spacing="0">A, then B,</text>
+<text x="922.0" y="333.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="currentColor" letter-spacing="0">then A again</text>
+<text x="854.0" y="522.0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" text-anchor="start" fill="#C0392B" letter-spacing="0">Not yet</text>
+<rect x="880.0" y="572.0" width="170.0" height="40.0" rx="0" fill="#0E8F86" stroke="#0E8F86" stroke-width="1"/>
+<line x1="880.0" y1="556.0" x2="880.0" y2="690.0" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<rect x="940.0" y="634.0" width="110.0" height="40.0" rx="0" fill="#7A4FD6" stroke="#7A4FD6" stroke-width="1"/>
+<line x1="940.0" y1="556.0" x2="940.0" y2="690.0" stroke="#C0392B" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="1050.0" y1="556.0" x2="1050.0" y2="690.0" stroke="#3E4550" stroke-width="4" stroke-linecap="round"/>
+<line x1="1088.0" y1="601.0" x2="1132.0" y2="645.0" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>
+<line x1="1088.0" y1="645.0" x2="1132.0" y2="601.0" stroke="#C0392B" stroke-width="7" stroke-linecap="round"/>
+</svg>
