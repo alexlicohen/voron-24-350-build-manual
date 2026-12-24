@@ -318,7 +318,7 @@ Source: [Voron manual p.65](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 - reused: `[a]_tensioner_right`, insert and M5 nut fitted
 
-**Do:** Pinch the two frames together and pull the M5×40 SHCS out downward. Slide `[a]_tensioner_right` into the slot until its top boss lines up with the hole in the upper frame. Keep pinching, because nothing holds the stack now.
+**Do:** Start `[a]_tensioner_right` into the slot as far as the standing screw lets it go. Pinch the two frames together, pull the M5×40 SHCS out downward, and push the arm on until its top boss lines up with the hole in the upper frame. Keep pinching, because nothing holds the stack now.
 
 **Check:** the arm lies flat in the slot and its top boss is centred on the frame's top hole. If it fights you, it is `[a]_tensioner_left`.
 
@@ -470,7 +470,7 @@ Source: [Voron manual p.69](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 - reused: `[a]_tensioner_left`, insert and M5 nut fitted
 
-**Do:** Pinch the frames together, pull the M5×40 SHCS out downward, and slide `[a]_tensioner_left` into the slot until its top boss lines up with the frame's top hole.
+**Do:** Start `[a]_tensioner_left` into the slot as far as the screw lets it go. Pinch the frames together, pull the M5×40 SHCS out downward, and push the arm on until its top boss lines up with the frame's top hole.
 
 **Check:** the arm lies flat in the slot and its boss is centred on the hole above it.
 

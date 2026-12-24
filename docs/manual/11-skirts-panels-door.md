@@ -1613,6 +1613,8 @@ Come back here at **11.52** once Checkpoint 13 is ticked. The rest of this chapt
 
 **Check:** The meter held 0 V for ten seconds, the DC lids pinch nothing, and 1 mm tape lines every edge but the notch.
 
+⚠ **Two people lay it down and stand it up**, bay toward you, as at [13.2](13-initial-startup.md#step-132-re-confirm-the-checkpoint-1-result-and-the-psu-voltage-selector). Start only once the hotend is under 50 °C and the bed under 60 °C. No hand goes into the bay until the meter has held 0 V for ten seconds.
+
 The DC loop lids close over the bay's wire ducts. They were left off at [Step 10.71](10-wiring.md#step-1071-leave-the-duct-covers-off) for the meter. Ch 13 has now run every motor, heater and fan, so they close now, before any panel. If Ch 09 fitted B11's fallback middle run (stock T junctions, an 82 mm straight and LDO's PVC middle duct), fit the fallback's own lids from the same bin, `CMD_V2_6B_T_REG_COVER` ×2 and `CMD_V2_6B_82mm_DUCT_COVER`, in place of the two 154N and two T_REG_N lids, and snap the PVC duct's cover on. With the LDO layout, snap the PVC duct covers on.
 
 Back and top panels get **1 mm** foam; side panels get **3 mm**. Mixing them up either lets the gantry rub a side panel or leaves the back panel standing out of its clips.

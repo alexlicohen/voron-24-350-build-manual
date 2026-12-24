@@ -395,7 +395,7 @@ def d1405_psu_dead() -> dd.Doc:
     y = dd.legend_row(d, 54, py + 116, 1, ["Pi shut down, one minute waited"])
     y = dd.legend_row(d, 54, y + 30, 2, ["rocker off, cord out of the wall,",
                                          "then the inlet, then the room"])
-    d.text(1146, py + 54, "one adult only", size=T_LAB, anchor="end", weight=800,
+    d.text(1146, py + 54, "one adult at the meter", size=T_LAB, anchor="end", weight=800,
            fill=dd.RED)
     # unplugged cord, drawn red (mains)
     px, pyy = 930, py + 172
@@ -632,7 +632,7 @@ DIAGRAMS = [
         "fn": d1405_psu_dead,
         "shows": [
             "The step's precondition first: the Pi shut down and a minute waited (1); rocker off and the cord "
-            "out of the wall, the inlet and the room (2); one adult only.",
+            "out of the wall, the inlet and the room (2); one adult at the meter.",
             "On its side with the bottom panel open (3): the LRS-200's nine terminals, "
             "L, N and FG in red (mains, never probed), three −V and three +V; black probe "
             "on −V, red on +V; the LED dark; the meter on DC volts holding 0 V for 10 s.",

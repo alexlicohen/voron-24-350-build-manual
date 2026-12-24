@@ -1065,7 +1065,7 @@ inputs:
 pass: Take this multiplier into the 0.5 % refinement pass next, then write the final number into the ASA filament profile, not the print profile.
 ```
 
-Ellis: most filaments land in that 92–98 % window, but not all. PrusaSlicer 2.9.7 has no per-object extrusion multiplier: it is a filament setting, and Add settings offers only print settings, which Ellis also notes. So each cube is its own print, with its own `PRINT_START`, about 10 minutes before the first line.
+Ellis: most filaments land in that 92–98 % window, but not all. PrusaSlicer 2.9.8 has no per-object extrusion multiplier: it is a filament setting, and Add settings offers only print settings, which Ellis also notes. So each cube is its own print, with its own `PRINT_START`, about 10 minutes before the first line.
 
 The cubes are in Ellis' [`test_prints`](https://github.com/AndrewEllis93/Print-Tuning-Guide/tree/main/test_prints) folder. Export each slice under its multiplier, `em-092.gcode` and so on, so the four files cannot be mixed up.
 
@@ -1396,11 +1396,11 @@ Pause: ~30 min since the last pause — the housing on the back panel, the exhau
 
 1. Shut the Pi down from Mainsail, then wait a minute after Mainsail loses the printer.
 2. Switch the rocker off, unplug the cord from the wall and then from the inlet, and take the cord out of the room.
-3. Lay the machine on its side, open the bottom panel, and measure DC volts from +V to −V.
+3. With two people, lay the machine on its **right** side. Open the bottom panel and measure DC volts, +V to −V.
 
 **Check:** The rocker is unlit, the PSU LED is dark and no cord is at the inlet, and the meter reads 0 V and holds it for ten seconds.
 
-⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult at the machine until this Check passes. The helper stays out of the room until the meter holds 0 V and the cord is gone.
+⚠ **Who is in the room, [00a.2](00a-mains-safety.md#step-00a2-write-the-who-is-in-the-room-rule-and-post-it-on-the-wall):** one adult at the machine until this Check passes. The one exception is the lift: with the cord out of the room and the panel still shut, a second person takes one end, then leaves again until the meter holds 0 V.
 
 Source: [LDO wiring guide § Checkpoint 1](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#checkpoint-1) · [Voron docs — Electrical Wiring](https://docs.vorondesign.com/build/electrical/) · [Ch 11 Step 11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead)
 
@@ -1447,7 +1447,7 @@ Source: [LDO Leviathan V1.3 guide](https://ldomotion.com/guides/voron-leviathan-
 
 **Do:**
 
-1. Close the bottom panel, stand the machine upright, and plug the cord back in.
+1. Close the bottom panel and, with two people, stand the machine upright. Then one adult plugs the cord back in.
 2. Power on with a hand on the rocker, as at [13.9](13-initial-startup.md#step-139-hotend-fan-stealthburner-bottom-fan).
 
 **Check:** Klipper shows Ready with both MCUs, there is no smell or smoke, and the exhaust fan is still, because nothing drives FAN0 yet.
@@ -1618,7 +1618,7 @@ Pause: ~35 min since the last pause — the exhaust in `printer.cfg`, the fan pr
 
 **Parts:**
 
-- tool: the laptop with PrusaSlicer 2.9.7
+- tool: the laptop with PrusaSlicer 2.9.8
 
 **Do:**
 
@@ -1654,9 +1654,17 @@ Source: [PrusaSlicer 2.9.6 `GCode.cpp` — chamber commands only with automatic 
 
 **Do:**
 
-1. Print an hour-long PLA part from the Voron PLA preset, with the door shut.
+1. Swap the ASA for PLA with the lines below, then print an hour-long PLA part from the Voron PLA preset, with the door shut.
 2. Every 15 min, log `chamber_temp` and whether the fan is running.
 3. Commit the config, copy it off the Pi, and shut down as at [13.43](13-initial-startup.md#step-1343-shut-down-properly).
+
+```
+UNLOAD_FILAMENT TEMP=260
+LOAD_FILAMENT TEMP=260
+TURN_OFF_HEATERS
+```
+
+Pull the ASA out after the first line and feed the PLA down the PTFE before the second; send the second again until only PLA comes out (verify on bench).
 
 **Check:** From 20 min in, `chamber_temp` stays at or under 37 °C, and after the print the fan runs for about 10 min, then stops.
 

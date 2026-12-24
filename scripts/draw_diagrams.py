@@ -1497,7 +1497,12 @@ def d09_racking() -> Doc:
             c, s = math.cos(ang), math.sin(ang)
             return cx + x * c - y * s, cy + x * s + y * c
 
-        hx, ytop, ybot = fw / 2 - 40, -fh / 2 + 44, fh / 2 - 34
+        # Each Y extrusion runs in line between the two frame uprights on its side
+        # (same x in the CAD), so in a top view it lies on the frame's side line.
+        hx, ytop, ybot = fw / 2, -fh / 2 + 44, fh / 2 - 34
+        for ux in (fx, fx + fw):
+            for uy in (fy, fy + fh):
+                d.rect(ux - 9, uy - 9, 18, 18, fill=BLUE_F, stroke=BLUE, sw=2.5, rx=2)
         yl = 18.0                                     # left X/Y joint, gantry-local
         yr = yl - 26 if mode == "racked" else yl      # racked: right joint leads rearward
         L0, L1 = P(-hx, ytop), P(-hx, ybot)
@@ -1539,16 +1544,17 @@ def d09_racking() -> Doc:
                    anchor="middle", fill=MUTED)
         else:
             okc = bad if mode == "yawed" else OK
-            pts = [("FL", P(-hx, ybot - 34), fx), ("RL", P(-hx, ytop + 34), fx),
-                   ("FR", P(hx, ybot - 34), fx + fw), ("RR", P(hx, ytop + 34), fx + fw)]
-            for name, (x, y), wall in pts:
-                yy = y
-                d.line(min(x, wall), yy, max(x, wall), yy, stroke=okc, sw=2, dash="4 3")
-                tx = wall - 6 if wall > x else wall + 6
-                d.text(tx, yy - 5, name, size=10.5, anchor="end" if wall > x else "start",
-                       weight=700, fill=okc)
+            # the four points: the step between each Y extrusion end and the outer
+            # face of the upright it points at
+            pts = [("FL", P(-hx, ybot), fx, 1), ("RL", P(-hx, ytop), fx, 1),
+                   ("FR", P(hx, ybot), fx + fw, -1), ("RR", P(hx, ytop), fx + fw, -1)]
+            for name, (x, y), wall, inward in pts:
+                d.line(wall, y, x, y, stroke=okc, sw=4)
+                d.circle(wall, y, 4, fill=okc, stroke=okc, sw=1)
+                d.text(wall + inward * 40, y + 4, name, size=10.5,
+                       anchor="start" if inward > 0 else "end", weight=700, fill=okc)
             if mode == "yawed":
-                d.text(fx + fw / 2, fy + fh + 40, "same-side front/rear gaps differ",
+                d.text(fx + fw / 2, fy + fh + 40, "same-side front/rear steps differ",
                        size=12, anchor="middle", fill=bad, weight=600)
                 d.text(fx + fw / 2, fy + fh + 58, "fix at Step 06b.11", size=11.5,
                        anchor="middle", fill=MUTED)
@@ -1591,9 +1597,9 @@ def d09_racking() -> Doc:
     d.text(48, my2 + 28, "The two checks — bench measurements, not in the official text",
            size=15, weight=700)
     d.wrap(48, my2 + 52,
-           "Yaw, Step 06b.11: with the caliper's depth rod, measure the gap between each Y "
-           "extrusion and the frame upright beside it, at front-left, rear-left, front-right "
-           "and rear-right. Front and rear on the SAME side within 0.5 mm; left and right "
+           "Yaw, Step 06b.11: each Y extrusion runs in line between two frame uprights. With "
+           "a steel rule flat on the upright's outer face, measure the step to the Y extrusion's "
+           "end with the caliper's depth rod, at all four corners. Front and rear on the SAME side within 0.5 mm; left and right "
            "within 1 mm, or the gantry is off-centre. A machinist square on the front frame "
            "extrusion, blade against each Y extrusion: no light. Racking, Step 06b.14: pushed "
            "fully back, both X/Y joints touch their drives at once; near the front, the gap "
@@ -2759,7 +2765,7 @@ DIAGRAMS = [
         "shows": [
             "Three exaggerated top views: racked (X extrusion skewed between two parallel Y "
             "extrusions, the X-to-front-frame gap unequal left and right), yawed (the whole "
-            "gantry turned in the frame, the four Y-to-upright gaps unequal front to rear) "
+            "gantry turned in the frame, the four steps between Y extrusion ends and uprights unequal front to rear) "
             "and square.",
             "The yaw tolerances of Step 06b.11 (same side within 0.5 mm, left vs right within "
             "1 mm, machinist square at each front corner) and the racking check of Step "

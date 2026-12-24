@@ -237,7 +237,7 @@ A box can look right and still lean or twist, and a printer built on it copies t
 
 **Do:**
 
-1. Lay four of the prepared A extrusions on the stone in a square, taped slot facing up. They do not touch each other.
+1. Lay four of the prepared A extrusions on the stone in a square, not touching, taped slot up and no slot marked X facing down: Ch 02 loads most of its M5 T-nuts from underneath.
 2. Point each end into a corner gap of about 20 × 20 mm, the size of a vertical.
 3. Stick tape marked **FRONT** on the side facing you. Any side will do.
 
@@ -335,7 +335,7 @@ Source: [Voron manual p.16](https://github.com/VoronDesign/Voron-2/blob/de7e89d/
 
 **Do:**
 
-1. With one person at each end, lower each of the four remaining A extrusions between two verticals so both screw heads enter the slots from the top.
+1. With one person at each end, lower the four remaining A extrusions between the verticals, heads entering from the top, the left and right ones' taped slot facing inward.
 2. If one will not go in, check its screws: 2 to 3 mm should show under each head. Back out one that shows less, turn in one that shows more. Never pull the verticals apart.
 3. Snug only.
 

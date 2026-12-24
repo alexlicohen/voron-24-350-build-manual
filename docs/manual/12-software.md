@@ -105,6 +105,8 @@ caption: Nothing moves this chapter. The machine is reading its own manual, slow
 
 **Check:** The **Storage** page lists the SD card at its own size, not your laptop's disk.
 
+On a Mac, Imager 2.1 also asks for Full Disk Access at the Storage page, for its helper to be approved in Login Items, and for Touch ID or your password before the write. That prompt names the drive: read it, it is one more check. [src](https://github.com/raspberrypi/rpi-imager/releases/tag/v2.1.0)
+
 LDO's wiring guide tells you to install **Raspberry Pi OS Lite (32-bit)** and add Klipper, Moonraker and Mainsail with KIAUH. MainsailOS ships those plus Crowsnest, Sonar, Timelapse and the input-shaper dependencies, already set up to work together: the same end state in four fewer passes. Take the MainsailOS path. It does **not** include KlipperScreen, so you still need KIAUH in Step 12.8 for that. [src](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [src](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup)
 
 Source: [MainsailOS install docs](https://docs.mainsail.xyz/mainsailos/getting-started/raspberry-pi/) · [LDO wiring guide § Software setup](https://docs.ldomotors.com/en/voron/voron2/wiring-guide-rev-d#software-setup) · [Video: Part 8 @2:31:43](https://www.youtube.com/watch?v=Q3Q1szaFfSE&list=PL0fUJbigELQPqpeGOgHYisG4KaSXVtnNY&t=9103s)

@@ -456,7 +456,7 @@ Segments that carry a job a helper can own, in timeline order. The adult keeps t
 - **Ch 06b — Gantry squaring, cold, and provisional tension** — <span data-first-step="06b.1">Lesson 9 — Level is not square · Step 06b.1 → Step 06b.16 · ~60 min · leave-state: the gantry is squared and de-racked cold, the A/B belts are at a provisional 110 Hz, the four Z joint M5×40 are still light, and `RESTART` has been run. Part B is one session by design: it starts by releasing all A/B tension, so stopping part-way leaves the machine unusable. Do not tighten the Z joints and do not chase the belt numbers; both are Ch 14's (belts cold at 14.4–14.5, joints hot at 14.6).</span>
     - Step 06b.3 — Holds the phone at the belt span and reads the lowest peak aloud after each pluck.
     - Step 06b.8 — Steadies the gantry corner you are working on while you take out its M5×40.
-    - Step 06b.11 — Writes the four gap readings into the table as you call them out.
+    - Step 06b.11 — Writes the four readings into the table as you call them out.
     - Step 06b.15 — Holds the phone at each belt span and reads the lowest peak aloud after each pluck.
 - **Ch 11 Part B — back, side and top panels, Clicky-Clack door** — <span data-first-step="11.52">Lesson 12 — Adding up a stack · Step 11.52 → Step 11.55 · ~25 min · leave-state: DC lids on, the filter cartridge on its plenum, back panel foam-taped, its seven clips on, exhaust cover and grill sealed into the cut-out, panel hung and screwed down, cover tabs screwed on, and the PTFE through the cover's coupler. A panel is either fully clipped or off the machine: never leave one hanging on half its clips.</span>
     - Step 11.53 — Counts out eleven screws and eleven hammerhead nuts, two per corner clip and one per midspan.

@@ -155,7 +155,7 @@ One page per checkpoint, assembly chapters first (Ch 00 → Ch 14, including Ch 
 - [ ] At every XY joint, only the three joint-to-extrusion screws (Steps 05.38–05.39) were loosened. At the A/B drives and front idlers, both Z belt-clamp pairs were eased only enough to slide, no Z belt end slipped, and all were tightened again at 06b.12.
 - [ ] Both A/B joints are checked for rotation against the good and bad reference pictures.
 - [ ] At all four Z joints, the M5×40 starts by hand with the joint raised, with no coaxing.
-- [ ] **The four-point gantry-to-frame gaps are recorded**: same-side front and rear within 0.5 mm, left and right within 1 mm (our working limits, not Voron's).
+- [ ] **The four steps between Y extrusion and frame vertical are recorded**: same-side front and rear within 0.5 mm, left and right within 1 mm (our working limits, not Voron's).
 - [ ] Where the square can sit on both extrusions (verify on bench), it shows no light at **both** front corners: the Y extrusions are square to the frame (Step 06b.11).
 - [ ] De-racked (Step 06b.14): pushed back, both XY joints touch their drives at once, and near the front, the gap from the X extrusion to the front frame extrusion is equal at both ends.
 - [ ] The A/B belts are re-tensioned to a provisional **110 Hz** over a 150 mm span and matched to each other. The final value is Ch 14 Step 14.4.

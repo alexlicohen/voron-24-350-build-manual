@@ -120,7 +120,7 @@ Source: [Voron docs image v2render.png](https://raw.githubusercontent.com/VoronD
 
 **Do:**
 
-1. Once 11.21's VHB has had a day, take the cord out of the room and lay the machine on its **right** side, bay toward you, inlet rocker at the top left. Swing the door down and hold the meter at 0 V for ten seconds, as at [11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead).
+1. Once 11.21's VHB has had a day, take the cord out of the room and, with two people, lay the machine on its **right** side, bay toward you, inlet rocker at the top left. Swing the door down and hold the meter at 0 V for ten seconds, as at [11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead).
 2. Re-read all three against the table.
 
 | Item | Must be |
@@ -306,8 +306,8 @@ Source: [Voron docs image heaters.gif](https://raw.githubusercontent.com/VoronDe
 **Do:**
 
 1. Eyes only: set the **Bed** target to 50; watch the SSR's LED and the graph.
-2. Set the bed to **Off**. Press Mainsail's **Shutdown**; once the Pi's green LED has flashed its last (red stays lit), switch the rocker off, unplug, and take the cord out of the room. [src](https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/configuration/led_blink_warnings.adoc)
-3. Hold the meter at 0 V for ten seconds, then close the door, stand the machine upright and refit a bagged probe shaft.
+2. Set the bed to **Off**. Press Mainsail's **Shutdown**; once the Pi's green LED has flashed its last (red stays lit), switch the rocker off, unplug, take the cord out of the room. [src](https://github.com/raspberrypi/documentation/blob/master/documentation/asciidoc/computers/configuration/led_blink_warnings.adoc)
+3. Hold the meter at 0 V for ten seconds. Close the door, stand the machine up with two people, refit a bagged probe shaft.
 
 **Check:** The SSR LED lit and went out at **Off**, the bed climbed, and the meter held 0 V, as at [11.67](11-skirts-panels-door.md#step-1167-shut-down-unplug-and-prove-it-dead), before the door closed.
 
@@ -1319,7 +1319,7 @@ Source: [Voron startup wizard § Extruder calibration (e-steps)](https://docs.vo
 
 **Parts:**
 
-- tool: the laptop with PrusaSlicer 2.9.7
+- tool: the laptop with PrusaSlicer 2.9.8
 - tool: the `Voron_Design_Cube_v7.stl` file
 
 **Do:**
@@ -1612,7 +1612,7 @@ Pause: ~35 min since the last pause — H, w, d, G and O measured and written do
 
 **Do:**
 
-1. In PrusaSlicer 2.9.7, load the files from `measured/` with `voron-coreone-asa.ini`, as oriented, no supports.
+1. In PrusaSlicer 2.9.8, load the files from `measured/` with `voron-coreone-asa.ini`, as oriented, no supports.
 2. Leave the stop bracket out if the calculator said so.
 3. Print on the satin sheet. Once the parts are cool, bag them in bin `13-scrubber`.
 

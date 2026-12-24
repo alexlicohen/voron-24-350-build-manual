@@ -1024,13 +1024,13 @@ Source: [Voron docs § V2 Gantry Squaring, step 8.2–8.3](https://docs.vorondes
 1. Slide the six loosened assemblies until the gantry sits on the four lower Z joints.
 2. At each corner, raise the lower joint and start the M5×40 by hand: it slides in without touching the sides of its hole.
 
-**Check:** Both Voron conditions are met at all four corners, no A/B joint is rotated, and the four-point gap measurement is within its limits.
+**Check:** Both Voron conditions are met at all four corners, no A/B joint is rotated, and the four-point measurement is within its limits.
 
-**Helper:** Writes the four gap readings into the table as you call them out.
+**Helper:** Writes the four readings into the table as you call them out.
 
-??? note "The four-point gap measurement (bench check, not in the official text)"
+??? note "The four-point measurement (bench check, not in the official text)"
 
-    With the caliper's depth rod, measure the sideways gap between each **Y extrusion** and the frame vertical beside it, at front-left, rear-left, front-right and rear-right. Front and rear **on the same side** must agree within **0.5 mm**: a difference means the gantry is skewed in the frame. Left and right must agree within **1 mm**: a difference means the gantry is off-centre. Both limits are our own working figures, not Voron's. If a front frame extrusion and a Y extrusion lie in one plane at a height you can reach (verify on bench), also hold a machinist square against both at **each front corner**: no light should show under the blade. If they never do, skip the square; the gaps carry the check. Write the numbers down; you repeat this at 06b.12 and 06b.14.
+    Each **Y extrusion** runs in line between two frame verticals, and in the Voron CAD their outer side faces are level. At front-left, rear-left, front-right and rear-right, hold the steel rule flat on the vertical's outer side face so that it reaches over the end of the Y extrusion, and measure any step with the caliper's depth rod: plus if the Y extrusion stands out, minus if it sits in (verify on bench). Front and rear **on the same side** must agree within **0.5 mm**: a difference means the gantry is skewed in the frame. Left and right must agree within **1 mm**: a difference means the gantry is off-centre. Both limits are our own working figures, not Voron's. If a front frame extrusion and a Y extrusion lie in one plane at a height you can reach (verify on bench), also hold a machinist square against both at **each front corner**: no light should show under the blade. If they never do, skip the square; the four steps carry the check. Write the numbers down; you repeat this at 06b.12 and 06b.14.
 
     | Point | Measured (mm) | Pass |
     |---|---|---|
@@ -1175,7 +1175,7 @@ Pause: ~60 min since the last pause — the gantry is squared and de-racked cold
 - [ ] At every XY joint, only the three joint-to-extrusion screws (Steps 05.38–05.39) were loosened. At the A/B drives and front idlers, both Z belt-clamp pairs were eased only enough to slide, no Z belt end slipped, and all were tightened again at 06b.12.
 - [ ] Both A/B joints are checked for rotation against the good and bad reference pictures.
 - [ ] At all four Z joints, the M5×40 starts by hand with the joint raised, with no coaxing.
-- [ ] **The four-point gantry-to-frame gaps are recorded**: same-side front and rear within 0.5 mm, left and right within 1 mm (our working limits, not Voron's).
+- [ ] **The four steps between Y extrusion and frame vertical are recorded**: same-side front and rear within 0.5 mm, left and right within 1 mm (our working limits, not Voron's).
 - [ ] Where the square can sit on both extrusions (verify on bench), it shows no light at **both** front corners: the Y extrusions are square to the frame (Step 06b.11).
 - [ ] De-racked (Step 06b.14): pushed back, both XY joints touch their drives at once, and near the front, the gap from the X extrusion to the front frame extrusion is equal at both ends.
 - [ ] The A/B belts are re-tensioned to a provisional **110 Hz** over a 150 mm span and matched to each other. The final value is Ch 14 Step 14.4.

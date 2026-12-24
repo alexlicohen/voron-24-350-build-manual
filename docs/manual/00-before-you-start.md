@@ -891,7 +891,7 @@ Source: [LDO 350 Rev D+ BOM](https://web.archive.org/web/20260630002705/https://
 
 **Helper:** Reads the four markers from the table aloud while you check each one on the board.
 
-⚠ **Rev D+ / LDO:** the USB serial ID settles it, and Ch 12 reads it once the Pi is up: it must contain **`stm32g0b1xx`**. LDO's Rev D wiring guide expects `usb-Klipper_rp2040_…`, which is wrong for this kit. On `rp2040`, load `leviathan-printer-rev-d.cfg` instead of `leviathan-printer-rev-d-sbv2.cfg`; the wrong one mis-drives heater, thermistor, probe, fans and accelerometer. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/Firmware/leviathan-printer-rev-d-sbv2.cfg) · survey §4.1 ①②
+⚠ **Rev D+ / LDO:** the USB serial ID settles it, and Ch 12 reads it once the Pi is up: it must contain **`stm32g0b1xx`**. LDO's Rev D wiring guide expects `usb-Klipper_rp2040_…`, which is wrong for this kit. On `rp2040`, load `leviathan-printer-rev-d.cfg` instead of `leviathan-printer-rev-d-sbv2.cfg`; Klipper refuses to start on the wrong one. [src](https://github.com/MotorDynamicsLab/LDOVoron2/blob/main/Firmware/leviathan-printer-rev-d-sbv2.cfg) · survey §4.1 ①②
 
 Source: [LDO Nitehawk-SB V2 board doc](https://docs.ldomotors.com/en/Toolboard/nitehawk-sb-v2) · [image: Nitehawk-SB-V2 `Images/nhsbv2_pcb_pinout.jpg`](https://raw.githubusercontent.com/MotorDynamicsLab/Nitehawk-SB-V2/42ae497/Images/nhsbv2_pcb_pinout.jpg) · [LDO Klipper config `leviathan-printer-rev-d-sbv2.cfg`](https://raw.githubusercontent.com/MotorDynamicsLab/LDOVoron2/667521d/Firmware/leviathan-printer-rev-d-sbv2.cfg)
 
@@ -965,7 +965,7 @@ Pause: ~40 min since the last pause — both cartons inventoried and repacked, e
 | Sharp craft knife with fresh blades; plastic scraper or an old credit card | **Buy if not owned** | Ch 03 (03.9, the magnetic pad) |
 | Needle-nose pliers and tweezers | **Buy if not owned** | Ch 06 (Z belt routing), Ch 07 (A/B belt threading) |
 | Hacksaw or fine-tooth saw; small flat file | **Buy if not owned** — no DIN rail length is published, so a rail may need shortening | Ch 01 (file, 01.3, burrs on cut ends), Ch 08 (file, 5015 fan ears), Ch 09 (09.5, DIN rails) |
-| PH1 and PH2 Phillips screwdrivers | **Buy if not owned** — the kit's drivers are hex and one 2.5 mm slot | Ch 09 (PH1 M2 self-tapping screws, PH2 PSU and SSR terminals) |
+| PH2 Phillips screwdriver | **Buy if not owned** — the kit's drivers are hex and one 2.5 mm slot | Ch 09 (PSU and SSR terminals) |
 | Small hammer | **Buy if not owned** | Ch 11 (Clicky-Clack dowel pins and bushings) |
 | USB-C 5 V/3 A supply and an Ethernet cable, for the Pi on the bench | **Buy if not owned** — the kit powers the Pi from the Leviathan only once the bay is wired | Ch 12 (12.1), kit week |
 | 32 GB microSD card (A1) and an SD card reader for the laptop | **Buy the card** — Rev D+ ships none (Rev D did); the reader if not owned | Ch 09 (09.22), Ch 12 (12.2) |

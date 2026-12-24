@@ -290,7 +290,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- Three exaggerated top views: racked (X extrusion skewed between two parallel Y extrusions, the X-to-front-frame gap unequal left and right), yawed (the whole gantry turned in the frame, the four Y-to-upright gaps unequal front to rear) and square.
+- Three exaggerated top views: racked (X extrusion skewed between two parallel Y extrusions, the X-to-front-frame gap unequal left and right), yawed (the whole gantry turned in the frame, the four steps between Y extrusion ends and uprights unequal front to rear) and square.
 - The yaw tolerances of Step 06b.11 (same side within 0.5 mm, left vs right within 1 mm, machinist square at each front corner) and the racking check of Step 06b.14 (both X/Y joints touch their drives at once; X to front frame equal).
 - Which fasteners come loose and in what order — lower Z joints, X/Y joints, A/B joints and front idlers — and the de-racking move itself.
 - The one thing not to over-loosen: the A/B drive and front idler bolts, which also clamp the Z belts (the X/Y joints carry no Z belt clamp).
@@ -2113,7 +2113,7 @@ All 105 are 1200 px wide, legible at 800 px, and safe on a dark page — each ca
 
 **What it shows**
 
-- The step's precondition first: the Pi shut down and a minute waited (1); rocker off and the cord out of the wall, the inlet and the room (2); one adult only.
+- The step's precondition first: the Pi shut down and a minute waited (1); rocker off and the cord out of the wall, the inlet and the room (2); one adult at the meter.
 - On its side with the bottom panel open (3): the LRS-200's nine terminals, L, N and FG in red (mains, never probed), three −V and three +V; black probe on −V, red on +V; the LED dark; the meter on DC volts holding 0 V for 10 s.
 
 **Insert at**
